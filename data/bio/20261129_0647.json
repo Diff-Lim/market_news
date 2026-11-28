@@ -1,0 +1,429 @@
+{
+  "published_at": "2026-11-29T06:47",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "24/7 Wall St.",
+    "Longbridge",
+    "Quantisnow",
+    "Systima Capital (Substack)",
+    "뉴스웨이",
+    "더구루",
+    "데일리안",
+    "머니투데이",
+    "메디팜헬스뉴스",
+    "이데일리",
+    "파이낸셜뉴스",
+    "헤럴드경제"
+  ],
+  "briefing": [
+    "버텍스 포베타시셉트 PDUFA 최대 3개월 연기 → VRTX 5.25%↓, 11/30 촉매 소멸",
+    "XBI 주간 13% 급등(158.50달러), 사노피-인스메드 M&A 후 바이오 위험선호 회복",
+    "카프리코 FDA 2차 거절 74.7%↓ vs 노바티스 ORION-4 1차 평가변수 충족",
+    "한미약품 에페 초도 100억 소진·내년 1월 공급 확대 → 국산 비만약 매출 가시성",
+    "알테오젠 MSD 마일스톤 유입 vs 연말 바이오 IPO·유증 한파, 현금흐름 차별화"
+  ],
+  "market_snapshot": [
+    {
+      "label": "XBI (11/27 종가, 주간 +13.07%)",
+      "value": "$158.50",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/307075826"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "event": "아비박스(Abivax) 파이어사이드챗 — 연말 NDA 제출 가이던스 유지",
+      "tickers": [
+        "ABVX"
+      ],
+      "source_url": "https://manosmastorakisphd.substack.com/p/systima-capitals-biotech-weekly-commentary"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "이노보테라퓨틱스 수요예측 마감(희망가 2만~2만4천원)",
+      "tickers": [],
+      "source_url": "https://newsway.co.kr/news/view?ud=2026112811085361129"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "마더스제약 수요예측 마감(희망가 1만1천~1만4500원)",
+      "tickers": [],
+      "source_url": "https://newsway.co.kr/news/view?ud=2026112811085361129"
+    },
+    {
+      "date": "2026-12-07",
+      "event": "일라이 릴리 이노베이션 데이(기사 기준)",
+      "tickers": [
+        "LLY"
+      ],
+      "source_url": "https://247wallst.com/investing/2026/11/28/the-bull-case-for-eli-lilly-stock-goes-beyond-zepbound-and-mounjaro/"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "반다 임시돌리맙(전신 농포성 건선) PDUFA",
+      "tickers": [
+        "VNDA"
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/q4-2026-pdufa-dates"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH 2026 미국혈액학회 연례회의 개막(~12/15)",
+      "tickers": [],
+      "source_url": "https://www.hematology.org/meetings/annual-meeting"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "approval",
+      "title": "FDA의 신장질환 신약 심사 연장으로 버텍스 시가총액 75억 달러 증발",
+      "url": "https://www.quantisnow.com/articles/vertex-falls-5-2-after-fda-delays-povetacicept-decision-by-up-to-three-months",
+      "summary": "FDA가 IgA신병증 치료제 포베타시셉트 심사 결정일을 2026년 11월 30일에서 '2027년 2월 28일 이내'로 연장. 버텍스 주가는 11/27 534.52달러로 전일(564.12달러) 대비 5.25% 하락, 시총 약 75억달러 감소.",
+      "source": "Quantisnow",
+      "time": "11/28 09:38",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Vertex",
+          "market": "US",
+          "code": "VRTX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "11/30 예정이던 허가 촉매가 최대 3개월 밀려 단기 수급 부담. 이미 승인된 경쟁 약물 대비 출시 시점이 늦어지는 점이 관건.",
+      "signals": {
+        "stage": "허가신청(BLA)",
+        "event": "PDUFA 연장(11/30→2027/2/28 이내)",
+        "indication": "IgA신병증",
+        "next_catalyst": "2027년 2월 28일까지 FDA 결정"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "시스티마 캐피털 바이오 주간 코멘터리 (11/27 주간)",
+      "url": "https://manosmastorakisphd.substack.com/p/systima-capitals-biotech-weekly-commentary",
+      "summary": "XBI는 158.50달러로 주간 +13.1%, 연초 대비 +30.0%. 카프리코는 HOPE-3 데이터 무결성 위반을 이유로 DMD 치료제 데라미오셀에 대해 FDA로부터 두 번째 거절을 받아 주가 74.7% 급락. 노바티스 레크비오 ORION-4(1만6천명 이상)는 '1차 MACE 평가변수를 충족(met its primary MACE endpoint)', 전체 데이터는 2027년 상반기 공개 예정.",
+      "source": "Systima Capital (Substack)",
+      "time": "11/29 00:19",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Capricor",
+          "market": "US",
+          "code": "CAPR",
+          "effect": "negative"
+        },
+        {
+          "name": "Novartis",
+          "market": "US",
+          "code": "NVS",
+          "effect": "positive"
+        },
+        {
+          "name": "SPDR S&P Biotech ETF",
+          "market": "US",
+          "code": "XBI",
+          "effect": "positive"
+        }
+      ],
+      "insight": "데이터 무결성 문제로 인한 반복 거절은 소형 바이오의 허가 리스크를 재확인. ORION-4 충족은 siRNA 지질저하제의 심혈관 결과 근거로 처방 확대 논리에 힘을 실음.",
+      "signals": {
+        "event": "카프리코 FDA 2차 거절 / ORION-4 1차 평가변수 충족",
+        "indication": "DMD 세포치료 / 고지혈증(siRNA)",
+        "next_catalyst": "ORION-4 전체 데이터 2027년 상반기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "주간 리캡 | LABU 41.24% 급등, 사상 최고치 근접",
+      "url": "https://longbridge.com/en/news/307075826",
+      "summary": "바이오 ETF XBI는 주간 13.07% 오른 158.50달러로 마감, 3배 레버리지 LABU는 41.24% 상승. 카이메라는 17.5억달러 공모 완료, 리제네론은 리브사이스 승인 후 52주 신고가. 메디케어는 13개 약물 추가 가격 인하와 파트B 협상 확대.",
+      "source": "Longbridge",
+      "time": "11/28 13:34",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SPDR S&P Biotech ETF",
+          "market": "US",
+          "code": "XBI",
+          "effect": "positive"
+        },
+        {
+          "name": "Regeneron",
+          "market": "US",
+          "code": "REGN",
+          "effect": "positive"
+        },
+        {
+          "name": "Kymera Therapeutics",
+          "market": "US",
+          "code": "KYMR",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "사노피-인스메드 대형 M&A 이후 바이오 섹터 위험선호가 크게 회복된 한 주. 약가 협상 확대는 대형 제약사 중장기 부담 요인으로 병존."
+    },
+    {
+      "category": "earnings",
+      "title": "일라이 릴리 강세론, 젭바운드·마운자로를 넘어서",
+      "url": "https://247wallst.com/investing/2026/11/28/the-bull-case-for-eli-lilly-stock-goes-beyond-zepbound-and-mounjaro/",
+      "summary": "릴리 3분기 매출 243.97억달러(+38.61%)로 컨센서스 226.15억달러 상회, 조정 EPS 7.48달러. 연간 매출 가이던스를 910억~920억달러로 상향했으나 IPR&D 비용으로 EPS 가이던스는 35~36달러로 하향. 레타트루타이드는 세마글루타이드 대비 직접비교에서 체중 20~21% 감소(세마글루타이드 9.4%), 2027년 1분기 허가신청 계획. 12월 7일 이노베이션 데이 예정.",
+      "source": "24/7 Wall St.",
+      "time": "11/29 01:37",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "비만약 매출 성장에 더해 차세대 레타트루타이드 허가 일정과 12/7 이노베이션 데이가 다음 주가 촉매.",
+      "signals": {
+        "stage": "3상 완료→허가신청 예정",
+        "indication": "비만(GLP-1/삼중작용제)",
+        "next_catalyst": "12/7 이노베이션 데이, 2027년 1분기 레타트루타이드 신청"
+      }
+    },
+    {
+      "category": "market",
+      "title": "주간 리캡 | 노보 노디스크 8.59% 상승, 컨센서스 목표가 현재가 상회",
+      "url": "https://longbridge.com/en/news/307087162",
+      "summary": "노보 노디스크 ADR은 주간 8.59% 오른 41.07달러로 마감. 주중 소그로야 소아 터너증후군 FDA 승인, 자사주 매입 공시, 오젬픽 시력손실 관련 추가 소송이 있었음. 애널리스트 13명 중 매수 2·보유 10·매도 1, 평균 목표가 45.91달러.",
+      "source": "Longbridge",
+      "time": "11/28 16:04",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "자사주 매입과 허가 확대로 반등했으나 의견 대부분이 '보유'이고 GLP-1 안전성 소송 리스크는 계속 남아 있음."
+    },
+    {
+      "category": "clinical",
+      "title": "아리바이오랩 상한가…아리바이오 코스피 직상장·합병 계획 주목 [바이오 스포트라이트]",
+      "url": "https://en.edaily.co.kr/news/eda202611285031/",
+      "summary": "11/26 아리바이오랩이 29.89% 오른 4,585원(상한가). 아리바이오의 코스피 직상장 후 아리바이오랩 합병 계획이 부각. 180억원 제3자배정 유증은 대상홀딩스가 빠지고 아리바이오가 전량 인수하도록 변경. AR1001 3상(1,535명)은 단독투여군에서 위약 대비 진행 약 31% 지연했으나 '전체 환자군에서는 효과를 보이지 못함'. 보로노이는 국가신약과제 3건 선정에 18.17%, 쓰리빌리언은 ISO 13485 인증에 15.19% 상승.",
+      "source": "이데일리",
+      "time": "11/28 07:42",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "보로노이",
+          "market": "KR",
+          "code": "310210",
+          "effect": "positive"
+        },
+        {
+          "name": "쓰리빌리언",
+          "market": "KR",
+          "code": "394800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AR1001은 전체군 효과 미입증이라 하위군 데이터에 기댄 기대감 성격. 지배구조 개편 이벤트성 급등은 변동성 유의.",
+      "signals": {
+        "stage": "3상",
+        "event": "전체군 효과 미입증, 단독투여 하위군 진행 31% 지연",
+        "indication": "알츠하이머(AR1001)",
+        "next_catalyst": "신주 상장 2027/1/12, FDA 신청 2027년 하반기 계획"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "임기 1년 남긴 김경아號 '투트랙 승부수'…삼바에피스 연매출 1.7조 눈앞",
+      "url": "https://www.theguru.co.kr/news/article.html?no=110254",
+      "summary": "삼성바이오에피스 2026년 1~3분기 누적 매출 1조2893억원, 영업이익 3632억원으로 지난해 연간의 약 97%. 연매출 첫 1.7조 돌파 전망(2025년 1조6720억). 키트루다 바이오시밀러 SB27 국내 허가 심사 중, 10월 테바에 2종 미국·유럽 판권 이전. ADC SBE303은 3월 1상 진입, FDA 패스트트랙.",
+      "source": "더구루",
+      "time": "11/28 07:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "바이오시밀러 실적 안정 속 ADC 신약으로 영역 확장. 모회사 삼성에피스홀딩스 밸류에이션의 핵심 변수.",
+      "signals": {
+        "indication": "바이오시밀러(키트루다 등), ADC",
+        "next_catalyst": "SB27 국내 허가"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "[주간 공시 분석] 제약·바이오, 기술수출 수익화·후속 임상 가속…중견제약사 주주환원·지배구조 변화도",
+      "url": "https://www.medipharmhealth.co.kr/news/article.html?no=121755",
+      "summary": "11/23~27 공시 정리. 알테오젠은 11/26 MSD 판매 마일스톤 공시, 프로티나는 유럽 제약사와 약 11.47억원(전년 매출의 38.9%) 공급계약. 한국유나이티드제약·코아스템켐온 3상 관련 공시, 동화약품 자사주 소각, 엑셀세라퓨틱스·경남제약·라메디텍 유상증자 결정.",
+      "source": "메디팜헬스뉴스",
+      "time": "11/28 09:20",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        },
+        {
+          "name": "프로티나",
+          "market": "KR",
+          "code": "468530",
+          "effect": "positive"
+        }
+      ],
+      "insight": "L/O 수익화(마일스톤 유입)와 유증 확대가 동시에 진행 — 현금흐름 차별화가 종목 선별 기준이 되는 흐름.",
+      "signals": {
+        "deal": "알테오젠 MSD 판매 마일스톤(금액 미기재), 프로티나 11.47억원"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "한미약품 '에페', 출시 2주 만에 100억원 초도물량 완판…생산 확대 박차",
+      "url": "https://biz.heraldcorp.com/article/10951839",
+      "summary": "한미약품 GLP-1 비만약 '에페' 초도물량(공급가 약 100억원)이 10/22 첫 출하 후 11/4까지 소진. 다만 환자 판매 완료를 뜻하지는 않음. 첫 4주 가격 12만9800원으로 마운자로 대비 약 50% 저렴(비급여). 미래에셋은 매출을 2026년 150억, 2027년 1280억, 2028년 1934억원으로 추정. 2027년 1월 전국 의원·약국 공급 확대.",
+      "source": "헤럴드경제",
+      "time": "11/28 19:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "가격 경쟁력으로 초기 유통 수요 확인. 실제 처방 지속률과 2027년 1월 공급 확대 이후 매출 추이가 추정치 달성의 관건.",
+      "signals": {
+        "stage": "시판",
+        "indication": "비만(GLP-1, 에페글레나타이드)",
+        "next_catalyst": "2027년 1월 전국 공급 확대"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "10년 만에 글로벌 상업화…동아에스티, 바이오 후속사업 기반 다진다",
+      "url": "https://www.fnnews.com/news/202611281104224112",
+      "summary": "동아에스티 스텔라라 바이오시밀러 '이뮬도사'는 2015년 개발 착수 후 2024년 FDA·EC, 2026년 1월 캐나다 허가. 회사는 지난해 시장 상황을 이유로 개발비를 손상 처리했으며 제품 실패는 아니라는 입장. 상업 생산은 비티젠이 맡아 후속 CDMO 사업 가능성 언급.",
+      "source": "파이낸셜뉴스",
+      "time": "11/28 11:24",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "동아에스티",
+          "market": "KR",
+          "code": "170900",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "바이오시밀러 상업화 경험을 CDMO로 확장하려는 시도이나 실적 기여는 아직 확인 필요.",
+      "signals": {
+        "stage": "시판",
+        "indication": "바이오시밀러(우스테키누맙)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "연말 IPO 시장 '한파'···8개사 수요예측·유캐스트 코스닥 입성",
+      "url": "https://newsway.co.kr/news/view?ud=2026112811085361129",
+      "summary": "연말 공모시장이 위축된 가운데 이번 주 8개사가 수요예측. 이노보테라퓨틱스는 12/2까지 희망가 2만~2만4천원, 마더스제약은 12/3까지 1만1천~1만4500원. 아델은 전주 상장 철회.",
+      "source": "뉴스웨이",
+      "time": "11/28 11:09",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "바이오 IPO 흥행 여부가 비상장 바이오 자금조달 환경과 상장 바이오 투자심리의 바로미터.",
+      "signals": {
+        "next_catalyst": "이노보 12/2, 마더스제약 12/3 수요예측 마감"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[단독]'응급실 필수약' 에토미데이트 약가인상 협상 중…의료계 \"안정적 공급망 필요\"",
+      "url": "https://www.mt.co.kr/thebio/2026/11/28/2026112713521035623",
+      "summary": "비브라운코리아가 응급 진정제 에토미데이트리푸로 약가 인상을 건보공단과 협상 중. 상한가는 2005년 7792원에서 현재 4151원으로 46.7% 하락, 심평원 약평위는 조정 타당성 인정. 협상 기한은 12월 초.",
+      "source": "머니투데이",
+      "time": "11/28 10:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "필수의약품 저가 구조 개선 사례로, 국내 약가 정책이 공급 안정 쪽으로 일부 조정되는지 볼 지표."
+    },
+    {
+      "category": "tech",
+      "title": "\"우리 멍냥이가 우루사를?\"…K-제약사 펫 시장에 '눈독'",
+      "url": "https://www.dailian.co.kr/news/view/1720586/",
+      "summary": "대웅제약 반려견 당뇨약 '엔블로펫'은 농림축산검역본부 허가 심사 중(3상에서 10마리 중 7마리 프럭토사민 감소). HK이노엔은 반려견 아토피 JAK-1 억제제 IN-115314 허가 신청(비교약 아포퀠 글로벌 매출 약 1.7조원). 유유제약은 미국 자회사로 고양이 시장 진출.",
+      "source": "데일리안",
+      "time": "11/29 05:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "positive"
+        },
+        {
+          "name": "HK이노엔",
+          "market": "KR",
+          "code": "195940",
+          "effect": "positive"
+        },
+        {
+          "name": "유유제약",
+          "market": "KR",
+          "code": "000220",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "인체 약물 재활용으로 개발비 부담이 낮은 신규 매출원이나 단기 실적 영향은 제한적.",
+      "signals": {
+        "stage": "허가신청",
+        "indication": "동물용 의약품(당뇨, 아토피)"
+      }
+    }
+  ]
+}
