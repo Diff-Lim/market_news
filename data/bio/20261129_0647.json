@@ -425,5 +425,169 @@
         "indication": "동물용 의약품(당뇨, 아토피)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-11-29T06:48+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "196170",
+        "name": "알테오젠",
+        "date": "2026-11-26",
+        "title": "투자판단관련주요경영사항              (ALTB4 라이선스 계약 파트너사 MSD로부터 판매 마일스톤 수령 예정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900206",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "468530",
+        "name": "프로티나",
+        "date": "2026-11-27",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900341",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "468530",
+        "name": "프로티나",
+        "date": "2026-11-27",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900335",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "468530",
+        "name": "프로티나",
+        "date": "2026-11-27",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900299",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:VRTX": {
+        "symbol": "VRTX",
+        "close": 534.57,
+        "change_pct": -5.24,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:CAPR": {
+        "symbol": "CAPR",
+        "close": 1.88,
+        "change_pct": -3.59,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:NVS": {
+        "symbol": "NVS",
+        "close": 154.08,
+        "change_pct": -0.78,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:XBI": {
+        "symbol": "XBI",
+        "close": 158.5,
+        "change_pct": 1.21,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:REGN": {
+        "symbol": "REGN",
+        "close": 992.14,
+        "change_pct": 1.05,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:KYMR": {
+        "symbol": "KYMR",
+        "close": 175.53,
+        "change_pct": 1.01,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1392.38,
+        "change_pct": 0.01,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 41.07,
+        "change_pct": 0.24,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:310210": {
+        "symbol": "310210.KS",
+        "close": 152000.0,
+        "change_pct": 9.75,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:394800": {
+        "symbol": "394800.KQ",
+        "close": 7520.0,
+        "change_pct": 5.47,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 186300.0,
+        "change_pct": 9.4,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:468530": {
+        "symbol": "468530.KQ",
+        "close": 69700.0,
+        "change_pct": -1.27,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 491000.0,
+        "change_pct": 5.25,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:170900": {
+        "symbol": "170900.KS",
+        "close": 34200.0,
+        "change_pct": 4.43,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:069620": {
+        "symbol": "069620.KS",
+        "close": 95400.0,
+        "change_pct": 2.36,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:195940": {
+        "symbol": "195940.KS",
+        "close": 41950.0,
+        "change_pct": 6.07,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:000220": {
+        "symbol": "000220.KS",
+        "close": 3830.0,
+        "change_pct": 2.27,
+        "currency": "KRW",
+        "date": "11/27"
+      }
+    },
+    "quotes_as_of": "11/27",
+    "notes": []
+  }
 }
