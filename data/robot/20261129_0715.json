@@ -3,7 +3,17 @@
   "industry": "robot",
   "title": "로봇 투자 브리핑",
   "emoji": "🦾",
-  "sources": ["스페셜경제", "더퍼블릭", "OBC 더원방송", "중앙이코노미뉴스", "톱스타뉴스", "Longbridge", "The Decoder", "Caproasia", "TokenPost"],
+  "sources": [
+    "스페셜경제",
+    "더퍼블릭",
+    "OBC 더원방송",
+    "중앙이코노미뉴스",
+    "톱스타뉴스",
+    "Longbridge",
+    "The Decoder",
+    "Caproasia",
+    "TokenPost"
+  ],
   "briefing": [
     "현대모비스 램프 매각 승인·아틀라스 액추에이터 양산 추진 → 모비스·위아 로봇 밸류 부각",
     "레인보우로보틱스 시총 10조·코스닥 2위, 매출 130배 밸류 → 변동성 경계 필요",
@@ -13,11 +23,31 @@
   ],
   "market_snapshot": [],
   "watchlist_notes": [
-    {"name": "NVIDIA", "note": "로봇 월드모델 스타트업 Embo의 1억1천만 달러 시드 라운드에 참여(a16z 주도)", "article_urls": ["https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"]}
+    {
+      "name": "NVIDIA",
+      "note": "로봇 월드모델 스타트업 Embo의 1억1천만 달러 시드 라운드에 참여(a16z 주도)",
+      "article_urls": [
+        "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+      ]
+    }
   ],
   "events": [
-    {"date": "2026-11-30", "event": "중국 신용거래 최저 증거금 비율 100%→80% 인하 시행(중국 휴머노이드주 수급 영향)", "tickers": ["9880.HK"], "source_url": "https://www.robotichina.com/china-humanoid-stocks-rebound-musk-policy.html"},
-    {"date": "2026-12-01", "event": "Humanoids Summit(미국 산마테오, 12/1~2) — 테슬라 옵티머스 시연, Apptronik·유니트리 등 참가", "tickers": ["TSLA"], "source_url": "https://www.businesswire.com/news/home/20261118185525/en/Humanoids-Summit-Returns-to-Silicon-Valley-Bringing-Together-Tesla-Optimus-and-Global-Leaders-in-Physical-AI"}
+    {
+      "date": "2026-11-30",
+      "event": "중국 신용거래 최저 증거금 비율 100%→80% 인하 시행(중국 휴머노이드주 수급 영향)",
+      "tickers": [
+        "9880.HK"
+      ],
+      "source_url": "https://www.robotichina.com/china-humanoid-stocks-rebound-musk-policy.html"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "Humanoids Summit(미국 산마테오, 12/1~2) — 테슬라 옵티머스 시연, Apptronik·유니트리 등 참가",
+      "tickers": [
+        "TSLA"
+      ],
+      "source_url": "https://www.businesswire.com/news/home/20261118185525/en/Humanoids-Summit-Returns-to-Silicon-Valley-Bringing-Together-Tesla-Optimus-and-Global-Leaders-in-Physical-AI"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -34,12 +64,31 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
-        {"name": "현대위아", "market": "KR", "code": "011210", "effect": "positive"},
-        {"name": "현대차", "market": "KR", "code": "005380", "effect": "neutral"}
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "현대위아",
+          "market": "KR",
+          "code": "011210",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "neutral"
+        }
       ],
       "insight": "시연이 아닌 자금 재배치·액추에이터 양산으로 이어지는 단계. 12/14 매수청구 규모가 매각 성사의 변수.",
-      "signals": {"segment": "휴머노이드 · 부품", "component": "액추에이터", "mass_production": "아틀라스 액추에이터 양산 추진"}
+      "signals": {
+        "segment": "휴머노이드 · 부품",
+        "component": "액추에이터",
+        "mass_production": "아틀라스 액추에이터 양산 추진"
+      }
     },
     {
       "category": "humanoid",
@@ -53,11 +102,25 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
       ],
       "insight": "CES(1/6~9)까지 삼성 휴머노이드 기대가 레인보우·부품주 테마를 지탱할 수 있으나, 공개는 시연 단계라 실제 양산 일정 확인 필요.",
-      "signals": {"segment": "휴머노이드", "component": "로봇 손(양손 모터 약 40개)", "mass_production": "2026 상반기 글로벌 출하 약 2.2만대"}
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 손(양손 모터 약 40개)",
+        "mass_production": "2026 상반기 글로벌 출하 약 2.2만대"
+      }
     },
     {
       "category": "risk",
@@ -71,10 +134,18 @@
       "impact": "mixed",
       "horizon": "short",
       "tickers": [
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "mixed"}
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "mixed"
+        }
       ],
       "insight": "삼성 매출 의존과 적자 지속 대비 밸류가 크게 앞서 있어, 이벤트 전후 변동성 확대 가능.",
-      "signals": {"segment": "휴머노이드 · 협동", "customer": "삼성전자 매출 비중 44%(3분기)"}
+      "signals": {
+        "segment": "휴머노이드 · 협동",
+        "customer": "삼성전자 매출 비중 44%(3분기)"
+      }
     },
     {
       "category": "market",
@@ -88,10 +159,17 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "클로봇", "market": "KR", "code": "466100", "effect": "positive"}
+        {
+          "name": "클로봇",
+          "market": "KR",
+          "code": "466100",
+          "effect": "positive"
+        }
       ],
       "insight": "재료 없는 상한가로 삼성발 로봇 테마 순환매 성격이 강함.",
-      "signals": {"segment": "서비스 · 물류(로봇 SW)"}
+      "signals": {
+        "segment": "서비스 · 물류(로봇 SW)"
+      }
     },
     {
       "category": "market",
@@ -105,10 +183,18 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "positive"}
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        }
       ],
       "insight": "액추에이터 부품주로 휴머노이드 테마 수급이 확산되는 흐름.",
-      "signals": {"segment": "부품", "component": "액추에이터"}
+      "signals": {
+        "segment": "부품",
+        "component": "액추에이터"
+      }
     },
     {
       "category": "market",
@@ -122,10 +208,17 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "Agility Robotics", "market": "US", "code": "AGLT", "effect": "positive"}
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "positive"
+        }
       ],
       "insight": "11월 SPAC 상장 후 첫 증권사 커버리지가 붙기 시작한 미국 상장 휴머노이드 순수주로, 저점 대비 반등 국면.",
-      "signals": {"segment": "휴머노이드 · 물류"}
+      "signals": {
+        "segment": "휴머노이드 · 물류"
+      }
     },
     {
       "category": "capital",
@@ -139,10 +232,18 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "positive"}
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
       ],
       "insight": "엔비디아가 로봇 AI 스타트업 지분을 넓히며 피지컬 AI 생태계(Cosmos·GR00T) 수요 기반을 다지는 흐름.",
-      "signals": {"segment": "로봇 AI", "component": "로봇 월드모델"}
+      "signals": {
+        "segment": "로봇 AI",
+        "component": "로봇 월드모델"
+      }
     },
     {
       "category": "capital",
@@ -157,7 +258,9 @@
       "horizon": "long",
       "tickers": [],
       "insight": "설립 1년 내 유니콘이 나올 만큼 중국 휴머노이드 자금 유입이 이어져 원가·물량 경쟁 압력이 커지는 신호.",
-      "signals": {"segment": "휴머노이드"}
+      "signals": {
+        "segment": "휴머노이드"
+      }
     },
     {
       "category": "others",
@@ -172,7 +275,198 @@
       "horizon": "long",
       "tickers": [],
       "insight": "펀드의 테마적 전망일 뿐 실측치는 아니므로 참고 수준. 해당 펀드는 3분기 65% 손실을 기록.",
-      "signals": {"segment": "휴머노이드"}
+      "signals": {
+        "segment": "휴머노이드"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-11-29T07:16+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001747",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-11-26",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800627",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-11-26",
+        "title": "주주총회소집결의",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800604",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-11-26",
+        "title": "대표이사(대표집행임원)변경(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800558",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011210",
+        "name": "현대위아",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001489",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011210",
+        "name": "현대위아",
+        "date": "2026-11-27",
+        "title": "임시주주총회결과",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800625",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-11-27",
+        "title": "특수관계인으로부터기타유가증권매수",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001743",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000563",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002010",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001958",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001928",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800973",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800969",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 339000.0,
+        "change_pct": 2.88,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:011210": {
+        "symbol": "011210.KS",
+        "close": 49950.0,
+        "change_pct": 1.94,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 269000.0,
+        "change_pct": 3.86,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 179100.0,
+        "change_pct": 4.55,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 531000.0,
+        "change_pct": 13.7,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:466100": {
+        "symbol": "466100.KQ",
+        "close": 23650.0,
+        "change_pct": 29.87,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 302500.0,
+        "change_pct": 7.84,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 6.65,
+        "change_pct": 2.47,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 150.49,
+        "change_pct": 0.8,
+        "currency": "USD",
+        "date": "11/27"
+      }
+    },
+    "quotes_as_of": "11/27",
+    "notes": []
+  }
 }
