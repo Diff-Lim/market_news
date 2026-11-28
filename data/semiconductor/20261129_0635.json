@@ -466,5 +466,135 @@
         "segment": "팹리스"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-11-29T06:39+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-11-27",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801094",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-11-27",
+        "title": "특수관계인에대한증여",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000377",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000257",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002010",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001958",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001928",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800973",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800969",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 150.49,
+        "change_pct": 0.8,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1110000.0,
+        "change_pct": 5.41,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 179100.0,
+        "change_pct": 4.55,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2180.0,
+        "change_pct": 1.63,
+        "currency": "TWD",
+        "date": "11/27"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 312.34,
+        "change_pct": 3.82,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 274.96,
+        "change_pct": 0.68,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:QCOM": {
+        "symbol": "QCOM",
+        "close": 179.27,
+        "change_pct": 6.29,
+        "currency": "USD",
+        "date": "11/27"
+      }
+    },
+    "quotes_as_of": "11/27",
+    "notes": []
+  }
 }
