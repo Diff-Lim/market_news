@@ -1,0 +1,571 @@
+{
+  "published_at": "2026-11-29T06:56",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "Kuwait Times(AFP)",
+    "OilPrice.com",
+    "Rigzone(Bloomberg)",
+    "The Irish Times(Reuters)",
+    "The Motley Fool",
+    "Yahoo News(bne IntelliNews)",
+    "더구루",
+    "데일리안",
+    "에너지경제",
+    "한국경제",
+    "한국경제TV"
+  ],
+  "briefing": [
+    "후티 사우디 지잔 정유소 피격 확인 → 월요일 유가 상방 리스크, 정유주 엇갈림",
+    "OPEC+ 11/29 회의, 1분기 동결 전망 속 2027 생산능력 재산정이 변수",
+    "러시아 정유 가동 반토막 → 글로벌 정제마진 지지, S-Oil·SK이노 우호",
+    "SMP 150원 돌파로 한전 역마진 → 4분기 한전 실적 부담",
+    "GS 동해 1.2GW AI 데이터센터 착공 → LS ELECTRIC 등 전력기기 수요 확인"
+  ],
+  "market_snapshot": [
+    {
+      "label": "브렌트(1월물, 11/27)",
+      "value": "$95.44 (-1.2%, 주간 +3%)",
+      "source": "Reuters",
+      "url": "https://www.aol.com/articles/brent-trades-near-months-high-015047000.html"
+    },
+    {
+      "label": "WTI(1월물, 11/27)",
+      "value": "$83.08 (-0.7%)",
+      "source": "Reuters",
+      "url": "https://www.aol.com/articles/brent-trades-near-months-high-015047000.html"
+    },
+    {
+      "label": "발전용 LNG(12월)",
+      "value": "25,666원/GJ (-0.22%)",
+      "source": "에너지경제",
+      "url": "https://edata.ekn.kr/article/view/ekn202611280001"
+    },
+    {
+      "label": "전국 휘발유 평균(11월 4주)",
+      "value": "1,854.1원/L (-0.7원)",
+      "source": "데일리안",
+      "url": "https://www.dailian.co.kr/news/view/1720823/%EC%A0%84%EA%B5%AD-%EC%A3%BC%EC%9C%A0%EC%86%8C-%EA%B8%B0%EB%A6%84%EA%B0%92-28%EC%A3%BC-%EC%97%B0%EC%86%8D-%ED%95%98%EB%9D%BD-2026"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-11-29",
+      "event": "OPEC+ 장관급 회의(2027년 쿼터·생산능력 목표)",
+      "tickers": [
+        "2222.SR",
+        "XOM",
+        "010950"
+      ],
+      "source_url": "https://kuwaittimes.com/article/54523/business/opec-facing-tricky-talks-on-2027-output-capacity-targets/"
+    },
+    {
+      "date": "2026-11-30",
+      "event": "브렌트 1월물 만기",
+      "tickers": [
+        "010950",
+        "096770"
+      ],
+      "source_url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/"
+    },
+    {
+      "date": "2026-11-30",
+      "event": "에니·YPF 아르헨티나 LNG(510억달러) FID 예정",
+      "tickers": [
+        "ENI.MI",
+        "YPF"
+      ],
+      "source_url": "https://www.bairdmaritime.com/shipping/tankers/gas/eni-and-partners-set-for-51b-argentina-lng-investment-decision"
+    },
+    {
+      "date": "2026-12-04",
+      "event": "3차 ESS 중앙계약시장 최종 계약 확정",
+      "tickers": [
+        "006400",
+        "096770"
+      ],
+      "source_url": "https://www.mediawatch.kr/news/article.html?no=261905"
+    },
+    {
+      "date": "2026-12-04",
+      "event": "미국 폴리실리콘·태양광 파생제품 232조 최저수입가격 시행",
+      "tickers": [
+        "FSLR",
+        "009830"
+      ],
+      "source_url": "https://solarenergymgmt.com/solar-panel-tariffs-2026/"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "제4차 한-체코 두코바니 원전 이행 협의",
+      "tickers": [
+        "034020",
+        "052690"
+      ],
+      "source_url": "https://www.ajunews.com/view/20261127081451303"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "oilgas",
+      "title": "후티 반군, 사우디 리야드 공항·에너지 시설 공격 주장",
+      "url": "https://www.irishtimes.com/world/middle-east/2026/11/28/houthis-claim-attacks-on-riyadh-airport-and-energy-sites-in-saudi-arabia/",
+      "summary": "후티가 48시간 동안 아람코 지잔 정유소(40만b/d), 남서부 발전소 2곳, 동부 하위야 가스플랜트를 공격했다고 주장. 사우디 당국은 목요일 지잔에 발사체가 떨어져 작업자 1명이 숨지고 가동이 잠시 차질을 빚었다고 확인. 나머지 주장은 미확인",
+      "source": "The Irish Times(Reuters)",
+      "time": "11/29 06:00",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Saudi Aramco",
+          "market": "GLOBAL",
+          "code": "2222.SR",
+          "effect": "negative"
+        },
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "OPEC+ 회의 직전 사우디 정유·가스 시설 피격이 확인돼 월요일 유가에 공급 리스크 프리미엄이 붙을 수 있음. 정유주는 원가 상승과 정제마진 확대가 엇갈림",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 상방 리스크(공급 차질)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "OPEC+, 2027년 생산량·생산능력 목표 놓고 까다로운 협상",
+      "url": "https://kuwaittimes.com/article/54523/business/opec-facing-tricky-talks-on-2027-output-capacity-targets/",
+      "summary": "OPEC+ 21개국이 11/29 회의에서 디골리어앤맥노튼의 2년간 조사를 바탕으로 2027년 쿼터와 생산능력을 정함. 이라크는 생산능력을 520만b/d(조사치 500만)로 주장. 러시아 10월 생산은 840만b/d로 쿼터(약 1,000만)보다 낮음. 블룸버그는 1월 쿼터 단순 연장 가능성 보도",
+      "source": "Kuwait Times(AFP)",
+      "time": "11/29 00:26",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Saudi Aramco",
+          "market": "GLOBAL",
+          "code": "2222.SR",
+          "effect": "neutral"
+        },
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "neutral"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "1분기 동결은 이미 예상돼 있어, 2027년 생산능력 기준을 어떻게 정하느냐가 중기 공급 전망과 유가 방향을 가를 변수",
+      "signals": {
+        "segment": "석유/가스",
+        "policy": "OPEC+ 2027년 쿼터·생산능력 재산정"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "중동 불안에도 국제유가 하락…OPEC+ 회의 주목",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611280002",
+      "summary": "11/27 브렌트 $95.44(-1.17%), WTI $83.08(-0.72%) 마감. 브렌트는 주간 3.1% 올라 4주 만에 처음 주간 상승. 호르무즈 해협과 사우디 지잔 정유시설 공격이 이어짐. 로이터는 11/29 OPEC+가 1분기 생산목표를 동결할 것으로 보도",
+      "source": "한국경제TV",
+      "time": "11/28 07:14",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        },
+        {
+          "name": "GS",
+          "market": "KR",
+          "code": "078930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "유가는 중동 리스크로 받치고 공급과잉 우려로 눌리는 박스권. 국내 정유주는 회의 결과와 주말 중동 소식에 단기로 움직일 가능성",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 $95.44, WTI $83.08(11/27)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "라이스타드 \"러시아 정유 가동률 수십 년 만에 최저\"",
+      "url": "https://www.rigzone.com/news/wire/rystad_says_russian_refinery_runs_drop_to_lowest_in_decades-28-nov-2026-185187-article/",
+      "summary": "러시아 정유 처리량이 260만~270만b/d로 10/30 대비 약 절반으로 감소. 우크라이나는 10월 말 이후 정유소 최소 18곳을 타격. 11/17~23 러시아 휘발유 소매가는 0.5% 올라 9월 초 이후 가장 큰 주간 상승",
+      "source": "Rigzone(Bloomberg)",
+      "time": "11/28 21:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Valero Energy",
+          "market": "US",
+          "code": "VLO",
+          "effect": "positive"
+        },
+        {
+          "name": "Marathon Petroleum",
+          "market": "US",
+          "code": "MPC",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "positive"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "positive"
+        }
+      ],
+      "insight": "러시아 정제능력이 크게 줄면 경유 등 제품 수출이 줄어 글로벌 정제마진을 받칠 요인. 비러시아 정유사에 우호적",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "러시아 정유 처리량 260만~270만b/d"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "전국 주유소 기름값 28주 연속 하락...서울 휘발유 1800원대",
+      "url": "https://www.dailian.co.kr/news/view/1720823/%EC%A0%84%EA%B5%AD-%EC%A3%BC%EC%9C%A0%EC%86%8C-%EA%B8%B0%EB%A6%84%EA%B0%92-28%EC%A3%BC-%EC%97%B0%EC%86%8D-%ED%95%98%EB%9D%BD-2026",
+      "summary": "11월 4주 전국 휘발유 평균 1,854.1원/L(-0.7원)로 28주 연속 하락, 경유 1,841.1원. 두바이유는 $3.8 내린 $85.2, 국제 휘발유는 $6.8, 경유는 $9.0 하락. 정부 12차 최고가격(휘발유 1,784원)은 동결",
+      "source": "데일리안",
+      "time": "11/28 14:04",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "negative"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "negative"
+        },
+        {
+          "name": "GS",
+          "market": "KR",
+          "code": "078930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "국제 제품가 하락폭이 두바이유보다 커 최근 주간 정제마진이 줄었음을 시사. 러시아발 공급 감소 기대와 엇갈리는 신호",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "두바이 $85.2, 국제 경유 -$9.0",
+        "policy": "석유 최고가격제 12차 동결"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "GS, '메가프로젝트' 동해 AI 데이터센터 착공…15조원 투자",
+      "url": "https://www.hankyung.com/article/202611285956i",
+      "summary": "GS가 동해 북평제2산단에서 AI 데이터센터 1단계(1.2GW, 15조원)를 착공. 전체 2.4GW로 설비 약 30조원, GPU·메모리 포함 최대 120조원 규모. 첫 100MW는 2028년 2분기, 전면 가동은 2029년 목표. LS일렉트릭·포스코·LG유플러스·하니웰이 협력 MOU 체결",
+      "source": "한국경제",
+      "time": "11/28 13:34",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "GS",
+          "market": "KR",
+          "code": "078930",
+          "effect": "positive"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "positive"
+        },
+        {
+          "name": "LG유플러스",
+          "market": "KR",
+          "code": "032640",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 최대급 GW 단위 데이터센터가 착공해, 수배전·전력기기 국내 수요가 실물로 확인됨. LS ELECTRIC은 MOU 단계라 수주 규모는 아직 미정",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "order": "1단계 1.2GW·15조원(전체 2.4GW)",
+        "policy": "비수도권 계통영향평가 면제 50MW로 확대 추진"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "에너지 안보 패러다임 변화…화석연료 개발 공기업 키우는 게 답인가 [이원희의 기후兵法]",
+      "url": "https://edata.ekn.kr/article/view/ekn202611280001",
+      "summary": "12월 발전용 LNG 가격은 25,666원/GJ로 전월보다 0.22% 내려, 3월 중동 전쟁 이후 첫 하락(누적 약 60% 상승). SMP는 11/24 150원/kWh를 넘어 한전 역마진 기준(약 140원)을 웃돎. 가스공사 미수금은 올해 말 14조~15조원, 2027년 말 17조원으로 전망되며 정부는 가스공사·석유공사 통합을 추진",
+      "source": "에너지경제",
+      "time": "11/28 09:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "negative"
+        },
+        {
+          "name": "한국가스공사",
+          "market": "KR",
+          "code": "036460",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "SMP가 역마진 구간이라 한전의 4분기 전력구입비 부담이 커짐. LNG 가격이 처음 내렸지만 가스공사 미수금은 계속 늘어날 전망",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "발전용 LNG 25,666원/GJ, SMP 150원/kWh+",
+        "policy": "가스공사·석유공사 통합 추진"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "[영상] 폴란드 63조 원전, 계약 전부터 발주 시작…두산에 기회 열리나",
+      "url": "https://www.theguru.co.kr/news/article.html?no=110129",
+      "summary": "폴란드 첫 원전(3기·3.75GW, 약 63조원)은 내년 초 웨스팅하우스와 본계약 예정이지만, 폴란드 국영사가 장납기 기자재 발주를 먼저 시작. 2028년 말 착공, 2036년 1호기 가동 목표. 기사는 웨스팅하우스 공급 이력이 있는 두산에너빌리티의 주기기 수주 가능성을 거론",
+      "source": "더구루",
+      "time": "11/28 08:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AP1000 공급망 수주는 본계약 전 장납기 품목부터 나올 수 있음. 아직 언론의 관측 단계라 확정된 수주는 아님",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "폴란드 3기 3.75GW, 약 63조원(본계약 전)"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "에너지퓨얼스, 희토류 중단하고 100만 파운드 우라늄 생산 캠페인",
+      "url": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+      "summary": "에너지퓨얼스가 12월부터 유타 화이트메사 제련소의 희토류 처리를 멈추고, 내년 초까지 U3O8 약 100만 파운드를 처리. 내년 장기계약 판매를 35% 늘리고 2028년까지 계약 물량 재고를 확보하려는 목적. 미국은 우라늄 원료의 93%를 수입",
+      "source": "OilPrice.com",
+      "time": "11/29 03:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Energy Fuels",
+          "market": "US",
+          "code": "UUUU",
+          "effect": "positive"
+        },
+        {
+          "name": "Cameco",
+          "market": "US",
+          "code": "CCJ",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "미국 내 우라늄 생산을 늘려 장기계약에 대응하려는 움직임. 국내 공급 안보 테마가 이어짐",
+      "signals": {
+        "segment": "원전/SMR",
+        "commodity": "U3O8 100만lb 생산 캠페인"
+      }
+    },
+    {
+      "category": "market",
+      "title": "오클로 투자자에게 마침내 좋은 소식…엔비디아발",
+      "url": "https://www.fool.com/investing/2026/11/28/finally-some-good-news-for-oklo-investors-and-it-s-coming-from-nvidia/",
+      "summary": "오클로는 11/27(동부 오후 1시 기준) $20.85(+7.09%), 시가총액 40.7억달러, 52주 범위 $17.28~115.72로 연초 대비 70% 넘게 하락. 오클로·엔비디아·로스앨러모스는 4월 발표한 AI 활용 플루토늄 기반 연료 개발로 HALEU 의존을 줄이려 함. 같은 날 뉴스케일도 7% 상승",
+      "source": "The Motley Fool",
+      "time": "11/29 05:05",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Oklo",
+          "market": "US",
+          "code": "OKLO",
+          "effect": "positive"
+        },
+        {
+          "name": "NuScale Power",
+          "market": "US",
+          "code": "SMR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "SMR주가 52주 저점 부근에서 기술적 반등. 새 계약이나 인허가 같은 촉매 없이 오른 것이라 지속성은 제한적",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "러시아·중국, 로사톰 핵연료 주기 완성으로 새 원자력 시대 주도",
+      "url": "https://www.yahoo.com/news/world/articles/russia-china-lead-nuclear-age-162230269.html",
+      "summary": "중국의 원전 설비용량이 63.98GW로 프랑스(63GW)를 넘어섬. 건설단가는 중국 약 $63/MWh, 프랑스 $190/MWh(맥킨지). 10월 중국 원전 발전량은 전년보다 17.4% 증가. 러시아는 약 30GW 신규 건설 계획, 방글라데시 루푸르 1호기는 11/17 첫 계통연결",
+      "source": "Yahoo News(bne IntelliNews)",
+      "time": "11/29 01:22",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "CGN Power",
+          "market": "GLOBAL",
+          "code": "1816.HK",
+          "effect": "positive"
+        },
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "원전 수요 확대는 산업 전반에 우호적이지만, 중·러의 원가 경쟁력은 신흥국 수주전에서 한국·미국 진영에 부담",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "renewable",
+      "title": "뉴욕주, 해상풍력 미래에 2억2,800만달러 베팅",
+      "url": "https://oilprice.com/Alternative-Energy/Wind-Power/New-York-Bets-228-Million-on-the-Future-of-Offshore-Wind.html",
+      "summary": "뉴욕주가 항만·공급망 프로젝트 5건에 2억2,800만달러 이상을 투입. 다만 2035년 9GW 목표는 사실상 달성이 어렵다는 평가이고, 7개 주가 인베너지·블루포인트 연방 계약(약 14억달러)을 막으려 소송 중. 에퀴노르 엠파이어윈드와 외르스테드 선라이즈윈드(합계 1.7GW)는 내년 가동 예정",
+      "source": "OilPrice.com",
+      "time": "11/29 01:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Ørsted",
+          "market": "GLOBAL",
+          "code": "ORSTED.CO",
+          "effect": "mixed"
+        },
+        {
+          "name": "Equinor",
+          "market": "US",
+          "code": "EQNR",
+          "effect": "mixed"
+        },
+        {
+          "name": "씨에스윈드",
+          "market": "KR",
+          "code": "112610",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "주 정부 지원은 이어지지만 연방 차원의 반대와 소송으로 미국 해상풍력 파이프라인의 불확실성은 여전함",
+      "signals": {
+        "segment": "태양광/풍력",
+        "policy": "뉴욕주 항만·공급망 2.28억달러 지원"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "GM의 배터리 야심에 무슨 일이…'얼티엄' 양산 난항의 민낯",
+      "url": "https://www.theguru.co.kr/news/article.html?no=110311",
+      "summary": "얼티엄 양산 차질은 모듈 조립 자동화와 장비 납기 문제에서 비롯됐다는 분석. GM은 테네시 스프링힐에서 LMR 각형 셀로 전환해 2028년 양산(고용 500명)을 목표로 하며, LFP와 비슷한 원가에 에너지밀도가 약 33% 높다고 주장",
+      "source": "더구루",
+      "time": "11/28 07:40",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "mixed"
+        },
+        {
+          "name": "General Motors",
+          "market": "US",
+          "code": "GM",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "얼티엄셀즈 JV 파트너인 LG에너지솔루션에게는 GM의 셀 폼팩터 전환이 북미 공장 가동률과 제품 믹스 변수",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    }
+  ]
+}
