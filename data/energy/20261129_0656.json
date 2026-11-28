@@ -567,5 +567,283 @@
         "segment": "2차전지/ESS"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-11-29T06:56+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000909",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "078930",
+        "name": "GS",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001580",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "078930",
+        "name": "GS",
+        "date": "2026-11-26",
+        "title": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800435",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010120",
+        "name": "엘에스일렉트릭",
+        "date": "2026-11-26",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000816",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "032640",
+        "name": "LG유플러스",
+        "date": "2026-11-26",
+        "title": "[첨부정정]기업가치제고계획(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800740",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-11-27",
+        "title": "[기재정정]주주총회소집공고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000745",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-11-27",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800227",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-11-27",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800222",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-11-27",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800221",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-11-27",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800214",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-11-27",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800212",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "112610",
+        "name": "씨에스윈드",
+        "date": "2026-11-27",
+        "title": "감자결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800702",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "GLOBAL:2222.SR": {
+        "symbol": "2222.SR",
+        "close": 26.38,
+        "change_pct": 0.46,
+        "currency": "SAR",
+        "date": "11/26"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 160.18,
+        "change_pct": 1.33,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 212.45,
+        "change_pct": 0.71,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99800.0,
+        "change_pct": 1.63,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 96000.0,
+        "change_pct": 3.34,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:078930": {
+        "symbol": "078930.KS",
+        "close": 70000.0,
+        "change_pct": 2.34,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:VLO": {
+        "symbol": "VLO",
+        "close": 329.39,
+        "change_pct": 1.98,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:MPC": {
+        "symbol": "MPC",
+        "close": 359.8,
+        "change_pct": 3.91,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:010120": {
+        "symbol": "010120.KS",
+        "close": 121700.0,
+        "change_pct": 7.32,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:032640": {
+        "symbol": "032640.KS",
+        "close": 14640.0,
+        "change_pct": -1.61,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 26150.0,
+        "change_pct": 2.35,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:036460": {
+        "symbol": "036460.KS",
+        "close": 35550.0,
+        "change_pct": -0.28,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 43900.0,
+        "change_pct": 8.4,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:UUUU": {
+        "symbol": "UUUU",
+        "close": 5.71,
+        "change_pct": 9.6,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:CCJ": {
+        "symbol": "CCJ",
+        "close": 63.97,
+        "change_pct": 3.93,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:OKLO": {
+        "symbol": "OKLO",
+        "close": 20.85,
+        "change_pct": 7.09,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:SMR": {
+        "symbol": "SMR",
+        "close": 3.48,
+        "change_pct": 7.08,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "GLOBAL:1816.HK": {
+        "symbol": "1816.HK",
+        "close": 3.29,
+        "change_pct": -1.79,
+        "currency": "HKD",
+        "date": "11/27"
+      },
+      "GLOBAL:ORSTED.CO": {
+        "symbol": "ORSTED.CO",
+        "close": 140.35,
+        "change_pct": -0.32,
+        "currency": "DKK",
+        "date": "11/27"
+      },
+      "US:EQNR": {
+        "symbol": "EQNR",
+        "close": 38.75,
+        "change_pct": 0.1,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:112610": {
+        "symbol": "112610.KS",
+        "close": 40650.0,
+        "change_pct": 3.96,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 316500.0,
+        "change_pct": 4.8,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:GM": {
+        "symbol": "GM",
+        "close": 85.2,
+        "change_pct": 1.44,
+        "currency": "USD",
+        "date": "11/27"
+      }
+    },
+    "quotes_as_of": "11/27",
+    "notes": []
+  }
 }
