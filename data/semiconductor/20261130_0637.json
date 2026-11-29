@@ -556,5 +556,172 @@
         "segment": "소재"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-11-30T06:37+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-11-27",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801094",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-11-27",
+        "title": "특수관계인에대한증여",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000377",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000257",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002010",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001958",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001928",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800973",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-27",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800969",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010130",
+        "name": "고려아연",
+        "date": "2026-11-27",
+        "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800709",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 150.49,
+        "change_pct": 0.8,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1110000.0,
+        "change_pct": 5.41,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 179100.0,
+        "change_pct": 4.55,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1198.0,
+        "change_pct": 2.55,
+        "currency": "EUR",
+        "date": "11/27"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 8220.0,
+        "change_pct": 4.43,
+        "currency": "JPY",
+        "date": "11/27"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 646.95,
+        "change_pct": 7.6,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:MRVL": {
+        "symbol": "MRVL",
+        "close": 140.54,
+        "change_pct": 7.34,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 57.4,
+        "change_pct": 5.38,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 254.12,
+        "change_pct": 3.96,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2180.0,
+        "change_pct": 1.63,
+        "currency": "TWD",
+        "date": "11/27"
+      },
+      "KR:010130": {
+        "symbol": "010130.KS",
+        "close": 811000.0,
+        "change_pct": 5.87,
+        "currency": "KRW",
+        "date": "11/27"
+      }
+    },
+    "quotes_as_of": "11/27",
+    "notes": []
+  }
 }
