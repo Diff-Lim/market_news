@@ -524,5 +524,125 @@
         "indication": "유방암(PI3Kα 억제제)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-11-30T06:50+09:00",
+    "filings": [],
+    "quotes": {
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 186300.0,
+        "change_pct": 9.4,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:087010": {
+        "symbol": "087010.KQ",
+        "close": 97500.0,
+        "change_pct": 15.66,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 141.32,
+        "change_pct": 0.73,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:005500": {
+        "symbol": "005500.KS",
+        "close": 19180.0,
+        "change_pct": -1.13,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 491000.0,
+        "change_pct": 5.25,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1392.38,
+        "change_pct": 0.01,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 41.07,
+        "change_pct": 0.24,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 68900.0,
+        "change_pct": 21.52,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:185750": {
+        "symbol": "185750.KS",
+        "close": 58600.0,
+        "change_pct": 3.35,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:226950": {
+        "symbol": "226950.KS",
+        "close": 107900.0,
+        "change_pct": 17.79,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:237690": {
+        "symbol": "237690.KS",
+        "close": 86800.0,
+        "change_pct": 10.29,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:PFE": {
+        "symbol": "PFE",
+        "close": 28.52,
+        "change_pct": 0.21,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:VNDA": {
+        "symbol": "VNDA",
+        "close": 4.01,
+        "change_pct": 2.82,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:ANAB": {
+        "symbol": "ANAB",
+        "close": 51.2,
+        "change_pct": 0.16,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:MLYS": {
+        "symbol": "MLYS",
+        "close": 15.31,
+        "change_pct": -0.65,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:SNDX": {
+        "symbol": "SNDX",
+        "close": 10.03,
+        "change_pct": 2.66,
+        "currency": "USD",
+        "date": "11/27"
+      }
+    },
+    "quotes_as_of": "11/27",
+    "notes": []
+  }
 }
