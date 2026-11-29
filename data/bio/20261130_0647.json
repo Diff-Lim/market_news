@@ -1,0 +1,528 @@
+{
+  "published_at": "2026-11-30T06:47",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "Biotech Distilled (Substack)",
+    "Motley Fool",
+    "Wisevoter(폴리티코 인용)",
+    "데일리팜",
+    "데일리한국",
+    "아시아투데이",
+    "이데일리",
+    "이투데이",
+    "재경일보",
+    "핀포인트뉴스",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "알테오젠, 키트루다SC 판매 마일스톤 538억원(작년 매출 25%) 확정 → 알테오젠 긍정",
+    "키트루다SC 3분기 미국 매출 8.3억달러(+79%) → MRK·SC 제형 기술사 긍정",
+    "AR1001 3상 단독군만 유효·아리바이오 코스피 직상장 추진 → 삼진제약 기대·불확실성 공존",
+    "바이오 IPO 철회 잇따라, 이번 주 이노보·마더스제약 수요예측 → 공모 수급 가늠자",
+    "트럼프 MFN 약가 법제화 요청, 공화당 반대 → 빅파마 장기 약가 리스크(불확실)"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스닥 제약지수(11/27 종가)",
+      "value": "7,710.45 (+8.3%)",
+      "source": "아시아투데이",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011254"
+    },
+    {
+      "label": "KODEX 바이오 주간 수익률(11/23~27)",
+      "value": "+15.02%",
+      "source": "아시아투데이",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011254"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "event": "ICER 로룬드로스타트 최종 보고서 공개",
+      "tickers": [
+        "MLYS"
+      ],
+      "source_url": "https://biotechdistilled.substack.com/p/the-distilled-3-top-plays-for-the-2be"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "이노보테라퓨틱스 수요예측 마감(희망가 2만~2만4천원)",
+      "tickers": [],
+      "source_url": "https://m.sedaily.com/article/20120284"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "마더스제약 수요예측 마감(희망가 1만1천~1만4500원)",
+      "tickers": [],
+      "source_url": "https://m.sedaily.com/article/20120284"
+    },
+    {
+      "date": "2026-12-07",
+      "event": "이노보테라퓨틱스 일반청약(~12/8)",
+      "tickers": [],
+      "source_url": "https://www.meconomynews.com/news/articleView.html?idxno=204238"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "ProQR AX-0810 데이터 발표",
+      "tickers": [
+        "PRQR"
+      ],
+      "source_url": "https://biotechdistilled.substack.com/p/the-distilled-3-top-plays-for-the-2be"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "반다 임시돌리맙(전신 농포성 건선) PDUFA",
+      "tickers": [
+        "VNDA",
+        "ANAB"
+      ],
+      "source_url": "https://www.nasdaq.com/articles/fda-accepts-vandas-bla-imsidolimab-generalized-pustular-psoriasis"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH 2026 개막(~12/15) — 리가켐 파트너 익수다 IKS03 1상 중간 데이터 등",
+      "tickers": [
+        "141080"
+      ],
+      "source_url": "https://daily.hankooki.com/news/articleView.html?idxno=1422003"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "신닥스 ASH 투자자 행사(레부메닙)",
+      "tickers": [
+        "SNDX"
+      ],
+      "source_url": "https://biotechdistilled.substack.com/p/the-distilled-3-top-plays-for-the-2be"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "licensing",
+      "title": "알테오젠, 키트루다SC 판매 성과로 538억…펩트론, 페링과 기술평가 [주간 바이오 roundup]",
+      "url": "https://en.edaily.co.kr/news/eda202611295018/",
+      "source": "이데일리",
+      "time": "11/29 08:01",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "알테오젠이 MSD로부터 키트루다 피하주사(SC) 판매 연동 마일스톤 4000만달러(약 538억원)를 받는다. 11/26 청구, 30일 내 지급·반환 의무 없음. 지난해 연결매출(2159억원)의 약 24.9%이며 두 번째 판매 마일스톤으로 누적 6500만달러. 펩트론은 스위스 페링과 스마트데포 플랫폼 기술평가 계약(조건 비공개).",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        },
+        {
+          "name": "펩트론",
+          "market": "KR",
+          "code": "087010",
+          "effect": "positive"
+        }
+      ],
+      "insight": "작년 매출의 4분의 1에 달하는 반환 불필요 수익이 확정돼 SC 제형 로열티 모델의 현금화가 숫자로 확인됨. 키트루다 SC 매출 증가가 추가 마일스톤으로 이어지는지가 관건.",
+      "signals": {
+        "stage": "시판(파트너 제품)",
+        "event": "판매 마일스톤 수령 확정",
+        "indication": "키트루다 피하주사(SC) 제형 전환",
+        "deal": "판매 마일스톤 4000만달러(약 538억원), 누적 6500만달러",
+        "next_catalyst": "MSD 지급 기한 약 12/26"
+      }
+    },
+    {
+      "category": "market",
+      "title": "미국 연 매출 2.6조 '키트루다 피하주사', 국내 시장도 청신호",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81199",
+      "source": "히트뉴스",
+      "time": "11/30 06:02",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "키트루다 큐렉스(SC)의 3분기 미국 매출은 약 8억3000만달러로 2분기(4억6300만달러) 대비 79.3% 증가. 연간 20억달러(약 2.68조원) 돌파가 예상된다. 국내에서는 10월 18개 암종 35개 적응증으로 출시, 투여시간이 약 30분에서 1~2분으로 줄었다.",
+      "tickers": [
+        {
+          "name": "Merck & Co.",
+          "market": "US",
+          "code": "MRK",
+          "effect": "positive"
+        },
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        }
+      ],
+      "insight": "SC 전환 속도가 빨라 키트루다 특허 만료 대응 효과가 커지고, 판매 연동 수익 구조인 제형 기술 보유사로의 낙수 효과도 커지는 흐름.",
+      "signals": {
+        "stage": "시판",
+        "indication": "면역항암제 피하주사(SC) 제형",
+        "next_catalyst": "4분기 매출(MRK 실적 발표)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "아리바이오가 단독요법서 확인한 유효성, 다음은 장기 투약 가치",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81177",
+      "source": "히트뉴스",
+      "time": "11/30 06:06",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "summary": "경구 알츠하이머 치료제 AR1001 글로벌 3상에서 단독요법군은 사전 정의한 1차 평가변수를 충족(52주 CDR-SB 악화 위약 대비 31% 감소, 약 0.44점). 전체군에서는 통계적 유의성에 도달하지 못했다. 78주 7.2개월 지연 추정은 ADNI 외부대조군 기반 외삽치다.",
+      "tickers": [
+        {
+          "name": "삼진제약",
+          "market": "KR",
+          "code": "005500",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "단독요법군 성공과 전체군 미달이 공존해 허가 심사에서 하위군 결과가 어떻게 받아들여질지가 변수. 국내 판권·지분을 가진 삼진제약에 기대와 불확실성이 함께 반영될 수 있음.",
+      "signals": {
+        "stage": "3상",
+        "event": "단독요법군 1차 평가변수 충족, 전체군 통계적 유의성 미달",
+        "indication": "알츠하이머병(경구 저분자)",
+        "next_catalyst": "104주 데이터, FDA 등 허가 신청"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "아리바이오 코스피 직행 노크…'5년 동맹' 삼진제약에 쏠린 눈",
+      "url": "https://dailypharm.com/user/news/345154",
+      "source": "데일리팜",
+      "time": "11/30 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "아리바이오가 아리바이오홀딩스(옛 소룩스)와의 합병 대신 코스피 직상장을 추진. 삼진제약은 아리바이오 지분 5.08%(2대주주, 장부가 333억원)를 보유하며, 기업가치 1조원 가정 시 지분가치는 약 508억원. 2023년 AR1001 국내 판권 계약은 최대 1000억원(선급금 100억원·마일스톤 900억원).",
+      "tickers": [
+        {
+          "name": "삼진제약",
+          "market": "KR",
+          "code": "005500",
+          "effect": "positive"
+        }
+      ],
+      "insight": "상장 시 삼진제약 보유 지분의 평가이익 가능성이 부각. 다만 공모 규모·일정이 미정이고 바이오 IPO 시장이 냉각된 점은 할인 요인.",
+      "signals": {
+        "event": "코스피 직상장 추진(합병 철회)",
+        "deal": "국내 판권 최대 1000억원(선급금 100억원, 마일스톤 900억원)",
+        "next_catalyst": "상장 일정, 내년 하반기 FDA 신청 계획"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "한일 비만약값 최대 5배 차이…원정 구매 확산에 급여 논의",
+      "url": "https://news.jkn.co.kr/post/1132176",
+      "source": "재경일보",
+      "time": "11/30 06:17",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "마운자로 2.5mg 국내 평균가는 29만6911원, 상반기 공급가는 펜당 6만8397원으로 일본(1만3340원)의 5.1배. 정은경 복지부 장관은 고도비만 급여 필요성을 언급했고 본인부담 95% '관리급여' 방식이 검토된다. 노보는 10/7 위고비 비만 급여를 신청했다.",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "mixed"
+        },
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "mixed"
+        },
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "급여 편입 시 시장은 커지지만 약가 인하 압력도 함께 온다. 가격 경쟁력을 내세운 국산 비만약(에페)의 포지셔닝이 급여 설계에 따라 달라질 수 있음.",
+      "signals": {
+        "indication": "비만(GLP-1)",
+        "event": "비만치료제 급여(관리급여) 논의",
+        "next_catalyst": "위고비·마운자로 급여 결정"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "현금 8321억원 확보한 리가켐바이오…후기 임상 독자 개발 힘 얻었다",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509333",
+      "source": "핀포인트뉴스",
+      "time": "11/29 18:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "리가켐바이오의 3분기 말 현금성 자산은 8321억원, 3분기 R&D 비용은 546억원으로 전분기 대비 감소. iM증권은 매수 의견과 업종 최선호주를 유지했지만 목표주가를 22만원에서 18만원으로 낮췄다.",
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "풍부한 현금으로 후기 임상 독자 진행 여력은 확인됐으나 목표가 하향이 동반돼, 12월 학회 데이터와 재기술이전이 재평가 계기가 될지 주목.",
+      "signals": {
+        "indication": "ADC",
+        "next_catalyst": "ASH 2026(12/12~15) 발표, 후기 임상 진입"
+      }
+    },
+    {
+      "category": "market",
+      "title": "후속계약·두둑한 기술료 확인에… 반등 불씨 살린 바이오ETF",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011254",
+      "source": "아시아투데이",
+      "time": "11/29 17:57",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "11/23~27 주요 바이오 ETF 6종이 모두 두 자릿수 상승(UNICORN K바이오액티브 +26.86%, KODEX 바이오 +15.02%). 개인은 3주 순매도 뒤 지난주 39억원 순매수. 11/27 코스닥 제약지수는 8.3% 오른 7710.45로 52주 고점 대비 여전히 56.8% 낮다.",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        },
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "positive"
+        }
+      ],
+      "insight": "마일스톤 수령·후속계약 같은 '숫자 확인'이 반등을 이끌었으나 고점 대비 낙폭이 커, 실제 계약·임상 데이터가 이어져야 추세가 유지될 전망.",
+      "signals": {
+        "event": "바이오 ETF 주간 급반등"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "기술수출 성과도 안 통했다…바이오 IPO 시장 '한파'",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429958",
+      "source": "데일리한국",
+      "time": "11/30 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "이달 수요예측 9곳 중 6곳이 11/26까지 철회. 올해 상장한 제약·바이오·헬스케어 15곳 중 14곳이 공모가를 밑돌고 8곳은 반토막 이하. 이노보테라퓨틱스는 220만주를 2만~2만4000원에 공모(예상 시총 2829억~3394억원), 수요예측은 12/2까지.",
+      "tickers": [],
+      "insight": "상장 바이오의 공모가 하회가 일반화되며 신규 상장 밸류에이션이 눌리는 국면. 이번 주 이노보·마더스제약 수요예측 결과가 바이오 자금조달 환경의 가늠자.",
+      "signals": {
+        "event": "바이오 IPO 철회 잇따름",
+        "next_catalyst": "이노보 수요예측(12/2), 마더스제약(12/3)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "종근당 '텔미누보' 조기 약가인하 일단 모면… 내년이 변수",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81201",
+      "source": "히트뉴스",
+      "time": "11/30 06:07",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "지엘팜텍이 제네릭 '텔미엘'의 급여 신청을 취하하고 출시를 미뤄 종근당 텔미누보(지난해 원외처방 629억원)는 제네릭 진입에 따른 조기 약가인하를 피했다. 다만 지엘팜텍이 11/18 특허 무효심판을 청구해 내년 출시를 노린다.",
+      "tickers": [
+        {
+          "name": "종근당",
+          "market": "KR",
+          "code": "185750",
+          "effect": "positive"
+        }
+      ],
+      "insight": "단기적으로 대형 품목 매출 방어. 특허 심판 결과에 따라 내년 약가인하 리스크가 다시 부각될 수 있음.",
+      "signals": {
+        "event": "제네릭 급여 신청 취하",
+        "next_catalyst": "특허 무효심판 결과, 연말 혁신형 제약기업 인증"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "현금 2.6조 쌓인 전통제약 50곳…돈맥경화 풀렸지만 양극화",
+      "url": "https://dailypharm.com/user/news/345157",
+      "source": "데일리팜",
+      "time": "11/30 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "상장 전통제약 50곳의 3분기 말 현금은 약 2.63조원(+4.1%), 부채비율은 69.7%에서 65.6%로 하락. 한미약품(844억→1944억원)·종근당(1244억→2341억원)의 현금 증가가 컸고, 삼일제약·한독 등은 부채비율 200% 이상. 내년 4월 제네릭 약가인하가 현금창출을 압박할 전망.",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "positive"
+        },
+        {
+          "name": "종근당",
+          "market": "KR",
+          "code": "185750",
+          "effect": "positive"
+        }
+      ],
+      "insight": "현금 여력이 큰 상위사는 R&D·M&A·주주환원 선택지가 넓어지는 반면, 약가 개편은 고부채 중소 제약사에 부담이 될 수 있음.",
+      "signals": {
+        "next_catalyst": "2027년 4월 제네릭 약가인하"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "희귀질환 넘어 만성질환으로⋯K바이오, RNA 치료제 시장 선점 나선다",
+      "url": "https://www.etoday.co.kr/news/view/2653442",
+      "source": "이투데이",
+      "time": "11/30 05:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "신한투자증권은 글로벌 RNA 치료제 시장이 2025년 83억달러에서 2033년 653억달러(연평균 29.4%)로 성장한다고 전망. 올릭스는 MASH 후보 OLX702A를 일라이 릴리에 약 9000억원 규모로 기술이전(1상), 에스티팜은 2029년까지 올리고 생산능력을 10mol로 늘린다.",
+      "tickers": [
+        {
+          "name": "올릭스",
+          "market": "KR",
+          "code": "226950",
+          "effect": "positive"
+        },
+        {
+          "name": "에스티팜",
+          "market": "KR",
+          "code": "237690",
+          "effect": "positive"
+        }
+      ],
+      "insight": "RNA 치료제가 만성질환으로 확장되면 올리고 원료 수요가 늘어 CDMO(에스티팜)의 장기 수주 기반이 커질 수 있음.",
+      "signals": {
+        "stage": "1상(OLX702A)",
+        "indication": "RNA 치료제(siRNA·올리고), MASH·비만",
+        "deal": "OLX702A 총 약 9000억원(릴리)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "트럼프, 의회에 약가 협정(MFN) 법제화 요청",
+      "url": "https://wisevoter.com/world/us/2026/11/29/trump-asks-congress-codify-drug-pricing-deals",
+      "source": "Wisevoter(폴리티코 인용)",
+      "time": "11/30 04:51",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "summary": "폴리티코 보도를 인용해, 트럼프 대통령이 제약사 26곳과 맺은 최혜국(MFN) 약가 협정(미국 약가를 해외 가격에 연동하고 관세를 면제)을 법으로 만들라고 의회에 요청했다고 전했다. 공화당 의원들은 거부하고 민주당이 호응했으며, 9월 미국 처방약 가격은 전년 대비 4.5% 내려 사상 최대 하락폭이었다.",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "mixed"
+        },
+        {
+          "name": "Pfizer",
+          "market": "US",
+          "code": "PFE",
+          "effect": "mixed"
+        },
+        {
+          "name": "Merck & Co.",
+          "market": "US",
+          "code": "MRK",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "법제화되면 관세 면제와 맞바꾼 약가 인하가 행정부 교체와 관계없이 고착될 수 있어 빅파마 장기 마진에 부담. 공화당 반대로 실현 가능성은 불투명.",
+      "signals": {
+        "event": "MFN 약가 협정 법제화 요청",
+        "next_catalyst": "PDUFA 재승인 법안(내년 9월) 연계 여부"
+      }
+    },
+    {
+      "category": "market",
+      "title": "더 디스틸드 3: 11월 30일 주간 주목 바이오 종목",
+      "url": "https://biotechdistilled.substack.com/p/the-distilled-3-top-plays-for-the-2be",
+      "source": "Biotech Distilled (Substack)",
+      "time": "11/30 01:02",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "이번 주 촉매 종목으로 ANAB·MLYS·SNDX를 제시. 반다의 임시돌리맙(GPP) PDUFA는 12/12, 마인럴리스 로룬드로스타트 PDUFA는 12/22까지이며 ICER 최종보고서가 11/30 나온다. 신닥스는 ASH에서 레부메닙 구두발표 7건과 12/14 투자자 행사를 연다.",
+      "tickers": [
+        {
+          "name": "Vanda Pharmaceuticals",
+          "market": "US",
+          "code": "VNDA",
+          "effect": "mixed"
+        },
+        {
+          "name": "AnaptysBio",
+          "market": "US",
+          "code": "ANAB",
+          "effect": "mixed"
+        },
+        {
+          "name": "Mineralys Therapeutics",
+          "market": "US",
+          "code": "MLYS",
+          "effect": "mixed"
+        },
+        {
+          "name": "Syndax Pharmaceuticals",
+          "market": "US",
+          "code": "SNDX",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "12월 중순 PDUFA와 ASH가 몰려 개별 바이오텍의 이벤트 변동성이 커지는 구간. 로룬드로스타트는 저나트륨혈증 비율(6.9~10.4% vs 위약 3.3%)이 심사 쟁점.",
+      "signals": {
+        "event": "PDUFA·ASH 촉매 프리뷰",
+        "next_catalyst": "VNDA PDUFA 12/12, MLYS PDUFA 12/22, ASH 12/12~15"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "전망: 일라이 릴리의 다음 성장 분야는 이것",
+      "url": "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-eli-lilly-s-next-growth-area/",
+      "source": "Motley Fool",
+      "time": "11/29 15:43",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "릴리의 3분기 매출은 39% 늘어난 244억달러, 항암 매출은 26억달러(+8%)로 전체의 약 11%. 버제니오 15억달러(+3%), 제이퍼카 2억2800만달러(+59%). 유방암 후보 터솔리십이 후기 임상 중이며, 주가는 선행 PER 27.6배(헬스케어 평균 19.1배).",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "비만 외 항암이 차기 성장축으로 거론되나 비중은 아직 11% 수준. 높은 밸류에이션을 정당화할 비만 이후 파이프라인 확인이 필요.",
+      "signals": {
+        "stage": "후기 임상(터솔리십)",
+        "indication": "유방암(PI3Kα 억제제)"
+      }
+    }
+  ]
+}
