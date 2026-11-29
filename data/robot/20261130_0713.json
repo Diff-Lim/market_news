@@ -1,0 +1,378 @@
+{
+  "published_at": "2026-11-30T07:13",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "AI타임스",
+    "Asia Daily",
+    "CBC뉴스",
+    "Longbridge(월스트리트견문)",
+    "Reuters(Business Recorder)",
+    "국민일보",
+    "뉴스핌",
+    "아시아투데이",
+    "이데일리"
+  ],
+  "briefing": [
+    "삼성, 1월 CES서 첫 휴머노이드 공개(로이터) → 삼성전자·레인보우로보틱스 기대, 단 시연 단계",
+    "삼성 로봇 손·액추에이터 부각 → 손·소형 액추에이터 부품 밸류체인 관심",
+    "로봇주 금요일 급등으로 기대 선반영 → 월요일 재료 소멸·변동성 유의",
+    "이번 주 GTC DC·휴머노이드 서밋·테슬라 주총(12/3) → TSLA·NVDA 이벤트 주간",
+    "유비테크 Walker S3 공개·중국 부품 원가 급락 → 중국 원가 경쟁 압박 확인"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "GTC 워싱턴DC(11/30~12/3) 12/1 기조연설에서 피지컬 AI 다룰 예정. 24시간 내 로봇 관련 신규 기사는 없음.",
+      "article_urls": [
+        "https://www.newspim.com/news/view/20261129000166"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "event": "엔비디아 GTC 워싱턴DC 개막(~12/3), 피지컬 AI·로보틱스 세션",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://www.newspim.com/news/view/20261129000166"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "GTC DC 기조연설(이안 벅 부사장, 피지컬 AI·베라 루빈)",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://www.newspim.com/news/view/20261129000166"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "실리콘밸리 휴머노이드 로봇 서밋(~12/2), 옵티머스 3세대 첫 공개 가능성",
+      "tickers": [
+        "TSLA"
+      ],
+      "source_url": "https://longbridge.com/en/news/307106392"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "젠슨 황 미 상원 은행위원회 청문회(현지 10:00)",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://longbridge.com/en/news/307106392"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "테슬라 연례 주주총회(오스틴, 현지 16:00) — 옵티머스·사이버캡 생산 일정",
+      "tickers": [
+        "TSLA"
+      ],
+      "source_url": "https://www.newspim.com/news/view/20261129000166"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "humanoid",
+      "title": "삼성전자, 첫 휴머노이드 로봇 공개 준비 (로이터)",
+      "url": "https://www.brecorder.com/news/40451244/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot",
+      "summary": "로이터 단독. 삼성전자가 지난주 이사회에 휴머노이드 시제품을 시연했고 1월 CES에서 공개할 계획(소식통, 삼성은 논평 거부). 손 조작 기능에 집중하며 구미에 휴머노이드 생산라인을 계획. 2030년까지 공장의 AI 전환이 목표이고, 로봇 관련 투자·인수에도 열려 있다고 전함.",
+      "source": "Reuters(Business Recorder)",
+      "time": "11/29 15:41",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "삼성이 자체 공장을 첫 수요처로 휴머노이드 사업화를 공식화하는 신호. 아직 시연 단계라 실제 양산·부품 공급사 선정 여부가 다음 확인 포인트.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "삼성 자체 사업장(구미 생산라인 계획)",
+        "mass_production": "1월 CES 공개 예정, 양산 일정 미공개"
+      }
+    },
+    {
+      "category": "components",
+      "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217915",
+      "summary": "11/26 이사회 시연. 손가락 관절마다 액추에이터를 달고 폴더블 힌지 정밀가공 기술을 적용. 피킹·조립 등 공장 작업 중심. 레인보우로보틱스 지분 35%를 보유하며 추가 투자·인수를 검토 중. 제품명·사양·양산 일정은 미공개.",
+      "source": "AI타임스",
+      "time": "11/30 06:23",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
+      ],
+      "insight": "로봇 손(그리퍼)이 차별화 포인트로 부각돼 손·소형 액추에이터 밸류체인이 관심 대상. 추가 지분 투자 검토는 레인보우로보틱스 수급 변수.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "손가락 관절 액추에이터, 폴더블 힌지 정밀가공"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "부품 집고 돌리는 '로봇 손'…삼성 휴머노이드 베일 벗는다(종합)",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01804006645650640",
+      "summary": "이사회 시연은 약 1시간 30분. 로봇 손이 부품을 집고 돌리고 다시 쥘 수 있음. 공장 투입을 위해 작업 성공률 99.99% 이상을 요구. 업계는 빠르면 2027년 말 DX 사업장 투입을 거론하나 확정되지 않음. 부품 공급사는 언급 없음.",
+      "source": "이데일리",
+      "time": "11/29 15:34",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "99.99% 성공률 요구는 상용 투입까지 시간이 걸린다는 뜻. 공급사 미공개 상태라 관련 부품주 테마는 기대 선반영 구간으로 볼 필요.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "업계 추정 2027년 말 사업장 투입(미확정)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "LG전자, 베어로보틱스 지배구조 재편…'로봇 M&A' 확장 포석",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011148",
+      "summary": "LG전자가 베어로보틱스 미국 법인을 중간지주사로 바꿔 기술개발과 지분관리를 분리. LG전자 지분율 56.9%. 베어로보틱스는 매출 170억원, 순손실 422억원. 휴머노이드 자회사 미국법인도 지주회사로 전환. 나스닥 상장설에 LG는 '결정된 바 없다'.",
+      "source": "아시아투데이",
+      "time": "11/29 15:41",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "로봇 M&A·상장 옵션을 위한 구조 정비지만, 자회사 적자(순손실 422억원)가 커 단기 실적 기여보다는 장기 옵션 성격.",
+      "signals": {
+        "segment": "서비스·휴머노이드"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美·中은 휴머노이드, 日은 초정밀⋯ 한국은 '투트랙'으로 피지컬 AI 승부수",
+      "url": "https://www.kmib.co.kr/article/20261129501048",
+      "summary": "현대차그룹은 2028년부터 조지아 공장에 아틀라스 투입, LG전자는 테네시 세탁기 공장에서 클로이드 시험 중, 삼성은 2027년 1월 휴머노이드 공개. 정부는 휴머노이드 핵심부품 국산화율을 45%에서 2030년 80%로 높이는 목표를 세움.",
+      "source": "국민일보",
+      "time": "11/30 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국산화율 45%→80% 목표는 감속기·액추에이터 등 국내 부품사에 구조적 수요 근거. 대기업 3사 모두 자체 공장을 첫 수요처로 삼는 구도.",
+      "signals": {
+        "segment": "휴머노이드·부품",
+        "component": "핵심부품 국산화율 2030년 80% 목표",
+        "customer": "현대차 조지아 공장(2028~), LG 테네시 공장 시험"
+      }
+    },
+    {
+      "category": "market",
+      "title": "레인보우로보틱스, 13.7% 급등…53만1000원 마감 휴머노이드 시장 확대 기대 속 로봇주 동반 상승",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631733",
+      "summary": "11/27(금) 레인보우로보틱스가 13.7% 오른 53만1000원으로 마감해 코스닥 시총 2위. 로보티즈 7.84%, 현대오토에버 7.59% 상승, 코스모로보틱스·제닉스로보틱스는 상한가.",
+      "source": "CBC뉴스",
+      "time": "11/30 00:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        },
+        {
+          "name": "현대오토에버",
+          "market": "KR",
+          "code": "307950",
+          "effect": "positive"
+        }
+      ],
+      "insight": "삼성 휴머노이드 기대가 금요일 이미 주가에 크게 반영됨. 월요일 CES 공개 보도 이후 '재료 소멸' 여부와 변동성 확대에 유의.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[중국증시 주간 포인트] 美 고용지표, 中 제조업 PMI, 젠슨황 청문회∙엔비디아 GTC, 테슬라 주주총회 등",
+      "url": "https://www.newspim.com/news/view/20261129000166",
+      "summary": "테슬라 주총이 12/3 오후 4시(현지) 오스틴에서 열리며 옵티머스·사이버캡 생산능력이 관전 포인트. 실리콘밸리 휴머노이드 서밋(12/1~2)에서 옵티머스 3세대 첫 공개 가능성. 엔비디아 GTC DC(11/30~12/3) 12/1 기조연설은 이안 벅 부사장이 피지컬 AI·베라 루빈을 다룸.",
+      "source": "뉴스핌",
+      "time": "11/29 21:15",
+      "region": "US",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "neutral"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "이번 주는 GTC DC·휴머노이드 서밋·테슬라 주총이 몰린 이벤트 주간. 옵티머스 양산 일정 언급 여부가 글로벌 로봇주 방향을 가를 변수.",
+      "signals": {
+        "segment": "휴머노이드·로봇 AI",
+        "mass_production": "테슬라 주총에서 옵티머스 생산 일정 업데이트 예상"
+      }
+    },
+    {
+      "category": "market",
+      "title": "다음 주 주요 이벤트: 美 고용, 젠슨 황 청문회, 테슬라 주총, 아마존·엔비디아 AI 콘퍼런스",
+      "url": "https://longbridge.com/en/news/307106392",
+      "summary": "테슬라 주총은 12/3 오후 4시 ET(한국 12/4 06:00), 안건은 이사 재선임·보상, 사이버캡·옵티머스 생산 일정. 휴머노이드 서밋(12/1~2)에서 옵티머스 Gen3가 처음 공식 등장할 가능성. 젠슨 황 상원 청문회는 12/3 오전 10시(현지).",
+      "source": "Longbridge(월스트리트견문)",
+      "time": "11/29 10:02",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "테슬라 주총 결과는 한국 시간 12/4 아침에 나와 국내 로봇주 장 시작 전 반영. 옵티머스 Gen3 공개 여부를 함께 확인.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "유비테크 워커 S3, 2,070 TOPS 연산·30초 배터리 교체로 등장",
+      "url": "https://asiadaily.org/news/21503/",
+      "summary": "유비테크가 11/29 산업용 휴머노이드 Walker S3 공개. 174cm·59.3kg, 자유도 51, 연산 2,070 TOPS, 8시간 가동, 배터리 30초 교체, 중국 내 조달 93% 이상. Walker 누적 수주 8억 위안 초과. 가격·S3 고객·납기는 미공개(수치는 회사 발표).",
+      "source": "Asia Daily",
+      "time": "11/29 23:30",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 내 조달 93%는 중국 업체의 부품 원가 경쟁력을 보여줌. 신제품 자체보다 8억 위안 수주의 실제 납품·매출 인식 속도가 주가 관건.",
+      "signals": {
+        "segment": "휴머노이드(산업용)",
+        "component": "자체 연산 2,070 TOPS, 중국 내 조달 93%+",
+        "customer": "Walker 시리즈 누적 수주 8억 위안+"
+      }
+    },
+    {
+      "category": "components",
+      "title": "중국 체화지능 공급망, 1조 위안 이정표 도달",
+      "url": "https://asiadaily.org/news/21557",
+      "summary": "국무원 발전연구중심은 중국 체화지능 시장이 2030년 4,000억 위안, 2035년 1조 위안을 넘을 것으로 전망. 로보센스는 2026년 1분기 로봇용 LiDAR 18만5,500대를 출하(전년 대비 1,459%↑). 관절모터 가격은 2018년 5만~6만 위안에서 500~600 위안으로 하락.",
+      "source": "Asia Daily",
+      "time": "11/30 01:43",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "로보센스",
+          "market": "GLOBAL",
+          "code": "2498.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "관절모터 가격 100분의 1 수준 하락은 중국발 부품 원가 압박 신호로, 국내 액추에이터·감속기 업체의 가격 경쟁력 점검이 필요.",
+      "signals": {
+        "segment": "부품",
+        "component": "관절모터 단가 급락, 로봇용 LiDAR 출하 급증"
+      }
+    }
+  ]
+}
