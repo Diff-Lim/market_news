@@ -1,0 +1,483 @@
+{
+  "published_at": "2026-11-30T06:59",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "Gulf News",
+    "IANS(Nation Press)",
+    "OilPrice.com",
+    "Reuters(Business Recorder)",
+    "The Korea Herald",
+    "bne IntelliNews(Yahoo Finance)",
+    "글로벌이코노믹",
+    "디지털데일리",
+    "서울경제",
+    "파이낸셜뉴스",
+    "핀포인트뉴스"
+  ],
+  "briefing": [
+    "李 대통령 '원전 추가 검토' 언급 → 두산에너빌리티·한전기술 등 원전주 정책 기대",
+    "OPEC+ 2027년 쿼터 결정 6월로 연기·1분기 동결 → 유가 방향성 혼재, 정유주 관망",
+    "호르무즈 기뢰·후티 공격 지속 → 공급 리스크 프리미엄 유지, 탱커·메이저 우호",
+    "체코 원전 시공사 교체 거론 → 현대건설·삼성물산 기대, 두산 주기기 계약은 유지",
+    "3차 ESS 누적 점유율 삼성SDI 60% → 4차 입찰(27년 상반기)까지 ESS 모멘텀"
+  ],
+  "market_snapshot": [
+    {
+      "label": "WTI(11/27 정산)",
+      "value": "$83.08 (-0.7%)",
+      "source": "Reuters",
+      "url": "https://www.brecorder.com/news/40451211/oil-notches-first-weekly-gain-in-november-on-supply-fears"
+    },
+    {
+      "label": "헨리허브 천연가스(11/27)",
+      "value": "$3.491 (-4.57%)",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/oil-price-charts/"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-11-30",
+      "event": "SNE리서치 애널리스트데이(ESS·배터리 시장 전망)",
+      "tickers": [
+        "006400",
+        "373220"
+      ],
+      "source_url": "https://view.asiae.co.kr/en/article/2026112411383406860"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "한국 11월 수출입동향(석유제품·2차전지 수출)",
+      "tickers": [
+        "010950",
+        "373220"
+      ],
+      "source_url": "https://www.fnnews.com/news/202611290700578617"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "Argan(가스발전소 EPC) 실적 발표",
+      "tickers": [
+        "AGX"
+      ],
+      "source_url": "https://premarketdaily.com/2026/11/29/jobs-report-and-aws-reinvent-headline-a-pivotal-week-ahead/"
+    },
+    {
+      "date": "2026-12-07",
+      "event": "Centrus Energy 인베스터 데이",
+      "tickers": [
+        "LEU"
+      ],
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/nuscale-still-down-33-month-171027692.html"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "FOMC(12/8~9, 9일 기자회견)",
+      "tickers": [],
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "李 \"원전 여력 있다면 추가…메가프로젝트 정치적 운명 걸고 추진\"",
+      "url": "https://m.sedaily.com/article/20120391",
+      "summary": "이재명 대통령이 11차 전기본의 신규 대형원전 2기·SMR 1기를 기본으로 하되 여력이 있으면 추가 건설도 검토해야 한다고 언급. 공론화는 모든 선택지를 열어두자는 입장이며, 용인·평택 반도체 클러스터의 전력·용수 확보 문제를 지적.",
+      "source": "서울경제",
+      "time": "11/29 20:54",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        },
+        {
+          "name": "한전기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "positive"
+        },
+        {
+          "name": "현대건설",
+          "market": "KR",
+          "code": "000720",
+          "effect": "positive"
+        },
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "대통령이 직접 원전 추가 건설 가능성을 열어 국내 원전 비중 축소 우려가 완화됨. 공론화 결과가 원전 밸류체인 수주 기대의 핵심 변수.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "11차 전기본 대형 2기·SMR 1기 + 추가 건설 검토"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "수출입은행, 두산에너빌리티 SMR 공장에 7,000억원 지원",
+      "url": "https://www.koreaherald.com/article/10952829",
+      "summary": "수은이 두산에너빌리티 창원 SMR 전용공장에 7,000억원(자체 1,200억원+공급망안정화기금 5,800억원)을 지원. 공장은 연간 SMR 약 20기 생산 예정이며, 4월 약정한 두산그룹 대상 5조원(~2028년) 지원의 일부.",
+      "source": "The Korea Herald",
+      "time": "11/29 12:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "정책금융으로 SMR 생산능력 확충 자금 부담이 낮아짐. 연 20기 캐파는 미국 SMR 업체 수주 증가 시 매출 레버리지로 연결될 수 있음.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "공급망안정화기금 5,800억원"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "체코 원전 발주처도 \"일정·비용 변함없다\"…한수원, 현지 방송서 현대·삼성 직접 거론",
+      "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611290757489017fbbec65dfb_1",
+      "summary": "대우건설·두산에너빌리티 컨소시엄과의 시공 협상 결렬 후 한수원 부사장이 체코 국영방송에서 2027년 7월까지 시공사 문제를 해결하겠다며 현대건설·삼성물산을 유력 후보로 거론. 두산 주기기·한전기술 설계 계약은 유지.",
+      "source": "글로벌이코노믹",
+      "time": "11/29 08:34",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "현대건설",
+          "market": "KR",
+          "code": "000720",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성물산",
+          "market": "KR",
+          "code": "028260",
+          "effect": "positive"
+        },
+        {
+          "name": "대우건설",
+          "market": "KR",
+          "code": "047040",
+          "effect": "negative"
+        },
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "neutral"
+        },
+        {
+          "name": "한전기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "시공사 교체 가능성으로 건설주 간 희비가 갈리지만, 주기기·설계 계약이 유지돼 두산·한전기술의 체코 매출 가시성은 그대로.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "체코 두코바니 시공사 재선정(2027년 7월 목표)"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "대만도 원전 부활 탄력... 국민투표 탈원전 폐기안 가결",
+      "url": "https://www.fnnews.com/news/202611291554105702",
+      "summary": "대만 국민투표에서 탈원전 폐기안이 찬성 743만표, 반대 456만표로 가결. 대만전력은 제2원전(궈성)·제3원전(마안산) 재가동 가능성을 검토 중이며, 실제 재가동에는 안전 심사·규제 승인이 남음.",
+      "source": "파이낸셜뉴스",
+      "time": "11/29 16:08",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        },
+        {
+          "name": "한전KPS",
+          "market": "KR",
+          "code": "051600",
+          "effect": "positive"
+        },
+        {
+          "name": "Cameco",
+          "market": "US",
+          "code": "CCJ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "아시아 원전 회귀 흐름이 확산되며 원전 기자재·정비·우라늄 수요 기대를 뒷받침. 국내 기업 수혜는 아직 간접적.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "대만 탈원전 정책 폐기"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "대만, 탈원전 정책 폐기 가결… LNG가 전력 절반 공급",
+      "url": "https://www.yahoo.com/news/world/articles/taiwan-votes-end-nuclear-free-135113783.html",
+      "summary": "대만 LNG 발전 비중은 2025년 48%, 2026년 8월 53.6%. LNG의 약 1/3이 카타르산이며 3월 이란 공격으로 카타르 생산능력 약 17%가 멈춤. 마안산 원전은 빨라야 2028년 재가동돼 그 전까지 LNG 구매는 지속.",
+      "source": "bne IntelliNews(Yahoo Finance)",
+      "time": "11/29 22:51",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Cheniere Energy",
+          "market": "US",
+          "code": "LNG",
+          "effect": "neutral"
+        },
+        {
+          "name": "Cameco",
+          "market": "US",
+          "code": "CCJ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "원전 재가동 전까지는 대만의 LNG 수요가 유지돼 단기 LNG 수급엔 큰 변화가 없고, 2028년 이후 점진적 수요 대체 요인.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "LNG 의존도 48~54%"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "OPEC+, 2027년 핵심 결정 진전 없어… 균열 표면화",
+      "url": "https://www.brecorder.com/news/40451258/opec-fails-to-make-progress-on-key-2027-decisions-as-rifts-emerge",
+      "summary": "OPEC+가 11/29 회의에서 현 생산목표를 유지(2027년 1분기까지)하고 2027년 쿼터는 발표하지 않음. 이라크·카자흐스탄이 생산능력 평가에 반발해 3월 말까지 추가 협의, 다음 결정은 2027년 6월. 2022년 감산분 200만b/d는 유지.",
+      "source": "Reuters(Business Recorder)",
+      "time": "11/30 04:31",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Exxon Mobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "neutral"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "neutral"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "단기 공급 정책은 동결이지만 쿼터 갈등이 장기화하면 2027년 공급과잉 우려를 키워 유가 상단을 누를 수 있음. 정유주는 유가 하락 시 재고평가 손실 유의.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "OPEC+ 생산목표 2027년 1분기까지 동결",
+        "policy": "2027년 쿼터 결정 6월로 연기"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "이란 \"유조선이 호르무즈 동쪽에서 기뢰에 부딪혀 화재\"",
+      "url": "https://www.nationpress.com/international/iran-tanker-ablaze-after-hormuz-mine-strike",
+      "summary": "이란이 11/28 호르무즈 동쪽에서 하루 사이 세 번째 유조선이 기뢰에 피격됐다고 주장(독립 확인 안 됨). 이란 해군사령관은 해협 폐쇄 지속을 언급. 11월 들어 호르무즈 피격 유조선은 17척(JMIC 집계).",
+      "source": "IANS(Nation Press)",
+      "time": "11/29 20:19",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Frontline",
+          "market": "US",
+          "code": "FRO",
+          "effect": "positive"
+        },
+        {
+          "name": "Exxon Mobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "호르무즈 공급 차질이 이어지며 유가 하방을 지지하는 요인. 탱커 운임 상승과 중동산 원유 도입 비중이 큰 국내 정유사의 조달 비용 부담이 동시에 커짐.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "호르무즈 해협 폐쇄 지속, 11월 유조선 17척 피격"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "이란 호르무즈 경고, 사우디·후티 공방",
+      "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
+      "summary": "후티가 사우디 가스플랜트·제다항 등 5곳을 공격했다고 주장(미확인)했고 연합군은 후티 목표 19곳과 라스이사항을 타격. 이란은 미국이 봉쇄 해제 등 요구를 수용하면 이틀 안에 해협을 열 수 있다고 언급.",
+      "source": "Gulf News",
+      "time": "11/30 04:50",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Saudi Aramco",
+          "market": "GLOBAL",
+          "code": "2222.SR",
+          "effect": "negative"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "사우디 에너지 인프라 공격 주장으로 공급 리스크 프리미엄이 유지됨. 이란의 '조건부 개방' 발언은 협상 진전 시 유가 급락 변수.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "중동 인프라 공격 리스크"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "판 커진 3차 ESS, 삼성SDI 웃었다…SK온도 물량 확대 [위클리배터리]",
+      "url": "https://www.ddaily.co.kr/page/view/2026112901580022012",
+      "summary": "3차 ESS 중앙계약시장 1,194MW(약 7.08GWh) 중 삼성SDI 751MW(62.9%), SK온 443MW(37.1%). 1~3차 누적 점유율은 삼성SDI 약 60%, SK온 31%, LG엔솔 9%. 정부는 2027년 상반기 4차 입찰 계획. EU 10월 순수전기차 등록 61.4% 증가.",
+      "source": "디지털데일리",
+      "time": "11/29 10:21",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "positive"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "positive"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "국내 ESS 입찰에서 삼성SDI 우위가 누적되고 4차 입찰 일정도 나와 ESS 매출 가시성이 높아짐. LG엔솔은 국내 점유율이 낮지만 EU 전기차 회복은 공통 호재.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "3차 ESS 1,194MW(삼성SDI 62.9%)",
+        "policy": "4차 ESS 입찰 2027년 상반기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "더코디·엔켐 폭등쇼…이차전지에서 전력부품까지 매수 온기 확산",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509290",
+      "summary": "27일 엔켐이 26.61% 오른 10,610원에 마감했고 에코프로비엠·엘앤에프·LG에너지솔루션·삼성SDI도 동반 상승. 저가 매수와 ESS 기대가 겹쳤다는 분석과 함께, 실적 없는 급등은 되돌림 위험이 있다는 경고도 담김.",
+      "source": "핀포인트뉴스",
+      "time": "11/29 13:30",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엔켐",
+          "market": "KR",
+          "code": "348370",
+          "effect": "positive"
+        },
+        {
+          "name": "에코프로비엠",
+          "market": "KR",
+          "code": "247540",
+          "effect": "positive"
+        },
+        {
+          "name": "엘앤에프",
+          "market": "KR",
+          "code": "066970",
+          "effect": "positive"
+        }
+      ],
+      "insight": "2차전지 반등은 ESS 기대와 저가 매수 성격이 강해, 이번 주 11월 수출 지표 등 실적 근거 확인 전까지 변동성이 클 수 있음.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "renewable",
+      "title": "세계 에너지 전환이 기후외교를 앞지르고 있다",
+      "url": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
+      "summary": "튀르키예 COP31이 포괄 합의 없이 끝났고 최종 문서에 화석연료 언급이 빠짐. 2026년 7월 말 중국 태양광 설비(약 1,286GW)가 석탄 설비(약 1,285GW)를 넘었고, 미국은 1~5월 재생에너지 발전 비중 30.3%.",
+      "source": "OilPrice.com",
+      "time": "11/30 01:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "First Solar",
+          "market": "US",
+          "code": "FSLR",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "기후외교는 정체됐지만 설치 기반 확대는 지속돼 재생에너지 수요는 정책보다 경제성에 좌우되는 국면.",
+      "signals": {
+        "segment": "태양광/풍력",
+        "policy": "COP31 합의 불발"
+      }
+    }
+  ]
+}
