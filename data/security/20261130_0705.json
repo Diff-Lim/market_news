@@ -388,5 +388,125 @@
         "demand_driver": "ID·인증 보안(패스키, MFA)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-11-30T07:06+09:00",
+    "filings": [],
+    "quotes": {
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 174500.0,
+        "change_pct": 6.08,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 40950.0,
+        "change_pct": 1.49,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:042510": {
+        "symbol": "042510.KQ",
+        "close": 18870.0,
+        "change_pct": 20.34,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:150900": {
+        "symbol": "150900.KQ",
+        "close": 7760.0,
+        "change_pct": 2.11,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:067920": {
+        "symbol": "067920.KQ",
+        "close": 7050.0,
+        "change_pct": 2.03,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 217.2,
+        "change_pct": 3.77,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 366.76,
+        "change_pct": 2.98,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:012750": {
+        "symbol": "012750.KS",
+        "close": 102200.0,
+        "change_pct": -0.1,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:236200": {
+        "symbol": "236200.KQ",
+        "close": 53700.0,
+        "change_pct": 2.29,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:143160": {
+        "symbol": "143160.KQ",
+        "close": 13470.0,
+        "change_pct": 4.82,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:S": {
+        "symbol": "S",
+        "close": 25.29,
+        "change_pct": 4.98,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "GLOBAL:4165.T": {
+        "symbol": "4165.T",
+        "close": 249.0,
+        "change_pct": -1.58,
+        "currency": "JPY",
+        "date": "11/27"
+      },
+      "GLOBAL:3092.T": {
+        "symbol": "3092.T",
+        "close": 1236.5,
+        "change_pct": -0.72,
+        "currency": "JPY",
+        "date": "11/27"
+      },
+      "GLOBAL:8316.T": {
+        "symbol": "8316.T",
+        "close": 3050.0,
+        "change_pct": 2.35,
+        "currency": "JPY",
+        "date": "11/27"
+      },
+      "GLOBAL:8227.T": {
+        "symbol": "8227.T",
+        "close": 3468.0,
+        "change_pct": -2.06,
+        "currency": "JPY",
+        "date": "11/27"
+      },
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 207.46,
+        "change_pct": 2.82,
+        "currency": "USD",
+        "date": "11/27"
+      }
+    },
+    "quotes_as_of": "11/27",
+    "notes": []
+  }
 }
