@@ -479,5 +479,253 @@
         "policy": "COP31 합의 불발"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-11-30T07:00+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000720",
+        "name": "현대건설",
+        "date": "2026-11-27",
+        "title": "기타경영사항(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800797",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000720",
+        "name": "현대건설",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000839",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-11-27",
+        "title": "[기재정정]주주총회소집공고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000745",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "028260",
+        "name": "삼성물산",
+        "date": "2026-11-27",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801001",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000909",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006400",
+        "name": "삼성SDI",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001023",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006400",
+        "name": "삼성SDI",
+        "date": "2026-11-27",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000671",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "348370",
+        "name": "엔켐",
+        "date": "2026-11-27",
+        "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901072",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "247540",
+        "name": "에코프로비엠",
+        "date": "2026-11-27",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001244",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066970",
+        "name": "엘앤에프",
+        "date": "2026-11-27",
+        "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800945",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066970",
+        "name": "엘앤에프",
+        "date": "2026-11-27",
+        "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800938",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 43900.0,
+        "change_pct": 8.4,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:052690": {
+        "symbol": "052690.KS",
+        "close": 65600.0,
+        "change_pct": 8.97,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:000720": {
+        "symbol": "000720.KS",
+        "close": 71600.0,
+        "change_pct": 6.87,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 26150.0,
+        "change_pct": 2.35,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:028260": {
+        "symbol": "028260.KS",
+        "close": 259000.0,
+        "change_pct": 5.5,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:047040": {
+        "symbol": "047040.KS",
+        "close": 10400.0,
+        "change_pct": 6.23,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:051600": {
+        "symbol": "051600.KS",
+        "close": 34550.0,
+        "change_pct": 3.6,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:CCJ": {
+        "symbol": "CCJ",
+        "close": 63.97,
+        "change_pct": 3.93,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 160.18,
+        "change_pct": 1.33,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 212.45,
+        "change_pct": 0.71,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99800.0,
+        "change_pct": 1.63,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 96000.0,
+        "change_pct": 3.34,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:FRO": {
+        "symbol": "FRO",
+        "close": 47.66,
+        "change_pct": 0.02,
+        "currency": "USD",
+        "date": "11/27"
+      },
+      "GLOBAL:2222.SR": {
+        "symbol": "2222.SR",
+        "close": 26.38,
+        "change_pct": 0.46,
+        "currency": "SAR",
+        "date": "11/29"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 452500.0,
+        "change_pct": 8.25,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 316500.0,
+        "change_pct": 4.8,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:348370": {
+        "symbol": "348370.KS",
+        "close": 10670.0,
+        "change_pct": 27.33,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:247540": {
+        "symbol": "247540.KS",
+        "close": 92000.0,
+        "change_pct": 13.44,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "KR:066970": {
+        "symbol": "066970.KS",
+        "close": 73700.0,
+        "change_pct": 12.01,
+        "currency": "KRW",
+        "date": "11/27"
+      },
+      "US:FSLR": {
+        "symbol": "FSLR",
+        "close": 149.77,
+        "change_pct": 1.28,
+        "currency": "USD",
+        "date": "11/27"
+      }
+    },
+    "quotes_as_of": "11/29",
+    "notes": []
+  }
 }
