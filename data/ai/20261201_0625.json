@@ -1025,5 +1025,289 @@
       ],
       "insight": "국내 개인의 레버리지 반도체·앤트로픽 쏠림이 커 변동성 확대 시 손실 위험도 큼."
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-01T06:25+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001644",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-11-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001637",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-11-30",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001555",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-11-30",
+        "title": "주식소각결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800662",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-11-30",
+        "title": "주요사항보고서(자기주식처분결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001358",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 152.55,
+        "change_pct": 1.37,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:NBIS": {
+        "symbol": "NBIS",
+        "close": 95.33,
+        "change_pct": 6.56,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:CRWV": {
+        "symbol": "CRWV",
+        "close": 47.96,
+        "change_pct": 8.63,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:CRM": {
+        "symbol": "CRM",
+        "close": 193.56,
+        "change_pct": -2.35,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:NOW": {
+        "symbol": "NOW",
+        "close": 90.68,
+        "change_pct": -2.28,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:ADBE": {
+        "symbol": "ADBE",
+        "close": 226.43,
+        "change_pct": -3.56,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:TEAM": {
+        "symbol": "TEAM",
+        "close": 144.98,
+        "change_pct": -0.66,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:WDAY": {
+        "symbol": "WDAY",
+        "close": 177.6,
+        "change_pct": -2.38,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:ANT": {
+        "symbol": "ANT",
+        "close": 106.45,
+        "change_pct": 15.86,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 258.74,
+        "change_pct": 1.82,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 295.16,
+        "change_pct": 7.35,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 487.2,
+        "change_pct": -1.15,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "GLOBAL:2376.TW": {
+        "symbol": "2376.TW",
+        "close": 273.5,
+        "change_pct": 0.0,
+        "currency": "TWD",
+        "date": "11/30"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1110000.0,
+        "change_pct": 5.41,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 179100.0,
+        "change_pct": 4.55,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "US:DELL": {
+        "symbol": "DELL",
+        "close": 328.4,
+        "change_pct": 3.61,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:SMCI": {
+        "symbol": "SMCI",
+        "close": 23.78,
+        "change_pct": 0.08,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 427.78,
+        "change_pct": 0.76,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:META": {
+        "symbol": "META",
+        "close": 633.47,
+        "change_pct": 0.72,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:IREN": {
+        "symbol": "IREN",
+        "close": 14.89,
+        "change_pct": 9.4,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 110.44,
+        "change_pct": 3.09,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 324.3,
+        "change_pct": 3.83,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 690.46,
+        "change_pct": 6.73,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 163400.0,
+        "change_pct": 2.0,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "US:CPNG": {
+        "symbol": "CPNG",
+        "close": 16.35,
+        "change_pct": 0.12,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 31050.0,
+        "change_pct": 2.81,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "US:ARM": {
+        "symbol": "ARM",
+        "close": 171.32,
+        "change_pct": -0.13,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:QCOM": {
+        "symbol": "QCOM",
+        "close": 170.73,
+        "change_pct": -4.76,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:AAPL": {
+        "symbol": "AAPL",
+        "close": 354.0,
+        "change_pct": -1.27,
+        "currency": "USD",
+        "date": "11/30"
+      }
+    },
+    "quotes_as_of": "11/30",
+    "notes": []
+  }
 }
