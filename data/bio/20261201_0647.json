@@ -724,5 +724,367 @@
         "next_catalyst": "SK바이오팜 12/3 거래 종결, 코오롱티슈진 TG-C 3상 톱라인, SABCS·ASH"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-01T06:48+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "476060",
+        "name": "온코닉테라퓨틱스",
+        "date": "2026-11-30",
+        "title": "투자판단관련주요경영사항              (파트너사인 Livzon Pharmaceutical Group Inc.에 Zastaprazan(한국 허가 제품명 : 자큐보정)의 중국 품목허가 마일스톤 달성에 따른 기술료 수령예정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900423",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "082270",
+        "name": "젬백스",
+        "date": "2026-11-30",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901159",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "082270",
+        "name": "젬백스",
+        "date": "2026-11-30",
+        "title": "주주총회소집결의",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901136",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "082270",
+        "name": "젬백스",
+        "date": "2026-11-30",
+        "title": "주요사항보고서(영업양도결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001701",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "082270",
+        "name": "젬백스",
+        "date": "2026-11-30",
+        "title": "주권매매거래정지              (영업양수도)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901132",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "278650",
+        "name": "HLB바이오스텝",
+        "date": "2026-11-30",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900677",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "278650",
+        "name": "HLB바이오스텝",
+        "date": "2026-11-30",
+        "title": "주요사항보고서(회사합병결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001271",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "028300",
+        "name": "HLB",
+        "date": "2026-11-30",
+        "title": "전환가액의조정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900991",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-11-30",
+        "title": "투자판단관련주요경영사항              (경영 지배인 선임)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901278",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-11-30",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901279",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-11-30",
+        "title": "주주총회소집결의              (임시주주총회)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901273",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-11-30",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800845",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-11-30",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000831",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "141080",
+        "name": "리가켐바이오",
+        "date": "2026-11-30",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001474",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "SMMT",
+        "name": "Summit Therapeutics",
+        "date": "2026-11-30",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/smmt-20261130.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVS",
+        "name": "Novartis",
+        "date": "2026-11-30",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "SLGL",
+        "name": "Sol-Gel Technologies",
+        "date": "2026-11-30",
+        "title": "해외기업 수시보고(6-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005420/zk2636509.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ZBIO",
+        "name": "Zenas BioPharma",
+        "date": "2026-11-30",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "BNTX",
+        "name": "BioNTech",
+        "date": "2026-11-30",
+        "title": "해외기업 수시보고(6-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000085/form6-kcrdocmo30nov2026.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:SMMT": {
+        "symbol": "SMMT",
+        "close": 20.41,
+        "change_pct": 92.0,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "GLOBAL:9926.HK": {
+        "symbol": "9926.HK",
+        "close": 59.55,
+        "change_pct": 3.75,
+        "currency": "HKD",
+        "date": "11/30"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 142.16,
+        "change_pct": 0.59,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "KR:476060": {
+        "symbol": "476060.KQ",
+        "close": 12900.0,
+        "change_pct": 7.05,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:271980": {
+        "symbol": "271980.KS",
+        "close": 8480.0,
+        "change_pct": 1.19,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:082270": {
+        "symbol": "082270.KQ",
+        "close": 10490.0,
+        "change_pct": 6.5,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:137310": {
+        "symbol": "137310.KS",
+        "close": 6980.0,
+        "change_pct": -6.56,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:278650": {
+        "symbol": "278650.KS",
+        "close": 3270.0,
+        "change_pct": -4.53,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:028300": {
+        "symbol": "028300.KQ",
+        "close": 30200.0,
+        "change_pct": -4.73,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 193800.0,
+        "change_pct": 4.03,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:166480": {
+        "symbol": "166480.KS",
+        "close": 1630.0,
+        "change_pct": 17.1,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:174900": {
+        "symbol": "174900.KS",
+        "close": 21350.0,
+        "change_pct": -14.08,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "US:NVS": {
+        "symbol": "NVS",
+        "close": 150.6,
+        "change_pct": -2.26,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:SLGL": {
+        "symbol": "SLGL",
+        "close": 193.84,
+        "change_pct": 253.85,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:ZBIO": {
+        "symbol": "ZBIO",
+        "close": 26.35,
+        "change_pct": -4.56,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1394.32,
+        "change_pct": 0.14,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:PFE": {
+        "symbol": "PFE",
+        "close": 28.59,
+        "change_pct": 0.25,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:BNTX": {
+        "symbol": "BNTX",
+        "close": 91.69,
+        "change_pct": 3.43,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "KR:000520": {
+        "symbol": "000520.KS",
+        "close": 7800.0,
+        "change_pct": 5.83,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:215600": {
+        "symbol": "215600.KS",
+        "close": 2075.0,
+        "change_pct": 3.23,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:138610": {
+        "symbol": "138610.KQ",
+        "close": 15090.0,
+        "change_pct": 4.86,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 221500.0,
+        "change_pct": 0.23,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1340000.0,
+        "change_pct": -0.81,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 96600.0,
+        "change_pct": -0.92,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:096530": {
+        "symbol": "096530.KQ",
+        "close": 26300.0,
+        "change_pct": -2.05,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 69200.0,
+        "change_pct": 0.44,
+        "currency": "KRW",
+        "date": "11/30"
+      }
+    },
+    "quotes_as_of": "11/30",
+    "notes": []
+  }
 }
