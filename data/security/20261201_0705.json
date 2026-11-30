@@ -651,5 +651,165 @@
         "demand_driver": "AI 공격 대응·MFA"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-01T07:06+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "053210",
+        "name": "케이티스카이라이프",
+        "date": "2026-11-30",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000402",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "RBRK",
+        "name": "Rubrik",
+        "date": "2026-11-30",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rbrk-20261130.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 47800.0,
+        "change_pct": 16.73,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:356680": {
+        "symbol": "356680.KS",
+        "close": 18550.0,
+        "change_pct": 29.99,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:042510": {
+        "symbol": "042510.KQ",
+        "close": 21350.0,
+        "change_pct": 13.14,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:411080": {
+        "symbol": "411080.KQ",
+        "close": 6800.0,
+        "change_pct": 10.21,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 178000.0,
+        "change_pct": 2.01,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:203650": {
+        "symbol": "203650.KS",
+        "close": 2800.0,
+        "change_pct": 24.44,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:053210": {
+        "symbol": "053210.KS",
+        "close": 3840.0,
+        "change_pct": -0.26,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 44000.0,
+        "change_pct": -1.46,
+        "currency": "KRW",
+        "date": "11/30"
+      },
+      "US:CPNG": {
+        "symbol": "CPNG",
+        "close": 16.35,
+        "change_pct": 0.12,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 487.2,
+        "change_pct": -1.15,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 235.24,
+        "change_pct": 8.31,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "GLOBAL:SAP.DE": {
+        "symbol": "SAP.DE",
+        "close": 192.36,
+        "change_pct": -1.68,
+        "currency": "EUR",
+        "date": "11/30"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 403.96,
+        "change_pct": 10.14,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 331.75,
+        "change_pct": 11.78,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 260.46,
+        "change_pct": 8.76,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 216.2,
+        "change_pct": 4.21,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:RBRK": {
+        "symbol": "RBRK",
+        "close": 116.73,
+        "change_pct": 3.4,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:CHKP": {
+        "symbol": "CHKP",
+        "close": 169.06,
+        "change_pct": 0.29,
+        "currency": "USD",
+        "date": "11/30"
+      },
+      "US:BSX": {
+        "symbol": "BSX",
+        "close": 44.8,
+        "change_pct": -0.99,
+        "currency": "USD",
+        "date": "11/30"
+      }
+    },
+    "quotes_as_of": "11/30",
+    "notes": []
+  }
 }
