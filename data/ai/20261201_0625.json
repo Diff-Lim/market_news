@@ -1,0 +1,1029 @@
+{
+  "published_at": "2026-12-01T06:25",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "24/7 Wall St.",
+    "AI타임스",
+    "GV Wire(Reuters)",
+    "Interesting Engineering",
+    "OfficeChai",
+    "TechCrunch",
+    "Yahoo Finance(AFP)",
+    "Yahoo Finance(Bloomberg)",
+    "디지털데일리",
+    "머니투데이",
+    "이투데이",
+    "전자신문",
+    "지디넷코리아",
+    "파이낸셜뉴스",
+    "한국경제",
+    "한국경제TV"
+  ],
+  "briefing": [
+    "엔비디아, 청문회 앞 칩 위치추적 의무화·동남아 출하 중단 → NVDA·서버 ODM 단기 부담",
+    "아모데이 '외부 SW 자체 대체' 발언 → CRM·NOW 등 SaaS 하락, 12/2 실적이 시험대",
+    "앤트로픽 차세대 모델 6주 연기·규제 입법 제안에도 주가 100달러 회복",
+    "증안펀드·외국인 매수로 SK하이닉스 +11%, 삼성 +7% → HBM 직거래·LTA 기대 지속",
+    "코어위브 43억달러 담보대출·나스닥100 편출 위험 → 네오클라우드 신용 리스크 점검"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 종가(11/30, 잠정)",
+      "value": "24,447.96 (+1.32%)",
+      "source": "Reuters via GV Wire",
+      "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
+    },
+    {
+      "label": "S&P500 종가(11/30, 잠정)",
+      "value": "7,343.76 (+0.63%)",
+      "source": "Reuters via GV Wire",
+      "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/"
+    },
+    {
+      "label": "코스피 종가(11/30)",
+      "value": "5,221.17 (+6.21%)",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202611301604406485"
+    },
+    {
+      "label": "SK하이닉스 종가(11/30)",
+      "value": "1,237,000원 (+11.44%)",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202611301604406485"
+    },
+    {
+      "label": "삼성전자 종가(11/30)",
+      "value": "191,700원 (+7.04%)",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202611301604406485"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "청문회(12/1 하원·12/3 상원) 앞두고 칩 위치추적 의무화·컴플라이언스 조직 신설. 동남아 서버 출하 중단, 11/30 반등에서 소외.",
+      "article_urls": [
+        "https://uk.finance.yahoo.com/news/nvidia-tightens-export-controls-ahead-150826622.html",
+        "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+        "https://www.aitimes.com/news/articleView.html?idxno=217945"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "11/30 +11.44%(1,237,000원). 14개 고객 LTA·HBM4 확대 기대 vs 동남아 출하 중단 우려.",
+      "article_urls": [
+        "https://www.fnnews.com/news/202611301604406485",
+        "https://www.hankyung.com/article/2026113099121",
+        "https://www.ddaily.co.kr/page/view/2026113016051924245",
+        "https://www.etoday.co.kr/news/view/2653566"
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "note": "11/30 +7.04%(191,700원). 구글 HBM 직구·메타 맞춤형 HBM4E 협력 보도.",
+      "article_urls": [
+        "https://www.fnnews.com/news/202611301604406485",
+        "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300094"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "빅테크 직거래 확대(구글 TPU), 1GW당 메모리 지출 증가 전망, 동남아 출하 중단은 단기 변수.",
+      "article_urls": [
+        "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300094",
+        "https://www.hankyung.com/article/2026113099121",
+        "https://www.etoday.co.kr/news/view/2653566"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-01",
+      "event": "한국 11월 수출입 통계(09:00, 반도체 수출 주목)",
+      "tickers": [
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://www.dailyt.co.kr/newsView/dlt202611280012"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "젠슨 황, 하원 3개 위원회 비공개 조사",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://startupfortune.com/jensen-huang-testifies-to-congress-this-week-as-nvidias-china-risk-grows/"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "AWS re:Invent CEO 기조연설(11/30~12/4)",
+      "tickers": [
+        "AMZN"
+      ],
+      "source_url": "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "마벨 FY27 3분기 실적(미국 장 마감 후)",
+      "tickers": [
+        "MRVL"
+      ],
+      "source_url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "세일즈포스 FY27 3분기 실적",
+      "tickers": [
+        "CRM"
+      ],
+      "source_url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "스노우플레이크 FY27 3분기 실적",
+      "tickers": [
+        "SNOW"
+      ],
+      "source_url": "https://www.snowflake.com/en/news/press-releases/fy27-q3-earnings-date-announcement/"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "젠슨 황, 상원 은행위원회 공개 청문회(10:00 ET)",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://startupfortune.com/jensen-huang-testifies-to-congress-this-week-as-nvidias-china-risk-grows/"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "브로드컴 FY26 4분기 실적",
+      "tickers": [
+        "AVGO"
+      ],
+      "source_url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "나스닥100 정기 변경 발표(12/21 적용, 코어위브·네비우스 편출 여부)",
+      "tickers": [
+        "CRWV",
+        "NBIS"
+      ],
+      "source_url": "https://247wallst.com/investing/2026/11/30/nebius-and-coreweave-gain-6-despite-nasdaq-100-removal-risk-iren-surges-9/"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "앤트로픽 첫 보호예수 해제(3.03억주)",
+      "tickers": [
+        "ANT"
+      ],
+      "source_url": "https://www.fool.com/investing/2026/11/27/anthropic-s-lock-up-expirations-start-dec-15-here-s-what-investors-should-know-before-then/"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "엔비디아, 젠슨 황 의회 출석 앞두고 수출통제 강화…해외 네오클라우드에 칩 위치추적 의무화",
+      "url": "https://uk.finance.yahoo.com/news/nvidia-tightens-export-controls-ahead-150826622.html",
+      "summary": "엔비디아가 미국 외 네오클라우드에 칩 위치추적 도구 'Fleet Intelligence'(10만개+ GPU 적용) 사용을 의무화하고, 중국 기업에 대규모 컴퓨팅을 제공하는 데이터센터에 라이선스를 요구하는 상무부 신규 규정을 전 세계에 적용하겠다고 밝힘. CEO·이사회 직속 최고컴플라이언스책임자 신설. 황 CEO는 12/1 하원 비공개, 12/3 상원 은행위 공개 청문회 출석.",
+      "source": "Yahoo Finance(AFP)",
+      "time": "12/01 00:08",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        },
+        {
+          "name": "Nebius",
+          "market": "US",
+          "code": "NBIS",
+          "effect": "negative"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "청문회 리스크 선제 대응이지만 해외 네오클라우드 판매 절차가 까다로워져 단기 출하 지연 가능성. 12/3 공개 청문회 발언이 주가 변곡점.",
+      "signals": {
+        "value_chain": "GPU/가속기 · 클라우드",
+        "competition": "해외 네오클라우드 규제 부담 증가"
+      }
+    },
+    {
+      "category": "market",
+      "title": "소프트웨어주 하락…아모데이 '외부 소프트웨어를 최대한 자체 개발로 대체 중' 발언",
+      "url": "https://officechai.com/ai/software-stocks-fall-after-anthropic-says-its-trying-to-replace-as-much-3rd-party-dependencies-as-possible-with-internal-versions/",
+      "summary": "다리오 아모데이 앤트로픽 CEO가 에세이에서 '가능한 많은 제3자 소프트웨어 의존성을 내부 개발 소프트웨어로 대체 중'이라고 쓰자, 좌석 기반 SaaS 매출 위협으로 해석돼 서비스나우(약 90달러)·세일즈포스(약 194달러)·아틀라시안·인튜이트·어도비·워크데이 등이 하락.",
+      "source": "OfficeChai",
+      "time": "12/01 01:15",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Salesforce",
+          "market": "US",
+          "code": "CRM",
+          "effect": "negative"
+        },
+        {
+          "name": "ServiceNow",
+          "market": "US",
+          "code": "NOW",
+          "effect": "negative"
+        },
+        {
+          "name": "Adobe",
+          "market": "US",
+          "code": "ADBE",
+          "effect": "negative"
+        },
+        {
+          "name": "Atlassian",
+          "market": "US",
+          "code": "TEAM",
+          "effect": "negative"
+        },
+        {
+          "name": "Workday",
+          "market": "US",
+          "code": "WDAY",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 랩이 SaaS를 직접 대체한다는 'AI 잠식' 우려 재점화. 12/2 세일즈포스·스노우플레이크 실적에서 AI 매출이 이를 반박하는지가 관건.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "AI 모델사 수혜, 좌석 기반 SaaS 피해 우려"
+      }
+    },
+    {
+      "category": "model",
+      "title": "앤트로픽, 차세대 모델 사전학습 최소 6주 연기…아모데이 '프런티어 속도 늦출 법 필요'",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "summary": "앤트로픽이 모델 가중치 보안·정렬 강화를 위해 차세대 프런티어 모델 사전학습을 11월에서 1월로 최소 6주 미루고 100명+ 인력을 안전·보안 업무로 재배치. 아모데이는 역량 임계치·의무 테스트·후속 모델 개발 전 60~90일 대기 등을 담은 입법을 제안. 앤트로픽 주가는 장중 104.84달러(+14.1%).",
+      "source": "TechCrunch",
+      "time": "12/01 00:59",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "mixed"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "neutral"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "출시 지연은 경쟁사에 시간을 주지만 시장은 안전 리더십으로 받아들여 주가는 급등. 규제 입법 논의가 업계 전체 개발 속도 변수로 부상.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "오픈AI·구글 대비 출시 일정 지연"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "오픈AI '인간 통제 잃느니 초지능 포기'…업계 공통 역량 임계치 제안",
+      "url": "https://interestingengineering.com/ai-robotics/openai-superintelligence-human-control-guardrails",
+      "summary": "오픈AI가 업계 공통 역량 임계치와 모니터링 가능성 우선 원칙을 제안하고, 공통 규칙이 있어야 신중한 연구소가 상업적으로 불리해지지 않는다고 밝힘. 같은 날 아모데이 에세이와 함께 양대 랩이 규제를 요구.",
+      "source": "Interesting Engineering",
+      "time": "12/01 04:38",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "선두 랩들이 동시에 규제를 요구하면 후발 주자 진입장벽이 높아질 수 있음. 실제 입법 여부는 미지수.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "선두 랩 중심 규제 프레임 형성"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "기가바이트 '중국서 발견된 엔비디아 GB300 서버는 말레이시아로 수출한 것'",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "summary": "대만 기가바이트는 상하이에서 발견된 GB300 샘플 서버가 2025년 말 수출허가를 받아 말레이시아 고객에 출하된 것이라며 계약 위반 확인 시 공급을 중단하겠다고 밝힘. 엔비디아는 말레이시아·싱가포르·태국·인도네시아 서버 납품을 중단. 동남아는 기가바이트 출하의 최대 약 25%.",
+      "source": "TechCrunch",
+      "time": "12/01 00:45",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Gigabyte",
+          "market": "GLOBAL",
+          "code": "2376.TW",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "동남아 출하 중단이 길어지면 서버 ODM 매출에 직접 타격. 우회 수출 증거가 청문회 쟁점이 될 가능성.",
+      "signals": {
+        "value_chain": "서버/네트워크",
+        "competition": "동남아 비중 높은 서버 ODM 피해"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아, 동남아 서버 출하 중단…美 中규제에 글로벌 HBM시장 충격파",
+      "url": "https://www.etoday.co.kr/news/view/2653566",
+      "summary": "BIS가 동남아 4개국·브라질 라이선스 요건을 강화하자 엔비디아가 말레이시아·싱가포르·태국·인도네시아 서버 출하 중단을 통보한 것으로 알려짐. 2분기 HBM 매출 점유율은 SK하이닉스 50%, 삼성 33%(카운터포인트). SK하이닉스 1~9월 최대 고객 매출은 34.98조원(14.8%).",
+      "source": "이투데이",
+      "time": "11/30 11:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Dell Technologies",
+          "market": "US",
+          "code": "DELL",
+          "effect": "negative"
+        },
+        {
+          "name": "Super Micro Computer",
+          "market": "US",
+          "code": "SMCI",
+          "effect": "negative"
+        }
+      ],
+      "insight": "출하 중단이 길어지면 엔비디아향 HBM 물량 조정 우려로 번질 수 있음. 다만 중국 매출 0 가정이 이미 가이던스에 반영된 점은 완충.",
+      "signals": {
+        "value_chain": "HBM/메모리 · 서버",
+        "competition": "엔비디아 의존도 높은 공급망 부담"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "엔비디아 GPU 배분 기준은…고객 구성·자금력·데이터센터 구축 능력",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217945",
+      "summary": "디인포메이션에 따르면 엔비디아는 네오클라우드의 최종 고객 구성, 자금 조달력, 데이터센터 구축 시점을 따져 GPU를 배분하며, 중국 AI 기업이 고객의 51%를 넘지 않도록 하는 지침을 둔 것으로 알려짐. 일부 클라우드는 3년 계약에 30% 이상 선불을 요구. 델은 모든 AI 주문을 자금·수출규정·전력 측면에서 심사.",
+      "source": "AI타임스",
+      "time": "11/30 16:07",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        },
+        {
+          "name": "Dell Technologies",
+          "market": "US",
+          "code": "DELL",
+          "effect": "neutral"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "positive"
+        }
+      ],
+      "insight": "자금력 약한 네오클라우드는 GPU 확보가 어려워질 수 있음. 내년 공급 과잉 가능성과 AMD·TPU 경쟁도 언급돼 가격 협상력 변화 주목.",
+      "signals": {
+        "value_chain": "GPU/가속기 · 클라우드",
+        "competition": "자금력 있는 대형 클라우드 유리"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "코어위브, 메타 계약 담보 43억달러 대출 판매 착수",
+      "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-kicks-off-sale-4-131011926.html",
+      "summary": "모건스탠리·MUFG 주관 6년 만기 담보대출로 금리는 기준금리+325bp, 발행가 98.5~99센트. 메타 계약용 엔비디아 GPU(조지아주 달턴 데이터센터)를 담보로 하며 투자등급이 예상됨. 코어위브 2032년 만기 채권은 75센트 아래(수익률 약 16.7%)에서 거래되고 CDS는 지난주 사상 최고.",
+      "source": "Yahoo Finance(Bloomberg)",
+      "time": "11/30 22:10",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "mixed"
+        },
+        {
+          "name": "Meta Platforms",
+          "market": "US",
+          "code": "META",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "우량 고객 계약 담보로는 자금 조달이 되지만 회사채 16%대 수익률은 신용 부담이 여전함을 보여줌. 네오클라우드 부채 리스크 지표로 추적 필요.",
+      "signals": {
+        "value_chain": "클라우드",
+        "capex": "메타향 데이터센터 43억달러 대출"
+      }
+    },
+    {
+      "category": "market",
+      "title": "네비우스·코어위브, 나스닥100 퇴출 위험에도 6% 상승…아이렌 9% 급등",
+      "url": "https://247wallst.com/investing/2026/11/30/nebius-and-coreweave-gain-6-despite-nasdaq-100-removal-risk-iren-surges-9/",
+      "summary": "장중 코어위브 +6%(46.66달러, 연초 대비 -35%), 네비우스 +6%(95.04달러), 아이렌 +9%, 오라클 +2%. 나스닥100 편입 순위는 11/30 종가로 확정되며 변경은 12/11 발표, 12/21 적용. 네비우스는 시총 134위로 상위 125위 밖.",
+      "source": "24/7 Wall St.",
+      "time": "12/01 01:03",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Nebius",
+          "market": "US",
+          "code": "NBIS",
+          "effect": "mixed"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "mixed"
+        },
+        {
+          "name": "IREN",
+          "market": "US",
+          "code": "IREN",
+          "effect": "positive"
+        },
+        {
+          "name": "Oracle",
+          "market": "US",
+          "code": "ORCL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "편출 시 인덱스펀드 기계적 매도가 나올 수 있어 12/11 발표 전후 변동성 확대 가능.",
+      "signals": {
+        "value_chain": "클라우드 · 데이터센터"
+      }
+    },
+    {
+      "category": "market",
+      "title": "월가 상승 마감…알파벳 등 AI주 반등 주도",
+      "url": "https://gvwire.com/2026/11/30/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks/",
+      "summary": "로이터 잠정치로 나스닥 24,447.96(+1.32%), S&P500 7,343.76(+0.63%). 알파벳이 AI 반등을 주도했고 브로드컴이 반도체지수를 끌어올림. 코어위브·네비우스·샌디스크(+5%) 상승, 앤트로픽은 100달러 회복. 엔비디아는 경영진 혼란 속 상승폭 제한. 11월 S&P 약 -3%, 나스닥 약 -4%.",
+      "source": "GV Wire(Reuters)",
+      "time": "12/01 06:04",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        },
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        },
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "11월 급락 후 AI 매수세 재유입. 엔비디아는 청문회 리스크로 반등에서 소외돼 종목별 차별화 진행.",
+      "signals": {
+        "competition": "알파벳·브로드컴 강세, 엔비디아 상대 약세"
+      }
+    },
+    {
+      "category": "market",
+      "title": "증안펀드 가동에 외국인 3.2조 매수…코스피 6.21% 급등, 5200선 회복",
+      "url": "https://www.fnnews.com/news/202611301604406485",
+      "summary": "11/30 코스피 5,221.17(+6.21%), 외국인 3.17조원 순매수, 12:16 매수 사이드카 발동. 삼성전자 191,700원(+7.04%), SK하이닉스 1,237,000원(+11.44%). 코스닥 736.55(+3.89%).",
+      "source": "파이낸셜뉴스",
+      "time": "11/30 16:11",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "증안펀드와 미 반도체 반등이 겹치며 AI 메모리주에 외국인 수급 집중. 수급 주도 반등이라 지속성은 수출 지표·청문회 결과 확인 필요.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아 다음은 SK하이닉스?…월가서 나온 '뜻밖의 전망'",
+      "url": "https://www.hankyung.com/article/2026113099121",
+      "summary": "레오폴드 아셴브레너의 시추에이셔널 어웨어니스 펀드가 SK하이닉스를 최대 보유 종목으로 두고 'RL 시대의 엔비디아'로 평가. 1GW당 메모리 지출을 2026년 67억달러, 2027년 100억달러로 추정하고 내년 D램 웨이퍼의 75%를 AI가 흡수한다고 봄. BofA는 2028년 D램 영업이익률 60~70% 전망.",
+      "source": "한국경제",
+      "time": "11/30 18:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 연산당 메모리 투입이 늘어난다는 논리로 메모리가 AI 핵심 수혜로 재평가되는 흐름. 가격 하한만 있는 장기계약 구조가 실적 가시성을 높임.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "monetization": "1GW당 메모리 지출 추정 증가"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "AI 투자 불확실성에도…SK하이닉스, HBM 앞세워 성장세 잇는다",
+      "url": "https://www.ddaily.co.kr/page/view/2026113016051924245",
+      "summary": "SK하이닉스 3분기 매출 104.6조원, 영업이익 83.3조원으로 사상 최대. 하나증권은 2027년 매출 569.9조원(+57%), 영업이익 465.0조원(+64%) 전망. 14개 고객과 장기공급계약으로 2027~28년 생산능력 50% 이상 확보, 4분기 HBM4 매출이 HBM3E를 넘어설 전망.",
+      "source": "디지털데일리",
+      "time": "11/30 17:21",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "장기계약으로 물량이 선점돼 AI 투자 조정 우려에도 이익 가시성이 높음. 다만 빅테크 채권발행 확대에 따른 자금조달 리스크도 함께 지적됨.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "monetization": "14개 고객 LTA, HBM4 비중 확대"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "구글이 HBM 직구…삼성·SK, 빅테크 직거래 늘어난다",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300094",
+      "summary": "구글이 8세대 TPU용 HBM을 브로드컴을 거치지 않고 직접 구매하는 방안을 검토 중인 것으로 알려짐(번스타인 추정 절감액 약 500억달러). 메타는 삼성과 맞춤형 HBM4E 공동 개발 중으로 전해짐. 유안타는 내년 비엔비디아 가속기 비중 59%를 전망.",
+      "source": "한국경제TV",
+      "time": "11/30 15:23",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        },
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "negative"
+        }
+      ],
+      "insight": "메모리사가 빅테크와 직거래하면 협상력과 마진 개선 여지. 브로드컴은 HBM 중개 마진 축소 가능성이 부담.",
+      "signals": {
+        "value_chain": "HBM/메모리 · GPU/가속기",
+        "competition": "ASIC 확대로 메모리사 수혜, 브로드컴 마진 압박"
+      }
+    },
+    {
+      "category": "model",
+      "title": "아마존, AI 네이티브 문서·시트·슬라이드 출시…MS·구글에 도전",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "summary": "AWS가 에이전트 업무공간 'Quick'에 AI 에이전트가 직접 편집·코멘트하는 Docs·Sheets·Slides를 추가. 가격은 사용자당 월 20달러부터, Docs는 12월 프리뷰, Sheets·Slides는 2027년 1월.",
+      "source": "TechCrunch",
+      "time": "11/30 22:47",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "positive"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "negative"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "negative"
+        }
+      ],
+      "insight": "re:Invent 주간에 맞춘 오피스 시장 진입으로 AWS의 AI 앱 수익화 시도. MS 365 코파일럿과 가격 경쟁 여부 주목.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "monetization": "사용자당 월 20달러",
+        "competition": "MS·구글 오피스 경쟁 심화"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "\"GPU 1008장 45평에\"…네이버클라우드, '베라 루빈'에 맞춰 서버실 다시 짠다",
+      "url": "https://www.etnews.com/20261130000347",
+      "summary": "네이버클라우드가 2027년부터 각 세종에 짓는 신규 서버실에 직접 액체냉각을 기본 적용. 베라 루빈 랙은 200kW 이상이라 1008장 GPU 공간이 공랭 약 260평에서 45평으로 줄어듦. AI 팩토리는 2027년 상반기 약 55MW, 2028년 200MW, 2030년 GW급 로드맵.",
+      "source": "전자신문",
+      "time": "11/30 14:23",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 최대 규모 AI 데이터센터 증설 로드맵이 구체화돼 소버린 AI 인프라 투자 가시성 확대. 액체냉각·전력기기 수요로 연결.",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "2028년 200MW, 2030년 GW급"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "쿠팡, 'AI 에이전트' 무단 접속 금지…'피클' 의식했나",
+      "url": "https://zdnet.co.kr/view/?no=20261130175238",
+      "summary": "쿠팡이 12/4부터 AI 에이전트·봇·크롤러의 서비스 접근에 사전 서면 승인을 요구하고 상품 데이터 수집·주문·결제를 금지. 네이버·카카오도 일부 에이전트를 제한 중이며, 11/24에는 통신3사·네이버가 AI 에이전트 상담 전화 차단에 나섬.",
+      "source": "지디넷코리아",
+      "time": "11/30 18:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Coupang",
+          "market": "US",
+          "code": "CPNG",
+          "effect": "neutral"
+        },
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "neutral"
+        },
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "플랫폼이 에이전트 커머스를 막으며 데이터·고객 접점을 지키는 흐름. 외부 AI 에이전트 수익화는 플랫폼 협상력에 좌우될 전망.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "플랫폼 사업자 vs 외부 AI 에이전트"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "전 애플 엔지니어 창업 CPU 스타트업 누바코어, 기업가치 22억달러",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "summary": "누비아를 퀄컴에 14억달러에 매각한 창업진이 세운 누바코어가 코투 주도로 2억달러+ 시리즈A를 유치, 기업가치 22억달러+. Arm이 전략 투자. AI 에이전트 추론 워크로드가 CPU 수요를 키운다는 전략.",
+      "source": "TechCrunch",
+      "time": "11/30 23:11",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Arm Holdings",
+          "market": "US",
+          "code": "ARM",
+          "effect": "positive"
+        },
+        {
+          "name": "Qualcomm",
+          "market": "US",
+          "code": "QCOM",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "에이전트 확산이 GPU 외 CPU 수요까지 키운다는 시각에 자본이 몰림. Arm 생태계 확장 신호.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "에이전트용 CPU 신규 진입"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "애플, 뉴스 매체 21곳과 시리 AI 콘텐츠 계약",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "summary": "애플이 AP·BBC·CNN·가디언·워싱턴포스트·콘데나스트·허스트·USA투데이 등 21개 매체와 시리 AI용 콘텐츠 계약을 체결. 금액은 비공개.",
+      "source": "TechCrunch",
+      "time": "12/01 00:05",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Apple",
+          "market": "US",
+          "code": "AAPL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "저작권 소송 대신 라이선스로 콘텐츠를 확보하는 방식. AI 학습·서비스 콘텐츠 비용 구조의 참고 사례.",
+      "signals": {
+        "value_chain": "앱/SaaS"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "EU, AI 기업 내부에 평가자 상주시키는 방식 논의 착수",
+      "url": "https://zdnet.co.kr/view/?no=20261130212807",
+      "summary": "EU AI 사무국이 2027년 1월 워크숍에서 시스템 위험이 있는 범용 AI 모델 제공사 내부에 독립 평가자를 상주시키는 방안을 논의. 평가자는 내부 모델·데이터·사고 기록에 직원 수준 접근 권한을 갖게 됨. 전문가 제안 마감은 12/9.",
+      "source": "지디넷코리아",
+      "time": "11/30 21:28",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "neutral"
+        },
+        {
+          "name": "Meta Platforms",
+          "market": "US",
+          "code": "META",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "EU 내 프런티어 모델 운영의 규제 비용이 커질 수 있는 장기 오버행.",
+      "signals": {
+        "value_chain": "모델"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "앤트로픽, 양자내성암호 관련 연구 발표 준비…AI 암호 해독설 주목",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=217957",
+      "summary": "로이터에 따르면 앤트로픽이 NIST 표준의 격자 기반 양자내성암호 보안성과 관련한 연구 발표를 준비 중이며, 결과는 클로드 활용으로 나온 것으로 보임. 실제 공격엔 양자컴퓨터가 필요해 당장 영향은 제한적이며 RSA-2048 해독설과는 무관하다고 전해짐.",
+      "source": "AI타임스",
+      "time": "12/01 05:26",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "AI가 보안 연구 영역에서 성과를 낸다는 사례로 주목. 보안·양자암호 테마 변동성 요인.",
+      "signals": {
+        "value_chain": "모델"
+      }
+    },
+    {
+      "category": "model",
+      "title": "\"구글 AI가 달라졌다\"…제미나이 성능 도약 비결은",
+      "url": "https://zdnet.co.kr/view/?no=20261130083007",
+      "summary": "11/18 출시된 제미나이 4 네온이 아티피셜 애널리시스 종합지수 61점으로 클로드 페이블 5.2(65)·GPT-6.2 아스트라(62)에 이어 3위, 코딩 에이전트 지수 1위(58.6). 작업당 비용은 전작 대비 32% 저렴하고 API는 입력 100만 토큰당 3달러, 출력 15달러.",
+      "source": "지디넷코리아",
+      "time": "11/30 11:23",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "구글이 성능·가격 모두에서 선두권을 유지해 클라우드 AI 경쟁력 강화. 알파벳 AI 반등 주도의 근거 중 하나.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "구글·앤트로픽·오픈AI 3강"
+      }
+    },
+    {
+      "category": "market",
+      "title": "챗GPT 4년, 달라진 한국인 AI 활용법…문서 분석하고 업무 맡긴다",
+      "url": "https://zdnet.co.kr/view/?no=20261130155006",
+      "summary": "오픈AI 연간 데이터에 따르면 한국 챗GPT 주간 활성 사용자가 전년 대비 40% 이상 늘었고 음성 대화 시간은 2배+. 한국은 챗GPT 프로 유료 구독자 수 세계 약 5위.",
+      "source": "지디넷코리아",
+      "time": "11/30 15:52",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "negative"
+        },
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "국내 유료 AI 수요는 빠르게 크지만 해외 모델 쏠림이 커 국내 플랫폼의 자체 AI 수익화엔 부담.",
+      "signals": {
+        "monetization": "한국 프로 구독자 세계 5위권",
+        "competition": "해외 모델 vs 국내 플랫폼"
+      }
+    },
+    {
+      "category": "market",
+      "title": "커지는 연말 랠리 기대감…강세장 2막 시작?",
+      "url": "https://www.hankyung.com/article/202612010276i",
+      "summary": "11월 들어 나스닥 -5.1%, S&P -3.7%로 고점 대비 각각 약 14%, 8% 낮음. 모건스탠리 윌슨은 조정 종료를, 애크먼은 연말 랠리를 예상. GMO는 AI 기업 IPO·보호예수 해제(스페이스X·앤트로픽) 물량이 30개월간 주가를 15~20% 누를 수 있다고 경고.",
+      "source": "한국경제",
+      "time": "12/01 00:49",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        },
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "반등 기대와 대형 AI IPO 물량 부담이 공존. 12/15 앤트로픽 보호예수 해제가 첫 시험대."
+    },
+    {
+      "category": "market",
+      "title": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수 [서학픽]",
+      "url": "https://www.mt.co.kr/world/2026/11/30/2026112918032692571",
+      "summary": "11/19~24 국내 개인투자자는 미국 주식 11.87억달러 순매수. SOXL 6.93억달러, 앤트로픽 2.8억달러, TQQQ 1.59억달러, 엔비디아 8,600만달러 순. 마이크로소프트·코어위브·메타는 순매도.",
+      "source": "머니투데이",
+      "time": "11/30 10:43",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "neutral"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "국내 개인의 레버리지 반도체·앤트로픽 쏠림이 커 변동성 확대 시 손실 위험도 큼."
+    }
+  ]
+}
