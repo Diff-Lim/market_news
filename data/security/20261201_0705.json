@@ -1,0 +1,655 @@
+{
+  "published_at": "2026-12-01T07:05",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "Business Wire",
+    "CrowdStrike IR",
+    "MarketSpeaker",
+    "PR Newswire",
+    "SecurityWeek",
+    "Startup Fortune",
+    "TokenPost",
+    "YTN",
+    "대전일보",
+    "데이터넷",
+    "데일리시큐",
+    "디지털데일리",
+    "보안뉴스",
+    "이데일리",
+    "재경일보"
+  ],
+  "briefing": [
+    "한국거래소·금투협 연쇄 해킹 → 지니언스 +16.7%·엑스게이트 상한가 등 국내 보안주 강세",
+    "미확인 'AI RSA-2048 해독' 루머 → PANW +11%·NET +10% 등 미국 보안주 급등, 되돌림 위험 공존",
+    "KT스카이라이프 고객 7만여 건 유출 → KT스카이라이프·KT 과징금 리스크(악재)",
+    "루브릭 3Q 매출 +32%·가이던스 상향에도 시간외 -8% → 보안주 기대치 부담 확인",
+    "엔키화이트햇 공모가 상단 확정, 12/11 상장 → 국내 보안 섹터 수급 분산 변수"
+  ],
+  "market_snapshot": [
+    {
+      "label": "지니언스 11/30 종가",
+      "value": "4만7800원 (+16.73%)",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026113016014111892"
+    },
+    {
+      "label": "엑스게이트 11/30 종가",
+      "value": "1만8550원 (+29.99%, 상한가)",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026113016014111892"
+    },
+    {
+      "label": "CIBR(나스닥 사이버보안 ETF) 11/27 종가",
+      "value": "$97.69",
+      "source": "First Trust",
+      "url": "https://www.ftportfolios.com/Retail/Etf/EtfPriceHistory.aspx?Ticker=CIBR"
+    },
+    {
+      "label": "CIBR 11/30 장중(오후 1:22 ET)",
+      "value": "+4.1%",
+      "source": "MarketSpeaker",
+      "url": "https://marketspeaker.com/cybersecurity-stocks-rally-ai-encryption-fears/"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-01",
+      "event": "엔키화이트햇 일반청약(12/1~2)",
+      "tickers": [],
+      "source_url": "https://www.dailysecu.com/news/articleView.html?idxno=209850"
+    },
+    {
+      "date": "2026-12-01",
+      "event": "옥타(OKTA) 3분기 실적 발표(미국 장 마감 후, 한국 12/2 07:00 콜)",
+      "tickers": [
+        "OKTA"
+      ],
+      "source_url": "https://finviz.com/news/413169/okta-to-announce-third-quarter-fiscal-year-2027-financial-results-on-december-1-2026"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "넷스코프(NTSK) 3분기 실적 발표(장 마감 후)",
+      "tickers": [
+        "NTSK"
+      ],
+      "source_url": "https://finviz.com/news/415452/netskope-to-report-fiscal-third-quarter-2027-financial-results-on-december-2-2026"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "센티넬원(S) 3분기 실적 발표(장 마감 후)",
+      "tickers": [
+        "S"
+      ],
+      "source_url": "https://finviz.com/news/422106/sentinelone-announces-date-of-fiscal-third-quarter-2027-financial-results-conference-call-and-participation-in-upcoming-investor-conference"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "세일포인트(SAIL) 3분기 실적 발표(장 시작 전)",
+      "tickers": [
+        "SAIL"
+      ],
+      "source_url": "https://finviz.com/news/421626/sailpoint-announces-date-of-fiscal-third-quarter-2027-earnings-conference-call-and-participation-in-upcoming-investor-conference"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "엔키화이트햇 코스닥 상장",
+      "tickers": [],
+      "source_url": "https://www.dailysecu.com/news/articleView.html?idxno=209850"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "금보원 이어 한국거래소도 해킹…국내 보안주 연이어 강세",
+      "url": "https://www.ddaily.co.kr/page/view/2026113016014111892",
+      "summary": "한국거래소 상장공시시스템 악성코드(138명 유출)와 금융투자협회 해킹 시도 소식에 30일 보안주 강세. 지니언스 +16.73%(4만7800원), 엑스게이트 상한가 +29.99%(1만8550원), 라온시큐어 +13.14%, 샌즈랩 +10.21%, 아톤 +26.68%, 슈프리마 +7.08%, 안랩 +2.01%(17만8000원) 마감.",
+      "source": "디지털데일리",
+      "time": "11/30 16:15",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "positive"
+        },
+        {
+          "name": "엑스게이트",
+          "market": "KR",
+          "code": "356680",
+          "effect": "positive"
+        },
+        {
+          "name": "라온시큐어",
+          "market": "KR",
+          "code": "042510",
+          "effect": "positive"
+        },
+        {
+          "name": "샌즈랩",
+          "market": "KR",
+          "code": "411080",
+          "effect": "positive"
+        },
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "금융 인프라 기관까지 해킹되며 보안주가 지난주 급등에 이어 추가 상승. 사고 뉴스 주도 테마라 단기 변동성이 크고, 실제 수주로 이어지는지 확인 필요.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 한국거래소·금투협(비상장) / 수혜 기대: 국내 보안주",
+        "demand_driver": "금융권 보안 강화"
+      }
+    },
+    {
+      "category": "market",
+      "title": "지니언스 16%·라온시큐어 10%↑…한국거래소 정보 유출에 보안주 강세",
+      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02125446645650968",
+      "summary": "한국거래소 정보 유출 여파로 30일 오전 지니언스 약 16%, 라온시큐어 10.76% 상승. 정부는 국정원 사이버보안 실태평가 대상을 올해 153개에서 내년 868개, 2028년 2160개 기관으로 확대할 계획. 지니언스 3분기 매출 138억원(+32.2%), 영업이익 38억원(+253%).",
+      "source": "이데일리",
+      "time": "11/30 11:04",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "positive"
+        },
+        {
+          "name": "라온시큐어",
+          "market": "KR",
+          "code": "042510",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "공공 실태평가 대상이 2년간 약 14배로 늘어나는 계획은 공공향 보안 매출의 구조적 동인. 라온시큐어는 3분기 매출·영업익이 감소해 테마와 실적 간 괴리 점검 필요.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "국정원 실태평가 대상 153→868→2160개 확대",
+        "metric": "지니언스 3Q 영업익 38억원(+253%)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[마감분석] 드림시큐리티 24% 급등 마감 보안 섹터 주목",
+      "url": "https://news.jkn.co.kr/post/1133989",
+      "summary": "드림시큐리티가 30일 550원(+24.44%) 오른 2800원에 마감. 최근 1주일간 주가를 설명할 공시나 뚜렷한 호재는 확인되지 않았고, 기사는 기술적 과열 가능성을 경고.",
+      "source": "재경일보",
+      "time": "11/30 15:48",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "드림시큐리티",
+          "market": "KR",
+          "code": "203650",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "개별 호재 없이 테마 수급으로 급등한 사례. 저가 보안주로 수급이 확산되는 국면이라 되돌림 위험도 함께 커짐.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "테마 수급 확산(드림시큐리티)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "한국거래소, 상장공시시스템 뚫려 138명 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147629",
+      "summary": "한국거래소 상장공시시스템에 악성코드가 심어져 저장된 개인정보 일부가 유출. 11월 27일경 인지해 30일 공지했으며, 유출 항목은 이름·회사 전화번호로 138명 규모.",
+      "source": "보안뉴스",
+      "time": "11/30 11:52",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "자본시장 핵심 인프라 사고라 금융당국의 금융권 보안 점검·예산 확대 논의를 자극할 수 있음. 유출 규모 자체는 작음.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "한국거래소(비상장)",
+        "demand_driver": "금융 인프라 보안 강화"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "거래소 이어 금융투자협회도 해킹… 16명 개인정보 유출",
+      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2317533",
+      "summary": "금융투자협회 회원사 통계 제출용 업무관리시스템에서 16명의 이름·휴대전화·이메일·회사 전화번호가 유출. 주민번호·비밀번호는 포함되지 않았고, 금융보안원이 이상징후를 탐지해 10분 내 차단.",
+      "source": "대전일보",
+      "time": "11/30 16:28",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "거래소에 이어 증권업계 유관기관까지 연쇄 사고. 피해는 작지만 금융권 전반 점검 강화의 명분이 됨.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "금융투자협회(비상장)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "KT스카이라이프 해킹…고객 휴대전화번호·관리번호 7만여 건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209852",
+      "summary": "KT스카이라이프 업무 시스템에 11월 27일 무단 접근이 발생해 30일 공지. 고객 관리번호·휴대전화번호 약 7만 건, 약 50명의 이름·주소(일부 마스킹)가 유출. 개인정보위에 신고했으며 침입 경로와 실제 피해 규모는 조사 중.",
+      "source": "데일리시큐",
+      "time": "11/30 15:09",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "KT스카이라이프",
+          "market": "KR",
+          "code": "053210",
+          "effect": "negative"
+        },
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "negative"
+        }
+      ],
+      "insight": "상장사 고객정보 유출로 개인정보위 과징금 리스크가 생김. 통신 계열의 연이은 사고는 그룹 차원 보안 투자 확대 압력으로 이어질 수 있음.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: KT스카이라이프(모회사 KT)",
+        "demand_driver": "개인정보 과징금 리스크"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "엔키화이트햇, 공모가 1만6500원 확정…AI 모의해킹 기술로 코스닥 입성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209850",
+      "summary": "공모가를 밴드(1만3000~1만6500원) 상단으로 확정. 기관 1920곳 참여, 경쟁률 933.57대 1. 공모 170만주·280억5000만원, 예상 시총 약 1749억원. 12월 1~2일 일반청약, 11일 코스닥 상장(주관 신영증권). 의무보유확약 1.8%. 2025년 매출 142억원, 영업이익 35억원.",
+      "source": "데일리시큐",
+      "time": "11/30 14:52",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "보안주 강세 속 흥행해 상장 직후 보안 섹터 수급 분산 요인. 의무보유확약이 1.8%로 낮아 상장 초 유통물량 부담 가능.",
+      "signals": {
+        "event_type": "신규 상장",
+        "demand_driver": "AI 모의해킹·화이트해커 컨설팅",
+        "metric": "2025 매출 142억원, 영업익 35억원"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "정보보호 공시 확대 1달 앞… 보안업계 \"컨설팅 수요 늘었다\"",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147612",
+      "summary": "내년 1월 1일부터 정보보호산업법 시행령 개정안 시행으로 스팩을 제외한 모든 상장사가 매출과 관계없이 정보보호 투자 현황을 공시해야 하며, ISMS·ISMS-P 의무 대상도 공시 대상. 보안업계는 컨설팅 문의가 늘었고 중소·중견기업으로 확산될 것으로 기대.",
+      "source": "보안뉴스",
+      "time": "11/30 14:20",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "전 상장사 정보보호 공시 의무화는 보안 컨설팅·솔루션의 저변 수요 확대 요인. 실적 반영은 내년 상반기 수주로 확인.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "전 상장사 정보보호 공시 의무화(2027.1.1)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "\"쿠팡에 1조 2천억 원 과징금? 과도하다\" 경영학 교수의 지적",
+      "url": "https://ytn.co.kr/_ln/0102_202611301202100150",
+      "summary": "YTN 라디오 인터뷰에서 김대종 세종대 교수는 쿠팡이 약 1년 새 개인정보위 약 6000억원, 공정위 약 3000억원, 국세청 약 3000억원 등 총 1조2000억원 규모의 제재를 받는다고 주장. 쿠팡 SEC 공시상 실제 외부 반출은 약 3000건이라며 과도하다고 지적(출연자 주장).",
+      "source": "YTN",
+      "time": "11/30 12:01",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "쿠팡",
+          "market": "US",
+          "code": "CPNG",
+          "effect": "negative"
+        }
+      ],
+      "insight": "수치는 출연자 주장이지만, 대형 유출 기업에 대한 국내 제재 규모가 실적에 의미 있는 비용이 될 수 있음을 보여주는 사례.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 쿠팡(과징금 리스크)",
+        "demand_driver": "개인정보 과징금 강화"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "\"AI가 RSA-2048 뚫었다\" 소문 확산…확인된 증거 없어",
+      "url": "https://datanet.co.kr/news/articleView.html?idxno=300683",
+      "summary": "X에서 AI 연구소가 RSA-2048을 해독했다는 소문이 확산됐으나 30일 기준 발표된 연구나 독립 검증은 없음. 구글 딥마인드는 11월 논문에서 현 시스템이 위협받지 않는다고 밝힘. 기사는 암호자산 인벤토리 점검과 양자내성암호(PQC) 도입을 권고.",
+      "source": "데이터넷",
+      "time": "11/30 15:27",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "미국 보안주 급등의 직접 계기가 된 소문이지만 검증되지 않았음. 사실무근 확인 시 되돌림 위험, 다만 PQC 전환 논의는 중장기 수요 요인.",
+      "signals": {
+        "event_type": "루머/기술",
+        "demand_driver": "양자내성암호(PQC) 전환"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "중국·북한 해커들, AI 해킹 도구 '아르텍스'로 전 세계 공격…한국 금융기관도 표적",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209859",
+      "summary": "마이크로소프트(11/25 보고서)는 중국·북한 등 6개 그룹이 오픈소스 AI 침투테스트 프레임워크 ARTEX를 악용한다고 밝힘. Storm-0940은 공급망 침해로 2250여 개 M365 고객 환경 로그인을 시도. 크라우드스트라이크는 9월말~10월초 ARTEX 기반 공격으로 국내 금융기관에서 데이터가 유출됐다고 보고.",
+      "source": "데일리시큐",
+      "time": "12/01 00:05",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "neutral"
+        },
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국가배후 그룹의 AI 공격도구 확산은 AI 기반 탐지·대응(EDR/XDR) 수요의 근거. 국내 금융권이 표적이 된 점은 금융 보안 예산 논의와 맞물림.",
+      "signals": {
+        "event_type": "위협 동향",
+        "demand_driver": "AI 보안·위협 인텔리전스"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "직원 토큰으로 소스코드 접근... SAP, 사이버 보안 사고 공식 인정",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147621",
+      "summary": "해커가 SAP의 깃허브 개발 환경에서 직원 인증 토큰을 탈취해 소스코드를 복제·수정할 수 있었다는 보도 이후 SAP가 보안 사고를 공식 인정. 구체적 내용은 공개하지 않음.",
+      "source": "보안뉴스",
+      "time": "11/30 10:58",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SAP",
+          "market": "GLOBAL",
+          "code": "SAP.DE",
+          "effect": "negative"
+        }
+      ],
+      "insight": "소스코드 변조 가능성은 공급망 공격 우려로 이어질 수 있어 SAP 고객사의 점검 비용·신뢰도 이슈. 세부 공개 여부가 관건.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: SAP",
+        "demand_driver": "소프트웨어 공급망 보안"
+      }
+    },
+    {
+      "category": "market",
+      "title": "AI 암호 해독 우려 확산에 사이버보안주 급등",
+      "url": "https://marketspeaker.com/cybersecurity-stocks-rally-ai-encryption-fears/",
+      "summary": "11/30 오후 1시22분(ET) 기준 PANW +11%, NET +9.9%, ZS +8.1%, CRWD +7.6%, OKTA +6.9%, CIBR +4.1%. AI가 암호를 무력화할 수 있다는 우려가 일론 머스크의 미확인 RSA-2048 해독 주장으로 증폭. 클라우드플레어는 최근 12개월 사람 HTTPS 요청의 72%가 양자내성 키 합의를 썼다고 밝힘.",
+      "source": "MarketSpeaker",
+      "time": "12/01 05:55",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        },
+        {
+          "name": "Zscaler",
+          "market": "US",
+          "code": "ZS",
+          "effect": "positive"
+        },
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        },
+        {
+          "name": "Okta",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "계약이 아닌 기대 지출을 반영한 급등이라 소문 검증 여부에 따라 되돌림 가능. 오늘 국내 보안주에도 투자심리 연동 가능성.",
+      "signals": {
+        "event_type": "루머/기술",
+        "affected": "수혜 기대: 미국 보안 대형주 전반",
+        "demand_driver": "AI·양자 암호 위협 대응(PQC)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "RSA 루머 미확인 속 팔로알토·클라우드플레어 11% 급등",
+      "url": "https://startupfortune.com/palo-alto-and-cloudflare-jump-11-while-an-rsa-rumor-remains-unproven/",
+      "summary": "11/30 오후 2시13분(ET) PANW +11.4%(408.69달러), NET 약 +11%(330.48달러), CRWD·OKTA 각 +7.2%, BUG ETF +4.2%. RSA-2048 해독을 주장하거나 입증한 연구소는 없음. PANW 선행 PER은 84배로 5년 평균 57배를 웃돔. 옥타는 12/1 장 마감 후 실적 발표(가이던스 매출 8.13억~8.17억달러).",
+      "source": "Startup Fortune",
+      "time": "12/01 04:16",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "mixed"
+        },
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "mixed"
+        },
+        {
+          "name": "Okta",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "밸류에이션이 역사적 평균을 크게 웃도는 상태에서 미확인 루머로 오른 만큼, 이번 주 옥타·센티넬원 실적이 상승 지속 여부를 가를 확인 지점.",
+      "signals": {
+        "event_type": "루머/기술",
+        "metric": "PANW 선행 PER 84배(5년 평균 57배)"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "루브릭, 2027 회계연도 3분기 실적 발표",
+      "url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-11-30-rubrik-reports-third-quarter-fiscal-year-2027-financial-results",
+      "summary": "3분기 매출 4억6150만달러(+32%), 구독 ARR 17.8억달러(+32%), 클라우드 ARR 15.9억달러(+36%), 조정 EPS 0.27달러, FCF 9630만달러. 연간 가이던스 상향: 매출 17.32억~17.34억달러, 구독 ARR 19.0억~19.04억달러, EPS 0.70~0.72달러. 4분기 매출 가이던스 4.56억~4.58억달러.",
+      "source": "Business Wire",
+      "time": "12/01 06:05",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Rubrik",
+          "market": "US",
+          "code": "RBRK",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "ARR 30%대 성장과 가이던스 상향에도 시간외 하락. 4분기 매출 가이던스가 3분기보다 낮아 성장 둔화 우려로 읽힐 수 있음.",
+      "signals": {
+        "event_type": "실적",
+        "affected": "루브릭",
+        "metric": "구독 ARR 17.8억달러(+32%), 연간 가이던스 상향"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "루브릭, 3분기 매출 상회·가이던스 상향에도 시간외 8% 하락",
+      "url": "https://www.tokenpost.com/news/business/65383",
+      "summary": "루브릭 주가가 실적 발표 직후 시간외에서 8% 하락. 매출은 예상치를 약 3100만달러 상회했고 EPS도 0.19달러 웃돌았음.",
+      "source": "TokenPost",
+      "time": "12/01 06:34",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Rubrik",
+          "market": "US",
+          "code": "RBRK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "당일 보안주 급등 직후라 '좋은 실적에도 차익실현' 패턴. 이번 주 다른 보안 기업 실적에서도 기대치 부담이 커졌음을 시사.",
+      "signals": {
+        "event_type": "실적",
+        "metric": "매출 컨센서스 대비 +3100만달러"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "크라우드스트라이크 클라우드 보안, 기말 ARR 10억달러 돌파…클라우드 AI 보안 신제품 공개",
+      "url": "https://crowdstrike.gcs-web.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr",
+      "summary": "크라우드스트라이크 클라우드 보안 사업 기말 ARR이 2027 회계연도 3분기에 10억달러를 넘음. AWS re:Invent에 맞춰 Cloud Risk Agent, 클라우드 공급망 보안, 멀티클라우드 CDR, Zero Standing Privilege, Falcon Guardian for Cloud 등을 공개.",
+      "source": "CrowdStrike IR",
+      "time": "11/30 14:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        }
+      ],
+      "insight": "클라우드 보안이 10억달러 ARR 사업으로 커진 것은 플랫폼화 전략의 성과 지표. 지스케일러 인수와 결합한 교차판매가 관전 포인트.",
+      "signals": {
+        "event_type": "신제품",
+        "demand_driver": "클라우드·AI 워크로드 보안",
+        "metric": "클라우드 보안 ARR 10억달러 돌파"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "체크포인트, 퍼블릭 클라우드용 '클라우드 방화벽 서비스' 출시",
+      "url": "https://www.prnewswire.com/news-releases/check-point-launches-cloud-firewall-as-a-service-to-help-enterprises-scale-network-security-across-public-clouds-302952212.html",
+      "summary": "AWS·마이크로소프트·구글 클라우드 마켓플레이스에서 정식 출시. 가용성 SLA 99.99%, 검사 트래픽 GB당 월 과금. AI 보안과 결합해 'Check Point AI Network Firewall'로 판매. 자체 조사에서 조직의 67%가 보안 정책이 분산돼 있다고 밝힘.",
+      "source": "PR Newswire",
+      "time": "11/30 23:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Check Point",
+          "market": "US",
+          "code": "CHKP",
+          "effect": "positive"
+        }
+      ],
+      "insight": "사용량 기반 과금의 클라우드 방화벽은 PANW·FTNT와의 클라우드 네트워크 보안 경쟁 구도에서 체크포인트의 대응 카드.",
+      "signals": {
+        "event_type": "신제품",
+        "demand_driver": "멀티클라우드 네트워크 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "보스턴사이언티픽 데이터 침해로 17만7000명 정보 노출",
+      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+      "summary": "의료기기 업체 보스턴사이언티픽이 17만7000여 명에게 개인·건강 관련 정보 탈취 사실을 통지. 5월 7~12일 보이스피싱(비싱) 공격으로 클라우드 업무 애플리케이션 데이터가 다운로드됐으며 5월 12일 인지. 일부 보도는 전체 규모를 11만7789명으로 표기.",
+      "source": "SecurityWeek",
+      "time": "11/30 19:02",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Boston Scientific",
+          "market": "US",
+          "code": "BSX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "대형 상장사지만 피해 규모 대비 시총이 커 주가 영향은 제한적일 전망. 비싱→클라우드 앱 침투 경로는 신원·SaaS 보안(OKTA 등) 수요 논거.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 보스턴사이언티픽",
+        "demand_driver": "신원·SaaS 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "SAT 주관 칼리지보드, AI 활용 공격으로 침해",
+      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "summary": "칼리지보드는 해커가 계정 생성과 CSS Profile 학자금 신청 시스템에 접근해 일부 사용자 기본정보를 열람하고 비밀번호를 재설정했다고 밝힘. 신규 계정 생성 중단, 2단계 인증 도입. 예비 조사 결과 '정교한 AI 도구'가 쓰였으며 시험 점수·문항 저장소 접근 증거는 없음.",
+      "source": "SecurityWeek",
+      "time": "12/01 03:27",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "AI 활용 공격이 실제 대형 기관 침해로 확인된 사례. AI 기반 공격 대응 수요 논거로 참고.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "칼리지보드(비상장)",
+        "demand_driver": "AI 공격 대응·MFA"
+      }
+    }
+  ]
+}
