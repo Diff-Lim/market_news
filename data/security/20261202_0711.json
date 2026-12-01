@@ -1,0 +1,602 @@
+{
+  "published_at": "2026-12-02T07:11",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "Business Wire",
+    "Investing.com",
+    "Yahoo Finance",
+    "GlobeNewswire",
+    "Fortune",
+    "Reuters",
+    "The Register",
+    "SecurityWeek",
+    "헤럴드경제",
+    "연합뉴스",
+    "뉴스핌",
+    "EBN",
+    "보안뉴스",
+    "데일리시큐",
+    "한국경제"
+  ],
+  "briefing": [
+    "옥타 3Q 매출·EPS 상회에도 4Q cRPO 성장 둔화 가이던스 → OKTA 시간외 약 8% 하락",
+    "버리, PANW·CRWD 공매도 예고 → 전날 랠리 후 미 보안주 장중 3% 안팎 하락",
+    "크라우드스트라이크, AWS와 '수십억 달러' 협력 확대 → CRWD 수혜, 에이전트 보안 경쟁 가속",
+    "NH투자증권·한화생명 해킹, 금감원 580여 곳 긴급점검 → 금융 피해사 악재·국내 보안주 수요 기대",
+    "안랩 AI 보안 플랫폼 2종 출시·3년 1,000억 투자, 보안주 강세(아이씨티케이 +22%)"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-02",
+      "event": "지스케일러(ZS) 1분기 실적 발표(미국 장 마감 후, 한국 12/3 06:30 콜)",
+      "tickers": [
+        "ZS"
+      ],
+      "source_url": "https://ir.zscaler.com/news-releases/news-release-details/zscaler-host-first-quarter-fiscal-year-2027-earnings-conference"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "넷스코프(NTSK) 3분기 실적 발표(미국 장 마감 후)",
+      "tickers": [
+        "NTSK"
+      ],
+      "source_url": "https://www.manilatimes.net/2026/11/04/tmt-newswire/globenewswire/netskope-to-report-fiscal-third-quarter-2027-financial-results-on-december-2-2026/2461831"
+    },
+    {
+      "date": "2026-12-02",
+      "event": "엔키화이트햇 일반청약 마감",
+      "tickers": [],
+      "source_url": "https://www.datanet.co.kr/news/articleView.html?idxno=300694"
+    },
+    {
+      "date": "2026-12-03",
+      "event": "센티넬원(S) 3분기 실적 발표(미국 장 마감 후)",
+      "tickers": [
+        "S"
+      ],
+      "source_url": "https://www.01net.it/sentinelone-announces-date-of-fiscal-third-quarter-2027-financial-results-conference-call-and-participation-in-upcoming-investor-conference/"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "세일포인트(SAIL) 3분기 실적 발표(장 시작 전)",
+      "tickers": [
+        "SAIL"
+      ],
+      "source_url": "https://www.sailpoint.com/press-releases/sailpoint-fiscal-q3-2027-earnings-call"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "국방반도체법 시행(공급망 보안관리체계 요건)",
+      "tickers": [],
+      "source_url": "https://www.dailysecu.com/news/articleView.html?idxno=209882"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "엔키화이트햇 코스닥 상장(공모가 1만6500원)",
+      "tickers": [],
+      "source_url": "https://www.datanet.co.kr/news/articleView.html?idxno=300694"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "earnings",
+      "title": "옥타, 2027 회계연도 3분기 실적 발표",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-okta-announces-third-quarter-fiscal-year-2027-financial-results",
+      "summary": "3분기 매출 8.34억달러(+12%), 구독매출 8.19억달러(+13%), RPO 50.19억달러(+17%), cRPO 26.71억달러(+15%), 비GAAP EPS 1.04달러. 4분기 가이던스는 매출 8.37~8.41억달러(+10~11%), cRPO 성장률 12~13%. 연간 매출 가이던스 32.41~32.45억달러.",
+      "source": "Business Wire",
+      "time": "12/02 06:01",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "옥타",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "선행지표 cRPO 성장률이 3분기 15%에서 4분기 12~13%로 둔화 예고돼, 실적 상회보다 성장 감속이 주가를 좌우할 가능성.",
+      "signals": {
+        "event_type": "실적",
+        "metric": "cRPO +15%→가이던스 12~13%, RPO 50.2억$",
+        "affected": "옥타"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "시간외 주요 종목: GTLB, MDB, OKTA, NTAP, MRVL, CRDO",
+      "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685",
+      "summary": "옥타는 3분기 예상치를 상회하고 연간 EPS 가이던스를 올렸지만, 기업 IT의 좌석(시트) 확장이 신중하고 매출 상회 폭이 작다는 점에 시간외 8% 하락했다. EPS 1.04달러로 컨센서스 0.93달러를 웃돌았다.",
+      "source": "Investing.com",
+      "time": "12/02 06:28",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "옥타",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "좌석 기반 ID 보안의 성장 둔화 신호로, 같은 시트 과금 모델 SaaS 보안주 투자심리에도 부담이 될 수 있음.",
+      "signals": {
+        "event_type": "실적 반응",
+        "affected": "옥타(시간외 -8%)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "마이클 버리 공매도 예고에 팔로알토 3% 하락…지스케일러 3%·포티넷도 약세",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-crowdstrike-fall-141237729.html",
+      "summary": "마이클 버리가 11/30 서브스택에서 더 나은 진입 시점에 CRWD·PANW를 공매도하겠다고 밝힌 뒤, 12/1 오전 PANW(390.50달러)·CRWD(228.53달러)·ZS(251.94달러)가 약 3%, FTNT가 약 1% 하락했다. PANW와 CRWD는 연초 대비 각각 112%, 95% 올라 있다.",
+      "source": "Yahoo Finance",
+      "time": "12/01 23:12",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "팔로알토 네트웍스",
+          "market": "US",
+          "code": "PANW",
+          "effect": "negative"
+        },
+        {
+          "name": "크라우드스트라이크",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "negative"
+        },
+        {
+          "name": "지스케일러",
+          "market": "US",
+          "code": "ZS",
+          "effect": "negative"
+        },
+        {
+          "name": "포티넷",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "전날 RSA 루머 랠리 직후 밸류에이션 부담이 부각된 것으로, 연초 대비 두 배 오른 대형 보안주의 단기 변동성 확대 요인.",
+      "signals": {
+        "event_type": "수급",
+        "affected": "PANW·CRWD·ZS·FTNT"
+      }
+    },
+    {
+      "category": "market",
+      "title": "머스크가 키운 'AI가 RSA 암호 깼다' 루머…앤트로픽 논문은 격자암호, 실질 영향 없어",
+      "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+      "summary": "11/29 머스크가 'AI 연구소가 RSA-2048을 깼다'는 게시물에 반응한 뒤 11/30 팔로알토(+10.1%)·클라우드플레어(+11.8%)가 급등했다. 앤트로픽 논문 4편은 RSA가 아닌 격자암호(ML-KEM·ML-DSA 기반) 관련이며 회사는 현 시스템에 실질적 영향이 없다고 밝혔다.",
+      "source": "Fortune",
+      "time": "12/02 02:20",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "팔로알토 네트웍스",
+          "market": "US",
+          "code": "PANW",
+          "effect": "negative"
+        },
+        {
+          "name": "클라우드플레어",
+          "market": "US",
+          "code": "NET",
+          "effect": "negative"
+        }
+      ],
+      "insight": "루머 기반 급등분은 되돌림 위험이 있으나, 양자내성암호(PQC) 전환 수요 논의 자체는 중장기 테마로 남을 수 있음.",
+      "signals": {
+        "event_type": "루머/테마",
+        "demand_driver": "PQC 전환"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "크라우드스트라이크, '수십억 달러' 규모 약정으로 AWS와 전략 협력 확대",
+      "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-expands-strategic-collaboration-aws-131000911.html",
+      "summary": "크라우드스트라이크가 re:Invent에서 AWS 인프라 투자를 늘리고 AWS는 팔콘 플랫폼 활용을 확대하는 수십억 달러 규모 상호 약정을 발표했다. AWS는 AI 에이전트 탐지·대응 제품 팔콘 가디언의 설계 파트너이며, CRWD의 AWS 마켓플레이스 누적 판매는 50억달러를 넘었다.",
+      "source": "Yahoo Finance",
+      "time": "12/01 22:10",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "크라우드스트라이크",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        },
+        {
+          "name": "아마존",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "하이퍼스케일러 마켓플레이스 채널이 대형 보안 플랫폼의 핵심 판매 경로로 굳어지는 흐름. 구체 금액은 미공개.",
+      "signals": {
+        "event_type": "제휴",
+        "demand_driver": "AI 에이전트 보안·클라우드 마켓플레이스"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "엔비디아·미국 기술기업들, 에이전트를 더 빠르고 안전하게",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412681/0/en/nvidia-and-us-technology-leaders-make-agents-faster-and-safer.html",
+      "summary": "엔비디아가 GTC DC에서 크라우드스트라이크·시스코·클라우드플레어·포티넷·팔로알토·TrendAI 등이 보안 모델을 자사 Groq 3 LPX 인프라에서 구동한다고 발표했다. 보안 모델 추론이 최대 20배 빨라지며, 에이전트 통제 런타임 OpenShell은 CNCF로 이관됐다.",
+      "source": "GlobeNewswire",
+      "time": "12/01 19:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "엔비디아",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "크라우드스트라이크",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        },
+        {
+          "name": "팔로알토 네트웍스",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "포티넷",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "positive"
+        },
+        {
+          "name": "클라우드플레어",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 에이전트 보안이 GPU 생태계와 결합되는 구도로, 참여 대형 벤더 중심의 플랫폼 경쟁 강화 신호.",
+      "signals": {
+        "event_type": "신제품/생태계",
+        "demand_driver": "AI 에이전트 보안"
+      }
+    },
+    {
+      "category": "market",
+      "title": "AI 기반 공격 급증에 과부하 걸린 보안업체들, 해킹 피해 고객까지 돌려보내",
+      "url": "https://www.claimsjournal.com/news/west/2026/12/01/341575.htm",
+      "summary": "로이터가 16개 보안업체를 조사한 결과 다수가 10월 침해대응 건수 급증('블랙 옥토버')을 겪었다. 시그니아 약 3배, 가이드포인트 약 5배, 시스코 연평균의 2배 이상, 크롤 +72%, 래피드7 +41%, 소포스 청구시간 +23% 등. 일부는 수용 한계로 피해 고객을 거절했다.",
+      "source": "Reuters",
+      "time": "12/01 15:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "래피드7",
+          "market": "US",
+          "code": "RPD",
+          "effect": "positive"
+        },
+        {
+          "name": "시스코",
+          "market": "US",
+          "code": "CSCO",
+          "effect": "positive"
+        },
+        {
+          "name": "부즈앨런해밀턴",
+          "market": "US",
+          "code": "BAH",
+          "effect": "positive"
+        }
+      ],
+      "insight": "침해대응(IR)·MDR 서비스 수요가 공급을 넘어선 상황으로, 서비스형 보안 매출 가시성 개선 근거.",
+      "signals": {
+        "event_type": "수요 동향",
+        "demand_driver": "AI 기반 공격 급증에 따른 IR·MDR 수요"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "CISA, 미 정부·핵심 인프라 노린 '다수'의 AI 공격 경고",
+      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "summary": "CISA가 11월까지 연방·주정부와 핵심 인프라를 겨냥한 AI 공격 프레임워크(ARTEX, Cairn, PentAGI, HexStrike 등) 기반 침입에 다수 대응했다고 밝혔다. 노출 축소, 신속 패치, 피싱 저항형 MFA, 망분리를 권고했다. 한 운영자에게 105건 이상 공격이 귀속됐다.",
+      "source": "The Register",
+      "time": "12/02 04:15",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "정부 차원 경고로 공공·인프라 보안 예산과 MFA·노출관리 솔루션 수요 확대 명분이 강화됨.",
+      "signals": {
+        "event_type": "제도/권고",
+        "demand_driver": "피싱 저항형 MFA·노출관리·망분리"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "해커, 일본 최대 발전사 JERA에서 데이터 유출",
+      "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "summary": "일본 전력의 약 30%를 생산하는 JERA가 11/28 무단 접근을 탐지했고 이메일 주소·거래처 정보 등 428건이 유출됐을 수 있다고 밝혔다. 발전·공급에는 영향이 없었다. JERA는 도쿄전력·주부전력 합작사다.",
+      "source": "SecurityWeek",
+      "time": "12/01 18:01",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "발전 운영 영향이 없어 모회사 주가 영향은 제한적이나, 아시아 에너지 인프라 OT 보안 수요 논의 근거.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "JERA(비상장, 도쿄전력·주부전력 합작)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "NH투자증권, 두 차례 외부 해킹 공격…\"피해 확산 최소화\"",
+      "url": "https://biz.heraldcorp.com/article/10955097",
+      "summary": "NH투자증권이 11/28~30 비정상 외부 접근을 2차례 탐지·차단하고 금융당국에 신고했다. 고객 60명의 이름·고객관리번호, 임직원·협력사 5,042명의 이름·사번·부서명이 유출됐으며 주민번호·계좌번호는 포함되지 않았다. 앞서 대신·삼성·미래에셋증권도 유출이 있었다.",
+      "source": "헤럴드경제",
+      "time": "12/01 11:18",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NH투자증권",
+          "market": "KR",
+          "code": "005940",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성증권",
+          "market": "KR",
+          "code": "016360",
+          "effect": "negative"
+        },
+        {
+          "name": "대신증권",
+          "market": "KR",
+          "code": "003540",
+          "effect": "negative"
+        }
+      ],
+      "insight": "핵심 금융정보 유출은 없어 실적 영향은 작지만, 증권업계 연쇄 사고로 당국 제재·보안투자 비용 증가 가능성.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "NH투자증권(피해) / 국내 보안주(수혜 기대)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "한화생명, 고객·설계사 288명 개인정보 유출…그룹사에 해킹 IP 공유",
+      "url": "https://biz.heraldcorp.com/article/10955688",
+      "summary": "한화생명 다이렉트 홈페이지에서 11/30 무단 접근으로 고객 169명·설계사 119명의 이름·생년월일·주소·성별이 유출됐다. 사이트를 차단하고 전수 점검 중이며 공격 IP를 그룹사와 공유했다. 올해 해킹 고객정보 유출 보험사는 미래에셋생명에 이어 두 번째다.",
+      "source": "헤럴드경제",
+      "time": "12/01 16:56",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한화생명",
+          "market": "KR",
+          "code": "088350",
+          "effect": "negative"
+        }
+      ],
+      "insight": "유출 규모는 작지만 보험업권으로 사고가 번져 금융권 전반의 보안 점검·투자 확대 압력.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "한화생명(피해)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "금융권 해킹 확산에…금감원, 긴급점검반 꾸리고 보안인력 확충",
+      "url": "https://supple.kr/news/cmx57ncjf7ch1qv7isj940lgc",
+      "summary": "금감원이 12/1자로 IT검사국에 10명을 보강해 '금융권 해킹 사고 대응 및 긴급 점검반'을 만들고 금융사 580여 곳을 전수 점검한다. 연말까지 자체점검 결과를 받아 현장검사에 나선다. 지금까지 37개 금융사에서 약 47만 건이 유출된 것으로 파악됐다.",
+      "source": "연합뉴스",
+      "time": "12/02 06:30",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "580여 금융사 전수점검과 현장검사가 이어지면 내년 상반기 금융권 보안 컨설팅·솔루션 발주 증가 근거.",
+      "signals": {
+        "event_type": "제도/규제",
+        "demand_driver": "금융권 전수점검·현장검사"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[특징주] 금융권 잇단 해킹에 보안주 강세…아이씨티케이 22% 급등",
+      "url": "https://www.newspim.com/news/view/20261201000358",
+      "summary": "12/1 오전 9시 49분 기준 아이씨티케이가 21.98% 오른 2만8300원에 거래됐다. 아우토크립트 +15.43%, 에스피소프트 +11.55%, 엑스게이트 +5.50% 등도 강세였다. 금투협·거래소·에프앤가이드 해킹과 인터넷우체국 유출 확대가 배경이다.",
+      "source": "뉴스핌",
+      "time": "12/01 11:13",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "아이씨티케이",
+          "market": "KR",
+          "code": "456010",
+          "effect": "positive"
+        }
+      ],
+      "insight": "사고 뉴스에 반응하는 테마성 급등이 소형 보안주로 확산 중이라 단기 변동성이 큼.",
+      "signals": {
+        "event_type": "수급",
+        "affected": "국내 소형 보안주(수혜 기대)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "안랩, AI 보안 플랫폼 2종 출시…보안 운영 자동화 시대 연다",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733539",
+      "summary": "안랩이 'AhnLab AI Plus SecOps'와 'AI Plus Endpoint'를 출시했다. EDR 분석·보고 시간을 160분에서 16분으로 줄였다. 3년간 AI에 1,000억원을 투자하고 AI 기업 M&A도 검토하며, 2035년 매출 1조원·해외 비중 30% 이상을 목표로 제시했다.",
+      "source": "EBN",
+      "time": "12/01 10:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 1위 보안사의 AI·M&A 중장기 로드맵 제시로, 해킹 테마를 넘어 성장 스토리로 평가받을 근거.",
+      "signals": {
+        "event_type": "신제품",
+        "demand_driver": "AI 보안 운영 자동화",
+        "affected": "안랩"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "양자컴퓨터 공격 대비 암호 교체 기술 주목…코스닥 보안株 새 먹거리",
+      "url": "https://www.newspim.com/news/view/20261201000261",
+      "summary": "전문가 검토그룹은 앤트로픽 격자암호 공격 알고리즘이 NIST PQC 표준을 무력화하지 못한다고 보고 암호 교체 유연성을 권고했다. 케이사인은 PQC 전환 국책과제(52.5억원), 지란지교시큐리티는 Q-BRIDGE 프로젝트 참여. 금융위는 대형 금융사 취약점 점검을 연 2회로 늘린다.",
+      "source": "뉴스핌",
+      "time": "12/01 09:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "케이사인",
+          "market": "KR",
+          "code": "192250",
+          "effect": "positive"
+        },
+        {
+          "name": "지란지교시큐리티",
+          "market": "KR",
+          "code": "208350",
+          "effect": "positive"
+        },
+        {
+          "name": "아이씨티케이",
+          "market": "KR",
+          "code": "456010",
+          "effect": "positive"
+        }
+      ],
+      "insight": "PQC 전환은 국책과제 중심의 장기 수요로, 단기 루머 랠리와 구분해 볼 필요.",
+      "signals": {
+        "event_type": "제도/기술",
+        "demand_driver": "PQC 전환·금융 취약점 점검 연 2회"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "더존비즈온 백업서버 해킹 여파…한화커넥트도 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209881",
+      "summary": "더존비즈온 APO 백업서버가 10월 중순 무단 접근을 당해 고객사 한화커넥트 백업데이터가 반출됐다. 임직원 법인카드·계좌번호, 거래처 주민번호 등이 유출 우려 항목이다. 더존은 데이터가 암호화돼 있고 키 유출 정황은 없다고 설명했다.",
+      "source": "데일리시큐",
+      "time": "12/01 20:10",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "더존비즈온",
+          "market": "KR",
+          "code": "012510",
+          "effect": "negative"
+        }
+      ],
+      "insight": "고객사 피해가 추가로 드러나 ERP·클라우드 공급사로서 신뢰도·배상 리스크가 커질 수 있음.",
+      "signals": {
+        "event_type": "침해사고(공급망)",
+        "affected": "더존비즈온(피해)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "인터넷우체국 해킹 유출 73만여 명…첫 조사보다 60만여 명 늘어",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147652",
+      "summary": "우정사업본부가 배달장소 변경 서비스 8일치 기록을 조사한 결과 유출이 약 73만 명으로 늘었다(첫 발표 약 11.3만 명). 이름·주소·전화번호가 유출됐고 금융정보는 없었다.",
+      "source": "보안뉴스",
+      "time": "12/01 09:35",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "공공기관 대형 유출로 공공 보안 예산 확대 논의와 보안주 강세의 배경이 됨.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "공공 보안 예산"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "\"일반인도 AI로 쉽게 해킹\"…기업 수십만 곳 무방비",
+      "url": "https://www.hankyung.com/article/2026120127051",
+      "summary": "비전공자 해킹 조직이 생성형 AI로 대기업 계열사 등 약 90개 기업 망에 침투했다. KB·신한·하나은행 공격에서 AI 해킹 도구 '아르텍스' 사용 흔적이 확인됐고, 개인정보 최대 10만 건과 기업정보 2,200건이 유출됐다.",
+      "source": "한국경제",
+      "time": "12/01 17:53",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "AI로 공격 진입장벽이 낮아져 중견·중소기업까지 보안 수요층이 넓어지는 흐름.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "AI 해킹 대중화"
+      }
+    }
+  ]
+}
