@@ -598,5 +598,309 @@
         "demand_driver": "AI 해킹 대중화"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-02T07:13+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-01",
+        "title": "[기재정정]증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000043",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-01",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000023",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-01",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000020",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-11-30",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001569",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-11-30",
+        "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001550",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000374",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-01",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000143",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-01",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000139",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-11-30",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000376",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-11-30",
+        "title": "기업가치제고계획(자율공시)              (2026)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800261",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-11-30",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001654",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-11-30",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001639",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-11-30",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001628",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-11-30",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001623",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-11-30",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001619",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "088350",
+        "name": "한화생명",
+        "date": "2026-11-30",
+        "title": "[기재정정]분기보고서 (2026.09)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001434",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "088350",
+        "name": "한화생명",
+        "date": "2026-11-30",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000481",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "OKTA",
+        "name": "옥타",
+        "date": "2026-12-01",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-20261201.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 206.28,
+        "change_pct": -4.59,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 397.57,
+        "change_pct": -1.58,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 232.97,
+        "change_pct": -0.96,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 257.89,
+        "change_pct": -0.99,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 145.5,
+        "change_pct": 0.75,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 332.5,
+        "change_pct": 0.23,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 262.48,
+        "change_pct": 1.45,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 156.67,
+        "change_pct": 2.7,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:RPD": {
+        "symbol": "RPD",
+        "close": 17.19,
+        "change_pct": -0.58,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:CSCO": {
+        "symbol": "CSCO",
+        "close": 101.68,
+        "change_pct": 3.62,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:BAH": {
+        "symbol": "BAH",
+        "close": 87.06,
+        "change_pct": -0.29,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "KR:005940": {
+        "symbol": "005940.KS",
+        "close": 25250.0,
+        "change_pct": 1.0,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:016360": {
+        "symbol": "016360.KS",
+        "close": 83500.0,
+        "change_pct": 2.96,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:003540": {
+        "symbol": "003540.KS",
+        "close": 22400.0,
+        "change_pct": 0.67,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:088350": {
+        "symbol": "088350.KS",
+        "close": 3855.0,
+        "change_pct": 3.07,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 184500.0,
+        "change_pct": 3.65,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:456010": {
+        "symbol": "456010.KS",
+        "close": 28200.0,
+        "change_pct": 21.55,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:192250": {
+        "symbol": "192250.KS",
+        "close": 9200.0,
+        "change_pct": 2.45,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:208350": {
+        "symbol": "208350.KS",
+        "close": 2665.0,
+        "change_pct": -0.56,
+        "currency": "KRW",
+        "date": "12/01"
+      }
+    },
+    "quotes_as_of": "12/01",
+    "notes": []
+  }
 }
