@@ -1,0 +1,767 @@
+{
+  "published_at": "2026-12-02T06:46",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "AbbVie",
+    "BioPharm International",
+    "BioPharma Dive",
+    "CBC뉴스",
+    "GlobeNewswire",
+    "PR Newswire",
+    "RTTNews",
+    "Reuters",
+    "Yahoo Finance",
+    "글로벌이코노믹",
+    "더바이오",
+    "이데일리",
+    "잡포스트",
+    "재경일보",
+    "파이낸셜뉴스",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "오스코텍 임총 정관변경 부결·소송 예고 → 오스코텍 -13.8%, 분쟁 장기화 변동성",
+    "코아스템켐온 350억 CB(희석 48%)·HLB CB 전환가 15% 하향 → 오버행 부담",
+    "알테오젠 판매 마일스톤 4천만달러 공시, 코스닥 바이오 대형주는 급등 후 차익실현",
+    "룬드벡 뇌전증 3상·J&J 경구 IL-23 크론병 2b상 성공 → 대형 파이프라인 가치 부각",
+    "FDA 국장 대행 재교체로 리더십 공백 지속 → 미국 바이오 심사 불확실성 요인"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-03",
+      "event": "SK바이오팜–바이오헤이븐 BHV-7000 도입 거래 종결 예정",
+      "tickers": [
+        "326030",
+        "BHVN"
+      ],
+      "source_url": "https://www.hankooki.com/news/articleView.html?idxno=349748"
+    },
+    {
+      "date": "2026-12-04",
+      "event": "HLB–HLB생명과학 합병 반대의사 통지 접수 시작(~12/18)",
+      "tickers": [
+        "028300",
+        "067630"
+      ],
+      "source_url": "https://www.hankooki.com/news/articleView.html?idxno=349748"
+    },
+    {
+      "date": "2026-12-07",
+      "event": "이노보테라퓨틱스 코스닥 공모 청약(~12/8)",
+      "tickers": [],
+      "source_url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81273"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH 2026 연례학회(~12/15, 뉴올리언스) — HLB이노베이션 SynKIR-310 구두발표",
+      "tickers": [
+        "024850"
+      ],
+      "source_url": "https://www.hematology.org/Annual-Meeting"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "반다 임시돌리맙(전신 농포성 건선) FDA PDUFA",
+      "tickers": [
+        "VNDA"
+      ],
+      "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "003520",
+      "name": "영진약품",
+      "date": "2026-12-01",
+      "title": "주요사항보고서(영업양도결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000200"
+    },
+    {
+      "market": "KR",
+      "code": "166480",
+      "name": "코아스템켐온",
+      "date": "2026-12-01",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000001"
+    },
+    {
+      "market": "KR",
+      "code": "039200",
+      "name": "오스코텍",
+      "date": "2026-12-01",
+      "title": "임시주주총회결과",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900897"
+    },
+    {
+      "market": "KR",
+      "code": "137310",
+      "name": "에스디바이오센서",
+      "date": "2026-12-01",
+      "title": "소송등의제기ㆍ신청(일정금액이상의청구)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800483"
+    }
+  ],
+  "articles": [
+    {
+      "category": "risk",
+      "title": "[주식] 오스코텍, 초다수결의제 폐지 무산…주가 14% '뚝'",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81275",
+      "source": "히트뉴스",
+      "time": "12/01 18:08",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "12월 1일 오스코텍 임시주총에서 정관 제27조 5항(초다수결의제) 삭제 안건이 발행주식 80% 찬성 요건에 못 미쳐 부결됨. 오스코텍 주가는 13.83% 하락해 업종 최대 낙폭을 기록함. 같은 날 루닛 -7.33%, 보로노이 -5.01%도 하락.",
+      "tickers": [
+        {
+          "name": "오스코텍",
+          "market": "KR",
+          "code": "039200",
+          "effect": "negative"
+        }
+      ],
+      "insight": "경영권 분쟁이 법적 다툼으로 번질 가능성이 커져 단기 변동성 확대 요인. 레이저티닙 로열티 가치와 별개로 지배구조 리스크가 주가를 좌우할 수 있음.",
+      "signals": {
+        "event": "임시주총 정관변경 부결, 경영권 분쟁 지속"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "김성연 오스코텍 최대주주 \"주총 선포 효력 등 법 따라 절차 진행\"",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01334966645674584",
+      "source": "이데일리",
+      "time": "12/02 06:01",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "정관 삭제 안건은 출석 의결권 84.6% 찬성을 얻었으나 발행주식 대비 55.7%에 그쳐 부결 선포됨(출석률 66.8%). 최대주주 측 이사 후보도 80% 요건에 막혀 선임되지 못했고, 김성연 최대주주는 상법 제434조 기준 적용을 주장하며 의장 선포 효력에 대한 법적 대응을 검토 중.",
+      "tickers": [
+        {
+          "name": "오스코텍",
+          "market": "KR",
+          "code": "039200",
+          "effect": "negative"
+        }
+      ],
+      "insight": "최대주주가 소송을 예고해 분쟁 장기화 가능성. 소송 결과와 후속 주총 일정이 다음 주가 변수.",
+      "signals": {
+        "next_catalyst": "주총 결의 효력 관련 법적 절차"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "[개장 전 주요 공시] 코아스템켐온 350억 CB·HLB 전환가 하향 등",
+      "url": "https://www.g-enews.com/article/Securities/2026/12/202612010840093989923c501012_1",
+      "source": "글로벌이코노믹",
+      "time": "12/01 08:46",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "코아스템켐온이 350억원 규모 사모 CB(표면 0%, 만기 4.0%)를 발행. 전환가 1,368원, 리픽싱 없음, 전량 전환 시 기존 주식의 48.4%인 2,558만주가 늘어남. 자금 중 250억원은 타법인 증권 취득, 100억원은 FDA 임상 등 운영에 씀. HLB는 40회차 CB 전환가를 36,514원→30,891원으로, 텔콘RF제약은 15회차 CB 전환가를 2,069원→1,694원으로 낮춤.",
+      "tickers": [
+        {
+          "name": "코아스템켐온",
+          "market": "KR",
+          "code": "166480",
+          "effect": "negative"
+        },
+        {
+          "name": "HLB",
+          "market": "KR",
+          "code": "028300",
+          "effect": "negative"
+        },
+        {
+          "name": "텔콘RF제약",
+          "market": "KR",
+          "code": "200230",
+          "effect": "negative"
+        }
+      ],
+      "insight": "코아스템켐온은 전날 25% 급등 직후 발행주식 48% 규모 잠재 희석이 발생. 조달액 상당 부분이 타법인 증권 취득용이라 본업 투자 비중은 제한적.",
+      "signals": {
+        "event": "CB 발행·전환가 조정"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "HLB 3만200원 보합…전환사채 전환가액 조정 공시",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242160",
+      "source": "잡포스트",
+      "time": "12/01 13:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "HLB가 40회차 CB 전환가를 36,514원에서 30,891원으로 약 15.4% 낮춤. 12월 1일 13시30분 주가 30,200원은 새 전환가보다 약 2.2% 낮음. HLB는 10월 12일 간암 1차 병용요법의 FDA 재심사를 신청한 상태.",
+      "tickers": [
+        {
+          "name": "HLB",
+          "market": "KR",
+          "code": "028300",
+          "effect": "negative"
+        }
+      ],
+      "insight": "주가가 전환가에 근접해 주가 반등 시 전환 물량이 오버행으로 작용할 수 있음. 핵심 변수는 여전히 FDA 재심사 결과.",
+      "signals": {
+        "stage": "허가신청(재심사)",
+        "indication": "간암 1차 병용요법",
+        "next_catalyst": "FDA 재심사 결정"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "[HIT알공] 환인제약 문정동 구사옥 322억원에 매각",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81273",
+      "source": "히트뉴스",
+      "time": "12/01 18:12",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "영진약품이 전주공장 원료의약품 사업 전체를 안국약품에 180억원에 양도. 해당 사업은 2025년 매출 311억원(전체의 12.25%), 영업손실 26.9억원. 안국약품은 200억원 단기차입 증가. 환인제약은 문정동 구사옥을 동성건설에 322억원(자산총액 6.7%)에 매각. 이노보테라퓨틱스는 공모가 2만~2만4천원으로 코스닥 상장 추진(청약 12/7~8).",
+      "tickers": [
+        {
+          "name": "영진약품",
+          "market": "KR",
+          "code": "003520",
+          "effect": "mixed"
+        },
+        {
+          "name": "안국약품",
+          "market": "KR",
+          "code": "001540",
+          "effect": "mixed"
+        },
+        {
+          "name": "환인제약",
+          "market": "KR",
+          "code": "016580",
+          "effect": "positive"
+        }
+      ],
+      "insight": "영진약품은 적자 원료의약품 사업을 정리해 수익성 개선 여지가 생기지만 매출 12%가 빠짐. 안국약품은 차입으로 원료 수직계열화에 나섬.",
+      "signals": {
+        "deal": "영진약품 API 사업 양도 180억원"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "알테오젠 19만4400원…판매 마일스톤 4000만달러 예정 공시",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242143",
+      "source": "잡포스트",
+      "time": "12/01 13:29",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "알테오젠이 기술이전 계약에 따른 판매 마일스톤 4,000만달러 수령 예정을 공시함(기사엔 파트너 미명시). 1~9월 누적 매출 2,603억원, 영업이익 1,524억원. 주가는 장중 189,200~199,900원 사이에서 움직였고 종가는 190,800원(-1.55%).",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        }
+      ],
+      "insight": "판매 연동 마일스톤은 파트너 제품의 상업적 성과를 보여주는 지표로, 4분기 실적에 반영될 수 있음. 다만 당일 주가는 차익실현에 하락.",
+      "signals": {
+        "stage": "시판",
+        "deal": "판매 마일스톤 4,000만달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "증안펀드 '20조+α' 기대감 속 코스닥 바이오 대형주도 들썩",
+      "url": "https://www.fnnews.com/news/202612011614356973",
+      "source": "파이낸셜뉴스",
+      "time": "12/01 17:20",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "금융위가 11월 30일 긴급회의에서 증권시장안정펀드를 10.76조원에서 20조원 이상으로 확대하는 방안을 논의. 지수 비중이 큰 코스닥 바이오 대형주가 지수 ETF를 통해 간접 수혜를 볼 수 있다는 분석. 알테오젠·리가켐바이오·삼천당제약·펩트론은 11/27~30 급등 후 12/1 1.5~3.9% 하락.",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "mixed"
+        },
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼천당제약",
+          "market": "KR",
+          "code": "000250",
+          "effect": "mixed"
+        },
+        {
+          "name": "펩트론",
+          "market": "KR",
+          "code": "087010",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "수급 기대로 단기 급반등했지만 기사는 추세 전환으로 단정하기 이르다고 지적. 코스닥 바이오 대형주의 차익실현 압력 확인 필요."
+    },
+    {
+      "category": "market",
+      "title": "[마감분석] 삼성바이오로직스, 2.99% 내린 130만원 마감",
+      "url": "https://news.jkn.co.kr/post/1137583",
+      "source": "재경일보",
+      "time": "12/01 15:46",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "삼성바이오로직스가 4만원(-2.99%) 내린 130만원에 마감. 최근 7일간 부정적 공시는 없었으며 기사는 밸류에이션 부담과 차익실현을 원인으로 들었음. KOSPI는 1.21% 올라 대형주 중 약세가 두드러짐.",
+      "tickers": [
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "negative"
+        }
+      ],
+      "insight": "지수 강세 속 역행은 수급 요인 성격. 펀더멘털 뉴스 없는 하락이어서 130만원 지지 여부가 단기 관전 포인트."
+    },
+    {
+      "category": "tech",
+      "title": "HLB이노베이션, 8.59% 오른 1만9220원 마감…CAR-T 인체 검증 주목",
+      "url": "https://cbci.co.kr/news/articleView.html?idxno=632338",
+      "source": "CBC뉴스",
+      "time": "12/01 16:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "HLB이노베이션이 8.59% 오른 19,220원에 마감(코스닥 -0.66%). 같은 날 미래에셋증권이 '고형암/혈액암 CAR-T 동시 휴먼 검증 주목' 리포트(Not Rated)를 냈음. 미국 자회사 베리스모가 ASH(12/12~15)에서 SynKIR-310 1상 중간결과를 구두 발표할 예정.",
+      "tickers": [
+        {
+          "name": "HLB이노베이션",
+          "market": "KR",
+          "code": "024850",
+          "effect": "positive"
+        }
+      ],
+      "insight": "ASH 구두발표를 앞둔 기대감 선반영 성격. 실제 데이터(반응률·안전성)가 기대에 못 미치면 되돌림 위험.",
+      "signals": {
+        "stage": "1상",
+        "indication": "CAR-T(SynKIR-310)",
+        "next_catalyst": "ASH 2026 구두발표(12/12~15)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "약물치료 넘어 혈당관리로…HK이노엔, 당뇨병 사업 외연 확장",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81245",
+      "source": "히트뉴스",
+      "time": "12/01 08:48",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "HK이노엔과 카카오헬스케어가 덱스콤 G7 연속혈당측정기(CGM) 국내 공급·판매 계약을 맺음. HK이노엔이 영업·마케팅을 맡음. 2026년 12월부터 일부 중증 2형 당뇨 환자의 CGM 건강보험 적용이 시작됨.",
+      "tickers": [
+        {
+          "name": "HK이노엔",
+          "market": "KR",
+          "code": "195940",
+          "effect": "positive"
+        },
+        {
+          "name": "DexCom",
+          "market": "US",
+          "code": "DXCM",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CGM 급여 확대 시점과 맞물려 당뇨 포트폴리오(케이캡 외) 매출 다변화 요인. 실적 기여 규모는 미공개.",
+      "signals": {
+        "indication": "당뇨 CGM"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 FDA, '장기지속형 주사제' 허가 효율화 논의…K바이오 진입장벽 낮아질까",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=30853",
+      "source": "더바이오",
+      "time": "12/01 06:55",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "FDA가 12월 1~2일 제네릭 장기지속형 주사제 허가 효율화 워크숍을 열어 시험관 방출시험(IVRT)·PK 모델링으로 일부 생물학적동등성 시험을 대체하는 방안을 논의. 39개 장기지속형 주사제·임플란트 중 제네릭이 있는 제품은 4개(10.3%). 인벤티지랩·펩트론·지투지바이오가 관련 개발사로 언급됨.",
+      "tickers": [
+        {
+          "name": "인벤티지랩",
+          "market": "KR",
+          "code": "389470",
+          "effect": "positive"
+        },
+        {
+          "name": "펩트론",
+          "market": "KR",
+          "code": "087010",
+          "effect": "positive"
+        }
+      ],
+      "insight": "실제 가이던스로 이어지면 장기지속형 제형 플랫폼 기업의 미국 진입 비용·기간이 줄 수 있음. 아직 논의 단계.",
+      "signals": {
+        "indication": "장기지속형 주사제(GLP-1 포함)"
+      }
+    },
+    {
+      "category": "others",
+      "title": "랩지노믹스, 코스닥시장 관리종목 해제… 기업가치 제고 집중",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81244",
+      "source": "히트뉴스",
+      "time": "12/01 08:43",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "랩지노믹스가 코스닥 관리종목에서 해제됨. 8월 주가 1,000원 미만으로 지정된 뒤 9월 5대1 무상감자(액면병합)를 거쳐 45거래일 연속 기준을 웃돌았음. 최대주주는 2분기 약 30억원 장내매수로 지분 20.4%.",
+      "tickers": [
+        {
+          "name": "랩지노믹스",
+          "market": "KR",
+          "code": "084650",
+          "effect": "positive"
+        }
+      ],
+      "insight": "상장 유지 리스크 해소. 다만 흑자 전환(월 EBITDA 손익분기) 달성 여부가 다음 확인 포인트."
+    },
+    {
+      "category": "clinical",
+      "title": "룬드벡, 수십억달러 인수로 확보한 뇌전증 약 3상서 핵심 성과",
+      "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+      "source": "BioPharma Dive",
+      "time": "12/02 02:19",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "3상 DEEp OCEAN(발달성 뇌전증성 뇌병증 약 370명)에서 벡시카세린이 위약 대비 월간 발작 감소에서 '유의하게 우월'했음. 15주간 운동성 발작 47% 감소(위약 4%), 핵심 2차 평가변수 모두 충족. p값은 미공개. 룬드벡 주가 14% 이상 상승.",
+      "tickers": [
+        {
+          "name": "H. Lundbeck",
+          "market": "GLOBAL",
+          "code": "LUN.CO",
+          "effect": "positive"
+        },
+        {
+          "name": "Praxis Precision",
+          "market": "US",
+          "code": "PRAX",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "26억달러 롱보드 인수 가치가 입증된 결과. 제프리스는 최대 매출 15~20억달러로 추정. 경쟁약 프락시스 렐루트리진 PDUFA(12/27)와 비교 관점.",
+      "signals": {
+        "stage": "3상",
+        "event": "1차 평가변수 충족(위약 대비 유의)",
+        "indication": "발달성 뇌전증성 뇌병증",
+        "next_catalyst": "DEEp SEA 결과 2027년 초, FDA 신청 2027년 중반"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "J&J, 아이코타이드(아이코트로키라) 크론병 첫 데이터서 1차 평가변수 충족…12주차 약 70% 임상 반응",
+      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-icotyde-icotrokinra-study-met-primary-endpoint-in-first-crohns-disease-data-readout-with-nearly-70-of-patients-achieving-clinical-response-at-week-12-302953173.html",
+      "source": "PR Newswire",
+      "time": "12/01 21:30",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "경구 IL-23 수용체 펩타이드 아이코트로키라의 크론병 2b상 ICONIC-CD가 12주차 임상 반응 1차 평가변수를 충족('met primary endpoint'). 최고 용량에서 임상 반응 69.8%(위약 47.0%), 임상 관해 57.1%(39.4%), 내시경 반응 34.9%(7.6%). 2차 평가변수는 위약 대비 '통계적으로 유의'했다고 밝힘. 3상 유도 시험 환자 모집 시작.",
+      "tickers": [
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "positive"
+        },
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "negative"
+        }
+      ],
+      "insight": "경구 IL-23 계열이 건선에 이어 염증성장질환으로 확장될 가능성. 주사제 중심 IBD 시장(스카이리치 등) 경쟁 구도 변화 요인.",
+      "signals": {
+        "stage": "2b상",
+        "event": "1차 평가변수 충족",
+        "indication": "크론병, 경구 IL-23R 펩타이드",
+        "next_catalyst": "3상 유도 시험"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "시오노기, 한 차례 거절된 항진균제에 15.5억달러 베팅…F2G 인수",
+      "url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
+      "source": "BioPharma Dive",
+      "time": "12/02 02:13",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "시오노기가 F2G를 선급금 8억달러에 인수. 올로로핌 미국 승인 시 최대 1.5억달러, 판매 마일스톤 최대 6억달러로 총액 최대 15.5억달러. FDA는 2023년 올로로핌을 거절했으나, 암비솜 대비 3상에서 비열등성 1차 평가변수를 충족(42일 사망률 23.8% vs 24.3%). 2026년 말까지 FDA 제출 예정, 1월 종결 예상.",
+      "tickers": [
+        {
+          "name": "Shionogi",
+          "market": "GLOBAL",
+          "code": "4507.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "일본 제약사의 감염병 파이프라인 강화. 선급금 대비 마일스톤 비중이 커 허가 리스크를 분담한 구조.",
+      "signals": {
+        "deal": "선급금 8억달러 / 총액 최대 15.5억달러",
+        "indication": "침습성 곰팡이 감염",
+        "next_catalyst": "FDA 재제출(2026년 말)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "사라 브레너, 다시 FDA '대행' 국장으로 지명",
+      "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+      "source": "BioPharma Dive",
+      "time": "12/02 02:03",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "summary": "케네디 HHS 장관이 사라 브레너를 FDA 국장 대행으로 지명, 5월부터 대행을 맡던 카일 디아만타스가 떠남. 마카리 사임 이후 공석이며 백악관은 지난달 헤이디 오버턴 지명을 철회. TD코웬은 민주당 의회 장악으로 임기 내 정식 국장 인준이 어렵다고 봄. 코웬 설문에서 바이오 경영진 50명이 FDA 응답 지연을 지적.",
+      "tickers": [],
+      "insight": "FDA 리더십 공백 장기화는 심사 일정 지연·불확실성 요인으로 바이오 섹터 전반 디스카운트 요인이 될 수 있음.",
+      "signals": {
+        "event": "FDA 국장 대행 교체"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "일라이 릴리, 바이오로직 디자인과 AI 멀티바디 항체 협력…마일스톤 10억달러 이상",
+      "url": "https://www.biopharminternational.com/view/biolojic-design-lilly-ai-multibody-antibody-collaboration",
+      "source": "BioPharm International",
+      "time": "12/01 23:44",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "릴리가 이스라엘 바이오로직 디자인과 AI 기반 다중표적 '멀티바디' 항체 발굴 협력을 확대. 선급금과 지분투자(금액 미공개), 총 10억달러 초과 가능 마일스톤, 단계별 로열티 조건. 표적은 공개되지 않음.",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "선급금 비공개로 단기 재무 영향은 작음. 빅파마의 다중항체·AI 신약발굴 수요가 이어진다는 신호로 국내 이중항체 플랫폼사 비교 대상.",
+      "signals": {
+        "deal": "선급금 미공개 / 마일스톤 10억달러+",
+        "indication": "다중특이 항체"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "바이오젠, 中 메티스와 근육 표적 LNP 신약 개발 협력…마일스톤 6600억원",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=30895",
+      "source": "더바이오",
+      "time": "12/01 15:58",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "summary": "바이오젠이 중국 메티스 테크바이오와 근육 표적 LNP 신약 연구 협력 계약. 메티스는 3년간 선급금·연구비·전임상 마일스톤 포함 최대 약 1,500만달러를 받고, 개발·허가·상업화 마일스톤 최대 약 5억달러와 로열티를 받을 수 있음. 바이오젠이 글로벌 독점권 확보.",
+      "tickers": [
+        {
+          "name": "Biogen",
+          "market": "US",
+          "code": "BIIB",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "선급금 비중이 작은 초기 단계 계약. 빅파마의 중국 플랫폼 도입이 이어져 국내 플랫폼 기업의 기술이전 경쟁 심화 요인.",
+      "signals": {
+        "deal": "근거리 최대 1,500만달러 / 마일스톤 최대 5억달러",
+        "indication": "근육 표적 LNP"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "애브비, 2상 결과 바탕으로 브레티실로신 주요우울장애 3상 진행 계획",
+      "url": "https://news.abbvie.com/2026-12-01-AbbVie-Plans-to-Advance-Bretisilocin-to-Phase-3-Development-in-Major-Depressive-Disorder-Following-Results-from-Phase-2-Study",
+      "source": "AbbVie",
+      "time": "12/01 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "summary": "환각제 계열 브레티실로신 2상(126명, 고용량 vs 저용량, 위약군 없음)에서 2번째 단독요법 코호트의 14일차 비교는 수치상 높았으나 '통계적 유의성에 도달하지 못함'. 약 24시간 MADRS 감소는 18.5 vs 11.7점(단측 명목 p=0.037). 애브비는 2026년 말까지 위약대조 3상 착수 계획.",
+      "tickers": [
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "1차 비교 유의성 미달에도 3상 진입을 택해 개발 리스크는 남음. 같은 날 편두통 3상 성공과 함께 애브비 신경과학 파이프라인 평가 요인.",
+      "signals": {
+        "stage": "2상→3상",
+        "event": "14일차 비교 통계적 유의성 미달",
+        "indication": "주요우울장애, 사이키델릭"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "애브비, 월경성 편두통서 우브렐비 3상 긍정적 결과",
+      "url": "https://news.abbvie.com/2026-12-01-AbbVie-Announces-Positive-Phase-3-UBRELVY-R-ubrogepant-Results-Addressing-an-Important-Unmet-Need-in-Menstrual-Migraine",
+      "source": "AbbVie",
+      "time": "12/01 21:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "우브로게판트 3상이 1차 평가변수와 8개 순위 2차 평가변수를 모두 충족. 월경 전후 편두통 일수 감소 1.15일 vs 위약 0.70일(p<0.0001), 50% 이상 감소 환자 69.1% vs 41.2%(p<0.0001).",
+      "tickers": [
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "positive"
+        }
+      ],
+      "insight": "기존 제품 적응증 확장으로 매출 기여는 점진적. 편두통 CGRP 시장 내 입지 강화.",
+      "signals": {
+        "stage": "3상",
+        "event": "1차·2차 평가변수 모두 충족",
+        "indication": "월경성 편두통"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "백사이트, VAX-31 영아 2상 용량탐색 탑라인 안전성·IgG 결과 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412718/0/en/vaxcyte-announces-positive-topline-safety-tolerability-and-post-dose-3-igg-results-from-vax-31-infant-phase-2-dose-finding-study.html",
+      "source": "GlobeNewswire",
+      "time": "12/01 20:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "31가 폐렴구균 백신 VAX-31 영아 2상(900명, PCV20 대조)에서 최적 용량은 고유 혈청형 11개 전부와 공유 혈청형 20개 중 16개에서 비열등 기준을 충족, 6A·6B·12F·18C는 미충족. 해당 기준은 '사전 지정 성공 기준이 아닌' 기술적 비교. 안전성은 PCV20과 유사. 추가 데이터는 2027년 2분기.",
+      "tickers": [
+        {
+          "name": "Vaxcyte",
+          "market": "US",
+          "code": "PCVX",
+          "effect": "mixed"
+        },
+        {
+          "name": "Pfizer",
+          "market": "US",
+          "code": "PFE",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "일부 공유 혈청형 미충족이 3상 설계·FDA 협의의 쟁점. 프리베나(화이자) 대체 기대에 대한 불확실성 일부 남음.",
+      "signals": {
+        "stage": "2상",
+        "event": "탑라인, 일부 혈청형 비열등 미충족",
+        "indication": "폐렴구균 백신",
+        "next_catalyst": "OPA·4차 접종 데이터 2027년 2분기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "노보, 덴마크 제품전략 부문 인력 감축",
+      "url": "https://finance.yahoo.com/healthcare/articles/novo-cuts-jobs-product-strategy-171532468.html",
+      "source": "Yahoo Finance",
+      "time": "12/02 02:15",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "summary": "노보 노디스크가 덴마크 제품·포트폴리오 전략 부서 인력을 감축(규모 미공개). 비만 시장 주도권을 릴리에 내준 뒤 지난 1년간 인력이 1만3,000명 줄었음. 11월에는 경구 비만약 판매에 힘입어 올해 세 번째로 전망을 상향.",
+      "tickers": [
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "비용 효율화 지속 신호. 실적 방향은 경구 비만약 판매와 12월 예정 카그리세마 FDA 결정이 좌우.",
+      "signals": {
+        "indication": "비만 GLP-1"
+      }
+    },
+    {
+      "category": "market",
+      "title": "릴리·다나베, 日 마운자로 부적절 처방 의심 클리닉 출하 제한…닛케이 보도",
+      "url": "https://srnnews.com/lilly-tanabe-target-suspected-improper-mounjaro-prescribing-in-japan-nikkei-reports/",
+      "source": "Reuters",
+      "time": "12/02 02:32",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "summary": "일본 릴리와 다나베제약이 마운자로를 부적절하게 처방한 것으로 의심되는 클리닉에 출하를 제한할 계획. 일본에서 약값이 더 싸 한국인 관광객의 현지 구매가 늘었음. 일본 후생노동성은 8월 가격을 25% 인하함.",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "한일 비만약 가격차로 인한 원정 구매가 제약될 수 있어 국내 마운자로 수요·급여 논의에 영향 가능.",
+      "signals": {
+        "indication": "비만 GLP-1(터제파타이드)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "화요일 바이오·스몰캡 급등락: GLAS +95%, BIAF +78%, TPST +60% 등",
+      "url": "https://www.rttnews.com/3719590/tuesday-s-biotech-and-small-cap-stock-movers-glas-95-biaf-78-tpst-60-aray-51-slxn-49.aspx",
+      "source": "RTTNews",
+      "time": "12/02 04:55",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "템페스트 테라퓨틱스가 체내(in vivo) CAR-T TPST-4903의 재발·불응성 다발골수종 1상 초기 데이터(평가 가능 12명 중 반응률 58.3%)로 60% 넘게 상승. CEO가 약 100만달러 자사주 매수. 바이오어피니티는 캐나다 특허 허여로 78% 상승.",
+      "tickers": [
+        {
+          "name": "Tempest Therapeutics",
+          "market": "US",
+          "code": "TPST",
+          "effect": "positive"
+        }
+      ],
+      "insight": "in vivo CAR-T가 초기 데이터만으로 큰 반응을 얻는 테마. 소수 환자 결과라 변동성 큼.",
+      "signals": {
+        "stage": "1상",
+        "indication": "in vivo CAR-T, 다발골수종"
+      }
+    }
+  ]
+}
