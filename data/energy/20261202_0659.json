@@ -1,0 +1,849 @@
+{
+  "published_at": "2026-12-02T06:59",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "CBC뉴스",
+    "OilPrice.com",
+    "Reuters(Yahoo Finance)",
+    "Utility Dive",
+    "World Nuclear News",
+    "전기신문",
+    "파이낸스투데이",
+    "한국경제"
+  ],
+  "briefing": [
+    "유가 하루 +4.8%(WTI 86.41·브렌트 94.79), 이란 인프라 위협 → 업스트림↑, 한전 원가 부담↑",
+    "석유 최고가격제 보전 1조674억, 업계 추산의 30% → SK이노·S-Oil·GS 회수 불확실성",
+    "NRC, GLE 레이저 농축공장 첫 인허가 → 카메코·Silex 호재, 센트러스엔 경쟁 부담",
+    "SEIA 美 ESS 전망 15.5% 상향·섹션301 관세 변수 → LG엔솔·삼성SDI 수요↑, 3월 결론 주목",
+    "한전KPS·한전기술 목표가 하향, 엘앤에프 CB 2천억 → 원전 서비스·소재주 약세 요인"
+  ],
+  "market_snapshot": [
+    {
+      "label": "WTI 1월물 (12/1)",
+      "value": "86.41달러 (+4.87%)",
+      "source": "Reuters(Euronext)",
+      "url": "https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted"
+    },
+    {
+      "label": "브렌트 2월물 (12/1)",
+      "value": "94.79달러 (+4.81%)",
+      "source": "Reuters(Euronext)",
+      "url": "https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted"
+    },
+    {
+      "label": "유럽 TTF 근월물",
+      "value": "€83.38/MWh (-2.1%)",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html"
+    },
+    {
+      "label": "우라늄 현물 (11월말)",
+      "value": "89.78달러/lb",
+      "source": "Cameco",
+      "url": "https://www.cameco.com/invest/markets/uranium-price"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "event": "미국 11월 고용지표 발표(연준 금리 결정 앞둔 거시 변수)",
+      "tickers": [],
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "FirstEnergy 오하이오 요금 인상 공청회(12/2·12/17 포함)",
+      "tickers": [
+        "FE"
+      ],
+      "source_url": "https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985/"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "엘앤에프 해외 교환사채 조기 매입 대금 지급",
+      "tickers": [
+        "066970"
+      ],
+      "source_url": "https://www.cbci.co.kr/news/articleView.html?idxno=632365"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "066970",
+      "name": "엘앤에프",
+      "date": "2026-12-02",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000440"
+    },
+    {
+      "market": "KR",
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "date": "2026-12-01",
+      "title": "[기재정정]타법인주식및출자증권취득결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800373"
+    },
+    {
+      "market": "KR",
+      "code": "051600",
+      "name": "한전KPS",
+      "date": "2026-12-01",
+      "title": "풍문또는보도에대한해명(미확정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800565"
+    }
+  ],
+  "articles": [
+    {
+      "category": "oilgas",
+      "title": "유가, 수요 반등·중동 공급 차질에 5% 가까이 급등",
+      "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html",
+      "summary": "12/1 브렌트 94.79달러(+4.81%), WTI 86.41달러(+4.87%) 마감. 미국 9월 원유·석유제품 수요 증가와 호르무즈 기뢰·후티 공격 등 중동 공급 차질이 겹침. 사우디는 1월 아시아 OSP 3개월 연속 인하 전망.",
+      "source": "Reuters(Yahoo Finance)",
+      "time": "12/01 10:44",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엑슨모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "셰브론",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "positive"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "positive"
+        },
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "negative"
+        }
+      ],
+      "insight": "11월 약 20% 하락분을 하루 만에 일부 되돌림. 업스트림·정유 재고평가엔 우호적이나 한전 연료비 부담은 다시 커짐. 미 에너지 섹터는 장중 +1.9%로 1위.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "WTI 86.41달러, 브렌트 94.79달러(+4.8%)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "정부 \"석유최고가 1조 손실보전\"…정유사 \"이의신청 할 것\"",
+      "url": "https://www.hankyung.com/article/2026120126781",
+      "summary": "12/1 국무회의에서 석유 최고가격제(3/13~6월분) 정유 5사 손실보전액 1조674억원 확정(순손실 6,877억원+적정마진 3,797억원). 업계 추산 손실 3.6조원의 30% 미만. 정유사는 이의신청·행정소송 검토, 비중동산 원유 운임 지원은 연말 종료.",
+      "source": "한국경제",
+      "time": "12/01 17:41",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "negative"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "negative"
+        },
+        {
+          "name": "GS",
+          "market": "KR",
+          "code": "078930",
+          "effect": "negative"
+        },
+        {
+          "name": "HD현대",
+          "market": "KR",
+          "code": "267250",
+          "effect": "negative"
+        }
+      ],
+      "insight": "업계 손실 추산 대비 약 2.5조원 차이가 남아 정유사 실적의 회수 불확실성이 커짐. 이의신청(30일 내)과 3분기분 연내 정산 결과가 다음 변수.",
+      "signals": {
+        "segment": "석유/가스",
+        "policy": "석유 최고가격제 손실보전 1조674억원 확정"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "치솟은 국제유가 반영 못한 정유사…정부는 원가로 정산",
+      "url": "https://www.hankyung.com/article/2026120126101",
+      "summary": "정부는 마진 기준을 정유업 단독 1.8% 대신 10년 평균 2.79%로 적용. 내수 점유율은 SK에너지 28.1%, S-Oil 25.5%, GS칼텍스 23.3%, HD현대오일뱅크 21.0%. 쉐브론(GS칼텍스 50%)·아람코(S-Oil 대주주) 반응이 변수이며 3분기 보전액은 2분기보다 작을 전망.",
+      "source": "한국경제",
+      "time": "12/01 17:41",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "negative"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "negative"
+        },
+        {
+          "name": "GS",
+          "market": "KR",
+          "code": "078930",
+          "effect": "negative"
+        },
+        {
+          "name": "셰브론",
+          "market": "US",
+          "code": "CVX",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "내수 점유율대로 보전액이 배분되면 SK·S-Oil 비중이 커 영향도 큼. 외국계 대주주의 대응이 분쟁 장기화 여부를 가를 수 있음.",
+      "signals": {
+        "segment": "석유/가스",
+        "policy": "정산 마진 기준 10년 평균 2.79%"
+      }
+    },
+    {
+      "category": "market",
+      "title": "11월 수출 또 '역대 최대'…반도체 비중 50% 첫 돌파",
+      "url": "https://www.hankyung.com/article/2026120126111",
+      "summary": "11월 수출 1,216.4억달러(+100.2%)로 월간 최대. 석유제품 수출은 단가 상승으로 +86.7%, 자동차는 -2.8%. 수입 730.3억달러, 무역흑자 486.1억달러.",
+      "source": "한국경제",
+      "time": "12/01 17:24",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "positive"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "positive"
+        }
+      ],
+      "insight": "석유제품 수출이 단가 효과로 크게 늘어 정유사 수출 마진은 견조. 다만 내수는 최고가격제 정산 부담이 남아 내수·수출 실적 온도차가 큼.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "석유제품 수출 +86.7%"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "'원전' 새 호재 없고 실적은 쇼크…한전KPS·한전기술 목표가↓",
+      "url": "https://www.hankyung.com/article/202612012105i",
+      "summary": "LS증권이 한전KPS 목표가를 58,000원→50,000원(-13.8%), 한전기술을 105,000원→100,000원(-4.8%)으로 하향. 3분기 실적이 기대에 크게 못 미쳤고 원전 모멘텀 공백이 이유.",
+      "source": "한국경제",
+      "time": "12/01 16:44",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한전KPS",
+          "market": "KR",
+          "code": "051600",
+          "effect": "negative"
+        },
+        {
+          "name": "한전기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "negative"
+        }
+      ],
+      "insight": "원전 서비스·설계주는 신규 수주 공백기에 실적 부진이 겹침. 한전KPS는 체코 원전 시운전·정비 계약 논의 중이나 '미확정' 해명 공시를 냄.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "'드디어 날아가나요'…80만원 간다더니 분위기 심상치 않다",
+      "url": "https://www.hankyung.com/article/2026120108496",
+      "summary": "삼성SDI가 장중 +5.42%(496,000원). 음극 없는 나트륨 금속전지 수명을 약 18배 늘린 연구를 EES Batteries에 발표. iM증권은 매수·목표가 80만원 유지, 북미 ESS를 근거로 업종 최선호주로 꼽음.",
+      "source": "한국경제",
+      "time": "12/01 09:28",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "positive"
+        }
+      ],
+      "insight": "차세대 전지 기술 이슈와 북미 ESS 수주 기대가 주가를 함께 끌어올림. 상용화 시점은 미정이라 단기 실적보다는 기술 프리미엄 성격.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "market",
+      "title": "코스피, 4거래일째 상승…외국인 9000억 넘게 쓸어 담았다",
+      "url": "https://www.hankyung.com/article/2026120121636",
+      "summary": "12/1 코스피 5,284.58(+1.21%), 외국인 9,250억원 순매수. GS는 Anthropic 데이터센터 협약 보도에 +6.43%. LS ELECTRIC·HD현대일렉트릭·효성중공업 동반 상승, LG에너지솔루션 상승, 에코프로비엠 -1.89%·에코프로 -1.86%.",
+      "source": "한국경제",
+      "time": "12/01 15:43",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "GS",
+          "market": "KR",
+          "code": "078930",
+          "effect": "positive"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "positive"
+        },
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "positive"
+        },
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "positive"
+        },
+        {
+          "name": "에코프로비엠",
+          "market": "KR",
+          "code": "247540",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 데이터센터 전력 수요 기대가 GS(동해 데이터센터)와 전력기기주로 확산. 2차전지 소재는 셀 업체 대비 약세가 이어짐.",
+      "signals": {
+        "segment": "전력망/전력기기"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "엘앤에프, 2000억 해외 CB 발행…기존 교환사채 조기 상환",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632365",
+      "summary": "엘앤에프가 약 2,000.55억원(1.5억달러) 해외 전환사채 발행 결정. 금리 4.875%, 만기 2031-12-01, 전환가 85,567원, 잠재 희석 주식총수의 5.75%. 자금으로 2023년 발행 해외 교환사채 약 2,000억원을 조기 취득해 소각.",
+      "source": "CBC뉴스",
+      "time": "12/01 18:38",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엘앤에프",
+          "market": "KR",
+          "code": "066970",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "차입 만기를 연장하는 리파이낸싱이지만 최대 5.75% 희석 가능성은 부담. 교환사채 매입 대금 지급은 12/17.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "LG에너지솔루션, 미시간 법인 출자 1.3조 취득 예정일 2년 연기",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402133",
+      "summary": "LG에너지솔루션이 타법인주식취득 정정 공시로 미시간 법인 출자(9.7억달러, 약 1.31조원)의 취득 예정일을 2026-12-31에서 2028-12-31로 2년 미룸.",
+      "source": "파이낸스투데이",
+      "time": "12/01 13:42",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "북미 증설 투자 속도 조절 신호. 단기 현금흐름엔 부담 완화지만 EV 수요 회복 지연을 반영한 것으로 해석될 수 있음.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "SEIA, 미국 ESS 5년 전망 상향",
+      "url": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
+      "summary": "미국 3분기 ESS 설치 14.3GWh, 연초 누계 48.3GWh(+20%). SEIA는 2030년 누적 전망을 708GWh로 15.5% 상향. 반면 섹션 301 조사(3월 결론)로 한·중·일 공급사 관세 가능성과 리튬이온 시스템 가격 상승 우려가 제기됨.",
+      "source": "Utility Dive",
+      "time": "12/02 03:30",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "mixed"
+        },
+        {
+          "name": "플루언스",
+          "market": "US",
+          "code": "FLNC",
+          "effect": "positive"
+        },
+        {
+          "name": "테슬라",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국 ESS 수요 전망은 상향됐지만 섹션 301 결과에 따라 한국 셀 업체도 관세 대상이 될 수 있어 3월 결론이 핵심 변수.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "섹션 301 조사(2027년 3월 결론)"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "NRC, 세계 첫 상업용 레이저 농축공장 인허가",
+      "url": "https://world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant",
+      "summary": "NRC가 GLE의 켄터키 Paducah 레이저 농축시설을 허가. 신규 상업 농축시설 허가는 10여 년 만으로 심사 16개월(예정보다 2개월 단축). 연간 최대 600만 SWU, LEU+ 8%까지. 기술은 Silex 독점, Cameco와 장기 구매계약.",
+      "source": "World Nuclear News",
+      "time": "12/01 17:33",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "카메코",
+          "market": "US",
+          "code": "CCJ",
+          "effect": "positive"
+        },
+        {
+          "name": "Silex Systems",
+          "market": "GLOBAL",
+          "code": "SLX.AX",
+          "effect": "positive"
+        },
+        {
+          "name": "센트러스에너지",
+          "market": "US",
+          "code": "LEU",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미국 내 농축 공급망 확대의 분기점. Silex·Cameco엔 상업화 가시성이 높아지고, 농축 경쟁사 센트러스엔 경쟁 부담.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "NRC 신규 농축시설 인허가"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "한국, UAE 바라카 원전에 핵연료 추가 공급",
+      "url": "https://www.world-nuclear-news.org/articles/korea-to-supply-more-nuclear-fuel-for-barakah",
+      "summary": "한전원자력연료(KNF)가 바라카 원전에 연료 6주기분 추가 공급을 확정(누적 12주기분 공급). 개량 연료 도입 인허가도 지원. 바라카 APR1400 4기는 UAE 전력의 약 25% 담당.",
+      "source": "World Nuclear News",
+      "time": "12/01 18:45",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "positive"
+        },
+        {
+          "name": "한전기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "positive"
+        }
+      ],
+      "insight": "KNF는 비상장이나 모회사 한전의 해외 원전 운영·연료 사업 매출 기반을 넓힘. 프라마톰과의 경쟁 속 장기 연료 공급권 유지 의미.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "바라카 연료 6주기분 추가"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "이란, 걸프 전역 송유관·수출터미널 공격 위협",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Threatens-Oil-Pipelines-and-Export-Terminals-Across-the-Gulf.html",
+      "summary": "이란 의회 의장 갈리바프가 \"우리가 수출 못 하면 누구도 못 한다\"며 걸프 선박·부두·송유관 공격 가능성을 경고. 미국의 7월 해상봉쇄 재개 후 이란 원유 수출은 거의 0. 사우디는 동서 송유관으로 일부 우회 수출 중.",
+      "source": "OilPrice.com",
+      "time": "12/02 03:30",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엑슨모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "프론트라인",
+          "market": "US",
+          "code": "FRO",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "호르무즈 리스크가 기뢰 피격에서 인프라 위협으로 확대되며 유가 지정학 프리미엄 유지. 유조선 운임엔 우호적, 중동산 의존 정유사엔 조달 리스크.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "라이스타드, 2027년 최대 500만 배럴/일 공급과잉 경고",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Warns-of-Massive-5-Million-Bpd-Oil-Glut-in-2027.html",
+      "summary": "Rystad는 2027년 공급과잉이 최대 500만 배럴/일에 달해 OPEC+ 감산이 불가피하다고 전망, 내년 브렌트 평균 약 80달러 제시. 골드만삭스는 공급과잉 200만 배럴/일, 브렌트 평균 88달러.",
+      "source": "OilPrice.com",
+      "time": "12/01 19:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "엑슨모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "negative"
+        },
+        {
+          "name": "셰브론",
+          "market": "US",
+          "code": "CVX",
+          "effect": "negative"
+        },
+        {
+          "name": "코노코필립스",
+          "market": "US",
+          "code": "COP",
+          "effect": "negative"
+        }
+      ],
+      "insight": "현재 90달러대 유가는 지정학 프리미엄 성격이 크고, 중기 수급은 공급과잉 쪽이라는 전망. 업스트림 실적 눈높이의 하방 리스크.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "2027 브렌트 전망 80~88달러"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "이라크, 쿼터 분쟁에도 OPEC 탈퇴 부인",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Rules-Out-OPEC-Exit-Despite-Dispute-Over-Oil-Production-Quotas.html",
+      "summary": "이라크 석유부가 OPEC 탈퇴·회원 동결설과 미국 압력설을 부인. 이라크는 쿼터를 443.1만 배럴/일에서 590만 배럴/일로 올려 달라고 요구(OPEC 평가 생산능력 490만). UAE는 5월 OPEC 탈퇴.",
+      "source": "OilPrice.com",
+      "time": "12/01 16:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "엑슨모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "탈퇴설은 진화했지만 쿼터 상향 요구가 커 OPEC+ 결속력 약화 우려는 남음. 2027년 쿼터 재조정 협상이 유가 변수.",
+      "signals": {
+        "segment": "석유/가스",
+        "policy": "OPEC 쿼터 분쟁"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "중동 선적 회복에 아시아 원유 수입 사상 최대",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Asias-Crude-Oil-Imports-Hit-Record-High-as-Middle-Eastern-Shipments-Rebound.html",
+      "summary": "Kpler 집계 11월 아시아 해상 원유 수입 2,840만 배럴/일로 사상 최대(10월 2,684만). 중국 1,104만 배럴/일(10월 885만). 중동 수출은 10월 1,905만에서 11월 1,594만 배럴/일로 감소.",
+      "source": "OilPrice.com",
+      "time": "12/01 17:45",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "중국의 저가 재고 축적이 수요를 받치는 모습. 중동 외 원유 조달 비중 확대가 아시아 정유사 원가에 영향.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "아시아 원유 수입 2,840만 b/d"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "유럽 TTF, $91로 하락…현물 LNG가 아시아보다 유럽으로",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/TTF-Falls-to-91-as-Spot-LNG-Arbitrage-Favors-Europe-Over-Asia.html",
+      "summary": "유럽 TTF 근월물이 2.1% 내린 €83.38/MWh($91). 1년 전(약 €30)의 거의 3배. 카타르 LNG 공급이 사실상 끊겨 유럽이 미국산 현물에 프리미엄을 지불, 유럽 가스 저장량은 가을 기준 역대 최저.",
+      "source": "OilPrice.com",
+      "time": "12/01 22:30",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "셰니어에너지",
+          "market": "US",
+          "code": "LNG",
+          "effect": "positive"
+        },
+        {
+          "name": "EQT",
+          "market": "US",
+          "code": "EQT",
+          "effect": "positive"
+        },
+        {
+          "name": "한국가스공사",
+          "market": "KR",
+          "code": "036460",
+          "effect": "negative"
+        }
+      ],
+      "insight": "카타르 공백으로 미국 LNG 수출업체의 협상력이 커진 상황. 아시아 수입자는 유럽과의 현물 경쟁으로 조달 단가 부담.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "TTF €83.38/MWh"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "사상 최고 디젤값, 미 셰일 마진 압박",
+      "url": "https://oilprice.com/Energy/Energy-General/Record-Diesel-Prices-Are-Quietly-Squeezing-US-Shale-Margins.html",
+      "summary": "미국 디젤 소매가가 9월 갤런당 6.50달러를 넘고 7월 중순부터 5달러 이상 유지. Enverus 추정 유정당 비용 880만→930만달러. Mach Natural Resources는 2027년 유정 비용 전망 11% 상향.",
+      "source": "OilPrice.com",
+      "time": "12/02 06:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "EOG리소시스",
+          "market": "US",
+          "code": "EOG",
+          "effect": "negative"
+        },
+        {
+          "name": "퍼미안리소시스",
+          "market": "US",
+          "code": "PR",
+          "effect": "negative"
+        }
+      ],
+      "insight": "유가 상승 효과 일부를 비용 인플레가 상쇄. 셰일 업체의 2027년 설비투자 가이던스에서 비용 상향 여부를 볼 필요.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "서밋, 퍼미안 가스관 장기계약 추가 확보",
+      "url": "https://oilprice.com/Company-News/Summit-Secures-New-Long-Term-Permian-Gas-Pipeline-Deals.html",
+      "summary": "Summit Midstream이 Double E 가스관에서 2.5억 입방피트/일 규모 10년 이상 take-or-pay 계약 추가 확보. 확정 계약 용량 24.55억 입방피트/일. 2030년 퍼미안 부문 EBITDA 9천만달러 이상 예상. 지분 Summit 70%, 엑슨 30%.",
+      "source": "OilPrice.com",
+      "time": "12/01 13:30",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "서밋미드스트림",
+          "market": "US",
+          "code": "SMC",
+          "effect": "positive"
+        }
+      ],
+      "insight": "퍼미안 가스 반출 용량 수요가 견조함을 보여줌. 장기 고정계약으로 미드스트림 현금흐름 가시성 확대.",
+      "signals": {
+        "segment": "석유/가스",
+        "order": "2.5억 cf/d, 10년+ take-or-pay"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "듀크 인디애나, 4.31억달러 요금 인상 신청",
+      "url": "https://www.utilitydive.com/news/duke-energy-indiana-requests-431m-rate-hike-for-coal-plants-grid-upgrades/876004/",
+      "summary": "Duke Energy Indiana가 4년간 4.31억달러 요금 인상 신청(평균 11%, 주택용 13%), ROE 9.75%→10.2% 요청. 3.3GW Gibson 석탄발전을 가스복합으로 대체하면 비용이 기존 가정보다 80~120% 더 든다고 증언.",
+      "source": "Utility Dive",
+      "time": "12/02 00:59",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "듀크에너지",
+          "market": "US",
+          "code": "DUK",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "가스복합 건설비 급등이 미국 유틸리티 요금 인상과 발전설비 단가 상승으로 이어지는 흐름. 가스터빈·전력기기 업체엔 가격 결정력 신호.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "policy": "요금 인상·ROE 10.2% 요청"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "퍼스트에너지 오하이오, 공청회 앞두고 요금 인상 방어",
+      "url": "https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985/",
+      "summary": "FirstEnergy 오하이오 3개 유틸리티가 연 3.92억달러 수입 증대 요청. 규제위원회 스태프는 ROE를 요청치 10.2% 대신 9.49%로, 약 9,500만달러 삭감을 권고. 공청회는 12/2, 12/9, 12/17.",
+      "source": "Utility Dive",
+      "time": "12/01 23:11",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "퍼스트에너지",
+          "market": "US",
+          "code": "FE",
+          "effect": "negative"
+        }
+      ],
+      "insight": "요금 부담 여론 속 규제당국이 ROE를 깎는 흐름. 전력 수요 증가에도 규제 유틸리티 수익성은 요금 심사가 제약.",
+      "signals": {
+        "policy": "ROE 9.49% 권고(요청 10.2%)"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "그리드위즈-아이디알서비스 통합플랫폼 '포레스트라' 가동",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375537",
+      "summary": "그리드위즈가 수요반응(DR) 플랫폼과 자회사 아이디알서비스를 통합한 '포레스트라'를 12/1부터 고객에게 적용. 합병기일은 2027년 1월 1일.",
+      "source": "전기신문",
+      "time": "12/01 17:41",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "그리드위즈",
+          "market": "KR",
+          "code": "453450",
+          "effect": "positive"
+        }
+      ],
+      "insight": "DR·VPP 사업 통합으로 전력시장 유연성 자원 규모를 키우는 단계. 합병 후 실적 반영은 2027년부터.",
+      "signals": {
+        "segment": "전력망/전력기기"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "인펙스, ADNOC 원유 도입 계약 확대",
+      "url": "https://oilprice.com/Company-News/Japans-INPEX-Expands-Crude-Oil-Supply-Agreement-With-ADNOC.html",
+      "summary": "INPEX가 2027년부터 ADNOC 원유 도입량을 늘리기로 합의(물량·가격 비공개). UAE는 일본 원유 수입의 약 42%. INPEX는 Upper Zakum 지분 12% 보유.",
+      "source": "OilPrice.com",
+      "time": "12/01 19:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "INPEX",
+          "market": "GLOBAL",
+          "code": "1605.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "OPEC 탈퇴한 UAE가 아시아 장기 공급선을 넓히는 흐름. 호르무즈 리스크 속 아시아 수입국의 조달 다변화 신호.",
+      "signals": {
+        "segment": "석유/가스",
+        "order": "ADNOC 원유 도입 확대(2027~)"
+      }
+    }
+  ]
+}
