@@ -763,5 +763,419 @@
         "indication": "in vivo CAR-T, 다발골수종"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-02T06:47+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "039200",
+        "name": "오스코텍",
+        "date": "2026-12-01",
+        "title": "대표이사변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900898",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "039200",
+        "name": "오스코텍",
+        "date": "2026-12-01",
+        "title": "임시주주총회결과",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900897",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-12-01",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000001",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-11-30",
+        "title": "투자판단관련주요경영사항              (경영 지배인 선임)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901278",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-11-30",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901279",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-11-30",
+        "title": "주주총회소집결의              (임시주주총회)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901273",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "028300",
+        "name": "HLB",
+        "date": "2026-11-30",
+        "title": "전환가액의조정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900991",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "200230",
+        "name": "텔콘RF제약",
+        "date": "2026-12-01",
+        "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900828",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "200230",
+        "name": "텔콘RF제약",
+        "date": "2026-11-30",
+        "title": "전환가액의조정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901130",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "200230",
+        "name": "텔콘RF제약",
+        "date": "2026-11-30",
+        "title": "[기재정정]전환청구권행사",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901127",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003520",
+        "name": "영진약품",
+        "date": "2026-12-01",
+        "title": "주요사항보고서(영업양도결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000200",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003520",
+        "name": "영진약품",
+        "date": "2026-12-01",
+        "title": "매매거래정지및정지해제(중요내용공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800439",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001540",
+        "name": "안국약품",
+        "date": "2026-12-01",
+        "title": "단기차입금증가결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900744",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016580",
+        "name": "환인제약",
+        "date": "2026-12-01",
+        "title": "유형자산처분결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800408",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "141080",
+        "name": "리가켐바이오",
+        "date": "2026-11-30",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001474",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-11-30",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800845",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-11-30",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000831",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "024850",
+        "name": "HLB이노베이션",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000253",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "195940",
+        "name": "HK이노엔",
+        "date": "2026-11-30",
+        "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001214",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "084650",
+        "name": "랩지노믹스",
+        "date": "2026-11-30",
+        "title": "소속부변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901107",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "JNJ",
+        "name": "Johnson & Johnson",
+        "date": "2026-12-01",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "PCVX",
+        "name": "Vaxcyte",
+        "date": "2026-12-01",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1649094/000119312526482980/d171432d8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "Novo Nordisk",
+        "date": "2026-11-30",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007766/f6k_113026.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "TPST",
+        "name": "Tempest Therapeutics",
+        "date": "2026-11-30",
+        "title": "주요사항보고(8-K) — CURRENT REPORT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1544227/000121390026124969/ea0313913-8k_tempest.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:039200": {
+        "symbol": "039200.KQ",
+        "close": 31150.0,
+        "change_pct": -13.83,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:166480": {
+        "symbol": "166480.KS",
+        "close": 1380.0,
+        "change_pct": -15.34,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:028300": {
+        "symbol": "028300.KQ",
+        "close": 29850.0,
+        "change_pct": -1.16,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:200230": {
+        "symbol": "200230.KS",
+        "close": 1709.0,
+        "change_pct": 1.91,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:003520": {
+        "symbol": "003520.KS",
+        "close": 737.0,
+        "change_pct": 2.5,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:001540": {
+        "symbol": "001540.KQ",
+        "close": 10300.0,
+        "change_pct": 1.78,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:016580": {
+        "symbol": "016580.KS",
+        "close": 10640.0,
+        "change_pct": -0.65,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 190800.0,
+        "change_pct": -1.55,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 66500.0,
+        "change_pct": -3.9,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:000250": {
+        "symbol": "000250.KQ",
+        "close": 188600.0,
+        "change_pct": -2.03,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:087010": {
+        "symbol": "087010.KQ",
+        "close": 96200.0,
+        "change_pct": -3.32,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1300000.0,
+        "change_pct": -2.99,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:024850": {
+        "symbol": "024850.KQ",
+        "close": 19220.0,
+        "change_pct": 8.59,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:195940": {
+        "symbol": "195940.KS",
+        "close": 40450.0,
+        "change_pct": -2.41,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "US:DXCM": {
+        "symbol": "DXCM",
+        "close": 84.82,
+        "change_pct": 2.8,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "KR:389470": {
+        "symbol": "389470.KS",
+        "close": 24800.0,
+        "change_pct": -1.39,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:084650": {
+        "symbol": "084650.KQ",
+        "close": 2210.0,
+        "change_pct": -1.34,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "US:PRAX": {
+        "symbol": "PRAX",
+        "close": 389.36,
+        "change_pct": 5.38,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 265.81,
+        "change_pct": -1.9,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 284.83,
+        "change_pct": -2.15,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "GLOBAL:4507.T": {
+        "symbol": "4507.T",
+        "close": 3356.0,
+        "change_pct": 0.9,
+        "currency": "JPY",
+        "date": "12/01"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1376.94,
+        "change_pct": -1.25,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:BIIB": {
+        "symbol": "BIIB",
+        "close": 255.59,
+        "change_pct": -2.03,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:PCVX": {
+        "symbol": "PCVX",
+        "close": 50.0,
+        "change_pct": -23.12,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:PFE": {
+        "symbol": "PFE",
+        "close": 28.27,
+        "change_pct": -1.12,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 40.78,
+        "change_pct": -0.88,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:TPST": {
+        "symbol": "TPST",
+        "close": 0.47,
+        "change_pct": 56.44,
+        "currency": "USD",
+        "date": "12/01"
+      }
+    },
+    "quotes_as_of": "12/01",
+    "notes": []
+  }
 }
