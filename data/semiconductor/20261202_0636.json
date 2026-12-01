@@ -789,5 +789,250 @@
         "trade": "中 핵심광물 수출통제"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-02T06:36+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000315",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000261",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000190",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000168",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-01",
+        "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800674",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-01",
+        "title": "조회공시요구(풍문또는보도)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086390",
+        "name": "유니테스트",
+        "date": "2026-11-30",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900732",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "440110",
+        "name": "파두",
+        "date": "2026-12-01",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900692",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "440110",
+        "name": "파두",
+        "date": "2026-12-01",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900680",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "440110",
+        "name": "파두",
+        "date": "2026-11-30",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001520",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MRVL",
+        "name": "Marvell",
+        "date": "2026-12-01",
+        "title": "분기보고서(10-Q) — FORM 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MRVL",
+        "name": "Marvell",
+        "date": "2026-12-01",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 191700.0,
+        "change_pct": 7.04,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1237000.0,
+        "change_pct": 11.44,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 731.58,
+        "change_pct": 5.96,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:MRVL": {
+        "symbol": "MRVL",
+        "close": 153.67,
+        "change_pct": 6.03,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:LITE": {
+        "symbol": "LITE",
+        "close": 580.35,
+        "change_pct": 5.38,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 156.67,
+        "change_pct": 2.7,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 341.86,
+        "change_pct": 5.41,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 463.7,
+        "change_pct": 8.4,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 207.14,
+        "change_pct": 4.57,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 345.56,
+        "change_pct": 4.2,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1216.2,
+        "change_pct": -0.47,
+        "currency": "EUR",
+        "date": "12/01"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 8723.0,
+        "change_pct": 6.12,
+        "currency": "JPY",
+        "date": "12/01"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 262.48,
+        "change_pct": 1.45,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 62.54,
+        "change_pct": 5.64,
+        "currency": "USD",
+        "date": "12/01"
+      },
+      "KR:086390": {
+        "symbol": "086390.KQ",
+        "close": 10800.0,
+        "change_pct": 13.68,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "KR:440110": {
+        "symbol": "440110.KS",
+        "close": 33900.0,
+        "change_pct": 17.1,
+        "currency": "KRW",
+        "date": "12/01"
+      },
+      "US:CBRS": {
+        "symbol": "CBRS",
+        "close": 116.77,
+        "change_pct": 17.29,
+        "currency": "USD",
+        "date": "12/01"
+      }
+    },
+    "quotes_as_of": "12/01",
+    "notes": []
+  }
 }
