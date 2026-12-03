@@ -728,5 +728,361 @@
       ],
       "insight": "AI 항체 설계 확산의 '검증 데이터' 수요를 겨냥한 첫 매출처. 계약 규모 미공개로 해외 계약 확대 여부가 관건."
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-04T06:46+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "326030",
+        "name": "에스케이바이오팜",
+        "date": "2026-12-03",
+        "title": "합병등종료보고서(자산양수도)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000463",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059210",
+        "name": "메타바이오메드",
+        "date": "2026-12-03",
+        "title": "공개매수설명서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000002",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059210",
+        "name": "메타바이오메드",
+        "date": "2026-12-03",
+        "title": "공개매수신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000001",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059210",
+        "name": "메타바이오메드",
+        "date": "2026-12-01",
+        "title": "주식소각결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900572",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "115180",
+        "name": "큐리언트",
+        "date": "2026-12-03",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000464",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "115180",
+        "name": "큐리언트",
+        "date": "2026-12-03",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000456",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "115180",
+        "name": "큐리언트",
+        "date": "2026-12-03",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000455",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "115180",
+        "name": "큐리언트",
+        "date": "2026-12-03",
+        "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000460",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "115180",
+        "name": "큐리언트",
+        "date": "2026-12-03",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000317",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "174900",
+        "name": "앱클론",
+        "date": "2026-12-01",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900264",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AZN",
+        "name": "AstraZeneca",
+        "date": "2026-12-01",
+        "title": "해외기업 수시보고(6-K) — ADMISSION OF FURTHER SECURITIES TO TRADING",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010269/a2870f.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AZN",
+        "name": "AstraZeneca",
+        "date": "2026-12-01",
+        "title": "해외기업 수시보고(6-K) — TOTAL VOTING RIGHTS",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010268/a2867f.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "Novo Nordisk",
+        "date": "2026-12-03",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007864/f6k_120226.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "BHVN",
+        "name": "Biohaven",
+        "date": "2026-12-03",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/bhvn-20261201.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "SMMT",
+        "name": "Summit Therapeutics",
+        "date": "2026-12-01",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000099/smmt-20261130.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "JNJ",
+        "name": "Johnson & Johnson",
+        "date": "2026-12-01",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:BIIB": {
+        "symbol": "BIIB",
+        "close": 308.25,
+        "change_pct": 18.71,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:AZN": {
+        "symbol": "AZN",
+        "close": 186.27,
+        "change_pct": -0.08,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 41.58,
+        "change_pct": 0.9,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1390.95,
+        "change_pct": -1.39,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 92400.0,
+        "change_pct": -0.22,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "US:BHVN": {
+        "symbol": "BHVN",
+        "close": 14.44,
+        "change_pct": -6.78,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "KR:059210": {
+        "symbol": "059210.KQ",
+        "close": 4620.0,
+        "change_pct": 29.96,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:456160": {
+        "symbol": "456160.KQ",
+        "close": 50600.0,
+        "change_pct": 0.6,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "US:INCY": {
+        "symbol": "INCY",
+        "close": 117.36,
+        "change_pct": 0.82,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:ARWR": {
+        "symbol": "ARWR",
+        "close": 52.57,
+        "change_pct": -3.81,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "GLOBAL:4528.T": {
+        "symbol": "4528.T",
+        "close": 2622.0,
+        "change_pct": -1.48,
+        "currency": "JPY",
+        "date": "12/03"
+      },
+      "KR:082800": {
+        "symbol": "082800.KQ",
+        "close": 3050.0,
+        "change_pct": 16.41,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:115180": {
+        "symbol": "115180.KS",
+        "close": 21850.0,
+        "change_pct": 14.88,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:084650": {
+        "symbol": "084650.KQ",
+        "close": 2885.0,
+        "change_pct": 29.95,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:174900": {
+        "symbol": "174900.KS",
+        "close": 24500.0,
+        "change_pct": 18.64,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:000250": {
+        "symbol": "000250.KQ",
+        "close": 203500.0,
+        "change_pct": 5.11,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 219000.0,
+        "change_pct": -1.57,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1308000.0,
+        "change_pct": 0.23,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 491500.0,
+        "change_pct": -0.51,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "US:SMMT": {
+        "symbol": "SMMT",
+        "close": 28.32,
+        "change_pct": 2.28,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:GILD": {
+        "symbol": "GILD",
+        "close": 171.8,
+        "change_pct": -1.38,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 264.38,
+        "change_pct": -1.18,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 285.6,
+        "change_pct": -0.21,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:PFE": {
+        "symbol": "PFE",
+        "close": 28.32,
+        "change_pct": -1.01,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 142.75,
+        "change_pct": 0.02,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "GLOBAL:MRK.DE": {
+        "symbol": "MRK.DE",
+        "close": 157.4,
+        "change_pct": 0.96,
+        "currency": "EUR",
+        "date": "12/03"
+      },
+      "US:MRNA": {
+        "symbol": "MRNA",
+        "close": 245.96,
+        "change_pct": -2.66,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "KR:226950": {
+        "symbol": "226950.KS",
+        "close": 113900.0,
+        "change_pct": 3.26,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:468530": {
+        "symbol": "468530.KQ",
+        "close": 65700.0,
+        "change_pct": 1.55,
+        "currency": "KRW",
+        "date": "12/03"
+      }
+    },
+    "quotes_as_of": "12/03",
+    "notes": []
+  }
 }
