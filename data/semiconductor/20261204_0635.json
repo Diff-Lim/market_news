@@ -953,5 +953,299 @@
         "segment": "장비·테스트"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-04T06:35+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-02",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000438",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-02",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000255",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000407",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-01",
+        "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800674",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-01",
+        "title": "조회공시요구(풍문또는보도)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "240810",
+        "name": "원익IPS",
+        "date": "2026-12-01",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000365",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009150",
+        "name": "삼성전기",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000222",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009150",
+        "name": "삼성전기",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000218",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009150",
+        "name": "삼성전기",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000209",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 150.57,
+        "change_pct": -0.76,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 201000.0,
+        "change_pct": 2.81,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1337000.0,
+        "change_pct": 3.56,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 490.43,
+        "change_pct": 7.14,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 761.1,
+        "change_pct": 5.78,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 63.06,
+        "change_pct": 4.23,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:SMCI": {
+        "symbol": "SMCI",
+        "close": 25.93,
+        "change_pct": 1.37,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:DELL": {
+        "symbol": "DELL",
+        "close": 376.18,
+        "change_pct": 5.33,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:MKSI": {
+        "symbol": "MKSI",
+        "close": 223.27,
+        "change_pct": 6.08,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 344.08,
+        "change_pct": 3.88,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 210.94,
+        "change_pct": 5.94,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 258.78,
+        "change_pct": -1.41,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2315.0,
+        "change_pct": 0.22,
+        "currency": "TWD",
+        "date": "12/03"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 344.08,
+        "change_pct": 1.09,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 424.76,
+        "change_pct": 0.04,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1263.8,
+        "change_pct": 4.65,
+        "currency": "EUR",
+        "date": "12/03"
+      },
+      "US:KLAC": {
+        "symbol": "KLAC",
+        "close": 154.29,
+        "change_pct": 4.99,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "KR:240810": {
+        "symbol": "240810.KS",
+        "close": 78100.0,
+        "change_pct": 4.83,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:095340": {
+        "symbol": "095340.KQ",
+        "close": 140200.0,
+        "change_pct": 3.77,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:011790": {
+        "symbol": "011790.KS",
+        "close": 75900.0,
+        "change_pct": 6.15,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:009150": {
+        "symbol": "009150.KS",
+        "close": 1060000.0,
+        "change_pct": 6.53,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:011070": {
+        "symbol": "011070.KS",
+        "close": 334000.0,
+        "change_pct": 7.4,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 9170.0,
+        "change_pct": 4.48,
+        "currency": "JPY",
+        "date": "12/03"
+      },
+      "GLOBAL:6857.T": {
+        "symbol": "6857.T",
+        "close": 29680.0,
+        "change_pct": 6.53,
+        "currency": "JPY",
+        "date": "12/03"
+      }
+    },
+    "quotes_as_of": "12/03",
+    "notes": []
+  }
 }
