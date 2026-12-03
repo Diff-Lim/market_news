@@ -1,0 +1,732 @@
+{
+  "published_at": "2026-12-04T06:45",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "BioPharma Dive",
+    "BioPharmaWatch(보도자료)",
+    "FDA",
+    "GlobeNewswire(노보 노디스크)",
+    "GuruFocus",
+    "PharmExec",
+    "Reuters(KFGO 전재)",
+    "STAT News",
+    "StockAnalysis(보도자료)",
+    "더바이오",
+    "메디코파마",
+    "팜이데일리",
+    "한국경제",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "바이오젠 루푸스 3상: 피부형 충족·전신형 실패 → BIIB 반등, AZN 경쟁 부담",
+    "노보 경구 세마글루타이드 25mg FDA 승인 → NVO 호재, 12/7 릴리 이노베이션데이 주목",
+    "SK바이오팜 Kv7 도입 종결(선급 4억달러)·임상보류 유지 → 326030 연내 RISE3 관건",
+    "지투지바이오, 메타바이오메드 적대적 공개매수(주당 4,500원) → 059210 상한가",
+    "미 재무부 중국 바이오 투자 규제 → 지분형 거래 위축, 라이선스로 구조 전환"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-07",
+      "event": "일라이 릴리 이노베이션데이(웹캐스트, 오전 9시~오후 1시 ET)",
+      "tickers": [
+        "LLY"
+      ],
+      "source_url": "https://www.stocktitan.net/news/LLY/lilly-to-host-innovation-day-rym9w3ak8j4t.html"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "삼성바이오로직스 노조 순환 파업 종료 예정일",
+      "tickers": [
+        "207940"
+      ],
+      "source_url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81356"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "큐리언트 유상증자 신주 상장 예정",
+      "tickers": [
+        "115180"
+      ],
+      "source_url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70789"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "지투지바이오의 메타바이오메드 공개매수 기간 종료",
+      "tickers": [
+        "059210",
+        "456160"
+      ],
+      "source_url": "https://www.hankyung.com/article/2026120382741"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "059210",
+      "name": "메타바이오메드",
+      "date": "2026-12-03",
+      "title": "공개매수신고서(제출인: 지투지바이오)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000001"
+    },
+    {
+      "market": "KR",
+      "code": "326030",
+      "name": "SK바이오팜",
+      "date": "2026-12-03",
+      "title": "합병등종료보고서(자산양수도)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000463"
+    },
+    {
+      "market": "KR",
+      "code": "115180",
+      "name": "큐리언트",
+      "date": "2026-12-03",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000464"
+    },
+    {
+      "market": "KR",
+      "code": "115180",
+      "name": "큐리언트",
+      "date": "2026-12-03",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000455"
+    }
+  ],
+  "articles": [
+    {
+      "category": "clinical",
+      "title": "바이오젠의 주목받던 루푸스 신약, 후기 임상서 엇갈린 결과",
+      "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+      "summary": "바이오젠 리티필리맙 3상: 피부 루푸스(AMETHYST, n=455)는 24주 CLASI-70 1차 평가변수 충족('highly statistically significant, p=0.0001'). 전신 루푸스 TOPAZ-1·2는 52주 SRI-4 1차 평가변수 'was not met', 위약 반응이 높았음. 주가는 장중 15% 넘게 올라 약 300달러.",
+      "source": "BioPharma Dive",
+      "time": "12/04 00:57",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Biogen",
+          "market": "US",
+          "code": "BIIB",
+          "effect": "positive"
+        },
+        {
+          "name": "AstraZeneca",
+          "market": "US",
+          "code": "AZN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "전신 루푸스 실패에도 피부 루푸스 첫 3상 성공에 주가가 반등. 시장은 신규 적응증 상업화 가능성에 무게(제프리스 약 10억달러 매출 잠재력 추정).",
+      "signals": {
+        "stage": "3상",
+        "event": "탑라인: CLE 1차 충족 / SLE 1차 미충족",
+        "indication": "루푸스(BDCA2 항체)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "노보 '오젬픽 알약', 고용량 25mg 미 FDA 승인",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414405/0/en/novo-s-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now-fda-approved-in-a-higher-25-mg-dose.html",
+      "summary": "FDA가 경구 세마글루타이드 25mg을 제2형 당뇨 혈당 조절과 고위험군 주요 심혈관사건(MACE) 위험 감소 용도로 승인. PIONEER PLUS(n=1,606) 52주 HbA1c 1.9%p 감소(14mg 1.5%p), 체중 7.0kg 감소(14mg 4.5kg). 미국 출시는 2027년 1월 예정.",
+      "source": "GlobeNewswire(노보 노디스크)",
+      "time": "12/03 08:08",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "positive"
+        },
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "negative"
+        }
+      ],
+      "insight": "경구 GLP-1 경쟁 국면에서 노보가 고용량 알약을 먼저 확보. 12/7 릴리 이노베이션데이(오르포글리프론)와 맞물려 경구 비만·당뇨약 경쟁 구도 확인 포인트.",
+      "signals": {
+        "stage": "시판(용량 추가)",
+        "event": "FDA 승인",
+        "indication": "제2형 당뇨/GLP-1 경구제",
+        "next_catalyst": "2027년 1월 미국 출시"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "SK바이오팜, 1조원 규모 뇌전증 신약 도입 완료…美 임상보류 해제 과제",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04254166645674912",
+      "summary": "SK바이오팜이 바이오헤이븐의 Kv7 플랫폼·오파칼림(BHV-7000) 도입 거래를 HSR 심사 만료 후 종결. 총 최대 7억9500만달러(종결 시 3억5000만달러, 1년 뒤 5000만달러, 마일스톤 최대 3억9500만달러). 9월 FDA 부분 임상보류는 유지돼 신규 환자 등록이 중단된 상태이며, 보류 관련 비용은 50:50 분담(바이오헤이븐 몫 5000만달러 상한). RISE3 탑라인은 연내 목표.",
+      "source": "팜이데일리",
+      "time": "12/03 17:54",
+      "region": "KR",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "mixed"
+        },
+        {
+          "name": "Biohaven",
+          "market": "US",
+          "code": "BHVN",
+          "effect": "positive"
+        }
+      ],
+      "insight": "세노바메이트 이후 파이프라인 확보는 완료됐지만 임상보류 해제가 지연돼 연내 RISE3 탑라인과 보류 해제 여부가 주가 변수.",
+      "signals": {
+        "stage": "3상",
+        "event": "거래 종결 / FDA 부분 임상보류 유지",
+        "indication": "뇌전증(Kv7 개방제)",
+        "deal": "선급 4억달러(종결 3.5억+1년 뒤 0.5억), 총 최대 7.95억달러",
+        "next_catalyst": "RISE3 탑라인(연내 목표)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "바이오기업 간 첫 적대적 M&A",
+      "url": "https://www.hankyung.com/article/2026120382741",
+      "summary": "지투지바이오가 메타바이오메드 지분 26~40%를 주당 4,500원(전일 종가 대비 26.6% 할증), 최대 489억원에 공개매수. 기간은 12/22까지. 대상 회사 동의 없이 진행됐고, 메타바이오메드는 상한가(4,620원)로 공개매수가를 웃돌았으며 경영진은 가격이 낮다는 입장.",
+      "source": "한국경제",
+      "time": "12/03 17:48",
+      "region": "KR",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "메타바이오메드",
+          "market": "KR",
+          "code": "059210",
+          "effect": "positive"
+        },
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "주가가 공개매수가를 이미 넘어 경영권 방어·가격 상향 여부가 관건. 지투지바이오는 장기지속형 주사제용 PLA/PLGA 고분자 내재화가 목적.",
+      "signals": {
+        "deal": "주당 4,500원, 26~40%, 최대 489억원(전액 자기자금)",
+        "next_catalyst": "12/22 공개매수 종료"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "인사이트, 결절성 양진 대상 포보르시티닙 3상 긍정적 결과 발표",
+      "url": "https://www.biopharmawatch.com/news/INCY/incyte-positive-results-povorcitinib-prurigo-nodularis",
+      "summary": "인사이트의 경구 JAK1 억제제 포보르시티닙이 결절성 양진 3상 STOP-PN1·PN2에서 45mg·75mg 모두 1차 평가변수를 충족(각 p<0.0001). 1차 평가변수는 24주 가려움 4점 이상 감소와 IGA 0/1 동시 달성. 글로벌 허가 신청 계획.",
+      "source": "BioPharmaWatch(보도자료)",
+      "time": "12/03 22:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Incyte",
+          "market": "US",
+          "code": "INCY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "자카피 특허 만료를 앞둔 인사이트에 피부과 적응증 확장 근거 추가. 반응률 수치는 미공개라 학회 상세 데이터 확인 필요.",
+      "signals": {
+        "stage": "3상",
+        "event": "탑라인: 두 3상 모두 1차 평가변수 충족",
+        "indication": "결절성 양진(경구 JAK1)",
+        "next_catalyst": "글로벌 허가 신청"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "애로우헤드, RNAi 비만 신약 업데이트 데이터 공개",
+      "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+      "summary": "애로우헤드 ARO-ALK7과 저용량 티르제파타이드 병용이 비만·제2형 당뇨 환자에서 24주 체중 약 11% 감소(티르제파타이드+위약 5%). 지방·HbA1c 개선도 유의하게 컸다고 밝힘. 1차 평가변수는 안전성이며 대체로 내약성 양호. 로슈·GSK도 올해 중국사에서 ALK7 약물을 도입.",
+      "source": "BioPharma Dive",
+      "time": "12/04 01:16",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Arrowhead Pharmaceuticals",
+          "market": "US",
+          "code": "ARWR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "GLP-1 용량을 낮추면서 근육 보존·지방 감소를 노리는 '병용형' 비만 플랫폼 경쟁이 본격화. 중간 결과로 소규모 1/2a상임.",
+      "signals": {
+        "stage": "1/2a상",
+        "event": "중간 데이터",
+        "indication": "비만(RNAi ALK7 + GLP-1 병용)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "FDA, 희귀 뇌암 성인 환자 대상 새 치료 옵션 승인",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "summary": "FDA가 데시페라의 경구 BTK 억제제 벨렉스브루(티라브루티닙)를 재발성 원발성 중추신경계 림프종에 가속승인. PROSPECT Part A(n=47) 반응률 68%, 반응 지속기간 중앙값 9.3개월. 확증 임상 조건부.",
+      "source": "FDA",
+      "time": "12/04 01:11",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "오노약품공업",
+          "market": "GLOBAL",
+          "code": "4528.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "데시페라 인수 효과가 미국 신규 품목으로 연결. 환자 수(연 약 1,500명)가 적어 매출 기여는 제한적일 수 있음.",
+      "signals": {
+        "stage": "허가",
+        "event": "FDA 가속승인",
+        "indication": "원발성 CNS 림프종(BTK 억제제)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "비보존, 美 FDA 협의 마무리…'오피란제린' 임상 3상 준비 본격화",
+      "url": "https://pharm.edaily.co.kr/news/read?newsId=02466566645674912",
+      "summary": "비보존이 비마약성 진통 주사제 오피란제린(VVZ-149)의 미국 3상 설계와 개발 방향에 대해 FDA와 협의를 마침. 약물상호작용(DDI) 시험, 고농도 주사제 사용 등이 논의됨. 임상 규모·일정은 미공개. 비보존제약은 12/3 16.41% 상승.",
+      "source": "팜이데일리",
+      "time": "12/03 10:24",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "비보존제약",
+          "market": "KR",
+          "code": "082800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국 3상 진입 불확실성 일부 해소. 다만 규모·비용·일정이 없어 자금조달 계획 확인이 다음 포인트.",
+      "signals": {
+        "stage": "3상 준비",
+        "event": "FDA 협의 완료",
+        "indication": "수술 후 통증(비마약성 주사제)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "큐리언트, 706억 유증 성공 이어 '150억' 추가 조달…\"재무 불확실성 해소\"",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31031",
+      "summary": "큐리언트 이사회가 12/3 기관 대상 150억원 추가 조달을 결정(자본성증권 110억원: 보통주·CPS·영구CB, 일반 CB 40억원). 앞서 706억원 주주배정 유상증자는 106.33% 청약. 합산 856억원. 주가는 12/3 14.88% 상승.",
+      "source": "더바이오",
+      "time": "12/03 21:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "큐리언트",
+          "market": "KR",
+          "code": "115180",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "자금 불확실성은 줄었지만 CB·신주 물량이 늘어 12/17 신주 상장 전후 수급 부담 점검 필요.",
+      "signals": {
+        "deal": "유증 706억원 + 추가 150억원(CB 포함)",
+        "next_catalyst": "12/17 신주 상장 예정"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "랩지노믹스, '취약X증후군 진단키트' 유럽 기술이전…첫 글로벌 L/O 체결",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=30985",
+      "summary": "랩지노믹스가 이탈리아 클로닛에 FRAXA PCR 키트의 EU·영국 독점 제조·판매권(IVDR 인증 포함)을 이전. 금액 비공개, 첫 선급금 수령, IVDR 인증까지 마일스톤 연동 추가 선급금과 유럽 매출 로열티 구조. 회사 첫 해외 기술이전으로 12/3 상한가.",
+      "source": "더바이오",
+      "time": "12/03 08:28",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "랩지노믹스",
+          "market": "KR",
+          "code": "084650",
+          "effect": "positive"
+        }
+      ],
+      "insight": "계약 규모 비공개로 실적 기여는 불확실. 상한가는 '첫 해외 L/O' 이벤트성 반응 성격이 큼.",
+      "signals": {
+        "deal": "금액 비공개(선급금·마일스톤·로열티)",
+        "indication": "취약X증후군 PCR 진단키트"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[바이오 마감 브리핑]제약주 희비…코스닥 2% 반등·메타바이오메드 상한가",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70789",
+      "summary": "12/3 코스닥 제약지수 2.1% 상승, 코스피 의약품지수 0.3% 하락. 셀트리온 -1.6%, 삼성바이오로직스 +0.2%. 앱클론은 파트너 헨리우스의 HER2 이중항체 ADC(HLX49) 호주 임상 개시로 18.6%, 삼천당제약은 다이이찌산쿄에스파의 일본 아일리아 바이오시밀러 2027년 2월 출시 발표로 5.1% 상승.",
+      "source": "메디코파마",
+      "time": "12/03 16:40",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "앱클론",
+          "market": "KR",
+          "code": "174900",
+          "effect": "positive"
+        },
+        {
+          "name": "삼천당제약",
+          "market": "KR",
+          "code": "000250",
+          "effect": "positive"
+        },
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "negative"
+        }
+      ],
+      "insight": "대형주는 약세, 개별 이벤트(파트너 임상·해외 출시) 종목 중심 장세.",
+      "signals": {
+        "indication": "HER2 이중항체 ADC / 아일리아 바이오시밀러"
+      }
+    },
+    {
+      "category": "others",
+      "title": "두차례 파업에도 임금안 '요지부동'… 삼성바이오 노조 어쩌나",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81356",
+      "summary": "삼성바이오로직스 사측 임금 인상안 6.2%는 그대로, 노조는 9.5%와 세전 영업이익 15% 성과급을 요구. 약 500명이 11/6~12/9 순환 파업 중이며, 법원 결정으로 쟁의 제한 업무가 3개에서 9개로 늘어나자 품질관리·품질보증·물류로 파업 인력을 옮김.",
+      "source": "히트뉴스",
+      "time": "12/04 06:08",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "negative"
+        }
+      ],
+      "insight": "CDMO는 품질·납기 신뢰가 핵심이라 QC/QA 파업 장기화 시 수주 신뢰도 리스크로 번질 수 있어 12/9 이후 진행 확인 필요.",
+      "signals": {
+        "next_catalyst": "12/9 순환 파업 종료 예정일"
+      }
+    },
+    {
+      "category": "market",
+      "title": "국내 비만약 시장, 급여 경쟁으로 무게 이동",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81378",
+      "summary": "IQVIA 기준 마운자로 2026년 상반기 매출 5억6400만달러로 위고비(1억6400만달러)의 3.4배. 노보 한국법인은 10월 위고비 급여를 신청했고 릴리는 마운자로 당뇨 적응증만 급여 추진. 한미약품 '에페'는 10월 4주 약 98달러로 출시, 급여 신청 여부는 검토 중.",
+      "source": "히트뉴스",
+      "time": "12/04 06:20",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "mixed"
+        },
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        },
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "국내 비만약은 가격·급여 경쟁 단계로 이동. 한미약품 에페의 급여 전략이 점유율 변수.",
+      "signals": {
+        "indication": "비만 GLP-1"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "제약 혁신 3개월 논의 '끝'… 연말 정부가 내놓을 해법은?",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81348",
+      "summary": "민관 제약산업 혁신 협의체(21명)가 12/3 5차 회의(AI 신약개발·스마트 제조)로 5개 의제 논의를 마침. 기업 성장 단계별 약가 우대, CSO 규제, 제네릭 대형화·수출 등이 담길 전망이며 약가제도 개편과 연계된 방안이 12월 중 나올 예정.",
+      "source": "히트뉴스",
+      "time": "12/04 06:03",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "연말 약가제도 개편안은 제네릭 비중이 큰 전통 제약사 수익성에 직접 영향. 혁신형 우대 범위가 핵심.",
+      "signals": {
+        "next_catalyst": "12월 중 정부 방안 발표"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "K-바이오, 중국 향하는데… '임상데이터'가 발목 잡을 수도",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81343",
+      "summary": "셀트리온이 11/30 중국 쑤저우에 오픈이노베이션센터를 열고 삼성바이오에피스가 이노타를 파트너로 선정하는 등 중국 협력이 늘고 있음. 반면 아이보네시맙은 PFS 사건 93%가 중국 환자에서 나와 FDA CRL을 받고 다지역 임상을 권고받음. 유진투자증권은 중국발 기술도입 조건 검증이 강화될 것으로 봄.",
+      "source": "히트뉴스",
+      "time": "12/04 06:03",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "neutral"
+        },
+        {
+          "name": "Summit Therapeutics",
+          "market": "US",
+          "code": "SMMT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국 임상 데이터 의존 자산은 FDA 허가 리스크가 커져 도입 계약 조건·추가 임상 비용을 따져볼 필요."
+    },
+    {
+      "category": "policy",
+      "title": "미국의 규제 추진에 중국 바이오 거래 재검토",
+      "url": "https://kfgo.com/2026/12/03/proposed-us-curbs-force-rethink-of-china-biotech-deals/",
+      "summary": "3월까지 확정될 미 재무부 규정은 중국 바이오텍에 대한 미국의 지분 투자·합작을 막되 라이선스는 허용할 수 있음. 2025년 1월 이후 중국 라이선스 거래(5000만달러 초과) 56건 중 최소 9건이 심사 대상 구조. RA캐피털 등은 지분형에서 라이선스형으로 구조를 바꾸는 중.",
+      "source": "Reuters(KFGO 전재)",
+      "time": "12/03 16:18",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "중국 자산 도입이 '지분'에서 '순수 라이선스'로 바뀌면 대형 제약사의 도입 수요는 유지되나 거래 구조·속도에 제약. 한국 바이오에는 대체 공급처 기회."
+    },
+    {
+      "category": "licensing",
+      "title": "제네시스 몰레큘러 AI, 길리어드와 AI 신약개발 협력 확대",
+      "url": "https://www.pharmexec.com/view/genesis-molecular-ai-drug-discovery-collaboration-gilead-sciences",
+      "summary": "길리어드가 제네시스 몰레큘러 AI와 협력 타깃을 2개 추가(총 5개). 확대분 선급금 2500만달러, 5개 타깃 전체 마일스톤 최대 13억달러와 단계별 로열티. 2024년 첫 계약 선급금은 3500만달러(3개 타깃).",
+      "source": "PharmExec",
+      "time": "12/03 23:31",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "릴리-바이오로직 계약에 이어 빅파마의 AI 신약발굴 제휴 확대 흐름. 선급금은 작아 단기 실적 영향은 미미.",
+      "signals": {
+        "deal": "선급 2500만달러, 총 마일스톤 최대 13억달러(5개 타깃)",
+        "indication": "AI 신약발굴"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "제약사들 'R&D 비용이 고약가 근거'라지만…주주들이 증거 공개 압박",
+      "url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/",
+      "summary": "300여 기관투자자 연합 ICCR이 J&J, 애브비, 화이자, 머크, 릴리에 R&D 비용이 신약 출시가에 어떻게 반영되는지 공개하라는 주주제안을 제출.",
+      "source": "STAT News",
+      "time": "12/04 04:38",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "neutral"
+        },
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "neutral"
+        },
+        {
+          "name": "Pfizer",
+          "market": "US",
+          "code": "PFE",
+          "effect": "neutral"
+        },
+        {
+          "name": "Merck & Co.",
+          "market": "US",
+          "code": "MRK",
+          "effect": "neutral"
+        },
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "MFN·IRA에 이어 주주 측에서도 약가 투명성 압박. 주총 시즌 이슈화 여부 관찰."
+    },
+    {
+      "category": "policy",
+      "title": "차기 의회에서 지켜볼 5가지 제약 정책 쟁점",
+      "url": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+      "summary": "MFN 계약 27개사에 대한 민주당 조사, IRA 협상 대상 확대(2028년 최대 15개, 2029년부터 연 20개), 약값 절감분의 치과·안과 보장 재원화, 중국 견제(바이오텍 투자 국가안보법·재무부 규정), AI 규제를 5대 쟁점으로 정리.",
+      "source": "BioPharma Dive",
+      "time": "12/04 00:39",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "새 의회에서 약가 압박이 이어질 전망으로 대형 제약사 밸류에이션 할인 요인이 지속될 수 있음. 법안이 아닌 전망 기사."
+    },
+    {
+      "category": "deal",
+      "title": "머크 KGaA, 113억달러 규모 바이오테크니 인수 완료…주당 73달러 현금",
+      "url": "https://stockanalysis.com/news/merck-kgaa-completes-bio-techne-acquisition",
+      "summary": "머크 KGaA가 바이오테크니 인수를 12/2 완료. 주당 73달러 현금(36% 할증), 기업가치 약 113억달러(99억유로). 3년차까지 연 약 1억4000만유로 비용 절감 기대.",
+      "source": "StockAnalysis(보도자료)",
+      "time": "12/03 17:14",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Merck KGaA",
+          "market": "GLOBAL",
+          "code": "MRK.DE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "바이오 연구용 시약·툴 업계 대형 M&A 마무리로 생명과학 툴 섹터 통합 흐름 지속.",
+      "signals": {
+        "deal": "주당 73달러 현금, EV 약 113억달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "도이체방크, 모더나 '매도'로 하향…주가 랠리에도",
+      "url": "https://www.gurufocus.com/news/9237768/deutsche-bank-downgrades-moderna-mrna-to-sell-despite-stocks-rally",
+      "summary": "도이체방크가 모더나 투자의견을 보유에서 매도로 낮추고 목표가는 125달러에서 175달러로 상향(당시 주가 243.25달러). 랠리 이후 밸류에이션 부담을 이유로 듦.",
+      "source": "GuruFocus",
+      "time": "12/03 23:59",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Moderna",
+          "market": "US",
+          "code": "MRNA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "목표가(도이체방크 175달러)가 현 주가를 크게 밑돌아 단기 차익 실현 압력 요인."
+    },
+    {
+      "category": "policy",
+      "title": "식약처, 내년 8850억 편성 '역대 최대'…바이오의약품 AI 심사 지원 확대",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04336166645674912",
+      "summary": "식약처 2027년 예산 8850억원(530억원, 6.4% 증가)으로 역대 최대. AI 심사 시스템에 63억원을 배정해 제네릭에서 바이오의약품·자료제출의약품으로, 2028년 신약까지 확대. 바이오의약품 원부자재 품질인증 R&D 49억원.",
+      "source": "팜이데일리",
+      "time": "12/03 18:30",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "심사 기간 단축이 현실화되면 국내 허가 일정 예측성이 높아지는 구조적 개선 요인."
+    },
+    {
+      "category": "tech",
+      "title": "올릭스, 탈모치료제 글로벌 2a상 첫 환자 투여",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81332",
+      "summary": "올릭스가 안드로겐 수용체 표적 RNAi 탈모치료제 OLX104C의 2a상 첫 환자 투여를 호주에서 진행. 호주·뉴질랜드에서 3개 용량과 위약을 비교하며 1b/2a상 전체 목표 158명.",
+      "source": "히트뉴스",
+      "time": "12/03 09:06",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "올릭스",
+          "market": "KR",
+          "code": "226950",
+          "effect": "positive"
+        }
+      ],
+      "insight": "인체 개념증명(PoC) 단계 진입. 결과까지는 시간이 걸려 단기 실적 영향은 제한적.",
+      "signals": {
+        "stage": "2a상",
+        "event": "첫 환자 투여",
+        "indication": "남성형 탈모(RNAi)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "프로티나, 'AI 바이오파운드리' 첫 계약 수주…국내 정상급 AI 연구기관과 체결",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=30991",
+      "summary": "프로티나가 AI 설계 항체 검증 사업의 첫 계약을 국내 AI 연구기관(비공개)과 체결. SPID 플랫폼으로 항체 서열을 분석해 데이터를 제공. 금액 비공개, PEGS 유럽에서 만난 해외 4개사와 후속 논의 중.",
+      "source": "더바이오",
+      "time": "12/03 09:02",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "프로티나",
+          "market": "KR",
+          "code": "468530",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 항체 설계 확산의 '검증 데이터' 수요를 겨냥한 첫 매출처. 계약 규모 미공개로 해외 계약 확대 여부가 관건."
+    }
+  ]
+}
