@@ -543,5 +543,278 @@
         "demand_driver": "제로트러스트·PQC(금융권)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-04T07:05+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "456010",
+        "name": "아이씨티케이",
+        "date": "2026-12-02",
+        "title": "전환청구권행사              (제5회차)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900553",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001450",
+        "name": "현대해상",
+        "date": "2026-12-01",
+        "title": "특수관계인으로부터부동산매수",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000259",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "032830",
+        "name": "삼성생명",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000146",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "032830",
+        "name": "삼성생명",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000140",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036570",
+        "name": "NC",
+        "date": "2026-12-02",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000396",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036570",
+        "name": "NC",
+        "date": "2026-12-01",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000092",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ZS",
+        "name": "지스케일러",
+        "date": "2026-12-02",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "S",
+        "name": "센티넬원",
+        "date": "2026-12-03",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/s-20261203.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NTSK",
+        "name": "넷스코프",
+        "date": "2026-12-02",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485434/ntsk-20261031.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NTSK",
+        "name": "넷스코프",
+        "date": "2026-12-02",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-20261202.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "RBRK",
+        "name": "루브릭",
+        "date": "2026-12-02",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "LAES",
+        "name": "SEALSQ",
+        "date": "2026-12-03",
+        "title": "해외기업 수시보고(6-K) — REPORT OF FOREIGN PRIVATE ISSUER",
+        "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026126260/ea0313985-6k_sealsq.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "LAES",
+        "name": "SEALSQ",
+        "date": "2026-12-02",
+        "title": "해외기업 수시보고(6-K) — REPORT OF FOREIGN PRIVATE ISSUER",
+        "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026126069/ea0314270-6k_sealsq.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 461.91,
+        "change_pct": 14.17,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 271.62,
+        "change_pct": 13.53,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 302.75,
+        "change_pct": 14.27,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 373.65,
+        "change_pct": 13.23,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "KR:203650": {
+        "symbol": "203650.KS",
+        "close": 3460.0,
+        "change_pct": 24.91,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:192250": {
+        "symbol": "192250.KS",
+        "close": 11420.0,
+        "change_pct": 29.92,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:456010": {
+        "symbol": "456010.KS",
+        "close": 36000.0,
+        "change_pct": 29.96,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:356680": {
+        "symbol": "356680.KS",
+        "close": 25850.0,
+        "change_pct": 29.9,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:232830": {
+        "symbol": "232830.KS",
+        "close": 3070.0,
+        "change_pct": 29.81,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "US:S": {
+        "symbol": "S",
+        "close": 26.58,
+        "change_pct": 3.71,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:NTSK": {
+        "symbol": "NTSK",
+        "close": 37.03,
+        "change_pct": 30.76,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:SAIL": {
+        "symbol": "SAIL",
+        "close": 27.46,
+        "change_pct": 17.65,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:RBRK": {
+        "symbol": "RBRK",
+        "close": 118.74,
+        "change_pct": 16.4,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:LAES": {
+        "symbol": "LAES",
+        "close": 3.53,
+        "change_pct": 17.28,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "KR:000810": {
+        "symbol": "000810.KS",
+        "close": 566000.0,
+        "change_pct": -0.7,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:001450": {
+        "symbol": "001450.KS",
+        "close": 36200.0,
+        "change_pct": 1.69,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:032830": {
+        "symbol": "032830.KS",
+        "close": 280000.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:005830": {
+        "symbol": "005830.KS",
+        "close": 162200.0,
+        "change_pct": 0.19,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "KR:036570": {
+        "symbol": "036570.KS",
+        "close": 188600.0,
+        "change_pct": -0.16,
+        "currency": "KRW",
+        "date": "12/03"
+      },
+      "US:ACN": {
+        "symbol": "ACN",
+        "close": 249.7,
+        "change_pct": 6.06,
+        "currency": "USD",
+        "date": "12/03"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 258.78,
+        "change_pct": -1.41,
+        "currency": "USD",
+        "date": "12/03"
+      }
+    },
+    "quotes_as_of": "12/03",
+    "notes": []
+  }
 }
