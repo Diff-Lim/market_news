@@ -1,0 +1,781 @@
+{
+  "published_at": "2026-12-05T06:35",
+  "industry": "semiconductor",
+  "title": "반도체 투자 브리핑",
+  "emoji": "💾",
+  "sources": [
+    "Focus Taiwan",
+    "GuruFocus",
+    "SemiEngineering",
+    "The Motley Fool",
+    "Tom's Hardware",
+    "TrendForce",
+    "Yahoo Finance",
+    "Yahoo Finance(Reuters)",
+    "디일렉",
+    "디지털데일리",
+    "전자신문",
+    "한국경제"
+  ],
+  "briefing": [
+    "오픈AI 매출 정체 보도 → 코스피 -5%, 삼성전자 -6.07%·SK하이닉스 -6.28%",
+    "미국 반도체 급락 → NVDA 약 -8%(10-Q 추가 지연 보도 겹침), AMD·AVGO 동반 급락",
+    "솔리다임 뉴욕 낸드 공장 철회 → SK하이닉스 미국·중국 투자 리스크 부각",
+    "낸드도 장기계약 확대·HBM 3사 인텔 패키징 검증 → 메모리 수요 가시성은 유지",
+    "다음 주 FOMC·브로드컴 실적(12/9), TSMC 11월 매출(12/10)이 반등 여부 가늠자"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스피(12/4)",
+      "value": "5,241.55 (-5.01%)",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120406586"
+    },
+    {
+      "label": "삼성전자(12/4)",
+      "value": "188,800원 (-6.07%)",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120406586"
+    },
+    {
+      "label": "SK하이닉스(12/4)",
+      "value": "1,253,000원 (-6.28%)",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120406586"
+    },
+    {
+      "label": "대만 가권지수(12/4)",
+      "value": "40,963.46 (-2.57%)",
+      "source": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/business/202612040013"
+    },
+    {
+      "label": "11월 반도체 수출",
+      "value": "629.8억달러 (+264.9%)",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026120411263672353"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "코스피 급락 속 -6.07% 마감. 첫 2000억불 수출의 탑 수상, 인텔 초대형 패키지 HBM 검증 포함.",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026120406586",
+        "https://www.etnews.com/20261204000169",
+        "https://www.etnews.com/20261204000307"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "-6.28% 마감. 솔리다임 뉴욕 낸드 공장 철회(ADR 7%대 하락), 낸드 2027~28년 캐파 50% 이상 장기계약.",
+      "article_urls": [
+        "https://hankyung.com/article/202612040890i",
+        "https://www.ddaily.co.kr/page/view/2026120410425349584",
+        "https://www.hankyung.com/article/2026120406586"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "10-Q 추가 지연 보도와 오픈AI 우려로 약 8% 급락. 상원 청문회 후 칩 위치추적 등 보안 조치 발표.",
+      "article_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-8-report-161715741.html",
+        "https://www.ddaily.co.kr/page/view/2026120408334227838",
+        "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "인텔이 메모리 3사 HBM 모두 검증. 중국 AI 모델은 KV캐시 절감·SSD 오프로딩으로 HBM 의존 축소 시도.",
+      "article_urls": [
+        "https://www.etnews.com/20261204000307",
+        "https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u-s-curbs-tighten/"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-09",
+      "event": "FOMC 결과 발표(미국 12/8~9, 한국시간 12/10 새벽)",
+      "tickers": [],
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "브로드컴 FY2026 4분기 실적(미국 장 마감 후, 한국시간 12/10 07:00 콜)",
+      "tickers": [
+        "AVGO"
+      ],
+      "source_url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "마이크론 351.6억달러 자사주 매입 개시 가능일",
+      "tickers": [
+        "MU"
+      ],
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/micron-sinks-6-report-openai-154533263.html"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "SEMICON Japan 2026 개막(~12/11, 도쿄)",
+      "tickers": [
+        "8035.T",
+        "6857.T"
+      ],
+      "source_url": "https://www.semi.org/en/semi-press-release/semicon-japan-2026-marks-50th-edition-with-launch-of-new-techleadersarena"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "TSMC 11월 매출 발표",
+      "tickers": [
+        "2330.TW"
+      ],
+      "source_url": "https://investor.tsmc.com/english/financial-calendar"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "마이크론 FY2027 1분기 실적(미국 장 마감 후, 한국시간 12/18 06:30)",
+      "tickers": [
+        "MU",
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://www.stocktitan.net/news/MU/micron-technology-to-report-fiscal-first-quarter-results-on-december-imh266bi5q2n.html"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "memory",
+      "title": "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락",
+      "url": "https://hankyung.com/article/202612040890i",
+      "source": "한국경제",
+      "time": "12/04 23:42",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "long",
+      "summary": "SK하이닉스 미국 자회사 솔리다임이 뉴욕주 450억달러(약 60조원) 규모 낸드 공장 계획을 철회(로이터 첫 보도). 미국 내 신공장 조건으로 걸었던 중국 다롄 팹 증설용 장비 수출 승인이 지연됐고, 낸드 수요 둔화도 배경. 트렌드포스는 지난달 낸드 전 제품 가격 하락, 2027년 공급과잉을 전망. 회사는 '구체적으로 확정된 계획은 없다'고 밝힘.",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미국 투자-중국 팹 장비 승인 연계가 막혔다는 점에서 수출통제 리스크가 재부각. 낸드 신규 증설 철회는 공급과잉 우려 완화 측면도 있어 해석이 엇갈림.",
+      "signals": {
+        "segment": "메모리(낸드)",
+        "capacity": "뉴욕 낸드 팹 450억달러 계획 철회",
+        "trade": "다롄 팹 장비 수출 승인 지연"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "엔비디아, 분기보고서(10-Q) 추가 지연 보도에 주가 8% 급락",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-8-report-161715741.html",
+      "source": "Yahoo Finance(Reuters)",
+      "time": "12/05 01:17",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "세마포는 엔비디아가 SEC 10-Q 제출을 다시 미룰 것이라고 보도(사유 미상). 분기 종료 10월 25일, 제출 기한은 종료 후 40일. 앞서 리스크 공시 검토로 한 차례 지연했고 CFO는 며칠 전 '거의 완료'라고 언급. 주가는 약 8% 하락. D.A.데이비슨은 추가 공시 때문일 가능성이 크고, 더 큰 위험은 과거 실적 정정이라고 평가.",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "수출통제 청문회 직후 공시 지연이 겹치며 거버넌스 할인이 커지는 국면. 실적 정정 여부가 확인될 때까지 AI 반도체 전반 변동성 요인.",
+      "signals": {
+        "segment": "팹리스(GPU)",
+        "trade": "대중 수출통제 청문회 직후"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아·오라클·마이크론·인텔·AMD·브로드컴이 일제히 급락한 이유",
+      "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/",
+      "source": "The Motley Fool",
+      "time": "12/05 01:44",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "WSJ는 오픈AI의 11월 말 연환산 매출이 약 500억달러로 두 달 전과 같고 내부 4분기 목표보다 20% 가까이 낮다고 보도. 이 소식에 오전장 AMD -8.35%, NVDA -8.34%, AVGO -7.70%, ORCL -8.10%, INTC -6.60%, MU -4.22%, 나스닥 -1.97%. 마이크론은 한 달간 시가총액 약 3분의 1을 잃은 상태.",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        },
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "Intel",
+          "market": "US",
+          "code": "INTC",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 매출이 투자 속도를 못 따라간다는 의구심이 AI 반도체 전반의 밸류에이션 부담으로 번짐. 12/9 브로드컴 실적이 수요 확인의 다음 시험대.",
+      "signals": {
+        "segment": "팹리스·메모리 전반"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"이번엔 진짜 반등인 줄\"…삼전닉스 급락에 개미들 '멘붕'",
+      "url": "https://www.hankyung.com/article/2026120406586",
+      "source": "한국경제",
+      "time": "12/04 18:03",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "코스피는 1.83% 상승 출발 후 11시께 반전해 5.01% 내린 5,241.55로 마감. 삼성전자 -6.07%(188,800원), SK하이닉스 -6.28%(1,253,000원). 오픈AI 매출 둔화 보도가 계기. 한화투자증권은 AI 수요 약화보다 모델 간 경쟁 문제로 보고 HBM 수요는 유지될 것으로 전망. 대신증권은 오라클·소프트뱅크 관련 자금조달 체인 리스크를 지적.",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전기",
+          "market": "KR",
+          "code": "009150",
+          "effect": "negative"
+        }
+      ],
+      "insight": "직전 랠리를 하루 만에 상당 부분 반납. 증권가는 HBM 수요 훼손보다 AI 모델 간 경쟁·심리 문제로 보는 시각.",
+      "signals": {
+        "segment": "메모리·HBM"
+      }
+    },
+    {
+      "category": "memory",
+      "title": "마이크론, 오픈AI 매출 부진 보도에 AI 지출 우려 재점화되며 6% 하락",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sinks-6-report-openai-154533263.html",
+      "source": "Yahoo Finance",
+      "time": "12/05 00:45",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "마이크론이 WSJ 보도에 약 6% 하락, 램리서치 -7%, KLA -6%. 마이크론은 FQ1 매출 615억달러, 조정 매출총이익률 86.25%를 가이던스로 제시했고 2027년 생산량의 75% 이상이 확약됐다고 밝힘. 351.6억달러 자사주 매입은 12월 9일부터 가능.",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "KLA",
+          "market": "US",
+          "code": "KLAC",
+          "effect": "negative"
+        }
+      ],
+      "insight": "2027년 물량 75% 이상 확약에도 주가가 AI 심리에 흔들리는 구간. 12/17 FQ1 실적이 국내 메모리주 방향의 핵심 확인 이벤트.",
+      "signals": {
+        "segment": "메모리",
+        "price": "2027년 생산량 75% 이상 확약"
+      }
+    },
+    {
+      "category": "memory",
+      "title": "HBM 이어 낸드까지 '장기계약 시대'… SK하이닉스, 2027~2028년 물량 절반 이상 선점",
+      "url": "https://www.ddaily.co.kr/page/view/2026120410425349584",
+      "source": "디지털데일리",
+      "time": "12/04 11:54",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "카운터포인트에 따르면 3분기 낸드 비트 출하는 전분기 대비 6% 증가했고, 주요 공급사는 2027~2028년 생산계획의 절반 이상을 장기계약(LTA)으로 확보. SK하이닉스는 14개 주요 고객과 2027·2028년 캐파의 50% 이상 장기계약. 샌디스크는 FY2028 비트 공급의 약 3분의 2를 계약. SK하이닉스는 청주 M17 낸드 신규 팹에 80조원 투자 예정.",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "낸드 현물가 하락에도 장기계약 비중이 높아 실적 가시성은 유지. 미국 낸드 공장 철회와 함께 보면 증설은 국내 위주로 재편되는 흐름.",
+      "signals": {
+        "segment": "메모리(낸드)",
+        "price": "2027~28년 물량 절반 이상 LTA",
+        "capacity": "청주 M17 낸드 팹 80조원"
+      }
+    },
+    {
+      "category": "foundry",
+      "title": "인텔, 초대형 AI 반도체 패키지 생산 돌입…삼성·SK하이닉스·마이크론 HBM 모두 검증",
+      "url": "https://www.etnews.com/20261204000307",
+      "source": "전자신문",
+      "time": "12/04 17:01",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "인텔이 레티클 약 9배(12cm×12cm) 크기, 실리콘 브리지 20개 이상으로 연결한 AI 칩 패키지 초기 생산에 들어감. 메모리 3사 HBM이 모두 검증됐다고 밝힘. EMIB-T는 첫 고객 테이프아웃을 마쳤고 내년부터 생산 확대. AWS·시스코·마이크로소프트로부터 패키징·테스트 수주.",
+      "tickers": [
+        {
+          "name": "Intel",
+          "market": "US",
+          "code": "INTC",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "TSMC CoWoS 외 대안 패키징 공급원이 늘어나 HBM 수요처가 다변화. 국내 메모리 2사 모두 공급망에 포함된 점이 긍정적.",
+      "signals": {
+        "segment": "후공정/패키징·HBM",
+        "capacity": "말레이시아 2027~28년 약 27억달러 투자 계획"
+      }
+    },
+    {
+      "category": "foundry",
+      "title": "테크인사이츠 \"내년도 첨단 패키징 공급 부족...PLP 2029년 이후 양산\"",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66378",
+      "source": "디일렉",
+      "time": "12/04 16:08",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "테크인사이츠는 패키지 대형화로 웨이퍼당 칩 수가 줄어 AI 칩 첨단 패키징 공급 부족이 2027년까지 이어질 것으로 전망. 인터포저 크기는 엔비디아 루빈 약 3.4배, AMD MI400 약 5.5배 레티클로 확대. 패널레벨패키징(PLP)은 2028년 하반기 초기 생산, 2029년 본격 양산 예상. 삼성·인텔이 TSMC의 세컨드 소스 후보로 거론.",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "패키징 병목 장기화는 TSMC 가격 결정력과 후공정 장비 수요에 우호적. 삼성의 세컨드 소스 진입 여부가 파운드리 재평가 변수.",
+      "signals": {
+        "segment": "후공정/패키징",
+        "capacity": "CoWoS 부족 2027년까지 지속 전망"
+      }
+    },
+    {
+      "category": "market",
+      "title": "AI 메모리가 끌어올린 수출 1조달러…삼성전자 첫 '2000억불 탑'",
+      "url": "https://www.etnews.com/20261204000169",
+      "source": "전자신문",
+      "time": "12/04 12:16",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "1~11월 수출은 1조518억달러(+64%), 반도체 수출은 4,597억달러(+201%). 월간 반도체 수출은 1분기 평균 262억달러에서 11월 630억달러로 확대. 무역의 날 기념식에서 삼성전자가 처음으로 2000억불 수출의 탑을, SK하이닉스는 700억불 탑을 받음.",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "수출 데이터상 메모리 업황은 여전히 강세. 주가 급락과 펀더멘털 지표 간 괴리가 커진 상태.",
+      "signals": {
+        "segment": "메모리·HBM"
+      }
+    },
+    {
+      "category": "equipment",
+      "title": "ISC, '1억불 수출의 탑' 수상",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66405",
+      "source": "디일렉",
+      "time": "12/04 22:32",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "ISC가 무역의 날 1억불 수출의 탑을 받음. 2025년 7월~2026년 6월 수출은 1억2,805만달러. 실리콘 러버 테스트 소켓을 AI 데이터센터 GPU·서버 CPU·ASIC으로 확대하고 미국·중국·대만·일본 고객 공급을 넓히는 중. 직전 수출의 탑은 2018년 7천만불.",
+      "tickers": [
+        {
+          "name": "ISC",
+          "market": "KR",
+          "code": "095340",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 가속기용 테스트 소켓 수출이 실적으로 확인된 사례. 신임 대표 체제(전 SK하이닉스 부사장)와 함께 고객 다변화 지속 여부를 볼 만함.",
+      "signals": {
+        "segment": "소재·부품(테스트 소켓)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "\"고객의 고객까지 뚫렸다\"…엔비디아, 칩 위치 추적 기술로 우회 반입 막을까",
+      "url": "https://www.ddaily.co.kr/page/view/2026120408334227838",
+      "source": "디지털데일리",
+      "time": "12/04 08:34",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "젠슨 황은 상원 은행위 청문회에서 칩 유출이 직접 출하가 아닌 서버업체·리셀러 단계에서 일어났다고 설명. 엔비디아는 청문회 후 출하 칩의 신원·위치를 확인하는 'Fleet Intelligence' 중심 4대 보안 조치를 발표. FY2025 싱가포르 매출은 약 240억달러(전체의 약 18%). 상원은 올해 NDAA에 수출통제 조항을 검토 중.",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "NDAA 수출통제 조항이 구체화되면 아시아 경유 매출에 영향. 칩 추적 도입은 규제 리스크 완화 시도지만 비용·판매 제약 요인.",
+      "signals": {
+        "segment": "팹리스(GPU)",
+        "trade": "NDAA 수출통제 조항 검토, 칩 위치추적 도입"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "미 상원의원들, 청문회서 젠슨 황 칩 밀반출 추궁…\"오직 엔비디아 이익만 우선\"",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned",
+      "source": "Tom's Hardware",
+      "time": "12/04 23:16",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "summary": "젠슨 황은 12월 3일 상원 은행위에서 3시간 넘게 AI 칩 수출·밀반출·수출통제 준수에 대해 증언. 앞서 12월 1일 하원 중국특위 비공개 조사도 약 12시간 진행. 팀 스콧 위원장은 국가안보가 위협받았다고 했고, 워런 의원은 투자자와 규제당국을 오도했을 수 있다고 비판.",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "의회 압박이 입법(수출통제 강화)으로 이어질지가 관건. 대중 판매 기대는 사실상 낮춰 잡아야 하는 환경.",
+      "signals": {
+        "trade": "상원 청문회, 대중 수출통제 강화 압력"
+      }
+    },
+    {
+      "category": "market",
+      "title": "대만 가권지수, 미국 수출통제 강화 우려에 1,000포인트 넘게 급락",
+      "url": "https://focustaiwan.tw/business/202612040013",
+      "source": "Focus Taiwan",
+      "time": "12/04 17:19",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "가권지수가 1,079.63포인트(-2.57%) 내린 40,963.46으로 마감. TSMC -2.38%(NT$2,260), 미디어텍 -3.63%, 난야 -2.85%, ASE -1.53%. 젠슨 황 청문회 이후 미국 AI 칩 수출통제 강화 우려와 차익실현이 원인. 외국인 순매도 412.2억 대만달러.",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "negative"
+        },
+        {
+          "name": "MediaTek",
+          "market": "GLOBAL",
+          "code": "2454.TW",
+          "effect": "negative"
+        },
+        {
+          "name": "Nanya Technology",
+          "market": "GLOBAL",
+          "code": "2408.TW",
+          "effect": "negative"
+        }
+      ],
+      "insight": "수출통제 우려가 대만 AI 공급망 전반으로 확산. 12/10 TSMC 11월 매출이 펀더멘털 확인 지점.",
+      "signals": {
+        "trade": "미국 AI 칩 수출통제 강화 우려"
+      }
+    },
+    {
+      "category": "market",
+      "title": "도쿄 반도체주, 오픈AI 우려에 하락…어드밴테스트 5.83%↓",
+      "url": "https://www.gurufocus.com/news/9240450/advantest-stocks-fall-583-as-tokyo-chip-names-slide-on-openai-doubts",
+      "source": "GuruFocus",
+      "time": "12/05 03:31",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "어드밴테스트가 12/4 도쿄 증시에서 5.83% 내린 27,950엔으로 마감. 오픈AI 매출 우려로 도쿄 반도체주가 동반 약세. 회사의 FY2026 전망은 매출 1조8,630억엔(+65.1%), 영업이익 9,670억엔으로 7월 전망 대비 상향된 상태.",
+      "tickers": [
+        {
+          "name": "Advantest",
+          "market": "GLOBAL",
+          "code": "6857.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "상향된 실적 전망과 무관하게 AI 심리에 동조화. 테스트 장비는 HBM·GPU 출하와 직결돼 국내 테스트 밸류체인(ISC·리노공업)과 함께 볼 만함.",
+      "signals": {
+        "segment": "장비(테스터)"
+      }
+    },
+    {
+      "category": "equipment",
+      "title": "중국 장비업체 수주 가시성 80주 넘어…부품 부족에 납품은 지연",
+      "url": "https://www.trendforce.com/news/2026/12/04/news-chinese-chip-tool-makers-order-visibility-reportedly-tops-80-weeks-but-parts-shortages-stall-deliveries/",
+      "source": "TrendForce",
+      "time": "12/04 12:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "일부 중국 장비업체 수주 가시성이 80주를 넘고 수주잔고는 1,000억위안에 근접(나우라 약 850억위안). AMAT·ASML·램리서치·TEL·KLA는 2028년 공급계약을 마무리 중이며 일부는 2029년 주문도 논의. 장비가치 약 2%인 질량유량제어기(MFC)가 병목으로, 호리바 일부 모델 리드타임 최대 100주.",
+      "tickers": [
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "positive"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "positive"
+        },
+        {
+          "name": "Tokyo Electron",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "positive"
+        },
+        {
+          "name": "HORIBA",
+          "market": "GLOBAL",
+          "code": "6856.T",
+          "effect": "positive"
+        },
+        {
+          "name": "MKS",
+          "market": "US",
+          "code": "MKSI",
+          "effect": "positive"
+        }
+      ],
+      "insight": "글로벌 장비 수요가 2028년까지 확약되는 흐름. 다만 부품 병목으로 매출 인식이 2027~28년으로 밀릴 수 있어 분기 실적 변동성 요인.",
+      "signals": {
+        "segment": "장비",
+        "capacity": "장비사 2028년 공급계약 마무리, MFC 리드타임 100주"
+      }
+    },
+    {
+      "category": "others",
+      "title": "반도체 산업 주간 리뷰: TSMC 미국 팹 추가 착공, 엔테그리스 CMP 패드 증설 등",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
+      "source": "SemiEngineering",
+      "time": "12/04 17:01",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "TSMC는 이달 피닉스 추가 팹 착공을 계획하고 텍사스 브라조스 카운티 226억달러 2나노 이하 팹에 세제혜택을 신청. 엔테그리스는 HBM4+·DRAM·낸드용 CMP 패드 캐파를 두 배 이상 확대(2027년 하반기 초기 생산). KLA는 싱가포르 첨단패키징 공정제어 시설을 두 배로 확대. WSTS는 2026년 메모리 매출 345% 증가, 첫 1조달러 돌파를 전망.",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        },
+        {
+          "name": "Entegris",
+          "market": "US",
+          "code": "ENTG",
+          "effect": "positive"
+        },
+        {
+          "name": "KLA",
+          "market": "US",
+          "code": "KLAC",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국 내 첨단공정·패키징 투자가 계속 확대돼 장비·소재 수요의 장기 가시성을 뒷받침.",
+      "signals": {
+        "segment": "파운드리·소재",
+        "capacity": "TSMC 텍사스 226억달러 팹 검토, 엔테그리스 CMP 패드 2배 증설"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "미니맥스 2.74조 파라미터 M4, 중국산 칩으로 구동…딥시크도 화웨이 어센드 지원 확대",
+      "url": "https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u-s-curbs-tighten/",
+      "source": "TrendForce",
+      "time": "12/04 12:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "summary": "미니맥스 M4 모델이 화웨이 어센드 950DT와 알리바바 T-Head 칩에서 구동되며, 토큰당 KV캐시 메모리를 75% 줄이고 일부를 SSD로 넘겨 HBM 의존도를 낮춤. 11월 19일 시행된 미국 신규 규정은 중국의 첨단 컴퓨팅 원격 접근 등을 제한. 화웨이는 어센드 950DT 슈퍼노드 대량 공급을 2026년 말~2027년 초로 제시.",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Alibaba",
+          "market": "US",
+          "code": "BABA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국의 자체 칩 생태계가 빨라져 엔비디아 중국 매출 회복 여지는 축소. HBM 절감·SSD 오프로딩은 메모리 믹스 변화 신호.",
+      "signals": {
+        "trade": "미국 신규 원격접근 제한(11/19)",
+        "segment": "AI 가속기·메모리"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "마벨, 네이티브 UALink 스위치 개발 중단…\"네트워킹에선 결국 이더넷이 이긴다\"",
+      "url": "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call",
+      "source": "Tom's Hardware",
+      "time": "12/04 21:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "마벨은 주요 고객이 이더넷 기반 스케일업을 택해 네이티브 UALink 스위치 개발을 중단. 첫 이더넷 스케일업 스위치 매출은 이르면 2027년. 3분기 매출 31.55억달러(+52%), 다음 분기 가이던스 39억달러. 아스테라랩스가 사실상 유일한 독립 UALink 스위치 업체로 남음.",
+      "tickers": [
+        {
+          "name": "Marvell",
+          "market": "US",
+          "code": "MRVL",
+          "effect": "mixed"
+        },
+        {
+          "name": "Astera Labs",
+          "market": "US",
+          "code": "ALAB",
+          "effect": "negative"
+        },
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "positive"
+        }
+      ],
+      "insight": "스케일업 표준 경쟁에서 이더넷 우위가 굳어지는 흐름으로 브로드컴에 우호적, UALink 진영에는 부담.",
+      "signals": {
+        "segment": "팹리스(네트워킹)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"AI 투자금 2028년부터 본격 회수\"…삼성전자·SK하이닉스 수혜 전망",
+      "url": "https://www.ddaily.co.kr/page/view/2026120411263672353",
+      "source": "디지털데일리",
+      "time": "12/04 13:38",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "KB증권은 AI 서버 회수기간 2~3년을 가정해 빅테크가 2028년부터 AI 인프라 투자를 회수할 것으로 분석. 글로벌 AI 투자는 올해 1조달러, 내년 1.4조달러, 2028년 1.8조달러, 2029년 2.2조달러로 추정. 11월 반도체 수출은 629.8억달러(+264.9%)로 월간 최대. 업종 최선호주로 삼성전자·SK하이닉스 유지.",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "같은 날 오픈AI 매출 정체 보도로 '투자 회수' 논쟁이 정면으로 부딪힌 상황. AI 투자 지속성이 메모리주 핵심 변수.",
+      "signals": {
+        "segment": "메모리·HBM"
+      }
+    }
+  ]
+}
