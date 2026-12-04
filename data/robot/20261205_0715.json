@@ -1,48 +1,695 @@
 {
- "published_at": "2026-12-05T07:15",
- "industry": "robot",
- "title": "로봇 투자 브리핑",
- "emoji": "🦾",
- "sources": ["서울경제","서울신문","Yahoo Finance","그린포스트코리아","한국경제","전자신문","뉴스탭","아주경제","디지털투데이","Robotics & Automation News"],
- "briefing": [
-  "오픈AI 매출 둔화 보도發 AI 매도 → 레인보우 -14%·로보티즈 -12% 등 로봇주 급락",
-  "한 달 72% 급등 뒤 차익실현 성격, 개별 악재 공시는 없음 → 변동성 확대 국면",
-  "테슬라 옵티머스 V3 공개 8개월 지연·일정 미제시 → TSLA·휴머노이드 부품주 기대 조정",
-  "정부 2027년부터 공공 AI 로봇 조달 3,100억원 → 국산 로봇·부품사 수요 기반",
-  "삼성자산운용 에스피지·휴림로봇 지분 확대 공시 → 로봇 ETF 자금 유입 흔적"
- ],
- "market_snapshot": [
-  {"label":"코스닥 (12/04 종가)","value":"711.39 (-5.92%)","source":"서울신문","url":"https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"},
-  {"label":"레인보우로보틱스 (12/04 종가)","value":"512,000원 (-14.09%)","source":"서울신문","url":"https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"},
-  {"label":"로보티즈 (12/04 종가)","value":"265,500원 (-11.94%)","source":"서울신문","url":"https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"}
- ],
- "watchlist_notes": [
-  {"name":"NVIDIA","note":"GTC 워싱턴(12/1)에서 공개한 휴머노이드 모델 GR00T 2, IGX Thor 안전인증, 애자일로봇과의 연구용 휴머노이드 등이 국내에서 재조명됨. 윈도우 안 새 로봇 발표는 없음","article_urls":["https://www.newstap.co.kr/news/articleView.html?idxno=338984"]}
- ],
- "events": [
-  {"date":"2026-12-06","event":"IEEE-RAS Humanoids 2026 학회 개막(미국 산타클라라, 12/6~9, 로보티즈 참가)","tickers":["108490"],"source_url":"https://www.newstap.co.kr/news/articleView.html?idxno=339041"},
-  {"date":"2026-12-07","event":"중국 주하이 에어쇼 개막(12/7~13, 군사용 휴머노이드·4족로봇 시연 관심)","tickers":["9880.HK"],"source_url":"https://www.segye.com/newsView/20261204511993"},
-  {"date":"2026-12-09","event":"큐렉소 기관투자자 대상 IR(14:00, 3분기 실적·사업 전망)","tickers":["060280"],"source_url":"https://vegannews.co.kr/news/article.html?no=416020"}
- ],
- "requests": [],
- "filings": [
-  {"market":"KR","code":"058610","name":"에스피지","date":"2026-12-04","title":"주식등의대량보유상황보고서(약식) – 삼성자산운용 5.03%→6.21%","url":"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000394"},
-  {"market":"KR","code":"090710","name":"휴림로봇","date":"2026-12-04","title":"주식등의대량보유상황보고서(약식) – 삼성자산운용 신규 5.08%","url":"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000354"},
-  {"market":"KR","code":"319400","name":"현대무벡스","date":"2026-12-04","title":"임원ㆍ주요주주특정증권등소유상황보고서 – 현대엘리베이터 22만주 감소(48.68%)","url":"https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000345"}
- ],
- "articles": [
-  {"category":"market","title":"한 달 새 72% 뛰더니…AI 악재 속 로봇株도 '와르르' [이런국장 저런주식]","url":"https://m.sedaily.com/article/20122845","summary":"오픈AI 매출 성장 둔화 보도와 단기 급등 후 차익실현이 겹쳐 12/4 오후 2시 기준 레인보우로보틱스 -12.58%, 로보티즈 -10.28%, 하이젠알앤엠 -9.21%, 에스피지 -9.27%, 로보스타 -7.67%. 레인보우는 한 달간 71.76% 올랐고, 삼성전자의 CES 2027 휴머노이드 공개 기대가 상승 배경. 유진투자증권은 2027년을 '실적 입증기'로 전망.","source":"서울경제","time":"12/04 14:13","region":"KR","importance":3,"impact":"negative","horizon":"short","tickers":[{"name":"레인보우로보틱스","market":"KR","code":"277810","effect":"negative"},{"name":"로보티즈","market":"KR","code":"108490","effect":"negative"},{"name":"하이젠알앤엠","market":"KR","code":"160190","effect":"negative"},{"name":"에스피지","market":"KR","code":"058610","effect":"negative"},{"name":"로보스타","market":"KR","code":"090360","effect":"negative"}],"insight":"개별 악재 없이 AI 매크로 우려와 차익실현으로 빠진 하락이라 테마 수급에 좌우되는 국면. 2027년 실적 입증 여부가 다음 방향을 가를 변수.","signals":{"segment":"휴머노이드·부품"}},
-  {"category":"market","title":"[마감시황]코스닥, 5.92% 급락한 711.39 마감…기관 매도에 로봇·반도체·이차전지 약세","url":"https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202","summary":"코스닥이 5.92% 내린 711.39에 마감. 기관이 4,328억원 순매도했고 장중 매도 사이드카 발동. 로봇주 약세가 반도체·이차전지로 번졌다고 설명. 레인보우로보틱스는 14.09% 내린 51만2,000원, 로보티즈는 11.94% 내린 26만5,500원에 마감.","source":"서울신문","time":"12/04 15:53","region":"KR","importance":2,"impact":"negative","horizon":"short","tickers":[{"name":"레인보우로보틱스","market":"KR","code":"277810","effect":"negative"},{"name":"로보티즈","market":"KR","code":"108490","effect":"negative"}],"insight":"기관 매도가 하락을 주도해 코스닥 고밸류 로봇주의 수급 부담이 드러남. 단기 변동성 확대에 유의할 구간."},
-  {"category":"humanoid","title":"테슬라 옵티머스 V3, 8개월 지연에도 머스크는 공개 시점 함구","url":"https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html","summary":"테슬라가 목표(2026년 1분기)보다 약 8개월 늦어진 옵티머스 V3를 아직 공개하지 않았고 일정도 제시하지 않음. 주주총회에도 등장하지 않음. 머스크는 2027년 4분기께 대량생산을 예상, 프리몬트 라인 설계 용량은 연 100만대, 외부 인도는 2027년 말 예상. AI5 칩 양산도 2027년 2분기로 지연.","source":"Yahoo Finance","time":"12/05 02:09","region":"US","importance":3,"impact":"negative","horizon":"mid","tickers":[{"name":"Tesla","market":"US","code":"TSLA","effect":"negative"}],"insight":"휴머노이드 대장주의 양산 시계가 2027년 말로 밀리면서 옵티머스 부품 공급 기대에 기댄 관련주의 실적 반영 시점도 늦어질 수 있음.","signals":{"segment":"휴머노이드","mass_production":"V3 공개 미정, 대량생산 2027년 4분기 예상, 외부 인도 2027년 말"}},
-  {"category":"policy","title":"정부, 4년 내 로봇 1.5만대 공공에 투입··· 삼성·현대차·LG 등에 '단비'","url":"https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308258","summary":"2027년부터 여러 부처가 3,100억원 규모로 AI 로봇을 공공 조달. 12/3 확정된 2027년 예산에서 지능형 로봇 보급 예산이 567억원→809억원(+42.3%), R&D 410억원 신설. 2030년까지 AI 로봇 20만대 보급 목표 중 공공 1.5만대. 산업부는 연말 공공 보급 가이드라인 발표 예정.","source":"그린포스트코리아","time":"12/04 16:05","region":"KR","importance":2,"impact":"positive","horizon":"long","tickers":[{"name":"삼성전자","market":"KR","code":"005930","effect":"positive"},{"name":"LG전자","market":"KR","code":"066570","effect":"positive"},{"name":"레인보우로보틱스","market":"KR","code":"277810","effect":"positive"}],"insight":"예산이 확정된 공공 수요라 국산 로봇·액추에이터·감속기 업체에 안정적 초기 매출처가 될 수 있음. 연말 가이드라인의 국산화 조건이 수혜 범위를 가를 것.","signals":{"customer":"정부 공공조달 3,100억원(2027~), 공공 1.5만대","component":"액추에이터·감속기·센서"}},
-  {"category":"policy","title":"中, 휴머노이드 로봇 규제 강화…정서적 의존 차단","url":"https://www.hankyung.com/article/202612048817i","summary":"중국 공업정보화부가 휴머노이드의 정서적 의존을 막는 규정 초안을 공개하고 1주간 의견수렴. 신체 접촉 전 동의, 감정 교류 끄기 스위치, 로봇임을 주기적으로 고지 등. 올해 중국 생산은 10만대를 넘을 전망이며 유비테크는 홍콩에서 1.2% 하락. 분석가들은 내년 중반까지 업계 신규 IPO가 없을 것으로 봄.","source":"한국경제","time":"12/04 08:20","region":"GLOBAL","importance":2,"impact":"negative","horizon":"mid","tickers":[{"name":"유비테크","market":"GLOBAL","code":"9880.HK","effect":"negative"}],"insight":"수출통제(12/29)에 이어 내수 서비스형 휴머노이드에도 규제가 붙어 중국 업체의 사업 확장 속도와 IPO 일정에 부담.","signals":{"segment":"휴머노이드(서비스·동반형)"}},
-  {"category":"tech","title":"모셔널, 美 라스베이거스서 로보택시 상업 운행 개시","url":"https://www.etnews.com/20261204000111","summary":"현대차그룹 자율주행 합작사 모셔널이 우버 앱으로 라스베이거스에서 운전자 없는 로보택시 상업 운행을 시작. 아이오닉5 기반으로 FMVSS 인증 획득. 초기 12대 미만으로 운행하고 수개월에 걸쳐 확대 계획. 현지 자율주행 시험주행은 100만마일.","source":"전자신문","time":"12/04 10:42","region":"US","importance":2,"impact":"positive","horizon":"long","tickers":[{"name":"현대차","market":"KR","code":"005380","effect":"positive"},{"name":"Uber","market":"US","code":"UBER","effect":"positive"}],"insight":"초기 규모는 작지만 현대차그룹의 피지컬 AI(자율주행) 사업이 상업 매출 단계에 진입했다는 의미.","signals":{"segment":"자율주행 모빌리티","customer":"우버 플랫폼, 초기 12대 미만"}},
-  {"category":"tech","title":"보스턴다이나믹스 인터뷰: 로봇으로 '가장 힘들고 부상 많은 작업' 해결","url":"https://roboticsandautomationnews.com/2026/12/04/interview-with-boston-dynamics-using-robots-to-tackle-the-hardest-most-injury-prone-work/108079/","summary":"보스턴다이나믹스 물류로봇 Stretch 누적 처리량이 5천만 박스를 돌파. Gen2는 시간당 최대 1,000케이스 처리, 고객 ROI 약 2년, 설치 최소 2주. 고객사로 DHL, Arvato 언급.","source":"Robotics & Automation News","time":"12/04 22:26","region":"US","importance":1,"impact":"positive","horizon":"long","tickers":[{"name":"현대차","market":"KR","code":"005380","effect":"positive"}],"insight":"현대차그룹이 지배하는 보스턴다이나믹스의 물류로봇이 대형 고객 기반 실사용 단계로, 휴머노이드 외 매출원이 쌓이고 있음.","signals":{"segment":"물류","customer":"DHL, Arvato"}},
-  {"category":"tech","title":"AI 혁신, 이제 물리적 세계로…엔비디아, 휴머노이드·로봇 칩 대거 공개","url":"https://www.newstap.co.kr/news/articleView.html?idxno=338984","summary":"엔비디아가 GTC 워싱턴(12/1 현지)에서 휴머노이드 오픈모델 GR00T 2(시연 5회 학습으로 특정 작업 성공률 95%), Alpamayo 2 Edge, TÜV 라인란드 안전인증을 받은 IGX Thor, 애자일로봇과 만든 연구용 휴머노이드 Agile ONE SN(2027년 초)을 소개.","source":"뉴스탭","time":"12/04 17:39","region":"US","importance":2,"impact":"positive","horizon":"long","tickers":[{"name":"NVIDIA","market":"US","code":"NVDA","effect":"positive"}],"insight":"안전인증 받은 로봇용 컴퓨팅과 오픈 파운데이션 모델로 엔비디아가 로봇 플랫폼 표준을 선점하려는 흐름. 발표는 12/1로 새 소식은 아님.","signals":{"component":"로봇 AI 모델(GR00T 2), IGX Thor 칩"}},
-  {"category":"tech","title":"사람의 움직임으로 로봇 가르친다… 무빈·로보티즈, 휴머노이드 학습 데이터 공동 구축","url":"https://www.newstap.co.kr/news/articleView.html?idxno=339041","summary":"라이다 기반 모션데이터 기업 무빈과 로보티즈가 휴머노이드 학습 데이터 구축 MOU를 체결. 무빈의 무마커 3D 모션캡처 데이터를 로보티즈 휴머노이드(AI Worker 등)에 적용해 검증하고 학습데이터 온라인 라이브러리를 함께 만듦. 두 회사는 IEEE Humanoids 2026에 참가.","source":"뉴스탭","time":"12/04 16:27","region":"KR","importance":1,"impact":"positive","horizon":"long","tickers":[{"name":"로보티즈","market":"KR","code":"108490","effect":"positive"}],"insight":"MOU 단계라 실적 영향은 제한적. 휴머노이드 학습 데이터 확보 경쟁에 국내 업체도 대응 중이라는 정도로 참고.","signals":{"segment":"휴머노이드","component":"로봇 학습 데이터"}},
-  {"category":"earnings","title":"현대무벡스, '7000만불 수출의 탑' 수상…글로벌 시장 공략 가속","url":"https://www.ajunews.com/view/20261204143648700","summary":"현대무벡스가 무역의 날에 7천만불 수출의 탑을 수상(2022년 3천만불 이후 4년 만). 2025.7~2026.6 수출은 약 9,676만달러로 86% 증가. 지난해 미국 수출이 약 9,478만달러로 전체의 71.4%. R&D 비용은 2023년 34억원에서 지난해 64억원으로 증가.","source":"아주경제","time":"12/04 14:40","region":"KR","importance":1,"impact":"positive","horizon":"mid","tickers":[{"name":"현대무벡스","market":"KR","code":"319400","effect":"positive"}],"insight":"미국 물류자동화 수출이 성장을 이끄는 구조 확인. 같은 날 최대주주 현대엘리베이터의 소량 지분 매도 공시도 함께 볼 필요.","signals":{"segment":"물류","customer":"미국 수출 비중 71.4%"}},
-  {"category":"capital","title":"휴림로봇, 주주 삼성자산운용 측 주식등 보유 비율 5.08%p 증가","url":"https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=720737","summary":"삼성자산운용이 11/27 기준 휴림로봇 609만4,086주(5.08%)를 보유했다고 신규 보고. 목적은 단순투자로 ETF 설정·환매에 따른 것. 휴림로봇은 12/4 오후 4시 기준 6,690원으로 7.47% 하락.","source":"디지털투데이","time":"12/04 16:02","region":"KR","importance":1,"impact":"neutral","horizon":"short","tickers":[{"name":"휴림로봇","market":"KR","code":"090710","effect":"neutral"}],"insight":"로봇 테마 ETF 자금 유입에 따른 기계적 지분 확대로, 기업 가치 판단보다는 패시브 수급 신호로 보는 게 맞음."},
-  {"category":"tech","title":"오므론, 차세대 LD 시리즈 자율이동로봇 출시","url":"https://roboticsandautomationnews.com/2026/12/04/omron-launches-new-generation-of-ld-series-autonomous-mobile-robots/108072/","summary":"오므론 로보틱스가 차세대 AMR LD-150/LD-300 주문을 개시. 가반하중 150/300kg으로 이전 세대 대비 최대 2.5배, 무선 충전 최소 18분, ISO 5 클린룸 대응. 반도체·자동차·전자 공장 겨냥. 미주·유럽 먼저 주문 접수, 출하는 2027년 1월부터.","source":"Robotics & Automation News","time":"12/04 21:45","region":"GLOBAL","importance":1,"impact":"neutral","horizon":"mid","tickers":[{"name":"오므론","market":"GLOBAL","code":"6645.T","effect":"positive"}],"insight":"반도체 클린룸용 AMR 경쟁이 심해지는 흐름. 국내 물류로봇 업체엔 경쟁 요인.","signals":{"segment":"물류(AMR)","mass_production":"2027년 1월 출하"}},
-  {"category":"deal","title":"BD·딜리전트 로보틱스, 병원 약국 업무 로봇 자동화 모색","url":"https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075","summary":"BD와 Serve Robotics 자회사 Diligent Robotics가 Moxi 로봇이 BD Pyxis 자동조제 시스템 사이에서 의약품을 운반하는 병원 약국 자동화 콘셉트를 ASHP 학회(12/6~9)에서 시연할 예정. 상용 제품 발표가 아닌 탐색 단계로 명시.","source":"Robotics & Automation News","time":"12/04 21:54","region":"US","importance":1,"impact":"positive","horizon":"long","tickers":[{"name":"Serve Robotics","market":"US","code":"SERV","effect":"positive"},{"name":"Becton Dickinson","market":"US","code":"BDX","effect":"neutral"}],"insight":"의료 서비스로봇의 대형 의료기기사 협업 사례지만 탐색 단계라 매출 연결은 아직 불확실.","signals":{"segment":"의료/서비스","customer":"BD(탐색 단계)"}}
- ]
+  "published_at": "2026-12-05T07:15",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "서울경제",
+    "서울신문",
+    "Yahoo Finance",
+    "그린포스트코리아",
+    "한국경제",
+    "전자신문",
+    "뉴스탭",
+    "아주경제",
+    "디지털투데이",
+    "Robotics & Automation News"
+  ],
+  "briefing": [
+    "오픈AI 매출 둔화 보도發 AI 매도 → 레인보우 -14%·로보티즈 -12% 등 로봇주 급락",
+    "한 달 72% 급등 뒤 차익실현 성격, 개별 악재 공시는 없음 → 변동성 확대 국면",
+    "테슬라 옵티머스 V3 공개 8개월 지연·일정 미제시 → TSLA·휴머노이드 부품주 기대 조정",
+    "정부 2027년부터 공공 AI 로봇 조달 3,100억원 → 국산 로봇·부품사 수요 기반",
+    "삼성자산운용 에스피지·휴림로봇 지분 확대 공시 → 로봇 ETF 자금 유입 흔적"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스닥 (12/04 종가)",
+      "value": "711.39 (-5.92%)",
+      "source": "서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"
+    },
+    {
+      "label": "레인보우로보틱스 (12/04 종가)",
+      "value": "512,000원 (-14.09%)",
+      "source": "서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"
+    },
+    {
+      "label": "로보티즈 (12/04 종가)",
+      "value": "265,500원 (-11.94%)",
+      "source": "서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "GTC 워싱턴(12/1)에서 공개한 휴머노이드 모델 GR00T 2, IGX Thor 안전인증, 애자일로봇과의 연구용 휴머노이드 등이 국내에서 재조명됨. 윈도우 안 새 로봇 발표는 없음",
+      "article_urls": [
+        "https://www.newstap.co.kr/news/articleView.html?idxno=338984"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-06",
+      "event": "IEEE-RAS Humanoids 2026 학회 개막(미국 산타클라라, 12/6~9, 로보티즈 참가)",
+      "tickers": [
+        "108490"
+      ],
+      "source_url": "https://www.newstap.co.kr/news/articleView.html?idxno=339041"
+    },
+    {
+      "date": "2026-12-07",
+      "event": "중국 주하이 에어쇼 개막(12/7~13, 군사용 휴머노이드·4족로봇 시연 관심)",
+      "tickers": [
+        "9880.HK"
+      ],
+      "source_url": "https://www.segye.com/newsView/20261204511993"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "큐렉소 기관투자자 대상 IR(14:00, 3분기 실적·사업 전망)",
+      "tickers": [
+        "060280"
+      ],
+      "source_url": "https://vegannews.co.kr/news/article.html?no=416020"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "058610",
+      "name": "에스피지",
+      "date": "2026-12-04",
+      "title": "주식등의대량보유상황보고서(약식) – 삼성자산운용 5.03%→6.21%",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000394"
+    },
+    {
+      "market": "KR",
+      "code": "090710",
+      "name": "휴림로봇",
+      "date": "2026-12-04",
+      "title": "주식등의대량보유상황보고서(약식) – 삼성자산운용 신규 5.08%",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000354"
+    },
+    {
+      "market": "KR",
+      "code": "319400",
+      "name": "현대무벡스",
+      "date": "2026-12-04",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서 – 현대엘리베이터 22만주 감소(48.68%)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000345"
+    }
+  ],
+  "articles": [
+    {
+      "category": "market",
+      "title": "한 달 새 72% 뛰더니…AI 악재 속 로봇株도 '와르르' [이런국장 저런주식]",
+      "url": "https://m.sedaily.com/article/20122845",
+      "summary": "오픈AI 매출 성장 둔화 보도와 단기 급등 후 차익실현이 겹쳐 12/4 오후 2시 기준 레인보우로보틱스 -12.58%, 로보티즈 -10.28%, 하이젠알앤엠 -9.21%, 에스피지 -9.27%, 로보스타 -7.67%. 레인보우는 한 달간 71.76% 올랐고, 삼성전자의 CES 2027 휴머노이드 공개 기대가 상승 배경. 유진투자증권은 2027년을 '실적 입증기'로 전망.",
+      "source": "서울경제",
+      "time": "12/04 14:13",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "negative"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "negative"
+        },
+        {
+          "name": "하이젠알앤엠",
+          "market": "KR",
+          "code": "160190",
+          "effect": "negative"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "negative"
+        },
+        {
+          "name": "로보스타",
+          "market": "KR",
+          "code": "090360",
+          "effect": "negative"
+        }
+      ],
+      "insight": "개별 악재 없이 AI 매크로 우려와 차익실현으로 빠진 하락이라 테마 수급에 좌우되는 국면. 2027년 실적 입증 여부가 다음 방향을 가를 변수.",
+      "signals": {
+        "segment": "휴머노이드·부품"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[마감시황]코스닥, 5.92% 급락한 711.39 마감…기관 매도에 로봇·반도체·이차전지 약세",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500202",
+      "summary": "코스닥이 5.92% 내린 711.39에 마감. 기관이 4,328억원 순매도했고 장중 매도 사이드카 발동. 로봇주 약세가 반도체·이차전지로 번졌다고 설명. 레인보우로보틱스는 14.09% 내린 51만2,000원, 로보티즈는 11.94% 내린 26만5,500원에 마감.",
+      "source": "서울신문",
+      "time": "12/04 15:53",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "negative"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "negative"
+        }
+      ],
+      "insight": "기관 매도가 하락을 주도해 코스닥 고밸류 로봇주의 수급 부담이 드러남. 단기 변동성 확대에 유의할 구간."
+    },
+    {
+      "category": "humanoid",
+      "title": "테슬라 옵티머스 V3, 8개월 지연에도 머스크는 공개 시점 함구",
+      "url": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html",
+      "summary": "테슬라가 목표(2026년 1분기)보다 약 8개월 늦어진 옵티머스 V3를 아직 공개하지 않았고 일정도 제시하지 않음. 주주총회에도 등장하지 않음. 머스크는 2027년 4분기께 대량생산을 예상, 프리몬트 라인 설계 용량은 연 100만대, 외부 인도는 2027년 말 예상. AI5 칩 양산도 2027년 2분기로 지연.",
+      "source": "Yahoo Finance",
+      "time": "12/05 02:09",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "휴머노이드 대장주의 양산 시계가 2027년 말로 밀리면서 옵티머스 부품 공급 기대에 기댄 관련주의 실적 반영 시점도 늦어질 수 있음.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "V3 공개 미정, 대량생산 2027년 4분기 예상, 외부 인도 2027년 말"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "정부, 4년 내 로봇 1.5만대 공공에 투입··· 삼성·현대차·LG 등에 '단비'",
+      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308258",
+      "summary": "2027년부터 여러 부처가 3,100억원 규모로 AI 로봇을 공공 조달. 12/3 확정된 2027년 예산에서 지능형 로봇 보급 예산이 567억원→809억원(+42.3%), R&D 410억원 신설. 2030년까지 AI 로봇 20만대 보급 목표 중 공공 1.5만대. 산업부는 연말 공공 보급 가이드라인 발표 예정.",
+      "source": "그린포스트코리아",
+      "time": "12/04 16:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
+      ],
+      "insight": "예산이 확정된 공공 수요라 국산 로봇·액추에이터·감속기 업체에 안정적 초기 매출처가 될 수 있음. 연말 가이드라인의 국산화 조건이 수혜 범위를 가를 것.",
+      "signals": {
+        "customer": "정부 공공조달 3,100억원(2027~), 공공 1.5만대",
+        "component": "액추에이터·감속기·센서"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "中, 휴머노이드 로봇 규제 강화…정서적 의존 차단",
+      "url": "https://www.hankyung.com/article/202612048817i",
+      "summary": "중국 공업정보화부가 휴머노이드의 정서적 의존을 막는 규정 초안을 공개하고 1주간 의견수렴. 신체 접촉 전 동의, 감정 교류 끄기 스위치, 로봇임을 주기적으로 고지 등. 올해 중국 생산은 10만대를 넘을 전망이며 유비테크는 홍콩에서 1.2% 하락. 분석가들은 내년 중반까지 업계 신규 IPO가 없을 것으로 봄.",
+      "source": "한국경제",
+      "time": "12/04 08:20",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "수출통제(12/29)에 이어 내수 서비스형 휴머노이드에도 규제가 붙어 중국 업체의 사업 확장 속도와 IPO 일정에 부담.",
+      "signals": {
+        "segment": "휴머노이드(서비스·동반형)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "모셔널, 美 라스베이거스서 로보택시 상업 운행 개시",
+      "url": "https://www.etnews.com/20261204000111",
+      "summary": "현대차그룹 자율주행 합작사 모셔널이 우버 앱으로 라스베이거스에서 운전자 없는 로보택시 상업 운행을 시작. 아이오닉5 기반으로 FMVSS 인증 획득. 초기 12대 미만으로 운행하고 수개월에 걸쳐 확대 계획. 현지 자율주행 시험주행은 100만마일.",
+      "source": "전자신문",
+      "time": "12/04 10:42",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "Uber",
+          "market": "US",
+          "code": "UBER",
+          "effect": "positive"
+        }
+      ],
+      "insight": "초기 규모는 작지만 현대차그룹의 피지컬 AI(자율주행) 사업이 상업 매출 단계에 진입했다는 의미.",
+      "signals": {
+        "segment": "자율주행 모빌리티",
+        "customer": "우버 플랫폼, 초기 12대 미만"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "보스턴다이나믹스 인터뷰: 로봇으로 '가장 힘들고 부상 많은 작업' 해결",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/interview-with-boston-dynamics-using-robots-to-tackle-the-hardest-most-injury-prone-work/108079/",
+      "summary": "보스턴다이나믹스 물류로봇 Stretch 누적 처리량이 5천만 박스를 돌파. Gen2는 시간당 최대 1,000케이스 처리, 고객 ROI 약 2년, 설치 최소 2주. 고객사로 DHL, Arvato 언급.",
+      "source": "Robotics & Automation News",
+      "time": "12/04 22:26",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "현대차그룹이 지배하는 보스턴다이나믹스의 물류로봇이 대형 고객 기반 실사용 단계로, 휴머노이드 외 매출원이 쌓이고 있음.",
+      "signals": {
+        "segment": "물류",
+        "customer": "DHL, Arvato"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "AI 혁신, 이제 물리적 세계로…엔비디아, 휴머노이드·로봇 칩 대거 공개",
+      "url": "https://www.newstap.co.kr/news/articleView.html?idxno=338984",
+      "summary": "엔비디아가 GTC 워싱턴(12/1 현지)에서 휴머노이드 오픈모델 GR00T 2(시연 5회 학습으로 특정 작업 성공률 95%), Alpamayo 2 Edge, TÜV 라인란드 안전인증을 받은 IGX Thor, 애자일로봇과 만든 연구용 휴머노이드 Agile ONE SN(2027년 초)을 소개.",
+      "source": "뉴스탭",
+      "time": "12/04 17:39",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "안전인증 받은 로봇용 컴퓨팅과 오픈 파운데이션 모델로 엔비디아가 로봇 플랫폼 표준을 선점하려는 흐름. 발표는 12/1로 새 소식은 아님.",
+      "signals": {
+        "component": "로봇 AI 모델(GR00T 2), IGX Thor 칩"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "사람의 움직임으로 로봇 가르친다… 무빈·로보티즈, 휴머노이드 학습 데이터 공동 구축",
+      "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339041",
+      "summary": "라이다 기반 모션데이터 기업 무빈과 로보티즈가 휴머노이드 학습 데이터 구축 MOU를 체결. 무빈의 무마커 3D 모션캡처 데이터를 로보티즈 휴머노이드(AI Worker 등)에 적용해 검증하고 학습데이터 온라인 라이브러리를 함께 만듦. 두 회사는 IEEE Humanoids 2026에 참가.",
+      "source": "뉴스탭",
+      "time": "12/04 16:27",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        }
+      ],
+      "insight": "MOU 단계라 실적 영향은 제한적. 휴머노이드 학습 데이터 확보 경쟁에 국내 업체도 대응 중이라는 정도로 참고.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 학습 데이터"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "현대무벡스, '7000만불 수출의 탑' 수상…글로벌 시장 공략 가속",
+      "url": "https://www.ajunews.com/view/20261204143648700",
+      "summary": "현대무벡스가 무역의 날에 7천만불 수출의 탑을 수상(2022년 3천만불 이후 4년 만). 2025.7~2026.6 수출은 약 9,676만달러로 86% 증가. 지난해 미국 수출이 약 9,478만달러로 전체의 71.4%. R&D 비용은 2023년 34억원에서 지난해 64억원으로 증가.",
+      "source": "아주경제",
+      "time": "12/04 14:40",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "현대무벡스",
+          "market": "KR",
+          "code": "319400",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국 물류자동화 수출이 성장을 이끄는 구조 확인. 같은 날 최대주주 현대엘리베이터의 소량 지분 매도 공시도 함께 볼 필요.",
+      "signals": {
+        "segment": "물류",
+        "customer": "미국 수출 비중 71.4%"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "휴림로봇, 주주 삼성자산운용 측 주식등 보유 비율 5.08%p 증가",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=720737",
+      "summary": "삼성자산운용이 11/27 기준 휴림로봇 609만4,086주(5.08%)를 보유했다고 신규 보고. 목적은 단순투자로 ETF 설정·환매에 따른 것. 휴림로봇은 12/4 오후 4시 기준 6,690원으로 7.47% 하락.",
+      "source": "디지털투데이",
+      "time": "12/04 16:02",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "휴림로봇",
+          "market": "KR",
+          "code": "090710",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "로봇 테마 ETF 자금 유입에 따른 기계적 지분 확대로, 기업 가치 판단보다는 패시브 수급 신호로 보는 게 맞음."
+    },
+    {
+      "category": "tech",
+      "title": "오므론, 차세대 LD 시리즈 자율이동로봇 출시",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/omron-launches-new-generation-of-ld-series-autonomous-mobile-robots/108072/",
+      "summary": "오므론 로보틱스가 차세대 AMR LD-150/LD-300 주문을 개시. 가반하중 150/300kg으로 이전 세대 대비 최대 2.5배, 무선 충전 최소 18분, ISO 5 클린룸 대응. 반도체·자동차·전자 공장 겨냥. 미주·유럽 먼저 주문 접수, 출하는 2027년 1월부터.",
+      "source": "Robotics & Automation News",
+      "time": "12/04 21:45",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "오므론",
+          "market": "GLOBAL",
+          "code": "6645.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "반도체 클린룸용 AMR 경쟁이 심해지는 흐름. 국내 물류로봇 업체엔 경쟁 요인.",
+      "signals": {
+        "segment": "물류(AMR)",
+        "mass_production": "2027년 1월 출하"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "BD·딜리전트 로보틱스, 병원 약국 업무 로봇 자동화 모색",
+      "url": "https://roboticsandautomationnews.com/2026/12/04/bd-and-diligent-robotics-explore-robotic-automation-of-hospital-pharmacy-operations/108075",
+      "summary": "BD와 Serve Robotics 자회사 Diligent Robotics가 Moxi 로봇이 BD Pyxis 자동조제 시스템 사이에서 의약품을 운반하는 병원 약국 자동화 콘셉트를 ASHP 학회(12/6~9)에서 시연할 예정. 상용 제품 발표가 아닌 탐색 단계로 명시.",
+      "source": "Robotics & Automation News",
+      "time": "12/04 21:54",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Serve Robotics",
+          "market": "US",
+          "code": "SERV",
+          "effect": "positive"
+        },
+        {
+          "name": "Becton Dickinson",
+          "market": "US",
+          "code": "BDX",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "의료 서비스로봇의 대형 의료기기사 협업 사례지만 탐색 단계라 매출 연결은 아직 불확실.",
+      "signals": {
+        "segment": "의료/서비스",
+        "customer": "BD(탐색 단계)"
+      }
+    }
+  ],
+  "enriched": {
+    "at": "2026-12-05T07:15+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "108490",
+        "name": "로보티즈",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "058610",
+        "name": "에스피지",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000394",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "319400",
+        "name": "현대무벡스",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000345",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "090710",
+        "name": "휴림로봇",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000354",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "TSLA",
+        "name": "Tesla",
+        "date": "2026-12-04",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 512000.0,
+        "change_pct": -14.09,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 265500.0,
+        "change_pct": -11.94,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:160190": {
+        "symbol": "160190.KS",
+        "close": 20600.0,
+        "change_pct": -11.78,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:058610": {
+        "symbol": "058610.KQ",
+        "close": 89100.0,
+        "change_pct": -10.18,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:090360": {
+        "symbol": "090360.KQ",
+        "close": 63800.0,
+        "change_pct": -9.38,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 410.65,
+        "change_pct": -3.32,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 188800.0,
+        "change_pct": -6.07,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 152500.0,
+        "change_pct": -7.01,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 58.45,
+        "change_pct": -7.22,
+        "currency": "HKD",
+        "date": "12/04"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 269500.0,
+        "change_pct": -3.75,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:UBER": {
+        "symbol": "UBER",
+        "close": 64.56,
+        "change_pct": -1.19,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 138.81,
+        "change_pct": -7.81,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:319400": {
+        "symbol": "319400.KS",
+        "close": 18280.0,
+        "change_pct": -7.16,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:090710": {
+        "symbol": "090710.KQ",
+        "close": 6690.0,
+        "change_pct": -7.47,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "GLOBAL:6645.T": {
+        "symbol": "6645.T",
+        "close": 4831.0,
+        "change_pct": -3.92,
+        "currency": "JPY",
+        "date": "12/04"
+      },
+      "US:SERV": {
+        "symbol": "SERV",
+        "close": 2.45,
+        "change_pct": -1.21,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:BDX": {
+        "symbol": "BDX",
+        "close": 217.58,
+        "change_pct": 1.14,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
