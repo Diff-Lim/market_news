@@ -696,5 +696,242 @@
         "value_chain": "GPU/가속기 · 데이터센터"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-05T06:27+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000407",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "DOCU",
+        "name": "DocuSign",
+        "date": "2026-12-04",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "DOCU",
+        "name": "DocuSign",
+        "date": "2026-12-03",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/docu-20261203.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 450.0,
+        "change_pct": -3.66,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 97.52,
+        "change_pct": -9.44,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 138.81,
+        "change_pct": -7.81,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:9984.T": {
+        "symbol": "9984.T",
+        "close": 3409.0,
+        "change_pct": 8.74,
+        "currency": "JPY",
+        "date": "12/04"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 201000.0,
+        "change_pct": 2.81,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1337000.0,
+        "change_pct": 3.56,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 54700.0,
+        "change_pct": 12.32,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:009150": {
+        "symbol": "009150.KS",
+        "close": 1060000.0,
+        "change_pct": 6.53,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:CRWV": {
+        "symbol": "CRWV",
+        "close": 47.94,
+        "change_pct": -12.23,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NBIS": {
+        "symbol": "NBIS",
+        "close": 101.65,
+        "change_pct": -11.49,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:IREN": {
+        "symbol": "IREN",
+        "close": 14.48,
+        "change_pct": -11.17,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1235.0,
+        "change_pct": -2.28,
+        "currency": "EUR",
+        "date": "12/04"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 9170.0,
+        "change_pct": 4.48,
+        "currency": "JPY",
+        "date": "12/04"
+      },
+      "US:ANT": {
+        "symbol": "ANT",
+        "close": 126.0,
+        "change_pct": 4.1,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 317.18,
+        "change_pct": -7.82,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 285.39,
+        "change_pct": -2.17,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 254.52,
+        "change_pct": -1.65,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:DOCU": {
+        "symbol": "DOCU",
+        "close": 88.28,
+        "change_pct": 15.07,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:META": {
+        "symbol": "META",
+        "close": 625.7,
+        "change_pct": -0.29,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 71100.0,
+        "change_pct": 2.6,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 44000.0,
+        "change_pct": -0.23,
+        "currency": "KRW",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
