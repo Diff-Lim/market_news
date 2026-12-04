@@ -1,0 +1,597 @@
+{
+  "published_at": "2026-12-05T07:03",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "GuruFocus",
+    "SecurityWeek",
+    "Stocktwits",
+    "Yahoo Finance",
+    "글로벌이코노믹",
+    "데일리시큐",
+    "디지털데일리",
+    "리드경제",
+    "마켓잉크",
+    "보안뉴스",
+    "스페셜타임스",
+    "잡포스트"
+  ],
+  "briefing": [
+    "센티넬원 실적·전망 상향 → 약세장에도 +20%, 실적 확인 보안주로 수급 이동",
+    "NSA 랠리 다음 날 CRWD·PANW·ZS·NET 반락, FTNT(+8.3%)·S는 강세 → 종목 차별화",
+    "국내 보안주 장중 급등 후 혼조 마감: 한국정보인증 상한가, 안랩·아이씨티케이 하락",
+    "정부 보안 컨트롤타워·금감원 580곳 점검·정보보호 공시 확대 → 국내 보안 수요 기대",
+    "F5 Zenity 7억달러 인수 → AI 에이전트 보안 M&A 본격화"
+  ],
+  "market_snapshot": [
+    {
+      "label": "센티넬원(S) 12/4 종가",
+      "value": "$31.89 (+20.0%)",
+      "source": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+    },
+    {
+      "label": "포티넷(FTNT) 12/4 등락률",
+      "value": "+8.3%",
+      "source": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+    },
+    {
+      "label": "QQQ 12/4 종가",
+      "value": "$654.41 (-2.6%)",
+      "source": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-nvidia-ai-selloff-jobs-report-2026-12-04"
+    },
+    {
+      "label": "한국정보인증 12/4 종가",
+      "value": "8,420원 (+29.94%)",
+      "source": "재경일보",
+      "url": "https://news.jkn.co.kr/post/1144958"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-08",
+      "event": "세일포인트 3분기(FY27) 실적 발표(미 장 시작 전)",
+      "tickers": [
+        "SAIL"
+      ],
+      "source_url": "https://www.sailpoint.com/press-releases/sailpoint-fiscal-q3-2027-earnings-call"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "테너블 CFO, 웰스파고 TMT 서밋 참석",
+      "tickers": [
+        "TENB"
+      ],
+      "source_url": "https://finviz.com/news/424661/tenable-co-ceo-and-cfo-to-present-at-upcoming-investor-events"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "코그나이트 3분기(FYE27) 실적 발표",
+      "tickers": [
+        "CGNT"
+      ],
+      "source_url": "https://finviz.com/news/426162/cognyte-to-announce-third-quarter-fye27-financial-results-on-december-9-2026"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "크라우드스트라이크, 바클레이즈 글로벌 기술 콘퍼런스 발표",
+      "tickers": [
+        "CRWD"
+      ],
+      "source_url": "https://ir.crowdstrike.com/events/event-details/barclays-global-technology-conference-0"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "earnings",
+      "title": "센티넬원, 실적 상회·전망 상향에 16% 급등",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-jumps-16-earnings-beat-164900818.html",
+      "source": "Yahoo Finance",
+      "time": "12/05 01:49",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "센티넬원 3분기 매출 3억1470만달러(+22%, 예상 3억1000만달러), 조정 EPS 0.11달러, ARR 12억7600만달러(+21%). 연간 매출 전망을 12억900만달러로 올리고 자사주 3억달러 매입 승인. 제프리스 35달러, JP모건 33달러로 목표가 상향. 12/4 종가는 +20.0%(31.89달러, Unusual Whales).",
+      "insight": "AI·반도체 급락으로 나스닥100이 2.6% 빠진 날에도 20% 올라, 실적이 확인되는 보안주로 수급이 쏠린 사례. 수익성 개선(영업이익률 14.4%)이 재평가 근거.",
+      "tickers": [
+        {
+          "name": "센티넬원",
+          "market": "US",
+          "code": "S",
+          "effect": "positive"
+        }
+      ],
+      "signals": {
+        "event_type": "실적/가이던스",
+        "metric": "ARR 12.76억달러(+21%), FY27 매출 전망 12.09억달러로 상향"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[특징주] 보안주, 정부 사이버보안 강화 추진에 '불기둥'",
+      "url": "https://www.g-enews.com/article/Securities/2026/12/20261204093802231144093b5d4e_1",
+      "source": "글로벌이코노믹",
+      "time": "12/04 09:44",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "잇단 해킹에 이재명 대통령이 범정부 '사이버보안 컨트롤타워' 추진을 주문. 금감원은 10명 규모 해킹 대응반을 꾸려 금융사·전자금융업자 약 580곳 보안점검 추진. 9시37분 라닉스 +29.99%, 엑스게이트 +22.63%, 아우토크립트 +20%, 파수 +15.85%, 케이사인 +10.51%.",
+      "insight": "미국 PQC 권고에 국내 컨트롤타워·금융권 점검이 겹쳐 공공·금융 보안 예산 확대 기대가 커짐. 실제 예산·발주로 이어지는지가 테마 지속의 관건.",
+      "tickers": [
+        {
+          "name": "라닉스",
+          "market": "KR",
+          "code": "317120",
+          "effect": "positive"
+        },
+        {
+          "name": "엑스게이트",
+          "market": "KR",
+          "code": "356680",
+          "effect": "positive"
+        },
+        {
+          "name": "파수",
+          "market": "KR",
+          "code": "150900",
+          "effect": "positive"
+        }
+      ],
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "범정부 보안 컨트롤타워·금융권 580곳 보안점검"
+      }
+    },
+    {
+      "category": "market",
+      "title": "양자컴·보안주 혼조 마감…미 PQC 전환 권고에 장중 급등 후 하락",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494143",
+      "source": "스페셜타임스",
+      "time": "12/04 16:16",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "12/4 국내 보안·양자주는 장중 급등 후 혼조 마감. 한국정보인증 +29.94%(상한가), 엑스게이트 +22.63%, 지니언스 +9.79%, 드림시큐리티 +4.05% 상승, 안랩 -3.82%, 아이씨티케이 -13.05%, 우리로 -7.55% 하락.",
+      "insight": "이틀째 테마 매수가 이어졌지만 선반영 종목은 차익실현이 나와 종목별로 갈림. 개별 실적·수주 근거가 없는 상한가는 변동성 위험이 큼.",
+      "tickers": [
+        {
+          "name": "한국정보인증",
+          "market": "KR",
+          "code": "053300",
+          "effect": "positive"
+        },
+        {
+          "name": "엑스게이트",
+          "market": "KR",
+          "code": "356680",
+          "effect": "positive"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "positive"
+        },
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "negative"
+        },
+        {
+          "name": "아이씨티케이",
+          "market": "KR",
+          "code": "456010",
+          "effect": "negative"
+        }
+      ],
+      "signals": {
+        "event_type": "제도/정책 → 테마 순환",
+        "demand_driver": "양자내성암호(PQC) 전환"
+      }
+    },
+    {
+      "category": "market",
+      "title": "안랩 20만3000원까지 올랐다가 16만원대 거래",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243083",
+      "source": "잡포스트",
+      "time": "12/04 13:56",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "안랩은 전일 종가 17만3000원에서 장중 20만3000원(약 +17%)까지 올랐다가 13시45분 16만3600원(-5.43%)에 거래. 거래대금 약 2121억원. 3분기 연결 매출 795억원(+23.1%), 영업이익 109억원(+38.7%).",
+      "insight": "대형 보안주도 장중 고점 대비 20% 가까이 밀려 단기 과열 신호. 실적 성장은 확인돼 테마 이후 밸류에이션 재점검 구간.",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "mixed"
+        }
+      ],
+      "signals": {
+        "metric": "3Q 매출 795억원(+23.1%), 영업익 109억원(+38.7%)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "[특징주] 엑스게이트, 3만3600원 상한가…투자주의 지정에도 PQC 전환 기대 커져",
+      "url": "https://www.market-ink.co.kr/news/articleView.html?idxno=16400",
+      "source": "마켓잉크",
+      "time": "12/04 09:29",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "한국거래소가 12/3 장 마감 후 엑스게이트를 투자주의종목으로 지정(12/4 하루)했지만 12/4 장 초반 3만3600원(+29.98%) 상한가. 12/3에도 상한가(2만5850원)였고 거래대금 약 3289억원. 국정원 정부 핵심시설 PQC 전환 목표는 2031년.",
+      "insight": "시장경보 단계가 올라가면 매매 제약이 생길 수 있음. PQC 전환은 2031년 목표의 장기 과제라 단기 급등과 실적 반영 시점 사이 괴리가 큼.",
+      "tickers": [
+        {
+          "name": "엑스게이트",
+          "market": "KR",
+          "code": "356680",
+          "effect": "mixed"
+        }
+      ],
+      "signals": {
+        "event_type": "시장경보(투자주의)",
+        "demand_driver": "PQC 전환(2031년 목표)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "美 양자 공격 경고…아이씨티케이 200억 '업데이트형 보안칩' 주목",
+      "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11743",
+      "source": "리드경제",
+      "time": "12/05 05:36",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "summary": "암호학자 21명의 독립 패널(CIRG)이 12/4 앤트로픽이 발표한 ML-KEM·ML-DSA 공격 알고리즘은 아직 실질 위협이 아니라고 평가하면서도 암호를 빠르게 바꿀 수 있는 체계를 권고. 아이씨티케이는 BTQ와 1500만달러(약 200억원) 규모 계약을 맺은 업데이트형 보안칩(QCIM)을 개발 중.",
+      "insight": "'즉각적 위협 아님' 평가는 단기 공포성 랠리를 식히는 요인이지만, 암호 교체 가능성(crypto-agility) 수요는 장기 테마로 남음.",
+      "tickers": [
+        {
+          "name": "아이씨티케이",
+          "market": "KR",
+          "code": "456010",
+          "effect": "mixed"
+        }
+      ],
+      "signals": {
+        "event_type": "신제품/기술",
+        "demand_driver": "암호 민첩성(crypto-agility)·PQC"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
+      "source": "데일리시큐",
+      "time": "12/04 17:50",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "NH투자증권은 MTS를 통한 고객 2859명(이름·계좌번호·계좌유형) 유출을 추가 확인(기존 5102명). 삼성증권은 VOC 시스템 해킹 피해를 1만3895명으로 확정하고 1인당 3만원 지급, 보이스피싱 보험, 2027년 1월 국내주식 온라인 수수료 면제를 발표.",
+      "insight": "보상·수수료 면제는 비용 부담과 고객 신뢰 이슈. 금감원 점검이 진행 중이라 제재 리스크가 남고, 증권업계 보안 투자 확대 요인.",
+      "tickers": [
+        {
+          "name": "NH투자증권",
+          "market": "KR",
+          "code": "005940",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성증권",
+          "market": "KR",
+          "code": "016360",
+          "effect": "negative"
+        }
+      ],
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: NH투자증권·삼성증권 / 수혜: 금융 보안 솔루션"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "내년 정보보호 공시 의무 대상 4.2배 확대... 기업 담당자가 알아야 할 것은?",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147788",
+      "source": "보안뉴스",
+      "time": "12/04 17:20",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "2027년 1월 1일부터 매출 3000억원 기준이 없어져 전체 상장사가 정보보호 공시 의무 대상이 됨. 대상은 686곳에서 약 2900곳(4.2배)으로 늘고, 미이행 시 최대 1000만원 과태료. 투자 공시 항목은 1개에서 5개로 확대.",
+      "insight": "중소형 상장사까지 보안 투자·인력을 공개해야 해 컨설팅·관제·솔루션 수요의 구조적 바닥을 높이는 제도 변화.",
+      "tickers": [],
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "정보보호 공시 의무 전 상장사 확대(2027년)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "2027년 과기정통부 AI 예산 9.4조원... 'AI 보안'은 2% 미만",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147780",
+      "source": "보안뉴스",
+      "time": "12/04 11:20",
+      "region": "KR",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "mid",
+      "summary": "2027년 과기정통부 예산 29.729조원(+24.8%) 중 AI 예산 9.4361조원(+85.2%). AI 보안 예산은 1784.4억원으로 AI 예산의 1.89%(AI 사이버 방패 돔 550억, 중소기업 AI 위협대응 700억 등). 업계는 AI 예산의 10%를 보안에 배정해 달라고 요구.",
+      "insight": "AI 보안 사업이 새로 열리지만 규모는 AI 전체 대비 작음. 컨트롤타워 논의 속에 추경·증액 여부가 국내 보안주 실적 기대치를 좌우.",
+      "tickers": [],
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "AI 보안 예산 1784억원"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "[더존비즈온 사태] 12월4일 현황... 새빛회계법인 개인정보 3건 유출 확인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147792",
+      "source": "보안뉴스",
+      "time": "12/04 17:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "summary": "더존비즈온 ERP 외부 무단접근 사태로 새빛회계법인의 위탁 고객사 직원 정보 유출이 확인됨. 유출 의심 기업 목록은 52곳 이상이며, 전북문화관광재단은 중간조사에서 유출이 없어 목록에서 빠짐.",
+      "insight": "ERP·SaaS 공급사 사고로 고객사 피해가 이어지는 구조라 더존비즈온 신뢰·과징금 리스크가 이어짐. 공급망 보안 점검 수요 요인.",
+      "tickers": [
+        {
+          "name": "더존비즈온",
+          "market": "KR",
+          "code": "012510",
+          "effect": "negative"
+        }
+      ],
+      "signals": {
+        "event_type": "침해사고(공급망)",
+        "affected": "피해: 더존비즈온 및 고객사 52곳 이상"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "일본시장 공략한 파이오링크…'700만불 수출의 탑' 수상",
+      "url": "https://www.ddaily.co.kr/page/view/2026120416003412903",
+      "source": "디지털데일리",
+      "time": "12/04 16:07",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "파이오링크가 무역의 날 '700만불 수출의 탑'을 수상(2023년 500만불 탑 이후 3년 만). 일본 매출은 2년 새 약 50% 늘었고, 필리핀 국가사이버보안센터(NCSC) PMC 컨소시엄도 수주.",
+      "insight": "내수 공공 의존도가 높은 국내 보안주 중 해외 매출이 커지는 사례로 성장성 평가에 참고.",
+      "tickers": [
+        {
+          "name": "파이오링크",
+          "market": "KR",
+          "code": "170790",
+          "effect": "positive"
+        }
+      ],
+      "signals": {
+        "event_type": "수주/수출",
+        "metric": "수출 700만달러, 일본 매출 2년 새 약 50% 증가"
+      }
+    },
+    {
+      "category": "market",
+      "title": "포티넷, 스코샤뱅크 투자의견 상향에 6.6% 상승",
+      "url": "https://www.gurufocus.com/news/9240615/fortinet-ftnt-stock-is-up-66-today-scotiabank-upgrade",
+      "source": "GuruFocus",
+      "time": "12/05 04:15",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "스코샤뱅크가 포티넷을 Outperform으로 올리고 목표가 240달러 제시. 12/4 오후 2시15분(ET) 주가 175.51달러(+6.6%)로 S&P500(-1.4%)과 반대로 상승. 전날에도 +11.3%. BTIG도 목표가를 199달러로 상향.",
+      "insight": "방화벽 교체 주기와 이익 체력이 부각되며 증시 약세에도 이틀 연속 강세. 장 마감 기준 상승률은 +8.3%(Unusual Whales).",
+      "tickers": [
+        {
+          "name": "포티넷",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "positive"
+        }
+      ],
+      "signals": {
+        "event_type": "투자의견 상향",
+        "metric": "스코샤뱅크 목표가 240달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "크라우드스트라이크, 키뱅크 비중확대 유지·목표가 290달러로 상향",
+      "url": "https://www.gurufocus.com/news/9240130/crwd-maintained-overweight-by-keybanc-price-target-raised-to-290",
+      "source": "GuruFocus",
+      "time": "12/04 23:36",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "키뱅크가 크라우드스트라이크 비중확대를 유지하고 목표가를 265달러에서 290달러로 상향(당시 주가 271.62달러). 11/24 이후 미즈호 260달러, 웰스파고 265달러로 낮췄고, 최근 3개월 내부자 매도는 약 4억6250만달러.",
+      "insight": "증권사 시각이 엇갈리는 가운데 전날 13% 급등으로 목표가와의 거리가 좁아짐. 12/4에는 반락(UBS·Stocktwits)해 밸류 부담이 드러남.",
+      "tickers": [
+        {
+          "name": "크라우드스트라이크",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "mixed"
+        }
+      ],
+      "signals": {
+        "event_type": "목표가 변경",
+        "metric": "키뱅크 목표가 290달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "UBS \"사이버보안·AI 기업에 기회 있지만 밸류에이션상 선별 필요\"",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-opportunities-in-cybersecurity-ai-companies-but-says-valuations-warrant-selectivity/cN5IG6DR9sJ",
+      "source": "Stocktwits",
+      "time": "12/05 00:52",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "UBS는 글로벌 보안 지출이 2026년 2400억달러에서 2029년 3230억달러로 늘 것으로 전망. 양자 위협은 과장됐고 프런티어 AI 랩이 기존 보안업체와 경쟁하게 될 것이라며 랠리 이후 선별을 권고. 12/4 장중 S·FTNT·CHKP·OKTA는 상승, CRWD·PANW·ZS·NET은 하락.",
+      "insight": "NSA 경고 랠리 하루 만에 대형 플랫폼주는 차익실현, 실적 모멘텀 종목은 강세로 갈림. 'AI 랩의 보안 진입'이 중장기 경쟁 변수로 부상.",
+      "tickers": [
+        {
+          "name": "크라우드스트라이크",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "negative"
+        },
+        {
+          "name": "팔로알토 네트웍스",
+          "market": "US",
+          "code": "PANW",
+          "effect": "negative"
+        },
+        {
+          "name": "지스케일러",
+          "market": "US",
+          "code": "ZS",
+          "effect": "negative"
+        },
+        {
+          "name": "체크포인트",
+          "market": "US",
+          "code": "CHKP",
+          "effect": "positive"
+        },
+        {
+          "name": "옥타",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "positive"
+        }
+      ],
+      "signals": {
+        "event_type": "시장 전망",
+        "demand_driver": "보안 지출 2029년 3230억달러 전망(UBS)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "F5, Zenity 인수로 AI 에이전트 보안에 7억달러 베팅",
+      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "source": "SecurityWeek",
+      "time": "12/04 17:54",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "F5가 AI 에이전트 보안 스타트업 Zenity를 약 7억달러에 인수. 보유 현금과 최대 5억달러 신규 텀론으로 조달하며 FY2027 2분기 종결 예정. 2025년 9월 이후 CalypsoAI(1억8000만달러), SurePath AI에 이은 세 번째 AI 보안 인수.",
+      "insight": "AI 에이전트 보안이 M&A 핵심 테마로 자리 잡으며 관련 스타트업 밸류의 기준점이 됨. F5는 차입 부담 대신 보안 포트폴리오 확대.",
+      "tickers": [
+        {
+          "name": "F5",
+          "market": "US",
+          "code": "FFIV",
+          "effect": "positive"
+        }
+      ],
+      "signals": {
+        "event_type": "M&A",
+        "demand_driver": "AI 에이전트 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "도어대시, AI 활용 공격으로 이용자 정보 유출",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "source": "SecurityWeek",
+      "time": "12/04 20:50",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "공격자가 10월 22일~11월 25일 도어대시 시스템에 접근해 미국·호주·캐나다·뉴질랜드 고객의 이름·이메일·전화번호·배송주소와 배달원 정보를 유출. 회사는 '자동화된 AI 도구'가 쓰였다고 밝혔고 피해 규모는 비공개. 결제카드·비밀번호는 유출되지 않음.",
+      "insight": "결제정보는 빠져 직접 비용은 제한적이지만, AI 자동화 공격이 대형 플랫폼까지 뚫은 사례로 보안 지출 확대 논리를 강화.",
+      "tickers": [
+        {
+          "name": "도어대시",
+          "market": "US",
+          "code": "DASH",
+          "effect": "negative"
+        }
+      ],
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 도어대시"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "영국, 공공·핵심기반시설 랜섬웨어 몸값 지불 금지 추진",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "source": "SecurityWeek",
+      "time": "12/04 19:42",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "영국 정부가 12월 3일 공공기관과 핵심기반시설 운영자의 랜섬 지불 금지를 발표('세계 최초'). 중대형 조직은 공격 발견 72시간 내 신고와 28일 뒤 2차 보고 의무. 금지 대상이 아닌 기업은 지불 후 24시간 내 신고. 중소기업 지원 예산 9000만파운드.",
+      "insight": "몸값 지불이 막히면 백업·복구, 사고대응, 사전 방어 투자가 필수가 돼 관련 보안 수요를 키우는 규제.",
+      "tickers": [],
+      "signals": {
+        "event_type": "제도/규제",
+        "demand_driver": "랜섬 지불 금지·72시간 신고 의무"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "Acquia 데이터 침해로 고객 자격증명 노출 위험",
+      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "source": "SecurityWeek",
+      "time": "12/04 20:34",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "Drupal 호스팅 기업 Acquia가 11월 21일 침해를 발견, 11월 27일 재침입 정황으로 복구가 늦어짐. 환경변수·로그인 정보·SAML 개인키와 인증서가 복사됐을 수 있어 고객사에 자격증명 전면 재발급을 권고.",
+      "insight": "비상장사 사고지만 SaaS 공급망을 통한 고객사 피해 위험을 보여줌. 시크릿·ID 관리 수요 근거.",
+      "tickers": [],
+      "signals": {
+        "event_type": "침해사고(공급망)",
+        "demand_driver": "시크릿·ID 관리"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "JetBrains TeamCity 취약점, 공개 하루 만에 실제 공격",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek",
+      "time": "12/04 19:51",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "TeamCity 인증우회 취약점(CVSS 9.1)이 12월 2일 공개 약 하루 만에 악용됨(watchTowr). 공격자가 빌드 에이전트를 사칭해 빌드 시크릿·산출물을 탈취·변조할 수 있고 모든 On-Prem 버전이 영향. 같은 공격자는 이전에 팔로알토 PAN-OS 장비도 공격.",
+      "insight": "개발 파이프라인을 노린 공급망 공격이 빨라지며 소프트웨어 공급망 보안 수요 요인.",
+      "tickers": [],
+      "signals": {
+        "event_type": "대형 취약점",
+        "demand_driver": "소프트웨어 공급망 보안"
+      }
+    }
+  ]
+}
