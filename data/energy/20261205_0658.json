@@ -754,5 +754,320 @@
         "order": "LTSA 293억원(공급계약 310억원에 이어)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-05T06:58+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "010120",
+        "name": "엘에스일렉트릭",
+        "date": "2026-12-04",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800711",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010120",
+        "name": "엘에스일렉트릭",
+        "date": "2026-12-04",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800643",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006260",
+        "name": "LS",
+        "date": "2026-12-04",
+        "title": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800728",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006260",
+        "name": "LS",
+        "date": "2026-12-04",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800666",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "388050",
+        "name": "지투파워",
+        "date": "2026-12-03",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900194",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-02",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000294",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "052690",
+        "name": "한전기술",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000048",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "052690",
+        "name": "한전기술",
+        "date": "2026-12-02",
+        "title": "가족친화인증ㆍ유효기간연장ㆍ인증취소(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800178",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-12-04",
+        "title": "[기재정정]타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800011",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "336260",
+        "name": "두산퓨얼셀",
+        "date": "2026-12-04",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800082",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "336260",
+        "name": "두산퓨얼셀",
+        "date": "2026-12-03",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800095",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NEE",
+        "name": "NextEra Energy",
+        "date": "2026-12-04",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NEE",
+        "name": "NextEra Energy",
+        "date": "2026-12-02",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:267260": {
+        "symbol": "267260.KS",
+        "close": 528000.0,
+        "change_pct": -10.81,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:298040": {
+        "symbol": "298040.KS",
+        "close": 2167000.0,
+        "change_pct": -9.86,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:010120": {
+        "symbol": "010120.KS",
+        "close": 155700.0,
+        "change_pct": -9.48,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 49500.0,
+        "change_pct": -9.51,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 451000.0,
+        "change_pct": -5.75,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:GEV": {
+        "symbol": "GEV",
+        "close": 785.17,
+        "change_pct": -6.68,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NEE": {
+        "symbol": "NEE",
+        "close": 87.44,
+        "change_pct": 0.0,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:006260": {
+        "symbol": "006260.KS",
+        "close": 213500.0,
+        "change_pct": -8.57,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:000500": {
+        "symbol": "000500.KS",
+        "close": 252000.0,
+        "change_pct": -9.35,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:388050": {
+        "symbol": "388050.KS",
+        "close": 7770.0,
+        "change_pct": -8.48,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 25500.0,
+        "change_pct": -5.03,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99700.0,
+        "change_pct": -2.54,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 95100.0,
+        "change_pct": -4.04,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 310500.0,
+        "change_pct": -4.9,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:SMR": {
+        "symbol": "SMR",
+        "close": 3.56,
+        "change_pct": -8.95,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:052690": {
+        "symbol": "052690.KS",
+        "close": 76100.0,
+        "change_pct": -6.85,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:OKLO": {
+        "symbol": "OKLO",
+        "close": 19.76,
+        "change_pct": -13.03,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:CCJ": {
+        "symbol": "CCJ",
+        "close": 66.05,
+        "change_pct": -2.97,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:META": {
+        "symbol": "META",
+        "close": 625.7,
+        "change_pct": -0.29,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:CEG": {
+        "symbol": "CEG",
+        "close": 248.05,
+        "change_pct": -5.86,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:VST": {
+        "symbol": "VST",
+        "close": 129.05,
+        "change_pct": -3.49,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:TLN": {
+        "symbol": "TLN",
+        "close": 380.78,
+        "change_pct": -4.39,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:036460": {
+        "symbol": "036460.KS",
+        "close": 35250.0,
+        "change_pct": -0.84,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 162.3,
+        "change_pct": 0.58,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 212.31,
+        "change_pct": -0.01,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:LNG": {
+        "symbol": "LNG",
+        "close": 324.61,
+        "change_pct": 0.34,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:336260": {
+        "symbol": "336260.KS",
+        "close": 29350.0,
+        "change_pct": -10.93,
+        "currency": "KRW",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
