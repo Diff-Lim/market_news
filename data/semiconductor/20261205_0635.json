@@ -777,5 +777,247 @@
         "segment": "메모리·HBM"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-05T06:37+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000407",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "BABA",
+        "name": "Alibaba",
+        "date": "2026-12-04",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/tm2631280d1_6k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1337000.0,
+        "change_pct": 3.56,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 138.81,
+        "change_pct": -7.81,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 451.14,
+        "change_pct": -8.01,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 317.18,
+        "change_pct": -7.82,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 727.08,
+        "change_pct": -4.47,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 58.51,
+        "change_pct": -7.22,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 201000.0,
+        "change_pct": 2.81,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:009150": {
+        "symbol": "009150.KS",
+        "close": 1060000.0,
+        "change_pct": 6.53,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 196.5,
+        "change_pct": -6.85,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:KLAC": {
+        "symbol": "KLAC",
+        "close": 145.65,
+        "change_pct": -5.6,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2315.0,
+        "change_pct": 0.22,
+        "currency": "TWD",
+        "date": "12/04"
+      },
+      "KR:095340": {
+        "symbol": "095340.KQ",
+        "close": 140200.0,
+        "change_pct": 3.77,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "GLOBAL:2454.TW": {
+        "symbol": "2454.TW",
+        "close": 3995.0,
+        "change_pct": 1.78,
+        "currency": "TWD",
+        "date": "12/04"
+      },
+      "GLOBAL:2408.TW": {
+        "symbol": "2408.TW",
+        "close": 369.0,
+        "change_pct": 3.22,
+        "currency": "TWD",
+        "date": "12/04"
+      },
+      "GLOBAL:6857.T": {
+        "symbol": "6857.T",
+        "close": 29680.0,
+        "change_pct": 6.53,
+        "currency": "JPY",
+        "date": "12/04"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 321.6,
+        "change_pct": -6.53,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 9170.0,
+        "change_pct": 4.48,
+        "currency": "JPY",
+        "date": "12/04"
+      },
+      "GLOBAL:6856.T": {
+        "symbol": "6856.T",
+        "close": 20645.0,
+        "change_pct": 5.55,
+        "currency": "JPY",
+        "date": "12/04"
+      },
+      "US:MKSI": {
+        "symbol": "MKSI",
+        "close": 208.82,
+        "change_pct": -6.47,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:ENTG": {
+        "symbol": "ENTG",
+        "close": 159.35,
+        "change_pct": -6.69,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:BABA": {
+        "symbol": "BABA",
+        "close": 85.38,
+        "change_pct": -2.15,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:MRVL": {
+        "symbol": "MRVL",
+        "close": 151.91,
+        "change_pct": -5.91,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:ALAB": {
+        "symbol": "ALAB",
+        "close": 201.43,
+        "change_pct": -7.39,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
