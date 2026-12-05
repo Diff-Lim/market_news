@@ -482,5 +482,192 @@
         "commodity": "이란 가스 일 4.3억㎥ 부족 가능"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-06T06:57+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "010120",
+        "name": "엘에스일렉트릭",
+        "date": "2026-12-04",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800711",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010120",
+        "name": "엘에스일렉트릭",
+        "date": "2026-12-04",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800643",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006260",
+        "name": "LS",
+        "date": "2026-12-04",
+        "title": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800728",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006260",
+        "name": "LS",
+        "date": "2026-12-04",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800666",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "TSLA",
+        "name": "Tesla",
+        "date": "2026-12-04",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:GEV": {
+        "symbol": "GEV",
+        "close": 785.17,
+        "change_pct": -6.68,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:ENR.DE": {
+        "symbol": "ENR.DE",
+        "close": 130.04,
+        "change_pct": -2.5,
+        "currency": "EUR",
+        "date": "12/04"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 49500.0,
+        "change_pct": -9.51,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:267260": {
+        "symbol": "267260.KS",
+        "close": 528000.0,
+        "change_pct": -10.81,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:298040": {
+        "symbol": "298040.KS",
+        "close": 2167000.0,
+        "change_pct": -9.86,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:010120": {
+        "symbol": "010120.KS",
+        "close": 155700.0,
+        "change_pct": -9.48,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:000500": {
+        "symbol": "000500.KS",
+        "close": 252000.0,
+        "change_pct": -9.35,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:001440": {
+        "symbol": "001440.KS",
+        "close": 20950.0,
+        "change_pct": -11.79,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:006260": {
+        "symbol": "006260.KS",
+        "close": 213500.0,
+        "change_pct": -8.57,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "GLOBAL:2222.SR": {
+        "symbol": "2222.SR",
+        "close": 26.98,
+        "change_pct": 0.0,
+        "currency": "SAR",
+        "date": "12/03"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99700.0,
+        "change_pct": -2.54,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 95100.0,
+        "change_pct": -4.04,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "GLOBAL:300750.SZ": {
+        "symbol": "300750.SZ",
+        "close": 205.02,
+        "change_pct": -3.13,
+        "currency": "CNY",
+        "date": "12/04"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 310500.0,
+        "change_pct": -4.9,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 451000.0,
+        "change_pct": -5.75,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 410.65,
+        "change_pct": -3.32,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:FLNC": {
+        "symbol": "FLNC",
+        "close": 5.19,
+        "change_pct": -6.65,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:VST": {
+        "symbol": "VST",
+        "close": 129.05,
+        "change_pct": -3.49,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:SMR": {
+        "symbol": "SMR",
+        "close": 3.56,
+        "change_pct": -8.95,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
