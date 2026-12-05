@@ -601,5 +601,161 @@
         "segment": "HBM"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-06T06:37+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000407",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-03",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000449",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 138.81,
+        "change_pct": -7.81,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1253000.0,
+        "change_pct": -6.28,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 188800.0,
+        "change_pct": -6.07,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 451.14,
+        "change_pct": -8.01,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 317.18,
+        "change_pct": -7.82,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:SNDK": {
+        "symbol": "SNDK",
+        "close": 102.46,
+        "change_pct": 1.33,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:285A.T": {
+        "symbol": "285A.T",
+        "close": 9743.0,
+        "change_pct": -6.05,
+        "currency": "JPY",
+        "date": "12/04"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 727.08,
+        "change_pct": -4.47,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2260.0,
+        "change_pct": -2.38,
+        "currency": "TWD",
+        "date": "12/04"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 58.51,
+        "change_pct": -7.22,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:009150": {
+        "symbol": "009150.KS",
+        "close": 965000.0,
+        "change_pct": -8.96,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:007660": {
+        "symbol": "007660.KS",
+        "close": 76800.0,
+        "change_pct": -9.43,
+        "currency": "KRW",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
