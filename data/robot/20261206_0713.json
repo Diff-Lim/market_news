@@ -3,7 +3,12 @@
   "industry": "robot",
   "title": "로봇 투자 브리핑",
   "emoji": "🦾",
-  "sources": ["ABC News", "The Motley Fool", "CBC뉴스", "AI타임스"],
+  "sources": [
+    "ABC News",
+    "The Motley Fool",
+    "CBC뉴스",
+    "AI타임스"
+  ],
   "briefing": [
     "주말 새 수주·공시 없음 → 금요일 급락한 로봇주는 다음 주 수급 회복 여부가 관건",
     "레인보우 -14%·로보티즈 -12% 뒤 시간외도 약세 → 단기 변동성 지속 가능성",
@@ -12,13 +17,35 @@
     "딥시크 등 中 LLM 기업 피지컬 AI 진출 → 로봇 두뇌 경쟁 심화, 플랫폼 경쟁 변수"
   ],
   "market_snapshot": [
-    {"label": "Global X 로보틱스&AI ETF(BOTZ) NAV (12/04)", "value": "$30.35", "source": "Global X ETFs", "url": "https://www.globalxetfs.com/funds/BOTZ"},
-    {"label": "Agility Robotics(AGLT) 12/04 종가", "value": "$8.54 (-2.62%)", "source": "The Motley Fool", "url": "https://fool.com/investing/2026/12/05/the-humanoid-robot-stock-nobody-is-talking-about-could-be-2027s-biggest-winner"}
+    {
+      "label": "Global X 로보틱스&AI ETF(BOTZ) NAV (12/04)",
+      "value": "$30.35",
+      "source": "Global X ETFs",
+      "url": "https://www.globalxetfs.com/funds/BOTZ"
+    },
+    {
+      "label": "Agility Robotics(AGLT) 12/04 종가",
+      "value": "$8.54 (-2.62%)",
+      "source": "The Motley Fool",
+      "url": "https://fool.com/investing/2026/12/05/the-humanoid-robot-stock-nobody-is-talking-about-could-be-2027s-biggest-winner"
+    }
   ],
   "watchlist_notes": [],
   "events": [
-    {"date": "2026-12-06", "event": "IEEE-RAS Humanoids 2026 학회(미국 산타클라라, 12/6~9)", "tickers": [], "source_url": "https://humanoid.guide/ieee-humanoids-2026-puts-factory-labor-at-center-of-agenda/"},
-    {"date": "2026-12-09", "event": "중국 공업정보화부 휴머노이드 윤리 강제표준 초안 의견수렴 마감", "tickers": ["9880.HK"], "source_url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch"}
+    {
+      "date": "2026-12-06",
+      "event": "IEEE-RAS Humanoids 2026 학회(미국 산타클라라, 12/6~9)",
+      "tickers": [],
+      "source_url": "https://humanoid.guide/ieee-humanoids-2026-puts-factory-labor-at-center-of-agenda/"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "중국 공업정보화부 휴머노이드 윤리 강제표준 초안 의견수렴 마감",
+      "tickers": [
+        "9880.HK"
+      ],
+      "source_url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -35,13 +62,35 @@
       "impact": "negative",
       "horizon": "short",
       "tickers": [
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "negative"},
-        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "negative"},
-        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"},
-        {"name": "하이젠알앤엠", "market": "KR", "code": "160190", "effect": "negative"}
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "negative"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "negative"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "negative"
+        },
+        {
+          "name": "하이젠알앤엠",
+          "market": "KR",
+          "code": "160190",
+          "effect": "negative"
+        }
       ],
       "insight": "시간외까지 약세가 이어져 월요일 장 초반 수급이 관건. 주말 새 개별 악재 공시는 없어 매크로·AI 심리 회복 여부에 좌우될 국면.",
-      "signals": {"segment": "휴머노이드·협동·부품"}
+      "signals": {
+        "segment": "휴머노이드·협동·부품"
+      }
     },
     {
       "category": "policy",
@@ -55,10 +104,18 @@
       "impact": "mixed",
       "horizon": "long",
       "tickers": [
-        {"name": "유비테크(UBTech)", "market": "GLOBAL", "code": "9880.HK", "effect": "mixed"}
+        {
+          "name": "유비테크(UBTech)",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "mixed"
+        }
       ],
       "insight": "중국이 출하 대부분을 쥔 상태에서 양국 통제가 맞물려 공급망이 중국/비중국으로 갈릴 가능성. 비중국 부품·완성품 업체엔 대체 수요 논리가 생기는 구조.",
-      "signals": {"segment": "휴머노이드", "mass_production": "中 2026년 10만대+ 예상, 5개사 출하 비중 74%"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "中 2026년 10만대+ 예상, 5개사 출하 비중 74%"
+      }
     },
     {
       "category": "humanoid",
@@ -72,11 +129,25 @@
       "impact": "mixed",
       "horizon": "mid",
       "tickers": [
-        {"name": "Agility Robotics", "market": "US", "code": "AGLT", "effect": "mixed"},
-        {"name": "GXO Logistics", "market": "US", "code": "GXO", "effect": "neutral"}
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "mixed"
+        },
+        {
+          "name": "GXO Logistics",
+          "market": "US",
+          "code": "GXO",
+          "effect": "neutral"
+        }
       ],
       "insight": "수주 잔고는 크지만 매출은 미미한 '시연→양산' 전환 전 단계. 2027년 상반기 Digit 5 공급과 GXO 배치가 실제 매출로 이어지는지가 확인 포인트.",
-      "signals": {"segment": "휴머노이드·물류", "customer": "GXO 2개 시설 추가 배치(2027년 초)", "mass_production": "Digit 5 2027년 상반기 조기공급"}
+      "signals": {
+        "segment": "휴머노이드·물류",
+        "customer": "GXO 2개 시설 추가 배치(2027년 초)",
+        "mass_production": "Digit 5 2027년 상반기 조기공급"
+      }
     },
     {
       "category": "tech",
@@ -91,7 +162,83 @@
       "horizon": "long",
       "tickers": [],
       "insight": "중국 LLM 기업의 로봇 진출로 로봇 파운데이션 모델 경쟁이 넓어지는 흐름. 엔비디아 GR00T 등 플랫폼 진영과의 경쟁 구도 변수로 참고.",
-      "signals": {"component": "로봇 AI 모델"}
+      "signals": {
+        "component": "로봇 AI 모델"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-06T07:13+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "108490",
+        "name": "로보티즈",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 512000.0,
+        "change_pct": -14.09,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 265500.0,
+        "change_pct": -11.94,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 55900.0,
+        "change_pct": -8.96,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:160190": {
+        "symbol": "160190.KS",
+        "close": 20600.0,
+        "change_pct": -11.78,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 58.45,
+        "change_pct": -7.22,
+        "currency": "HKD",
+        "date": "12/04"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 8.54,
+        "change_pct": -2.62,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:GXO": {
+        "symbol": "GXO",
+        "close": 59.7,
+        "change_pct": -0.22,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 138.81,
+        "change_pct": -7.81,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
