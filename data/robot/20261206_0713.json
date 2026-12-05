@@ -1,0 +1,97 @@
+{
+  "published_at": "2026-12-06T07:13",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": ["ABC News", "The Motley Fool", "CBC뉴스", "AI타임스"],
+  "briefing": [
+    "주말 새 수주·공시 없음 → 금요일 급락한 로봇주는 다음 주 수급 회복 여부가 관건",
+    "레인보우 -14%·로보티즈 -12% 뒤 시간외도 약세 → 단기 변동성 지속 가능성",
+    "中 5개사 휴머노이드 출하 74%·美 수입제한 → UBTech 등 中 업체와 비중국 공급망 분화",
+    "애질리티(AGLT) 조건부 수주 3억달러 vs 1~9월 매출 36만달러 → 양산 전 단계 확인",
+    "딥시크 등 中 LLM 기업 피지컬 AI 진출 → 로봇 두뇌 경쟁 심화, 플랫폼 경쟁 변수"
+  ],
+  "market_snapshot": [
+    {"label": "Global X 로보틱스&AI ETF(BOTZ) NAV (12/04)", "value": "$30.35", "source": "Global X ETFs", "url": "https://www.globalxetfs.com/funds/BOTZ"},
+    {"label": "Agility Robotics(AGLT) 12/04 종가", "value": "$8.54 (-2.62%)", "source": "The Motley Fool", "url": "https://fool.com/investing/2026/12/05/the-humanoid-robot-stock-nobody-is-talking-about-could-be-2027s-biggest-winner"}
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {"date": "2026-12-06", "event": "IEEE-RAS Humanoids 2026 학회(미국 산타클라라, 12/6~9)", "tickers": [], "source_url": "https://humanoid.guide/ieee-humanoids-2026-puts-factory-labor-at-center-of-agenda/"},
+    {"date": "2026-12-09", "event": "중국 공업정보화부 휴머노이드 윤리 강제표준 초안 의견수렴 마감", "tickers": ["9880.HK"], "source_url": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch"}
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "레인보우로보틱스·두산로보틱스 등 로봇주 약세…새 주 향방은?",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633657",
+      "summary": "12/4 코스피 -5.01%, 코스닥 -5.92%로 매도 사이드카 발동. 오픈AI 매출 성장 둔화 보도가 원인으로 꼽혔고 로봇주가 약 10% 이상 급락, 시간외에서도 약세 지속. 레인보우로보틱스 512,000원(-14.09%), 로보티즈 265,500원(-11.94%), 두산로보틱스 55,900원(-8.96%), 하이젠알앤엠 20,600원(-11.78%).",
+      "source": "CBC뉴스",
+      "time": "12/05 08:47",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "negative"},
+        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "negative"},
+        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"},
+        {"name": "하이젠알앤엠", "market": "KR", "code": "160190", "effect": "negative"}
+      ],
+      "insight": "시간외까지 약세가 이어져 월요일 장 초반 수급이 관건. 주말 새 개별 악재 공시는 없어 매크로·AI 심리 회복 여부에 좌우될 국면.",
+      "signals": {"segment": "휴머노이드·협동·부품"}
+    },
+    {
+      "category": "policy",
+      "title": "미중 기술전쟁, 휴머노이드 로봇으로 확전…중국 기업이 세계 시장 장악",
+      "url": "https://abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+      "summary": "중국은 고성능 로봇과 시뮬레이션 SW·OS·AI 학습 시스템 수출통제를 이달 시행하고, 미국은 올해 외국산 신규 휴머노이드 수입을 제한. 중국 휴머노이드 생산은 2025년 약 12,870대에서 2026년 10만대 이상 예상. 유니트리·애지봇·러쥐·부스터·유비테크 5개사가 세계 출하의 74%.",
+      "source": "ABC News",
+      "time": "12/06 03:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {"name": "유비테크(UBTech)", "market": "GLOBAL", "code": "9880.HK", "effect": "mixed"}
+      ],
+      "insight": "중국이 출하 대부분을 쥔 상태에서 양국 통제가 맞물려 공급망이 중국/비중국으로 갈릴 가능성. 비중국 부품·완성품 업체엔 대체 수요 논리가 생기는 구조.",
+      "signals": {"segment": "휴머노이드", "mass_production": "中 2026년 10만대+ 예상, 5개사 출하 비중 74%"}
+    },
+    {
+      "category": "humanoid",
+      "title": "아무도 주목하지 않는 휴머노이드 주식, 2027년 최대 승자 될 수도",
+      "url": "https://fool.com/investing/2026/12/05/the-humanoid-robot-stock-nobody-is-talking-about-could-be-2027s-biggest-winner",
+      "summary": "애질리티 로보틱스(AGLT)는 12/4 종가 8.54달러(-2.62%), 시총 20.7억달러. 조건부 다년 수주 약 3억달러를 확보했으나 1~9월 매출은 36만861달러, 순손실 4.587억달러. Digit 5는 2027년 상반기 고객 조기공급 예정이고, GXO는 2027년 초부터 2개 시설에 추가 배치 계획.",
+      "source": "The Motley Fool",
+      "time": "12/06 02:45",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "Agility Robotics", "market": "US", "code": "AGLT", "effect": "mixed"},
+        {"name": "GXO Logistics", "market": "US", "code": "GXO", "effect": "neutral"}
+      ],
+      "insight": "수주 잔고는 크지만 매출은 미미한 '시연→양산' 전환 전 단계. 2027년 상반기 Digit 5 공급과 GXO 배치가 실제 매출로 이어지는지가 확인 포인트.",
+      "signals": {"segment": "휴머노이드·물류", "customer": "GXO 2개 시설 추가 배치(2027년 초)", "mass_production": "Digit 5 2027년 상반기 조기공급"}
+    },
+    {
+      "category": "tech",
+      "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218141",
+      "summary": "중국 LLM 기업들이 임바디드 AI 인력 채용에 나섰다. 딥시크는 8월 유니트리 IPO에 투자했고 10월 그리드 로보틱스 초기 투자에 참여했다. 반면 오픈AI는 지난달 독립 로봇팀을 해체했다.",
+      "source": "AI타임스",
+      "time": "12/05 17:22",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "중국 LLM 기업의 로봇 진출로 로봇 파운데이션 모델 경쟁이 넓어지는 흐름. 엔비디아 GR00T 등 플랫폼 진영과의 경쟁 구도 변수로 참고.",
+      "signals": {"component": "로봇 AI 모델"}
+    }
+  ]
+}
