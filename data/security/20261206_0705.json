@@ -1,0 +1,477 @@
+{
+  "published_at": "2026-12-06T07:05",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "GuruFocus",
+    "JournalArta",
+    "Longbridge",
+    "SecurityWeek",
+    "The Hacker News",
+    "Yahoo Finance",
+    "데일리시큐",
+    "디지털데일리",
+    "보안뉴스",
+    "서울경제",
+    "아시아경제"
+  ],
+  "briefing": [
+    "NSA PQC 촉구로 美 보안주 주간 18%↑ 사상 최대 → PANW·CRWD·NET 강세",
+    "PANW 지수 하락에도 52주 고점, CRWD는 ZS 인수 희석에 상대 부진",
+    "내년 민간 정보보호 예산 44.9% 증액 → 국내 보안주 수주 기대 요인",
+    "산업은행·NH투자증권·11번가 등 유출 확산 → 금융·유통 보안 투자 압력",
+    "Azure APIM·PingIDM 취약점 실제 악용 → MSFT 평판 부담, ID 보안 수요"
+  ],
+  "market_snapshot": [
+    {
+      "label": "CIBR(나스닥 사이버보안 ETF) 12/4 종가",
+      "value": "$111.47 (+0.66%)",
+      "source": "First Trust",
+      "url": "https://www.ftportfolios.com/Retail/Etf/EtfPriceHistory.aspx?Ticker=CIBR"
+    },
+    {
+      "label": "PANW 12/4 종가",
+      "value": "$466.61 (+1.02%)",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/05/palo-alto-networks-faces-a-follow-through-test-at-466-61/"
+    },
+    {
+      "label": "CRWD 12/4 종가",
+      "value": "$267.31 (-1.59%)",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/05/crowdstrike-slips-to-267-31-as-the-sp-500-falls/"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-07",
+      "event": "CISA, 연방기관 PingIDM·Azure APIM 취약점 패치 기한",
+      "tickers": [
+        "MSFT"
+      ],
+      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "세일포인트(SAIL) 2027 회계연도 3분기 실적 발표(미국 장 전)",
+      "tickers": [
+        "SAIL"
+      ],
+      "source_url": "https://www.sailpoint.com/press-releases/sailpoint-fiscal-q3-2027-earnings-call"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "브로드컴(시만텍 기업보안 포함) 실적 발표(장 마감 후)",
+      "tickers": [
+        "AVGO"
+      ],
+      "source_url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "US",
+      "code": "NRG",
+      "name": "NRG Energy",
+      "date": "2026-12-04",
+      "title": "8-K (Item 8.01) 데이터 침해 공시",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926134787/tm2631255d1_8k.htm"
+    }
+  ],
+  "articles": [
+    {
+      "category": "market",
+      "title": "사상 최고의 주간 성과! 미국 사이버보안주 급등",
+      "url": "https://longbridge.com/en/news/307808125",
+      "summary": "미국 사이버보안주가 이번 주 18% 넘게 올라 사상 최고의 주간 성과를 기록. 하루 만에 시가총액 1000억달러 이상 증가. 목요일 NET·PANW·CRWD가 13~15% 상승 마감. NSA의 양자내성암호(PQC) 전환 '즉각 가속' 촉구와 연방 기한 2030년 앞당김이 계기.",
+      "source": "Longbridge",
+      "time": "12/05 11:02",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        },
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        },
+        {
+          "name": "Zscaler",
+          "market": "US",
+          "code": "ZS",
+          "effect": "positive"
+        }
+      ],
+      "insight": "PQC 전환이 정책 기한을 가진 교체 수요로 인식되며 섹터 전반 재평가. 단기 급등 뒤 변동성 확대 가능성도 함께 봐야 함.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "양자내성암호(PQC) 전환 가속"
+      }
+    },
+    {
+      "category": "market",
+      "title": "팔로알토 주가 1.02% 오른 466.61달러…S&P500 하락 속 3일 연속 상승",
+      "url": "https://journalarta.com/en/2026/12/05/palo-alto-networks-faces-a-follow-through-test-at-466-61/",
+      "summary": "12월 4일(금) PANW는 466.61달러로 1.02% 상승해 3거래일 연속 오르며 52주 최고가와 같은 수준에 마감. 같은 날 S&P500은 1.47% 하락. 거래량 937만주로 20일 평균 891만주 상회, 50일 이평 대비 25.8% 위.",
+      "source": "JournalArta",
+      "time": "12/05 10:32",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        }
+      ],
+      "insight": "지수 약세에도 신고가 부근을 지켜 PQC 랠리 이후 차익실현보다 수급 우위가 이어진 모습. 50일선과의 이격은 단기 부담.",
+      "signals": {
+        "event_type": "시장/수급"
+      }
+    },
+    {
+      "category": "market",
+      "title": "한 달간 크라우드스트라이크 11%·팔로알토 34% 상승, 어느 쪽이 나은가",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-11-month-while-palo-162038975.html",
+      "summary": "최근 한 달 CRWD 11%, PANW 34% 상승(S&P500 -5%). CRWD의 지스케일러 인수는 약 439억달러 전액 주식(ZS 1주당 CRWD 1.135주, 프리미엄 34%)으로 주식 수 약 19% 증가. CRWD 분기 순신규 ARR 4.19억달러(+58%) 사상 최대. 선행 PER CRWD 약 176배, PANW 약 106배.",
+      "source": "Yahoo Finance",
+      "time": "12/06 01:20",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "mixed"
+        },
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "Zscaler",
+          "market": "US",
+          "code": "ZS",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "CRWD는 ARR 성장은 강하지만 ZS 인수에 따른 주식 희석이 상대 부진 요인. 두 종목 모두 높은 밸류에이션이 변수.",
+      "signals": {
+        "event_type": "M&A",
+        "metric": "CRWD 순신규 ARR 4.19억달러(+58%)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "과기정통부, 내년 민간 정보보호 예산 5,265억원…AI 해킹 대응에 1,750억원 규모 신규 사업 추진",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209991",
+      "summary": "국회를 통과한 2027년 과기정통부 예산 중 민간 정보보호 예산은 5265억원으로 전년(3634억원) 대비 1631억원(44.9%) 증가. 보안 AI 학습데이터(500억), AI 사이버 쉴드돔(550억), 중소기업 AI 위협 대응(700억) 등 AI 보안 신규사업 1750억원. 450억원 규모 사이버보안 데이터 사업 공모(2027-01-04 마감)도 시작.",
+      "source": "데일리시큐",
+      "time": "12/05 18:16",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "국내 보안 예산이 45% 늘어 공공·중소기업향 매출 비중이 큰 국내 보안주에 내년 수주 확대 기대 요인.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "공공 보안 예산 +44.9%, AI 보안 신규사업"
+      }
+    },
+    {
+      "category": "market",
+      "title": "상한가부터 하락 전환까지…폭락장 속 희비 엇갈린 테마는 [이런국장 저런주식]",
+      "url": "https://m.sedaily.com/article/20122956",
+      "summary": "12월 4일 국내 보안주는 한국정보인증 상한가(+29.94%), 엑스게이트 +22.63%, 한컴위드 +22.03%, 파수AI +18.43%, 지니언스 +9.79% 마감. 반면 안랩은 장중 +17.34%에서 -3.82%, 아이씨티케이는 +24.03%에서 -6.39%로 하락 전환.",
+      "source": "서울경제",
+      "time": "12/05 07:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "negative"
+        }
+      ],
+      "insight": "PQC 테마 순환매로 종목 간 등락이 크게 엇갈림. 장중 급등 후 하락 전환한 종목은 단기 고점 신호로 볼 여지.",
+      "signals": {
+        "event_type": "시장/수급",
+        "demand_driver": "양자내성암호(PQC) 테마"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "\"퇴직연금 가입정보 유출 가능성\"…국책은행인 산업은행서도 해킹 정황",
+      "url": "https://www.ddaily.co.kr/page/view/2026120508494288411",
+      "summary": "산업은행이 12월 3일 퇴직연금·뱅킹 시스템에서 비정상 외부 접근을 확인, 개인·신용정보 유출 여부 조사 중. 금융위·금감원·금융보안원이 12월 5일 현장 점검 착수. 국책금융기관 해킹 시도는 1~9월 102만건으로 2025년 연간(93만건) 초과. 9/30~11/3 금융사 37곳에서 40건, 약 47만건 유출.",
+      "source": "디지털데일리",
+      "time": "12/05 09:04",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "증권·보험에 이어 국책은행까지 번지며 금융권 보안 투자 확대와 규제 강화 압력이 커지는 흐름. 금융보안 솔루션 수요 동인.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "산업은행(비상장) 피해, 금융보안 솔루션 수혜",
+        "demand_driver": "금융권 보안 점검·규제 강화"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "\"고객 계좌번호까지 유출\"…NH투자증권, 2859명 정보 유출 추가 확인",
+      "url": "https://www.ddaily.co.kr/page/view/2026120508462700601",
+      "summary": "NH투자증권은 고객 2859명의 이름·계좌번호·계좌유형 유출을 추가 확인해 '계좌번호는 안전' 했던 기존 설명을 번복. 공격 기간 11/28~30, 12/1 최초 공지 5102명. 홈페이지는 중단, MTS는 운영. 삼성증권 피해는 1727명 추가돼 1만3895명으로 늘었고 1인당 3만원 보상 등을 제시.",
+      "source": "디지털데일리",
+      "time": "12/05 09:04",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NH투자증권",
+          "market": "KR",
+          "code": "005940",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성증권",
+          "market": "KR",
+          "code": "016360",
+          "effect": "negative"
+        }
+      ],
+      "insight": "피해 규모 확대와 설명 번복으로 과징금·보상 비용과 고객 신뢰 하락 위험이 커짐. 실적 영향은 제한적이나 규제 리스크 주시.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "NH투자증권·삼성증권(피해)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "쿠팡 사태 1년, 이번엔 11번가…유통업계 잇단 개인정보 유출",
+      "url": "https://www.ddaily.co.kr/page/view/2026120519085252152",
+      "summary": "11번가에서 고객·판매자 정보 7485건(주로 판매자 이름·전화번호·이메일)이 노출. 비밀번호·카드정보는 무관하다고 밝힘. 12/3 탐지, 12/5 이용자 통지. G마켓·할리스·29CM·CJ올리브영·컬리·SSG닷컴 등 유통업계 유출이 잇따랐고 쿠팡은 외부 보안자문위원회를 구성.",
+      "source": "디지털데일리",
+      "time": "12/05 20:04",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "유통업계 연쇄 유출로 이커머스 업체의 보안 투자와 개인정보 과징금 부담이 동시에 커지는 구조.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "11번가 등 유통사(피해)",
+        "demand_driver": "개인정보 과징금·보안 투자 확대"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
+      "summary": "누적 고객사 400곳 이상인 고객상담·챗봇 솔루션 기업 스펙트라가 12/2 침입을 탐지(공격 추정 기간 11/30~12/2). 네이트커뮤니케이션즈는 12/4 고객 이메일 추출 정황을 밝힘. 더존비즈온·메타엠에 이은 세 번째 공급망 침해로 은행·카드·보험·증권 고객사 피해 확산 우려.",
+      "source": "데일리시큐",
+      "time": "12/05 10:48",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "솔루션 공급사를 통한 연쇄 침해가 반복되며 공급망 보안·계정관리 수요가 부각. 고객사 공개 시 피해 상장사 확인 필요.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "스펙트라 고객사(금융권 등) 피해 우려",
+        "demand_driver": "공급망 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "웅진씽크빅 해킹으로 개인정보 212건 유출…고객 자녀 정보도 포함",
+      "url": "https://view.asiae.co.kr/article/2026120520064671026",
+      "summary": "웅진씽크빅이 12/3 새벽 해킹으로 고객 90명·교사 85명·직원 37명 등 212건의 개인정보가 유출됐다고 12/5 공지. 보호자 이름·아이디, 자녀 이름·생년월일·진단 이력 등 포함. 개인정보위·KISA에 신고.",
+      "source": "아시아경제",
+      "time": "12/05 20:06",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "웅진씽크빅",
+          "market": "KR",
+          "code": "095720",
+          "effect": "negative"
+        }
+      ],
+      "insight": "유출 규모는 작지만 아동 민감정보가 포함돼 제재 수위가 변수. 실적 영향은 제한적.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "웅진씽크빅(피해)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
+      "summary": "재보험 중개사 사이먼글로벌보험중개(SGIS)가 2025년 해킹을 당했고 2026년 11월 말에야 유출 정황을 확인. 주민번호·질병 진단명 등 20여 개 항목 위험. 보험사 위탁 단체상해보험 앱의 인증 취약점이 경로였으며, 피해 보험사는 공개되지 않음.",
+      "source": "데일리시큐",
+      "time": "12/05 16:35",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "보험 위탁·중개 채널을 통한 유출이 이어져 금감원의 위탁사 점검 강화와 보험사 관리 책임 이슈로 번질 수 있음.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "위탁 보험사(미공개) 피해 우려"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "\"프롬프트로 뚫리는 시대, 보안 시스템 새로 짜야\"… 'AI 보안 주권' 해법 모색",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147795",
+      "summary": "2026 사이버보안 정책포럼 워크숍에서 PQC 전환 2029년 앞당김, 국가 AI 예산의 10%를 사이버보안에 배정, '메가' 국내 보안기업 육성, ESG 지표에 보안 반영 등이 제안됨. 내년 7월 시행되는 강화된 ISMS 인증 평가 후 정책 보완 의견도 나옴.",
+      "source": "보안뉴스",
+      "time": "12/05 11:50",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "PQC 일정 단축·AI 예산 연동 제안이 정책화되면 국내 보안업계 구조적 수요 확대 요인. 아직 제안 단계.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "PQC 전환, AI 보안 예산"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "CISA, 실제 악용 중인 PingIDM·Azure API Management 치명적 취약점 3건 경고",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "summary": "CISA가 12/4 PingIDM 취약점 2건(CVSS 9.3)과 Azure APIM Classic 취약점(CVSS 9.8)을 KEV에 추가, 연방기관 12/7까지 패치 의무. APIM 취약점은 인증 없이 관리자 작업·시크릿 접근 가능. MS는 11/19 수정하고 자격증명 교체를 권고. 노르웨이 에너지 기업 공격에 악용됨.",
+      "source": "The Hacker News",
+      "time": "12/05 16:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "클라우드·ID 인프라 취약점이 실제 공격에 쓰이며 ID 보안·클라우드 보안 수요를 자극. MS에는 평판 부담.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "Microsoft(평판 부담), ID 보안 기업 수혜 기대",
+        "demand_driver": "ID·클라우드 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "NRG 에너지, 데이터 침해 공시…4.9GW 자산 매각은 진전",
+      "url": "https://www.gurufocus.com/news/9241043/nrg-energy-nrg-discloses-data-breach-and-advances-49-gw-asset-sale",
+      "summary": "NRG는 12/4 8-K에서 외부인이 고객·잠재고객의 이름·주소·생년월일을 획득했다고 공시. 발전 운영은 영향 없고 중대한 영향은 없을 것으로 예상. 4.9GW 가스발전소 LS Power 매각의 HSR 대기기간은 조기 종료돼 2027년 2분기 종결 예정.",
+      "source": "GuruFocus",
+      "time": "12/05 09:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NRG Energy",
+          "market": "US",
+          "code": "NRG",
+          "effect": "negative"
+        }
+      ],
+      "insight": "SEC 사고 공시 규정에 따른 8-K 공시 사례. 피해 규모 미공개로 추가 공시 시 소송·비용 리스크 확인 필요.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "NRG Energy(피해)",
+        "demand_driver": "SEC 사고 공시 규정"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "상용 아이폰 스파이웨어 'UltraMob', 6개월간 앱스토어에서 탐지 안 돼",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "summary": "이탈리아 업체 Robco SpA 연관 iOS 앱 'MySupport'가 약 6개월간 앱스토어에 올라 5000회 미만 다운로드. 1.1.7 버전에 iOS 26.0~26.6.1 샌드박스 탈출 기능이 있어 마이크·위치·왓츠앱 대화 접근 가능. 애플은 앱을 삭제.",
+      "source": "The Hacker News",
+      "time": "12/05 15:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Apple",
+          "market": "US",
+          "code": "AAPL",
+          "effect": "negative"
+        }
+      ],
+      "insight": "앱스토어 심사 신뢰도 이슈로 애플에는 평판 부담, 모바일 위협 방어 수요 근거. 주가 영향은 제한적.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "Apple(평판 부담)"
+      }
+    },
+    {
+      "category": "others",
+      "title": "영국 MI6 수장 \"AI의 '재앙적 위험'과 광범위한 사이버 혼란 다가온다\"",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "summary": "MI6 블레이즈 메트르웰리 국장이 12/5 도하포럼에서 '광범위하고 복잡한 사이버 혼란의 시기'를 경고. G20 의장국 영국은 'AI for Good' 합의를 추진. 영국 총리는 지난주 노동연금부 사이버공격을 'AI 기반'이라고 언급.",
+      "source": "SecurityWeek",
+      "time": "12/06 03:48",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "정부 차원의 AI 기반 사이버 위협 경고가 이어지며 공공 보안 예산 확대 논리를 강화.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "AI 기반 공격 대응"
+      }
+    }
+  ]
+}
