@@ -473,5 +473,163 @@
         "demand_driver": "AI 기반 공격 대응"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-06T07:05+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-04",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000517",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-04",
+        "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000507",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-04",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000256",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-04",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000046",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-04",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000044",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-04",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000213",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-04",
+        "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000200",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NRG",
+        "name": "NRG Energy",
+        "date": "2026-12-04",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 466.61,
+        "change_pct": 1.02,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 267.31,
+        "change_pct": -1.59,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 384.01,
+        "change_pct": 2.77,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 296.94,
+        "change_pct": -1.92,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 166400.0,
+        "change_pct": -3.82,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:005940": {
+        "symbol": "005940.KS",
+        "close": 24050.0,
+        "change_pct": -4.75,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:016360": {
+        "symbol": "016360.KS",
+        "close": 78600.0,
+        "change_pct": -4.61,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:095720": {
+        "symbol": "095720.KS",
+        "close": 1141.0,
+        "change_pct": -0.35,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 450.0,
+        "change_pct": -3.66,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NRG": {
+        "symbol": "NRG",
+        "close": 99.39,
+        "change_pct": -3.41,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:AAPL": {
+        "symbol": "AAPL",
+        "close": 345.87,
+        "change_pct": -0.28,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
