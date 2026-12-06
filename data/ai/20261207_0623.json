@@ -596,5 +596,141 @@
         "competition": "중국 모델 추격"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-07T06:23+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AMZN",
+        "name": "Amazon",
+        "date": "2026-12-04",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "BABA",
+        "name": "Alibaba",
+        "date": "2026-12-04",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/tm2631280d1_6k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 138.81,
+        "change_pct": -7.81,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 188800.0,
+        "change_pct": -6.07,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1253000.0,
+        "change_pct": -6.28,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 254.52,
+        "change_pct": -1.65,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 450.0,
+        "change_pct": -3.66,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 285.39,
+        "change_pct": -2.17,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 317.18,
+        "change_pct": -7.82,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 97.52,
+        "change_pct": -9.44,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:OWL": {
+        "symbol": "OWL",
+        "close": 9.68,
+        "change_pct": -4.06,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1235.0,
+        "change_pct": -2.28,
+        "currency": "EUR",
+        "date": "12/04"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 8536.0,
+        "change_pct": -6.91,
+        "currency": "JPY",
+        "date": "12/04"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 162200.0,
+        "change_pct": -4.36,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:BABA": {
+        "symbol": "BABA",
+        "close": 85.38,
+        "change_pct": -2.15,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
