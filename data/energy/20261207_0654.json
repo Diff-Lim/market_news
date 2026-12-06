@@ -1,0 +1,568 @@
+{
+  "published_at": "2026-12-07T06:54",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "CBC뉴스",
+    "Gulf News",
+    "Motley Fool",
+    "OilPrice.com",
+    "Yahoo Finance",
+    "국민일보",
+    "데일리25",
+    "비건뉴스",
+    "아시아투데이",
+    "연합뉴스",
+    "이투데이",
+    "중앙이코노미뉴스",
+    "한겨레",
+    "한국경제"
+  ],
+  "briefing": [
+    "美 DOE 중국산 변압기·차단기 배제 규칙 12/24 시한 → HD현대일렉·효성중공업·LS일렉 호재",
+    "후티 리야드 공격·호르무즈 유조선 피격 → 월요일 유가 반등 압력, 정유주 엇갈림",
+    "美 SMR주 급락(12/4) 여파 → 두산에너빌리티 5만원선·체코 부총리 방한(12/10) 주목",
+    "12/10 만기·12/11 리밸런싱 → 가온전선·일진전기·두산퓨얼셀 편입 매수, 삼성SDI 매도 수급",
+    "삼성SDI 美 LFP ESS 첫 출하 → 북미 ESS 실적 전환 신호"
+  ],
+  "market_snapshot": [
+    {
+      "label": "WTI (12/4 종가)",
+      "value": "$83.15 (-1.43%)",
+      "source": "EnergyNow",
+      "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+    },
+    {
+      "label": "브렌트 (12/4 종가)",
+      "value": "$91.63 (-1.41%)",
+      "source": "EnergyNow",
+      "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+    },
+    {
+      "label": "우라늄 현물 (11/30)",
+      "value": "$89.78/lb",
+      "source": "Cameco",
+      "url": "https://www.cameco.com/invest/markets/uranium-price"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-10",
+      "event": "한-체코 두코바니 이행점검 장관급 회의(체코 부총리 방한 12/10~11)",
+      "tickers": [
+        "두산에너빌리티",
+        "한전기술"
+      ],
+      "source_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002269"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "선물·옵션 동시만기일(지수 정기변경 12/11 반영)",
+      "tickers": [
+        "삼성SDI",
+        "가온전선",
+        "일진전기",
+        "두산퓨얼셀"
+      ],
+      "source_url": "https://www.daily25news.com/news/articleView.html?idxno=9876"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "13차 석유 최고가격 발표",
+      "tickers": [
+        "S-Oil",
+        "SK이노베이션"
+      ],
+      "source_url": "https://supple.kr/news/cmxay4ii4spx3dgw0f7evyr2l"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "FOMC 금리 결정(미 동부 14:00, 한국 12/10 04:00)",
+      "tickers": [],
+      "source_url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "grid",
+      "title": "'中 변압기·차단기 퇴출' 속도 내는 美⋯ K-전력기기 새로운 기회 열린다",
+      "url": "https://www.kmib.co.kr/article/20261206500894",
+      "summary": "미 에너지부(DOE)가 외국산 변압기·고압 차단기 제한 행정명령 시행규칙 초안을 11/25 백악관에 제출, 12/24까지 공표해야 함. 우드매켄지는 2026년 미국 변압기 공급 부족 15%, 변전설비 8% 전망. 한국 전력기기 대미 수출은 지난해 34억달러로 2020년의 4배 이상, 효성중공업 3분기 신규수주의 68%가 미국.",
+      "source": "국민일보",
+      "time": "12/06 18:44",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "positive"
+        },
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "positive"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국산 배제 규칙이 12/24까지 확정되면 공급 부족 속 한국 3사 북미 수주·단가 우위가 제도적으로 굳어질 수 있음. 지난주 급락 뒤 재료로 작용할지 주목.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "policy": "DOE 외국산 변압기·차단기 제한 규칙 12/24 공표 시한",
+        "order": "HD현대일렉 3Q 누적 북미수주 26.19억달러(2025년 연간 21.78억달러 초과)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "중동 긴장 고조: 후티, 리야드 공격…호르무즈 인근 유조선 피격",
+      "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+      "summary": "12/6 리야드 알파이살리아 타워에 비행체가 충돌(제한적 피해, 부상자 없음), 후티가 배후를 자처. 후티는 전날 아람코 리야드 본사 직원 대피를 경고. UKMTO는 호르무즈 인근 정박 유조선이 미확인 발사체에 맞았다고 보고했고, 이란 혁명수비대는 토요일 유조선 5척 피격을 주장.",
+      "source": "Gulf News",
+      "time": "12/07 04:36",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Saudi Aramco",
+          "market": "GLOBAL",
+          "code": "2222.SR",
+          "effect": "negative"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        },
+        {
+          "name": "Exxon Mobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        }
+      ],
+      "insight": "금요일 공급과잉 우려로 하락한 유가에 주말 지정학 리스크가 더해져 월요일 유가 반등 압력. 정유주는 원가 부담과 정제마진 개선이 엇갈림.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 91.63달러(12/4 종가), 주말 중동 리스크로 상방 압력"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "이란 전쟁이 글로벌 에너지 시장을 영구적으로 재편하는 방식",
+      "url": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+      "summary": "2월 말 이후 호르무즈 봉쇄로 해상 원유 교역의 20~25%(약 2,000만b/d), LNG 교역의 약 20%가 차질. 하루 통항 선박은 2월 129척에서 한 자릿수로 감소. 걸프 원유 수출은 10월 전쟁 전의 80% 이상 회복했지만 변동이 큼. 사우디·UAE는 우회 송유관 확충, 아시아·EU는 전기화 가속.",
+      "source": "OilPrice.com",
+      "time": "12/07 01:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "호르무즈 의존 축소가 구조적 흐름이 되면 우회 인프라·LNG 다변화와 전력화(재생·원전·전력망) 수요가 장기 수혜.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "호르무즈 경유 원유 약 2,000만b/d 차질"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "CIA 국장 \"미 봉쇄로 이란 석유수입 연말까지 소멸할 수도\"",
+      "url": "https://www.yahoo.com/news/politics/articles/u-blockade-could-wipe-iran-041120826.html",
+      "summary": "랫클리프 CIA 국장은 레이건 국방포럼에서 이란이 연말까지 석유 수입을 모두 잃을 수 있으며 47년 만에 처음이 될 것이라고 언급. 이란 인플레이션은 100% 근접. 카타르·파키스탄이 중재를 이어가는 중.",
+      "source": "Yahoo Finance",
+      "time": "12/06 13:11",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "이란산 공급 공백이 장기화되는 구도로, 중국 독립계 정유사의 대체 원유 수요가 다른 중동·러시아산 가격을 지지할 수 있음.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "체코 부총리 방한…한수원, '반쪽 팀코리아'로 맞는다",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002269",
+      "summary": "두코바니 원전 시공 협상이 결렬돼 대우건설–두산에너빌리티 컨소시엄과의 공동시공 협약이 지난달 종료, 새 시공사는 미정(현대건설·삼성물산 거론). 하블리체크 체코 제1부총리가 12/10~11 방한해 12/10 한-체코 두코바니 이행점검 장관급 회의에 참석. 한수원은 일정·비용 변동 없음을 보장했다고 체코 측이 밝힘.",
+      "source": "아시아투데이",
+      "time": "12/06 15:56",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "neutral"
+        },
+        {
+          "name": "한전기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "neutral"
+        },
+        {
+          "name": "대우건설",
+          "market": "KR",
+          "code": "047040",
+          "effect": "negative"
+        },
+        {
+          "name": "현대건설",
+          "market": "KR",
+          "code": "000720",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성물산",
+          "market": "KR",
+          "code": "028260",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "12/10 장관급 회의에서 시공사 선정 방향이 나오면 건설사 수혜 구도가 바뀜. 주기기를 맡는 두산에너빌리티 물량 자체는 변동 없다는 점이 관건.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "두코바니 시공사 재선정 진행"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "두산에너빌리티 주가, 5만원선 지켜낼까…일부 美 원전주 급락도 변수",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633916",
+      "summary": "두산에너빌리티는 12/4 정규장에서 5만원 아래로 마감한 뒤 시간외에서 5만원선을 회복. 같은 날 미국에서 오클로·나노뉴클리어가 각각 두 자릿수, 뉴스케일이 8% 넘게 하락해 12/7 개장의 변수로 꼽힘.",
+      "source": "CBC뉴스",
+      "time": "12/07 00:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "negative"
+        },
+        {
+          "name": "Oklo",
+          "market": "US",
+          "code": "OKLO",
+          "effect": "negative"
+        },
+        {
+          "name": "NuScale Power",
+          "market": "US",
+          "code": "SMR",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미국 SMR주 급락이 월요일 국내 원전주 심리에 부담. 5만원선 지지 여부가 단기 수급 분기점.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "두산에너빌리티, '원전 부실 용접' 330억대 공제금 청구소송서 또 승소",
+      "url": "https://www.etoday.co.kr/news/view/2657298",
+      "summary": "서울고법은 엔지니어링공제조합이 두산에너빌리티에 약 337억5000만원을 지급하라고 판결(지연이자 약 37억원 별도). 한빛 5호기 원자로 헤드 재용접 비용 338억원 관련으로 1심(2026년 3월)에 이은 승소. 조합이 상고해 대법원 판단이 남음.",
+      "source": "이투데이",
+      "time": "12/06 10:44",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "확정 시 일회성 영업외이익이지만 규모가 작아 주가 영향은 제한적.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "market",
+      "title": "삼성SDI·LG전자도 영향권…12월 10일 증시 마감 직전 무슨 일이 벌어지나",
+      "url": "https://www.daily25news.com/news/articleView.html?idxno=9876",
+      "summary": "12/10 올해 마지막 선물·옵션 동시만기일, 12/11 지수 정기변경 반영. 코스피200에 일진전기·가온전선·두산퓨얼셀·효성 등 11종목 편입, OCI·SK아이이테크놀로지 등 12종목 편출. 새 KRICS 분류로 삼성SDI는 IT에서 산업재로 이동.",
+      "source": "데일리25",
+      "time": "12/07 05:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "negative"
+        },
+        {
+          "name": "일진전기",
+          "market": "KR",
+          "code": "103590",
+          "effect": "positive"
+        },
+        {
+          "name": "가온전선",
+          "market": "KR",
+          "code": "000500",
+          "effect": "positive"
+        },
+        {
+          "name": "두산퓨얼셀",
+          "market": "KR",
+          "code": "336260",
+          "effect": "positive"
+        }
+      ],
+      "insight": "만기·리밸런싱 주간에 전선·연료전지 편입주는 패시브 매수, 삼성SDI는 업종 재분류발 매도 수급 가능성. 이벤트성 변동에 유의.",
+      "signals": {
+        "segment": "전력망/전력기기"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "[주간 산업 나침반] 삼성SDI 美 LFP ESS 첫 출하..K조선 연말 수주 훈풍·테슬라 독주",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568951",
+      "summary": "삼성SDI가 12/2(현지) 미국 인디애나 코코모에서 첫 LFP 기반 ESS 'SBB 2.0' 양산 출하식을 열었음. 스텔란티스 합작 스타플러스에너지에서 10월부터 생산한 273Ah 각형 LFP 셀 탑재. 지난달 주피터파워와 16GWh LFP 공급계약을 체결.",
+      "source": "중앙이코노미뉴스",
+      "time": "12/06 09:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "positive"
+        },
+        {
+          "name": "Contemporary Amperex Technology",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미국 현지 LFP ESS 출하가 시작돼 EV 둔화를 ESS로 메우는 구조가 실적에 반영되기 시작. 중국산 배제 흐름 속 북미 공장 가동률 개선 포인트.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "주피터파워 16GWh LFP 공급계약"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까",
+      "url": "https://www.hankyung.com/article/2026120617177",
+      "summary": "정부가 2027년 1월부터 2년간 국산 전기차 최대 2,000대에 배터리 구독을 한시 허용. 차값의 배터리 부분을 빼 초기 구매비용이 약 40% 낮아짐(5천만원 차량→약 3천만원). 구독료는 동급 휘발유차 연료비 수준으로 책정 예정.",
+      "source": "한국경제",
+      "time": "12/06 09:10",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "positive"
+        }
+      ],
+      "insight": "규모는 시범 수준이지만 배터리 소유·잔존가치 평가 사업이 열리면 셀 업체의 서비스 매출 모델로 확장될 수 있음.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "배터리 구독 2027.1부터 2년, 최대 2,000대"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "국회, 내년도 손실보전 집행 근거 마련…최고가격제 이어지나",
+      "url": "https://supple.kr/news/cmxay4ii4spx3dgw0f7evyr2l",
+      "summary": "2027년 석유가격 안정 예산 1조4,497억원을 2026년 미정산분과 2027년 손실 보전에 쓸 수 있게 됨. 정부 산정 2분기(3/13~6/30) 정산액은 1조674억원이나 정유업계는 3조6천억원대 손실을 주장. 13차 최고가격은 12/11 발표 예정, 휘발유 우선 단계적 해제가 검토됨.",
+      "source": "연합뉴스",
+      "time": "12/06 06:50",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        },
+        {
+          "name": "GS",
+          "market": "KR",
+          "code": "078930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "보전 재원은 확보됐지만 업계 주장과 2조원 넘는 격차가 남아 정유사 실적 불확실성은 지속. 12/11 최고가격 발표와 해제 로드맵이 단기 변수.",
+      "signals": {
+        "segment": "석유/가스",
+        "policy": "최고가격제 손실보전 예산 1조4,497억원, 13차 가격 12/11 발표"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "국제유가 떨어져도 국내는 미동…깊어지는 기름값 딜레마",
+      "url": "https://supple.kr/news/cmxbnhkrqqigtdgw04ljzcabw",
+      "summary": "11월 넷째 주 국제 휘발유 가격은 전주보다 리터당 50.09원(6%) 내렸지만 국내 세전 공급가는 7.17원(0.7%) 하락에 그침. 11월 이후 국내 공급가가 국제가를 웃도는 상태. 정산용 2026년 재원 4조2천억원 중 절반가량이 남아 최고가격제는 최소 내년 초까지 이어질 전망.",
+      "source": "한겨레",
+      "time": "12/06 18:40",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "국내 공급가가 국제가보다 높게 유지되는 구간은 정유사 마진에 우호적이나, 가격 인하 압박·제도 연장 리스크가 공존.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "국제 휘발유가 주간 -6%, 국내 세전 공급가 -0.7%"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "전쟁이 만든 '정유 골드러시'⋯美ㆍ인도 웃고 유럽 울고",
+      "url": "https://www.etoday.co.kr/news/view/2657365",
+      "summary": "글로벌 경유 교역에서 미국 비중이 17%에서 22%로 확대, 미국 경유 수출은 하루 평균 160만배럴로 약 33% 증가. 유럽·남미는 경유 부족이 내년 상반기 심화될 전망. 러시아 10월 경유 수출은 하루 27만1천배럴.",
+      "source": "이투데이",
+      "time": "12/07 05:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "positive"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "positive"
+        }
+      ],
+      "insight": "경유 부족이 이어지면 아시아 수출 정유사의 경유 크랙 강세로 연결될 수 있음.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "경유 수급 타이트, 내년 상반기 심화 전망"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "HD현대일렉트릭, 4일 52만8000원 마감…주간 26.16% 상승",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=417576",
+      "summary": "HD현대일렉트릭은 12/4 전일 대비 6만4,000원(-10.81%) 내린 52만8,000원에 마감했지만, 주간으로는 11/27 41만8,500원 대비 26.16% 상승.",
+      "source": "비건뉴스",
+      "time": "12/06 22:24",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "미 인허가 개혁 기대로 급등한 뒤 하루 만에 10% 반납해 변동성 확대. 12/11 리밸런싱 매수 수요와 차익실현이 맞서는 구간.",
+      "signals": {
+        "segment": "전력망/전력기기"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "원전주가 다시 반등 중…2030년까지 하나만 보유한다면 이 종목",
+      "url": "https://www.fool.com/investing/2026/12/05/nuclear-stocks-are-rallying-again-if-i-could-own-only-1-through-2030-this-would-be-it/",
+      "summary": "카메코(CCJ)는 12/4 66.05달러(-2.97%)로 52주 범위 56.75~135.24달러의 하단권, 컨센서스 목표가는 115.03달러. 우라늄 ETF URA는 1월 고점 대비 약 45% 낮음. 세계원자력협회는 2030년 우라늄 수요가 약 30% 늘 수 있다고 전망.",
+      "source": "Motley Fool",
+      "time": "12/06 13:15",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Cameco",
+          "market": "US",
+          "code": "CCJ",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "우라늄·원전주는 고점 대비 크게 조정된 상태로, 장기 수요 전망과 단기 주가 괴리가 커진 구간.",
+      "signals": {
+        "segment": "원전/SMR",
+        "commodity": "우라늄 현물 89.78달러(11/30 카메코 기준)"
+      }
+    }
+  ]
+}
