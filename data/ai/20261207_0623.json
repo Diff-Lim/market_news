@@ -1,0 +1,600 @@
+{
+  "published_at": "2026-12-07T06:23",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "AI타임스",
+    "Politico(Yahoo News)",
+    "SBS 뉴스",
+    "TechCrunch",
+    "The Motley Fool",
+    "TheStreet",
+    "Yahoo Finance",
+    "글로벌이코노믹",
+    "뉴시스",
+    "머니투데이방송(MTN)",
+    "세계일보",
+    "연합인포맥스(KB Think)",
+    "한국경제"
+  ],
+  "briefing": [
+    "미 법무장관 '엔비디아 범죄 증거 없어' → NVDA 형사 리스크 완화, 12/9 10-Q 제출이 관건",
+    "오픈AI 매출 정체 여파 → 삼성전자·SK하이닉스 외국인 매도, MS·오라클 노출도 부각",
+    "SK하이닉스 HBM 고객 다변화·자사주 매입 → 하방 지지, 12/15께 매입 종료 유의",
+    "아마존 트레이니엄 호평·앤트로픽 신모델 → 탈엔비디아·탈오픈AI 경쟁구도 심화",
+    "이번 주 FOMC(12/9)·브로드컴 실적(12/9)·CPI(12/10) → AI 반도체 심리 분수령"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "법무장관이 '범죄 증거 없음'이라고 밝혔다. 10-Q는 12/9까지 연장됐고, 의회 청문회(12/10·12/17)가 남아 있다.",
+      "article_urls": [
+        "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "12/4 -6.28% 급락에도 주간 +14.96%. 자사주 매입은 70% 진행됐고, 엔비디아 매출 비중이 15%로 낮아졌다.",
+      "article_urls": [
+        "https://kbthink.com/news-list/view.html?newsId=20261206085517111",
+        "https://www.g-enews.com/article/World/2026/12/2026120621080257129a1f309431_1"
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "note": "12/4 -6.07%(18만8,800원). 오픈AI·엔비디아 쇼크로 외국인이 매도했다.",
+      "article_urls": [
+        "https://www.segye.com/newsView/20261207500858"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "맞춤형 ASIC용 HBM 수요가 35배 늘 전망이고, 트레이니엄 등 자체 칩 확산은 HBM 수요처를 다변화한다.",
+      "article_urls": [
+        "https://www.g-enews.com/article/World/2026/12/2026120621080257129a1f309431_1",
+        "https://www.aitimes.com/news/articleView.html?idxno=218155"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-09",
+      "event": "FOMC 금리 결정(25bp 인상 예상)",
+      "tickers": [],
+      "source_url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "브로드컴·어도비 4분기 실적 발표(장 마감 후)",
+      "tickers": [
+        "AVGO",
+        "ADBE"
+      ],
+      "source_url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "엔비디아 10-Q 연장 제출 기한",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "젠슨 황, 하원 정보위 비공개 청문회 출석",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://zdnet.co.kr/view/?no=20261206123836"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "미국 11월 CPI 발표",
+      "tickers": [],
+      "source_url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "오라클 FQ2 실적 발표(장 마감 후)",
+      "tickers": [
+        "ORCL"
+      ],
+      "source_url": "https://wisevoter.com/world/us/2026/12/06/oracle-stock-falls-three-year-low-openai"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "러트닉 상무장관, 엔비디아 관련 상원 공개 청문회",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880087"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "마이크론 FQ1 실적 발표",
+      "tickers": [
+        "MU"
+      ],
+      "source_url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "앤트로픽 나스닥100 편입",
+      "tickers": [],
+      "source_url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "토드 블랜치 법무장관 \"엔비디아가 범죄를 저질렀다고 보지 않아\"",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "블랜치 미 법무장관은 일요일 시사 프로그램에서 \"엔비디아가 형법을 위반했다는 증거가 없다\"고 밝혔다. 법무부는 서버가 중국으로 흘러가는 경로에 대해 여러 건의 수사를 진행 중이다. 앞서 워런 상원의원은 젠슨 황이 의회에서 위증했다며 기소를 촉구했다.",
+      "source": "TechCrunch",
+      "time": "12/07 05:29",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "엔비디아 형사 리스크가 한발 물러났다. 다만 10-Q 지연과 내부통제 결함 이슈는 남아 있어, 12/9 제출 여부가 다음 변수다.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "법적 리스크 완화 시 엔비디아 디스카운트 축소 여지"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "법무부는 방패, 의회는 창…'젠슨 황 리스크' 엇갈린 미국",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880087",
+      "summary": "법무부는 엔비디아가 수사 대상이 아니며 메가스피드 등 거래 상대방을 겨냥한다고 밝혔다. 반면 물레나 하원의원은 황 CEO의 신뢰가 무너졌다고 했고, 의회는 상무부 예산과 연계하는 방안까지 거론했다. 러트닉 상무장관은 12/17 상원 공개 청문회에 출석한다.",
+      "source": "SBS 뉴스",
+      "time": "12/07 02:37",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "형사 리스크는 줄었지만 의회 압박은 이어진다. 12/10 하원 비공개 청문회와 12/17 상무장관 청문회가 헤드라인 변동성 요인이다.",
+      "signals": {
+        "competition": "규제 강화 시 중국향 매출·출하 리스크"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "실적보고서 제출 기한 넘긴 엔비디아…\"젠슨황과 회계 불일치 우려\"",
+      "url": "https://www.hankyung.com/article/2026120622557",
+      "summary": "엔비디아가 분기보고서(10-Q) 제출 기한을 넘겼다. 댄 알퍼트는 황 CEO의 의회 증언과 내부 기록 간 불일치에 대한 법적 우려가 지연 원인일 수 있다고 봤다. 주가는 12/4 138.81달러로 마감한 뒤 시간외에서 3.74% 더 내린 133.62달러를 기록했다.",
+      "source": "한국경제",
+      "time": "12/06 17:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "회계·공시 신뢰 문제는 AI 수요와 별개로 밸류에이션 할인 요인이다. 연장 기한 내에 제출하지 못하면 리스크가 커질 수 있다.",
+      "signals": {
+        "value_chain": "GPU/가속기"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "엔비디아 10-Q 보고서 지연…알아야 할 것들",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/",
+      "summary": "2006년 이후 첫 분기보고서 지연이다. 지연 신고(NT 10-Q)로 5일 연장을 받아 수요일(12/9)까지 제출할 예정이다. 감사위원회는 12/3, 기존 내부통제 결론을 더 이상 신뢰할 수 없다고 결론냈다. 직전 분기 데이터센터 매출은 1,070억달러를 넘었다(전체의 약 93%).",
+      "source": "The Motley Fool",
+      "time": "12/07 00:05",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "데이터센터 매출 비중이 93%라 AI 수요 자체보다는 내부통제·공시 이슈가 핵심이다. 12/9 제출 여부가 단기 분수령이다.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "monetization": "데이터센터 매출 1,070억달러+ (비중 약 93%)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "삼성전자·SK하이닉스 6%대 급락…오픈AI 매출 정체에 엔비디아 결함까지",
+      "url": "https://www.segye.com/newsView/20261207500858",
+      "summary": "12/4 삼성전자는 6.07% 내린 18만8,800원, SK하이닉스는 6.28% 내린 125만3,000원에 마감했다. 코스피는 5.01% 급락했고 외국인은 9,579억원을 순매도했다(SK하이닉스 7,770억원). 오픈AI 연환산 매출 약 500억달러 정체 보도와 엔비디아의 내부통제 결함 공시가 겹쳤다.",
+      "source": "세계일보",
+      "time": "12/07 05:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 수익화 의구심이 HBM 대형주 외국인 매도로 바로 이어졌다. 이번 주 FOMC(12/8~9)와 CPI(12/10)가 반등 여부를 가를 변수다.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "monetization": "오픈AI 연환산 매출 약 500억달러 정체"
+      }
+    },
+    {
+      "category": "market",
+      "title": "오픈AI發 충격에 다시 흔들린 코스피…이번주 FOMC '촉각'",
+      "url": "https://news.mtn.co.kr/article/2026120614220290580",
+      "summary": "코스피는 주간 11.26% 올랐지만 오픈AI 소식에 5,500선에서 5,200선으로 밀렸다. 대신증권은 오픈AI 정체의 원인으로 GPT-6.2 반응 부진, 소비자·기업 지출 증가 둔화, 앤트로픽과의 경쟁을 꼽았다. 앤트로픽의 10월 ARR은 810억달러로 전월보다 14% 늘었다.",
+      "source": "머니투데이방송(MTN)",
+      "time": "12/07 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "AI 수요가 꺾였다기보다 오픈AI에서 앤트로픽 등으로 점유율이 이동하는 국면이라는 해석이다. 전체 인프라 수요 우려는 일부 상쇄될 수 있다.",
+      "signals": {
+        "competition": "오픈AI 둔화 vs 앤트로픽 ARR 810억달러(+14% MoM)",
+        "monetization": "앤트로픽 10월 ARR 810억달러"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "다시 돌아온 AI 우려…SK하이닉스 주가, 자사주 매입이 떠받칠까",
+      "url": "https://kbthink.com/news-list/view.html?newsId=20261206085517111",
+      "summary": "SK하이닉스는 12/4 급락에도 주간 14.96% 올랐다. 20조원 자사주 매입은 12/4 기준 70.71%(1,055만주, 약 13.04조원)를 진행했고, 하루 70만주 속도라면 12/15께 끝난다. 외국인은 11/26~12/2 2.69조원을 순매수했다가 12/3~4 순매도로 돌아섰다.",
+      "source": "연합인포맥스(KB Think)",
+      "time": "12/06 08:55",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "자사주 매입이 하방을 받치고 있다. 다만 12/15께 매입이 끝나면 수급 지지 효과가 줄어드는 점은 유의해야 한다.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "SK하이닉스, 엔비디아 의존도 낮춘다…HBM 고객 다변화 속도",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120621080257129a1f309431_1",
+      "summary": "FT 추정에 따르면 SK하이닉스 매출에서 엔비디아 비중은 2분기 27%에서 3분기 약 15%로 줄었다. 14개 고객과 장기계약을 맺어 2027~28년 생산능력의 절반 이상을 확보했다. 카운터포인트는 맞춤형 ASIC용 HBM 수요가 2024~28년 35배 늘 것으로 봤다. 다만 CLSA는 HBM 매출의 최대 70%가 여전히 엔비디아일 수 있다고 추정했다.",
+      "source": "글로벌이코노믹",
+      "time": "12/07 01:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "ASIC 고객 확대는 엔비디아 리스크를 분산한다. 다만 HBM 매출의 엔비디아 의존도가 여전히 높다는 추정도 함께 봐야 한다.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "competition": "맞춤형 ASIC용 HBM 수요 35배 성장 전망(2024→28)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218155",
+      "summary": "The Information에 따르면 AWS의 트레이니엄3 기반 추론 시스템에 개발자 호평이 이어졌다. 한 고객은 트레이니엄3가 FLOP당 토큰을 B200보다 50~60% 더 낸다고 했다. 아마존은 서버칩 사업 연매출 250억달러 이상을 전망했고, 고객들은 트레이니엄에 2,250억달러를 약정했다. 다만 공급이 제한적이다.",
+      "source": "AI타임스",
+      "time": "12/06 16:53",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "자체 칩 확산은 엔비디아 점유율에 부담이다. 반면 HBM을 쓰는 가속기 수요 자체는 늘어나는 구도다.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "monetization": "서버칩 연매출 250억달러+ 전망, 고객 약정 2,250억달러",
+        "competition": "탈엔비디아 가속"
+      }
+    },
+    {
+      "category": "model",
+      "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+      "summary": "자레드 카플란은 미공개 내부 모델 3종의 AECI 점수를 공개했다(8월 175.8, 9월 181.8, 11월 186.3). 공개 모델 페이블 5.2는 179.4, GPT-6.2 아스트라는 약 176.4다. 차기 사전학습은 최소 6주 늦춰 1월 이후로 미뤘지만, 이미 만든 모델의 출시는 지연되지 않는다.",
+      "source": "AI타임스",
+      "time": "12/06 09:37",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "negative"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "positive"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "오픈AI 대비 앤트로픽의 성능 우위가 이어지는 신호다. 오픈AI 의존도가 큰 MS에는 부담이고, 앤트로픽 투자사에는 우호적이다.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "앤트로픽 우위 확대, 오픈AI 열세"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "브로드컴의 1,150억달러 AI 약속, 최대 시험대에",
+      "url": "https://www.thestreet.com/investing/stocks/broadcom-115b-ai-promise-faces-biggest-test-yet",
+      "summary": "브로드컴은 12/9(연준 결정일) 실적을 발표한다. 주가는 12/4 317.18달러(-7.8%)로 52주 고점보다 약 36% 낮다. 4분기 가이던스는 매출 약 348억달러(약 62%가 AI칩)이고, FY27 AI칩 매출 목표는 약 1,150억달러다. BofA는 목표가를 530달러에서 460달러로 내리고 매수 의견을 유지했다.",
+      "source": "TheStreet",
+      "time": "12/07 03:33",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "mixed"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "오픈AI 둔화와 구글 칩 주문 축소설(미확인) 속에 FY27 AI 가이던스 유지 여부가 ASIC 밸류체인 심리를 좌우한다.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "monetization": "FY27 AI칩 매출 목표 약 1,150억달러"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "오픈AI CFO, '하루' 광고 매출로 연환산…MS 최대 AI 지분에 문제",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-cfo-annualized-ad-revenue-085450896.html",
+      "summary": "사라 프라이어 CFO가 밝힌 챗GPT 광고 연환산 매출 30억달러는 사이버먼데이 하루 매출에 365를 곱한 수치다. 오픈AI는 2025년 말 MS 상업용 수주잔고 6,250억달러의 약 45%를 차지했고, MS는 9월 분기 오픈AI에서 100억달러(매출의 약 11%)를 벌었다.",
+      "source": "Yahoo Finance",
+      "time": "12/06 17:54",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "오픈AI 수익화 지표의 신뢰도 논란이다. MS 수주잔고의 오픈AI 집중도(약 45%)가 리스크로 부각된다.",
+      "signals": {
+        "value_chain": "클라우드",
+        "monetization": "챗GPT 광고 연환산 30억달러(하루 매출 기준)"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "오픈AI 매출 정체의 진짜 패자는 블루아울…중요한 숫자는 이것",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blue-owl-real-loser-openai-080057922.html",
+      "summary": "텍사스 애빌린 150억달러 캠퍼스(1.2GW, 오라클에 15년 임대)는 크루소·블루아울 등이 자금을 댔고 JP모건이 96억달러를 빌려줬다. 오픈AI의 3,000억달러 계약은 오라클 수주잔고 6,640억달러의 약 45%다. 오라클은 최근 8분기 중 7분기 FCF가 마이너스였고 신용등급은 BBB-다.",
+      "source": "Yahoo Finance",
+      "time": "12/06 17:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Oracle",
+          "market": "US",
+          "code": "ORCL",
+          "effect": "negative"
+        },
+        {
+          "name": "Blue Owl Capital",
+          "market": "US",
+          "code": "OWL",
+          "effect": "negative"
+        }
+      ],
+      "insight": "오픈AI 계약 의존도가 높은 데이터센터 금융 구조가 약한 고리다. 12/14 오라클 실적에서 수주잔고와 자금조달 언급이 핵심이다.",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "애빌린 1.2GW 150억달러",
+        "competition": "오픈AI 노출 큰 오라클·사모신용 부담"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "장비 대중 수출 통제 법안, 내년으로 미뤄질 수도…상원의원 밝혀",
+      "url": "https://www.yahoo.com/news/politics/articles/bill-clamping-down-chipmaking-equipment-164528604.html",
+      "summary": "갈레고 상원의원은 MATCH법이 연말 국방수권법(NDAA)에서 빠져 다음 의회로 넘어갈 수 있다고 말했다. 이 법안은 동맹국에 대중 장비 수출 통제를 맞추도록 압박하는 내용이다. 반면 엔비디아 사태로 AI 오버워치법과 칩 보안법(밀수 검증)은 진척되고 있다.",
+      "source": "Politico(Yahoo News)",
+      "time": "12/07 01:45",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "positive"
+        },
+        {
+          "name": "Tokyo Electron",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "장비주의 단기 규제 부담은 줄었다. 반면 AI칩 밀수 검증 법안은 엔비디아 중국 관련 매출의 추가 제약 요인이다.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "AI칩 수출 검증 강화 vs 장비 규제 지연"
+      }
+    },
+    {
+      "category": "model",
+      "title": "네이버, 클로바X 이어 'N클루' 종료…검색·쇼핑 AI 집중",
+      "url": "https://www.newsis.com/view/NISX20261206_0003897618",
+      "summary": "네이버클라우드가 2024년 12월 출시한 기업용 AI 마케팅·분석 도구 'N클루'를 종료한다. 12/17 18시에 신규 가입을 중단하고 2027년 1월 21일 서비스를 끝낸다. 지난 4월 클로바X·큐: 종료에 이은 조치로, 상품 추천·구매·예약을 하는 검색·쇼핑 AI 에이전트에 집중한다.",
+      "source": "뉴시스",
+      "time": "12/06 16:09",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "비주력 AI 서비스를 정리하고, 광고·커머스와 바로 연결되는 에이전트로 수익화를 좁히는 행보다.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "monetization": "검색·쇼핑 AI 에이전트 집중"
+      }
+    },
+    {
+      "category": "model",
+      "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218150",
+      "summary": "알리바바가 큐웬 기반 자율 연구 시스템 '버뮤다스코프'를 전 세계 연구자에게 공개했다. 회사는 FrontierMath 1~4단계 만점, MIPLIB 미해결 문제 212개 중 106개의 해법 개선을 주장했다. 20년 된 유체역학 추측의 반례도 찾았다고 밝혔지만, 아직 동료 검증 전이다.",
+      "source": "AI타임스",
+      "time": "12/06 17:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Alibaba",
+          "market": "US",
+          "code": "BABA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 모델의 연구 역량 과시로, 미중 모델 경쟁 구도의 참고 신호다. 아직 검증 전이라 주가 영향은 제한적이다.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "중국 모델 추격"
+      }
+    }
+  ]
+}
