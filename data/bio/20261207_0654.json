@@ -410,5 +410,173 @@
         "indication": "분디부교 에볼라(백신)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-07T06:55+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "003850",
+        "name": "보령",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000471",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003850",
+        "name": "보령",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000464",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003850",
+        "name": "보령",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000457",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003850",
+        "name": "보령",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000450",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003850",
+        "name": "보령",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000442",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MRK",
+        "name": "Merck",
+        "date": "2026-12-04",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 183000.0,
+        "change_pct": -5.48,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 477000.0,
+        "change_pct": -2.95,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 90300.0,
+        "change_pct": -2.27,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1314000.0,
+        "change_pct": 0.46,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:082270": {
+        "symbol": "082270.KQ",
+        "close": 11200.0,
+        "change_pct": -13.58,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:003000": {
+        "symbol": "003000.KS",
+        "close": 4030.0,
+        "change_pct": -4.28,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:003850": {
+        "symbol": "003850.KS",
+        "close": 8840.0,
+        "change_pct": -2.86,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:000250": {
+        "symbol": "000250.KQ",
+        "close": 189500.0,
+        "change_pct": -6.88,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:001060": {
+        "symbol": "001060.KS",
+        "close": 23450.0,
+        "change_pct": -3.7,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:185750": {
+        "symbol": "185750.KS",
+        "close": 61900.0,
+        "change_pct": -2.98,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 218000.0,
+        "change_pct": -0.46,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 63600.0,
+        "change_pct": -8.23,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:MRNA": {
+        "symbol": "MRNA",
+        "close": 253.34,
+        "change_pct": 3.0,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NVAX": {
+        "symbol": "NVAX",
+        "close": 8.19,
+        "change_pct": -0.97,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 144.56,
+        "change_pct": 1.27,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
