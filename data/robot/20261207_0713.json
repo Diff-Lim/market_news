@@ -1,0 +1,164 @@
+{
+  "published_at": "2026-12-07T07:13",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": ["한국경제", "서울경제", "자본시장뉴스", "로봇신문", "The Korea Daily", "Robotics & Automation News"],
+  "briefing": [
+    "에스피지 4Q 영업익 컨센서스 1주새 20%↑·로보티즈 11.3%↑ → 감속기·액추에이터주 실적 검증 국면",
+    "삼성, CES 2027 자체 휴머노이드·로봇손 공개 예고 → 삼성전자·레인보우로보틱스 이벤트 기대",
+    "현대차그룹 보스턴다이내믹스 지분 100% 확보, 美 상장 가능성 거론 → 현대차그룹주 관심",
+    "中 애지봇 기업가치 600억위안 돌파, 출하 9700대 → 국내 휴머노이드주 밸류 비교 기준",
+    "엔비디아 젯슨 토르 기반 휴머노이드용 엣지 AI 플랫폼 출시 이어져 → NVDA 로봇 생태계 확장"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [
+    {"name": "NVIDIA", "note": "이콘시스템즈가 젯슨 토르 T5000 기반 휴머노이드용 엣지 AI 플랫폼을 공개, CES 2027 Robotics Working Group에도 참여", "article_urls": ["https://www.irobotnews.com/news/articleView.html?idxno=49970", "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/"]}
+  ],
+  "events": [],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "earnings",
+      "title": "실적 눈높이 또 올라간 로봇주...에스피지 영업익 전망 20%↑",
+      "url": "https://www.hankyung.com/article/202612062091i",
+      "summary": "에스피지의 4분기 영업이익 컨센서스가 52억원으로 1주일 전보다 20% 올랐고, 로보티즈는 17억원으로 11.3% 높아졌다(에픽AI). 휴머노이드 확대 기대로 정밀감속기·액추에이터 공급이 늘 것이란 전망이 배경이며, 실제 수주·실적 확인이 필요하다는 지적도 함께 나왔다.",
+      "source": "한국경제",
+      "time": "12/06 14:32",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "에스피지", "market": "KR", "code": "058610", "effect": "positive"},
+        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "positive"}
+      ],
+      "insight": "지난주 로봇주 급락 뒤에도 부품주 이익 추정치는 오르는 중. 테마가 아닌 실적 근거가 쌓이는지가 반등 강도를 가를 변수.",
+      "signals": {"segment": "부품", "component": "정밀감속기·액추에이터"}
+    },
+    {
+      "category": "humanoid",
+      "title": "삼성·LG 휴머노이드 다음 달 공개…현대차와 다시 맞붙는다",
+      "url": "https://www.jabon.co.kr/news/articleView.html?idxno=9687",
+      "summary": "현대차그룹은 소프트뱅크의 잔여 지분 9.65% 풋옵션 행사로 보스턴다이내믹스 지분 100%를 확보(약 3억2500만달러)했고, 아틀라스는 2028년 조지아 메타플랜트 투입이 목표다. 아틀라스 센싱 모듈은 LG이노텍, 배터리는 LG에너지솔루션이 공급한다. 삼성(레인보우로보틱스 지분 35%)·LG는 CES 2027에서 휴머노이드를 공개한다.",
+      "source": "자본시장뉴스",
+      "time": "12/06 12:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "현대차", "market": "KR", "code": "005380", "effect": "positive"},
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"},
+        {"name": "LG이노텍", "market": "KR", "code": "011070", "effect": "positive"},
+        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "neutral"}
+      ],
+      "insight": "IB 업계가 보스턴다이내믹스 美 상장 가능성을 거론해 현대차그룹 지분가치 재평가 논리가 생김. 아틀라스 부품 공급사로 LG이노텍이 확인된 점도 포인트.",
+      "signals": {"segment": "휴머노이드", "customer": "현대차 메타플랜트(2028년 투입 목표)", "component": "센싱 모듈(LG이노텍)·배터리(LG엔솔)"}
+    },
+    {
+      "category": "humanoid",
+      "title": "'함께 일하는 로봇' 특허낸 삼성, AI 자율공장 속도",
+      "url": "https://m.sedaily.com/article/20123317",
+      "summary": "삼성전자는 2030년까지 국내외 공장을 AI 자율공장으로 전환하고 휴머노이드를 단계적으로 도입할 계획이다. 다수 로봇 협업 제어 특허를 美에 등록했고, 위험도 점수(0~22점)별 기능 제한·정지 기술도 출원했다. CES 2027에서 자체 휴머노이드를 공개하고 2027년 하반기 가전·반도체 현장에 시범 투입한다.",
+      "source": "서울경제",
+      "time": "12/06 17:55",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+      ],
+      "insight": "삼성 자체 공장이 첫 대규모 수요처가 되는 구조. 시범 투입은 2027년 하반기라 단기 실적보다 CES 공개 이벤트성 기대가 먼저 반영될 가능성.",
+      "signals": {"segment": "휴머노이드", "customer": "삼성 가전·반도체 공장(2027 하반기 시범)"}
+    },
+    {
+      "category": "tech",
+      "title": "휴머노이드 로봇 손 — 삼성 CES 2027 신기술 공개",
+      "url": "https://en.koreadaily.com/humanoid-robot-hands-samsungs-ces-2027-breakthrough",
+      "summary": "삼성전자가 CES 2027에서 자체 개발 휴머노이드 로봇 손을 처음 공개하고 12월 중순 로봇을 미국으로 보낼 예정이다. 손 하나에 모터 20개, 양팔에 40개가 들어가며 삼성디스플레이 플렉서블 OLED, 삼성SDI 듀얼 배터리 팩(24시간 연속 운영)을 쓴다. 로봇 손 시장은 2030년 60억달러 전망이 인용됐다.",
+      "source": "The Korea Daily",
+      "time": "12/07 05:09",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
+        {"name": "삼성SDI", "market": "KR", "code": "006400", "effect": "positive"}
+      ],
+      "insight": "손 하나에 모터 20개는 액추에이터·소형 모터 수요가 손에서 크게 늘어난다는 뜻. 계열사 부품 내재화로 외부 공급사 수혜는 제한될 수 있음.",
+      "signals": {"segment": "휴머노이드", "component": "로봇 손(모터 20개/손)·배터리·OLED"}
+    },
+    {
+      "category": "capital",
+      "title": "中 애지봇, 회사 가치 12조 돌파...IPO 연기 가능성",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49961",
+      "summary": "중국 애지봇이 수십억 위안을 추가 유치해 기업가치가 600억 위안(약 12조원)을 넘었다. 10월 중순 500억 위안에서 두 달 만에 늘었다. 2026년 상반기 매출 약 20억 위안, 출하 9700대, 글로벌 휴머노이드 점유율 43% 이상이라고 밝혔다. 상장 직전 자금 조달로 홍콩 IPO가 늦어질 수 있다.",
+      "source": "로봇신문",
+      "time": "12/06 21:51",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "mixed"},
+        {"name": "유비테크", "market": "GLOBAL", "code": "9880.HK", "effect": "mixed"}
+      ],
+      "insight": "중국 업체가 이미 수천 대 단위 출하·매출을 내며 점유율을 쥐고 있음. 국내 휴머노이드주 밸류 비교 기준이자 원가 경쟁 압박 요인.",
+      "signals": {"segment": "휴머노이드", "mass_production": "2026 상반기 출하 9700대, 매출 약 20억 위안"}
+    },
+    {
+      "category": "tech",
+      "title": "이콘시스템즈, 휴머노이드 로봇용 고성능 엣지 AI 컴퓨팅 플랫폼 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49970",
+      "summary": "이콘시스템즈가 엔비디아 젯슨 토르 T5000 기반 휴머노이드용 엣지 AI 플랫폼 'Darsi Ultra'를 공개했다. 최대 2,070 FP4 TFLOPS 성능에 카메라 최대 16대를 지원하며 CES 2027에서 시연할 예정이다.",
+      "source": "로봇신문",
+      "time": "12/07 01:23",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "positive"}
+      ],
+      "insight": "젯슨 토르 기반 서드파티 제품이 늘수록 엔비디아의 로봇 두뇌 표준 지위가 굳어짐. 매출 기여는 아직 작음.",
+      "signals": {"segment": "휴머노이드", "component": "로봇 AI 컴퓨팅(젯슨 토르)"}
+    },
+    {
+      "category": "market",
+      "title": "애질리티 로보틱스 CEO 페기 존슨, CES 2027 기조연설…로봇이 무대 중심으로",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140/",
+      "summary": "애질리티 로보틱스 페기 존슨 CEO가 1월 7일 CES 2027 행사에서 기조연설을 하고 최신 Digit 휴머노이드를 전시한다. CES 2027(1월 6~9일)은 로봇·부품 전시공간 5만 sq ft를 새로 마련했고, 주최 측 로봇 워킹그룹에 보스턴다이내믹스·엔비디아·지멘스·소니 등이 참여한다.",
+      "source": "Robotics & Automation News",
+      "time": "12/06 11:13",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "neutral"}
+      ],
+      "insight": "CES 2027이 휴머노이드 중심 행사로 꾸려지며 1월 초까지 로봇주 이벤트 기대가 이어질 수 있음. 시연과 실제 수주는 구분해서 볼 필요.",
+      "signals": {"segment": "휴머노이드"}
+    },
+    {
+      "category": "risk",
+      "title": "中 노린코, 휴머노이드 병사가 폭발물 운반 늑대 로봇 지시하는 모습 과시",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49963",
+      "summary": "중국 국영 방산기업 노린코가 휴머노이드 병사와 폭발물 운반 4족 로봇의 협동 영상을 공개했다. 주하이 에어쇼(12월 7~13일)를 앞둔 시점이며, 이틀 전 중국 상무부는 보행 로봇과 고토크 로봇 관절을 이중용도 수출통제 목록에 넣었다.",
+      "source": "로봇신문",
+      "time": "12/06 22:15",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "중국의 로봇 관절 수출통제와 군사화 부각은 미중 규제 확대 리스크이자, 비중국 관절·감속기 공급망 수요 논리로도 연결됨.",
+      "signals": {"segment": "부품", "component": "고토크 로봇 관절(中 수출통제)"}
+    }
+  ]
+}
