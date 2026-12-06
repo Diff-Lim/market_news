@@ -3,7 +3,16 @@
   "industry": "security",
   "title": "보안 투자 브리핑",
   "emoji": "🛡️",
-  "sources": ["머니투데이", "BleepingComputer", "TECHi", "디지털데일리", "Cyber Security News", "보안뉴스", "서플", "서울경제"],
+  "sources": [
+    "머니투데이",
+    "BleepingComputer",
+    "TECHi",
+    "디지털데일리",
+    "Cyber Security News",
+    "보안뉴스",
+    "서플",
+    "서울경제"
+  ],
   "briefing": [
     "LG에너지솔루션 랜섬웨어 추정 공격에 글로벌 IT 차단 → LG엔솔·LG화학 단기 악재",
     "美 보안주 7종 12/2~4 시총 1,320억달러↑ → PANW·FTNT·NET 랠리 유지 여부 주목",
@@ -12,15 +21,49 @@
     "엔키화이트햇 수요예측 933:1, 12/11 코스닥 상장 → 국내 보안주 밸류 재평가 계기"
   ],
   "market_snapshot": [
-    {"label": "PANW 12/4 종가", "value": "$466.61 (12/2 대비 +15.3%)", "source": "TECHi", "url": "https://www.techi.com/openai-anthropic-encryption-flaws-cyber-stocks-132-billion-bitcoin/"},
-    {"label": "FTNT 12/4 종가", "value": "$178.25 (12/2 대비 +20.6%)", "source": "TECHi", "url": "https://www.techi.com/openai-anthropic-encryption-flaws-cyber-stocks-132-billion-bitcoin/"},
-    {"label": "NET 12/4 종가", "value": "$384.01 (12/2 대비 +16.4%)", "source": "TECHi", "url": "https://www.techi.com/openai-anthropic-encryption-flaws-cyber-stocks-132-billion-bitcoin/"}
+    {
+      "label": "PANW 12/4 종가",
+      "value": "$466.61 (12/2 대비 +15.3%)",
+      "source": "TECHi",
+      "url": "https://www.techi.com/openai-anthropic-encryption-flaws-cyber-stocks-132-billion-bitcoin/"
+    },
+    {
+      "label": "FTNT 12/4 종가",
+      "value": "$178.25 (12/2 대비 +20.6%)",
+      "source": "TECHi",
+      "url": "https://www.techi.com/openai-anthropic-encryption-flaws-cyber-stocks-132-billion-bitcoin/"
+    },
+    {
+      "label": "NET 12/4 종가",
+      "value": "$384.01 (12/2 대비 +16.4%)",
+      "source": "TECHi",
+      "url": "https://www.techi.com/openai-anthropic-encryption-flaws-cyber-stocks-132-billion-bitcoin/"
+    }
   ],
   "watchlist_notes": [],
   "events": [
-    {"date": "2026-12-08", "event": "세일포인트(SAIL) 2027 회계연도 3분기 실적 발표(미국 장 전)", "tickers": ["SAIL"], "source_url": "https://finviz.com/news/421626/sailpoint-announces-date-of-fiscal-third-quarter-2027-earnings-conference-call-and-participation-in-upcoming-investor-conference"},
-    {"date": "2026-12-09", "event": "브로드컴(시만텍 기업보안 포함) 4분기 실적 발표(장 마감 후)", "tickers": ["AVGO"], "source_url": "https://news.ifyouspent.com/en/news/december-2026-earnings-calendar-what-to-watch"},
-    {"date": "2026-12-11", "event": "엔키화이트햇 코스닥 상장(공모가 16,500원)", "tickers": [], "source_url": "https://supple.kr/news/cmxazwu45ufdtdgw09exbhp5u"}
+    {
+      "date": "2026-12-08",
+      "event": "세일포인트(SAIL) 2027 회계연도 3분기 실적 발표(미국 장 전)",
+      "tickers": [
+        "SAIL"
+      ],
+      "source_url": "https://finviz.com/news/421626/sailpoint-announces-date-of-fiscal-third-quarter-2027-earnings-conference-call-and-participation-in-upcoming-investor-conference"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "브로드컴(시만텍 기업보안 포함) 4분기 실적 발표(장 마감 후)",
+      "tickers": [
+        "AVGO"
+      ],
+      "source_url": "https://news.ifyouspent.com/en/news/december-2026-earnings-calendar-what-to-watch"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "엔키화이트햇 코스닥 상장(공모가 16,500원)",
+      "tickers": [],
+      "source_url": "https://supple.kr/news/cmxazwu45ufdtdgw09exbhp5u"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -37,11 +80,24 @@
       "impact": "negative",
       "horizon": "short",
       "tickers": [
-        {"name": "LG에너지솔루션", "market": "KR", "code": "373220", "effect": "negative"},
-        {"name": "LG화학", "market": "KR", "code": "051910", "effect": "negative"}
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "negative"
+        },
+        {
+          "name": "LG화학",
+          "market": "KR",
+          "code": "051910",
+          "effect": "negative"
+        }
       ],
       "insight": "생산 차질 여부가 관건. 공장 가동 영향이 확인되면 4분기 출하 차질 우려로 번질 수 있고, 국내 대기업 OT·랜섬웨어 대응 투자 확대 논거가 됨.",
-      "signals": {"event_type": "침해사고(랜섬웨어 추정)", "affected": "피해: LG에너지솔루션·LG화학(모회사)"}
+      "signals": {
+        "event_type": "침해사고(랜섬웨어 추정)",
+        "affected": "피해: LG에너지솔루션·LG화학(모회사)"
+      }
     },
     {
       "category": "market",
@@ -55,14 +111,42 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "Palo Alto Networks", "market": "US", "code": "PANW", "effect": "positive"},
-        {"name": "Fortinet", "market": "US", "code": "FTNT", "effect": "positive"},
-        {"name": "Cloudflare", "market": "US", "code": "NET", "effect": "positive"},
-        {"name": "Zscaler", "market": "US", "code": "ZS", "effect": "positive"},
-        {"name": "CrowdStrike", "market": "US", "code": "CRWD", "effect": "positive"}
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "Fortinet",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "positive"
+        },
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        },
+        {
+          "name": "Zscaler",
+          "market": "US",
+          "code": "ZS",
+          "effect": "positive"
+        },
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        }
       ],
       "insight": "암호 전환 테마로 단기간 급등해 이번 주 차익실현 여부가 변수. 지속 상승은 PQC 관련 실제 수주·가이던스 확인이 필요.",
-      "signals": {"event_type": "시장/수급", "demand_driver": "PQC(양자내성암호) 전환"}
+      "signals": {
+        "event_type": "시장/수급",
+        "demand_driver": "PQC(양자내성암호) 전환"
+      }
     },
     {
       "category": "tech",
@@ -76,11 +160,24 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "Cloudflare", "market": "US", "code": "NET", "effect": "positive"},
-        {"name": "Palo Alto Networks", "market": "US", "code": "PANW", "effect": "positive"}
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        },
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        }
       ],
       "insight": "빅테크가 암호 교체를 공식 지지해 수년간의 PKI·암호모듈 교체 사이클 가능성. 국내 PQC 테마주(엑스게이트·드림시큐리티 등)의 변동성 요인.",
-      "signals": {"event_type": "대형 취약점(암호)", "demand_driver": "PQC 전환 조기화"}
+      "signals": {
+        "event_type": "대형 취약점(암호)",
+        "demand_driver": "PQC 전환 조기화"
+      }
     },
     {
       "category": "breach",
@@ -94,10 +191,18 @@
       "impact": "negative",
       "horizon": "short",
       "tickers": [
-        {"name": "Principal Financial Group", "market": "US", "code": "PFG", "effect": "negative"}
+        {
+          "name": "Principal Financial Group",
+          "market": "US",
+          "code": "PFG",
+          "effect": "negative"
+        }
       ],
       "insight": "공격 유형·데이터 유출 여부가 미공개라 월요일 장에서 불확실성 반영 가능. 8-K 사고 공시 여부가 다음 확인 포인트.",
-      "signals": {"event_type": "침해사고", "affected": "피해: PFG"}
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: PFG"
+      }
     },
     {
       "category": "breach",
@@ -111,10 +216,18 @@
       "impact": "negative",
       "horizon": "short",
       "tickers": [
-        {"name": "Woolworths Group", "market": "GLOBAL", "code": "WOW.AX", "effect": "negative"}
+        {
+          "name": "Woolworths Group",
+          "market": "GLOBAL",
+          "code": "WOW.AX",
+          "effect": "negative"
+        }
       ],
       "insight": "리워즈 서비스 제한이 성탄 대목과 겹쳐 매출 차질·고객 이탈 우려. 호주 개인정보 규제 제재 가능성도 변수.",
-      "signals": {"event_type": "침해사고", "affected": "피해: 울워스(WOW)"}
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 울워스(WOW)"
+      }
     },
     {
       "category": "breach",
@@ -128,12 +241,30 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "CrowdStrike", "market": "US", "code": "CRWD", "effect": "positive"},
-        {"name": "Okta", "market": "US", "code": "OKTA", "effect": "positive"},
-        {"name": "Microsoft", "market": "US", "code": "MSFT", "effect": "mixed"}
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        },
+        {
+          "name": "Okta",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "positive"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "mixed"
+        }
       ],
       "insight": "AI 에이전트 기반 공격의 대량 로그인 시도는 ID·클라우드·AI 탐지 보안 수요를 뒷받침. M365가 주요 표적이라 MS에는 평판 부담.",
-      "signals": {"event_type": "위협 경보(AI 공격)", "demand_driver": "AI 보안·ID 보안"}
+      "signals": {
+        "event_type": "위협 경보(AI 공격)",
+        "demand_driver": "AI 보안·ID 보안"
+      }
     },
     {
       "category": "policy",
@@ -148,7 +279,10 @@
       "horizon": "long",
       "tickers": [],
       "insight": "중소기업 보안 시장은 지출이 작아 공공 보급 사업이 수요 창출의 핵심. 국산 보안제품 결합 방식이라 SECaaS 공급 국내 보안사의 공공 매출 기회.",
-      "signals": {"event_type": "제도/예산", "demand_driver": "공공 AI 보안 보급(SECaaS)"}
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "공공 AI 보안 보급(SECaaS)"
+      }
     },
     {
       "category": "capital",
@@ -163,7 +297,10 @@
       "horizon": "short",
       "tickers": [],
       "insight": "11월 이후 공모 철회가 잇따른 가운데 흥행해 AI 보안 테마 수요 확인. 상장 후 주가가 국내 보안주 밸류에이션 비교 기준이 될 수 있음.",
-      "signals": {"event_type": "IPO", "demand_driver": "AI 모의해킹"}
+      "signals": {
+        "event_type": "IPO",
+        "demand_driver": "AI 모의해킹"
+      }
     },
     {
       "category": "breach",
@@ -178,7 +315,10 @@
       "horizon": "short",
       "tickers": [],
       "insight": "보안 사고가 IPO 일정까지 흔드는 사례. 상장 준비 핀테크의 보안 실사 강화로 이어질 수 있음.",
-      "signals": {"event_type": "침해사고", "affected": "피해: 이나인페이(비상장, IPO 준비)"}
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 이나인페이(비상장, IPO 준비)"
+      }
     },
     {
       "category": "breach",
@@ -193,7 +333,10 @@
       "horizon": "short",
       "tickers": [],
       "insight": "비상장 상호회사지만 보험업계 서드파티(협력사) 리스크를 보여줌. 공급망 위험관리(TPRM) 보안 수요 근거.",
-      "signals": {"event_type": "침해사고(서드파티)", "demand_driver": "공급망 보안"}
+      "signals": {
+        "event_type": "침해사고(서드파티)",
+        "demand_driver": "공급망 보안"
+      }
     },
     {
       "category": "breach",
@@ -208,7 +351,105 @@
       "horizon": "short",
       "tickers": [],
       "insight": "공공기관 외부 위탁 사이트에서 사고가 반복돼 공공 보안 예산·점검 강화 논리를 더함. 직접 영향받는 상장사는 없음.",
-      "signals": {"event_type": "침해사고(공공)", "demand_driver": "공공 보안 점검"}
+      "signals": {
+        "event_type": "침해사고(공공)",
+        "demand_driver": "공공 보안 점검"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-07T07:11+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "051910",
+        "name": "LG화학",
+        "date": "2026-12-04",
+        "title": "기업설명회(IR)개최(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800621",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 310500.0,
+        "change_pct": -4.9,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:051910": {
+        "symbol": "051910.KS",
+        "close": 221000.0,
+        "change_pct": -4.74,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 466.61,
+        "change_pct": 1.02,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 178.25,
+        "change_pct": 8.31,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 384.01,
+        "change_pct": 2.77,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 296.94,
+        "change_pct": -1.92,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 267.31,
+        "change_pct": -1.59,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:PFG": {
+        "symbol": "PFG",
+        "close": 109.73,
+        "change_pct": 0.26,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:WOW.AX": {
+        "symbol": "WOW.AX",
+        "close": 42.0,
+        "change_pct": 0.0,
+        "currency": "AUD",
+        "date": "12/04"
+      },
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 228.41,
+        "change_pct": -1.62,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 450.0,
+        "change_pct": -3.66,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
