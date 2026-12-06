@@ -1,0 +1,414 @@
+{
+  "published_at": "2026-12-07T06:54",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "한국경제",
+    "이데일리",
+    "메디파나뉴스",
+    "데일리팜",
+    "데일리안",
+    "The Guardian(Crayon 요약)",
+    "STAT News"
+  ],
+  "briefing": [
+    "올해 헬스케어 영업익 +47% 전망 vs 선행 PER 29배로 하락 → 알테오젠·한미·SK바이오팜 실적주 부담 완화",
+    "SK바이오팜 오파칼림 도입 완료(선급금 4억달러) → 부분 임상보류 해제·RISE3 탑라인이 다음 변수",
+    "실리마린 급여 축소 결정 → 부광약품 매출 약 6% 품목 타격, 이의신청 주목",
+    "2027년 4월 제네릭 1만2천품목 약가인하 → 전통 제약사 마진 압박 구조화",
+    "오늘 밤 릴리 이노베이션데이·ASH 레이트브레이킹 초록 공개 → 비만·혈액암 관련주 변동성"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 바이오테크지수(NBI) 12/4 종가",
+      "value": "7,773.99 (+0.75%)",
+      "source": "Nasdaq",
+      "url": "https://indexes.nasdaq.com/Index/History/NBI"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-07",
+      "event": "일라이 릴리 이노베이션데이(09:00~13:00 ET, 한국시간 12/7 23:00)",
+      "tickers": [
+        "LLY"
+      ],
+      "source_url": "https://investingnews.com/lilly-to-host-innovation-day-2026/"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "마더스제약 공모 일반청약(~12/9)",
+      "tickers": [],
+      "source_url": "https://dailian.co.kr/news/view/1723420/%EC%9D%B4%EB%B2%88%EC%A3%BC-%EA%B3%B5%EB%AA%A8%EC%A3%BC-%EC%B2%AD%EC%95%BD-%EB%A7%88%EB%8D%94%EC%8A%A4%EC%A0%9C%EC%95%BD%EB%8B%A4%EB%B9%84%EC%98%A4-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "SABCS: 리가켐바이오 IKS014(HER2 ADC) 1상 포스터 스포트라이트(한국시간 12/9 22:00)",
+      "tickers": [
+        "141080"
+      ],
+      "source_url": "https://www.medifonews.com/news/article.html?no=218276"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "로이반트 인베스터데이(한올바이오파마 파트너, IMVT-1402)",
+      "tickers": [
+        "009420",
+        "ROIV"
+      ],
+      "source_url": "https://www.medipana.com/news/articleView.html?idxno=423336"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH 2026 개막(뉴올리언스, ~12/15) — 리가켐 IKS03, 큐로셀, HLB 자회사 베리스모 발표",
+      "tickers": [
+        "141080",
+        "028300"
+      ],
+      "source_url": "https://daily.hankooki.com/news/articleView.html?idxno=1422003"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "FDA PDUFA: 임시돌리맙(전신농포건선)",
+      "tickers": [
+        "ANAB",
+        "VNDA"
+      ],
+      "source_url": "https://catalystalert.io/pdufa/december-2026"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "ESMO IO(~12/16): 지아이이노베이션 GI-102 피하주사 제형 발표",
+      "tickers": [],
+      "source_url": "https://www.medipana.com/news/articleView.html?idxno=423336"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "FDA PDUFA: 렐라코릴란트(쿠싱증후군)",
+      "tickers": [
+        "CORT"
+      ],
+      "source_url": "https://catalystalert.io/pdufa/december-2026"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "earnings",
+      "title": "제약·바이오 실적 '훈풍'…올해 영업이익 47% 증가",
+      "url": "https://www.hankyung.com/article/2026120624451",
+      "summary": "FnGuide 컨센서스가 있는 KRX헬스케어 32개사의 2026년 영업이익 전망은 7조164억원(+47.2%), 매출 32조1043억원(+23.9%). 증가율 상위는 알테오젠 176.8%, 한미약품 92.1%, SK바이오팜 79.6%. KRX헬스케어 12개월 선행 PER은 연초 40.5배에서 12/4 29.1배로 낮아짐.",
+      "source": "한국경제",
+      "time": "12/06 17:56",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        },
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "positive"
+        },
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "이익은 크게 늘었는데 선행 PER은 연초보다 낮아져, 실적이 받쳐주는 대형 바이오의 밸류에이션 부담이 줄어든 구간.",
+      "signals": {}
+    },
+    {
+      "category": "licensing",
+      "title": "SK바이오팜, 1조원 규모 뇌전증 신약 도입 완료…젬백스, 사업부 3200억원에 매각 [주간 바이오 라운드업]",
+      "url": "https://en.edaily.co.kr/news/eda202612065020/",
+      "summary": "SK바이오팜이 바이오헤이븐으로부터 오파칼림 도입을 마무리함. 총액 최대 7억9500만달러로 선급금 4억달러(종결 시 3억5000만달러, 1년 뒤 5000만달러)와 마일스톤 3억9500만달러로 구성. FDA 부분 임상보류는 아직 해제되지 않음. 젬백스는 매출의 85.89%를 차지한 환경오염방지 사업을 3200억원에 매각(최대 200억원 추가), 1/8 임시주총.",
+      "source": "이데일리",
+      "time": "12/06 08:01",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "mixed"
+        },
+        {
+          "name": "젬백스",
+          "market": "KR",
+          "code": "082270",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "SK바이오팜은 세노바메이트 다음 성장축을 확보했지만, 부분 임상보류 해제와 12월 중 RISE3 탑라인이 가치를 가를 변수.",
+      "signals": {
+        "stage": "3상(부분 임상보류)",
+        "indication": "뇌전증(오파칼림)",
+        "deal": "선급금 4억달러 / 총액 최대 7.95억달러",
+        "next_catalyst": "RISE3 탑라인(12월 중 예정)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "실리마린 급여 기로…부광약품 간질환 시장 전략 영향 주목",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423433",
+      "summary": "약평위 재평가 결과 실리마린은 독성간질환에 본인부담 50% 선별급여, 만성간염·간경변은 '급여 적정성 없음'으로 결정됨(12/5 공개). 30일 내 이의신청 가능. 부광약품 레가론 매출은 2026년 3분기 누적 93억원으로 연결매출의 5.8%.",
+      "source": "메디파나뉴스",
+      "time": "12/07 06:03",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "부광약품",
+          "market": "KR",
+          "code": "003000",
+          "effect": "negative"
+        }
+      ],
+      "insight": "매출의 약 6%를 차지하는 품목의 급여 범위가 줄어 부광약품 내년 매출에 부담. 이의신청 결과가 남은 변수.",
+      "signals": {
+        "event": "급여 적정성 재평가(선별급여 축소)",
+        "next_catalyst": "30일 내 이의신청"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[수첩] 2027년, 제약업계 역사에 한 획을 긋는다",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423466",
+      "summary": "제네릭 약가 산정률이 2026년 4분기부터 원가 대비 53.55%에서 45%로 낮아졌고, 2027년 4월부터 기등재 제네릭 약 1만2000품목의 상한가 인하가 시작됨. CSO 관리책임 법제화, 혁신형 제약기업 신규 인증(약 50개사 신청)도 진행 중.",
+      "source": "메디파나뉴스",
+      "time": "12/07 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "제네릭 비중이 큰 전통 제약사의 2027년 마진 압박이 구조적으로 커짐. 혁신형 인증 여부가 약가 우대로 차별화 요인.",
+      "signals": {
+        "next_catalyst": "혁신형 제약기업 신규 인증 발표(12월 중)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "11월에도 일반약 강세 지속…건선신약·염변경 항암제 주목",
+      "url": "https://dailypharm.com/user/news/345411",
+      "summary": "11월 식약처 허가는 111품목(신약 1개). 신약은 한국얀센 경구 IL-23 수용체 표적 펩타이드 '아이코타이드정'. 보령은 염변경 팔보시클립 '팔볼런스정'을 허가받았으며 오리지널 입랜스 물질특허는 2027년 3월 만료. 삼천당제약은 디쿠아포솔 5% 점안제 허가.",
+      "source": "데일리팜",
+      "time": "12/07 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "보령",
+          "market": "KR",
+          "code": "003850",
+          "effect": "positive"
+        },
+        {
+          "name": "삼천당제약",
+          "market": "KR",
+          "code": "000250",
+          "effect": "positive"
+        }
+      ],
+      "insight": "보령의 염변경 팔보시클립은 2027년 3월 물질특허 만료 이후 유방암 표적치료제 시장 선점 카드.",
+      "signals": {
+        "stage": "시판(국내 허가)",
+        "indication": "HR+ 유방암(팔보시클립 염변경)",
+        "next_catalyst": "입랜스 물질특허 만료(2027년 3월)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "의약품 개발에 쓰이는 AI 모아보니…검증 기준은 과제",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423462",
+      "summary": "국내외 15개사 중 10곳이 신약개발에 AI를 활용하고 6곳은 전담 조직을 둠. JW중외제약 통풍 신약 에파미뉴라드는 8월 다국가 3상에서 6mg의 요산 감소 효과를 확인했고 2027년 국내 허가가 목표. 식약처는 'AI 활용 의약품 개발 시 고려사항'을 12월 중순 발간 목표.",
+      "source": "메디파나뉴스",
+      "time": "12/07 06:02",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "JW중외제약",
+          "market": "KR",
+          "code": "001060",
+          "effect": "positive"
+        },
+        {
+          "name": "종근당",
+          "market": "KR",
+          "code": "185750",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "AI 신약개발은 아직 규제 검증 기준이 마련되는 단계. 단기 실적보다 JW중외제약 에파미뉴라드 허가 일정이 더 직접적인 촉매.",
+      "signals": {
+        "stage": "3상 완료",
+        "indication": "통풍(에파미뉴라드)",
+        "next_catalyst": "국내 허가 목표 2027년"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "제약바이오 1인당 매출 5.34억…SK바이오팜 1위",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423430",
+      "summary": "상장 제약바이오 92개사의 3분기 누적 1인당 매출은 5억3400만원(+11.78%), 총매출은 33조1833억원(+12.61%). SK바이오팜이 25억400만원(+29.99%)으로 1위, 알테오젠·셀트리온이 뒤를 이었고 리가켐바이오는 59.07% 줄어 감소폭이 가장 컸음.",
+      "source": "메디파나뉴스",
+      "time": "12/07 06:04",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "positive"
+        },
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        },
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        },
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "negative"
+        }
+      ],
+      "insight": "상업화 제품·로열티를 가진 기업이 생산성 상위를 차지. 리가켐바이오 감소는 기술이전 수익의 일회성 영향으로 해석됨.",
+      "signals": {}
+    },
+    {
+      "category": "capital",
+      "title": "이번주 공모주 청약, 마더스제약·다비오 등 4개사",
+      "url": "https://dailian.co.kr/news/view/1723420/%EC%9D%B4%EB%B2%88%EC%A3%BC-%EA%B3%B5%EB%AA%A8%EC%A3%BC-%EC%B2%AD%EC%95%BD-%EB%A7%88%EB%8D%94%EC%8A%A4%EC%A0%9C%EC%95%BD%EB%8B%A4%EB%B9%84%EC%98%A4-2026",
+      "summary": "코스닥 상장 예정 마더스제약이 12/8~9 일반청약을 진행. 희망 공모가 11,100~14,500원, 공모 규모 264억~348억원, 주관사 KB증권·NH투자증권. 최종 공모가는 기사에 나오지 않음.",
+      "source": "데일리안",
+      "time": "12/06 08:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "이노보테라퓨틱스 공모 철회 직후 나오는 제약사 IPO라 청약 경쟁률이 연말 바이오 공모 심리의 가늠자.",
+      "signals": {
+        "next_catalyst": "일반청약 12/8~9"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "범부처재생의료기술개발사업단, 2030년 품목허가 3건 정조준",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423469",
+      "summary": "10년 약 6000억원 규모 사업단이 올해까지 약 3000억원으로 231개 과제를 지원해 IND 31건(해외 2건)을 확보. 내년부터 상용화 단계에 들어가 2030년까지 품목허가 3건이 목표이며, 조기 상용화 집중관리 8개 기관에 바이오솔루션·브렉소젠 등이 포함.",
+      "source": "메디파나뉴스",
+      "time": "12/07 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "정부 지원이 상용화 단계로 넘어가 세포·재생의료 기업의 허가 가시성이 높아질 수 있으나 성과 확인은 중장기.",
+      "signals": {
+        "indication": "재생의료(세포치료)",
+        "next_catalyst": "2030년 품목허가 3건 목표"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "RFK Jr. 측근의 FDA 국장 대행 복귀는 정치 개입의 '나쁜 신호'라고 전문가들 지적",
+      "url": "https://crayon.net/story/77774/rfk-jr-loyalist-as-acting-fda-chief-is-bad-sign-for-politica",
+      "summary": "가디언 보도(Crayon 요약)에 따르면 RFK Jr. 측근 사라 브레너가 월요일부터 다시 FDA 국장 대행을 맡을 예정. 법률·공중보건 전문가들은 FDA의 과학적 독립성에 우려스러운 전개라고 평가함.",
+      "source": "The Guardian(Crayon 요약)",
+      "time": "12/06 23:01",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Moderna",
+          "market": "US",
+          "code": "MRNA",
+          "effect": "negative"
+        },
+        {
+          "name": "Novavax",
+          "market": "US",
+          "code": "NVAX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "FDA 수장 공백·대행 체제가 길어지면 백신 등 정책 민감 품목의 심사 불확실성이 커져 업종 할인 요인이 될 수 있음.",
+      "signals": {
+        "event": "FDA 국장 대행 교체"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "콩고서 에볼라 구호물자 수송 인력 무장 공격으로 사망…WHO 사무총장 경고",
+      "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/",
+      "summary": "콩고 동부에서 WHO 협력업체 직원 2명이 무장 공격으로 숨짐. 테드로스 사무총장은 폭력이 이어지면 분디부교 에볼라 억제가 거의 불가능해진다고 경고. 누적 감염 1만2천명 이상, 사망 6천명 이상이며 승인된 백신·치료제는 없음.",
+      "source": "STAT News",
+      "time": "12/07 03:46",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Merck",
+          "market": "US",
+          "code": "MRK",
+          "effect": "neutral"
+        },
+        {
+          "name": "Moderna",
+          "market": "US",
+          "code": "MRNA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "분디부교형 전용 백신이 없어 개발 중인 백신 후보(머크 에르베보·모더나 mRNA-1469 등 시험 설계 포함)에 관심이 이어질 수 있음.",
+      "signals": {
+        "indication": "분디부교 에볼라(백신)"
+      }
+    }
+  ]
+}
