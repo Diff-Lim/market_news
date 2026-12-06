@@ -589,5 +589,102 @@
         "segment": "메모리"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-07T06:34+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-04",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000176",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 138.81,
+        "change_pct": -7.81,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 188800.0,
+        "change_pct": -6.07,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1253000.0,
+        "change_pct": -6.28,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 317.18,
+        "change_pct": -7.82,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2260.0,
+        "change_pct": -2.38,
+        "currency": "TWD",
+        "date": "12/04"
+      },
+      "KR:067310": {
+        "symbol": "067310.KQ",
+        "close": 23700.0,
+        "change_pct": -7.78,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "KR:036540": {
+        "symbol": "036540.KQ",
+        "close": 8120.0,
+        "change_pct": -10.57,
+        "currency": "KRW",
+        "date": "12/04"
+      },
+      "US:SNPS": {
+        "symbol": "SNPS",
+        "close": 406.45,
+        "change_pct": -4.58,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 727.08,
+        "change_pct": -4.47,
+        "currency": "USD",
+        "date": "12/04"
+      },
+      "US:SNDK": {
+        "symbol": "SNDK",
+        "close": 102.46,
+        "change_pct": 1.33,
+        "currency": "USD",
+        "date": "12/04"
+      }
+    },
+    "quotes_as_of": "12/04",
+    "notes": []
+  }
 }
