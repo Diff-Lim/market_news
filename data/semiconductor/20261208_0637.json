@@ -855,5 +855,146 @@
         "segment": "전반"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-08T06:38+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "조회공시요구(풍문또는보도)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 130.87,
+        "change_pct": -5.72,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 678.12,
+        "change_pct": -6.73,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 428.69,
+        "change_pct": -4.98,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 310.22,
+        "change_pct": -2.19,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 55.64,
+        "change_pct": -4.91,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 188800.0,
+        "change_pct": -6.07,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1253000.0,
+        "change_pct": -6.28,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "GLOBAL:285A.T": {
+        "symbol": "285A.T",
+        "close": 9743.0,
+        "change_pct": -6.05,
+        "currency": "JPY",
+        "date": "12/07"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2260.0,
+        "change_pct": -2.38,
+        "currency": "TWD",
+        "date": "12/07"
+      },
+      "GLOBAL:2317.TW": {
+        "symbol": "2317.TW",
+        "close": 223.0,
+        "change_pct": -2.19,
+        "currency": "TWD",
+        "date": "12/07"
+      },
+      "GLOBAL:3231.TW": {
+        "symbol": "3231.TW",
+        "close": 164.0,
+        "change_pct": -1.8,
+        "currency": "TWD",
+        "date": "12/07"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 190.42,
+        "change_pct": -3.09,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 312.06,
+        "change_pct": -2.97,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:159010": {
+        "symbol": "159010.KS",
+        "close": 26000.0,
+        "change_pct": 5.48,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1222.6,
+        "change_pct": -1.0,
+        "currency": "EUR",
+        "date": "12/07"
+      }
+    },
+    "quotes_as_of": "12/07",
+    "notes": []
+  }
 }
