@@ -3,7 +3,24 @@
   "industry": "robot",
   "title": "로봇 투자 브리핑",
   "emoji": "🦾",
-  "sources": ["Electrek", "Reuters", "Yahoo Finance", "AMD Newsroom", "Humanoids Daily", "CarBuzz", "글로벌이코노믹", "한국경제", "서울신문", "디지털투데이", "뉴스1", "로봇신문", "GlobeNewswire", "TechNode", "Manufacturing Dive", "아시아뉴스통신"],
+  "sources": [
+    "Electrek",
+    "Reuters",
+    "Yahoo Finance",
+    "AMD Newsroom",
+    "Humanoids Daily",
+    "CarBuzz",
+    "글로벌이코노믹",
+    "한국경제",
+    "서울신문",
+    "디지털투데이",
+    "뉴스1",
+    "로봇신문",
+    "GlobeNewswire",
+    "TechNode",
+    "Manufacturing Dive",
+    "아시아뉴스통신"
+  ],
   "briefing": [
     "SpaceX 합병 결렬로 테슬라 -10% → 옵티머스 기대 프리미엄 재검증, 휴머노이드 테마 심리 악화",
     "AMD, 로봇 시뮬레이션 Robotec.ai 인수 → 엔비디아 Isaac/Omniverse 독주 구도에 경쟁 가세",
@@ -12,9 +29,24 @@
     "닛케이 \"완성차, 휴머노이드 목표 축소\" 보도 → 공장 도입 기대에는 부담 요인"
   ],
   "market_snapshot": [
-    {"label": "나스닥 (12/7 11:31 ET 장중)", "value": "23,804 (-1.58%)", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"},
-    {"label": "NVIDIA (12/7 11:31 ET 장중)", "value": "-5.84%", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"},
-    {"label": "Tesla (12/7 11:31 ET 장중)", "value": "-10.39%", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"}
+    {
+      "label": "나스닥 (12/7 11:31 ET 장중)",
+      "value": "23,804 (-1.58%)",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"
+    },
+    {
+      "label": "NVIDIA (12/7 11:31 ET 장중)",
+      "value": "-5.84%",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"
+    },
+    {
+      "label": "Tesla (12/7 11:31 ET 장중)",
+      "value": "-10.39%",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"
+    }
   ],
   "watchlist_notes": [
     {
@@ -28,9 +60,42 @@
     }
   ],
   "events": [
-    {"date": "2026-12-08", "event": "K-DEX 2026 개막(12/8~11, 킨텍스) — 현대로템 무인로봇·LIG 4족 보행로봇 등 전시", "tickers": [{"name": "현대로템", "market": "KR", "code": "064350"}], "source_url": "https://www.ddaily.co.kr/page/view/2026120714534761707"},
-    {"date": "2026-12-09", "event": "FORT Robotics 애널리스트 데이(SPAC 상장 추진, Nasdaq: NTWO→FROB)", "tickers": [{"name": "Newbury Street II Acquisition", "market": "US", "code": "NTWO"}], "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416271/0/en/fort-robotics-announces-new-board-members-ahead-of-public-listing.html"},
-    {"date": "2026-12-16", "event": "Agility Robotics 사업 현황 설명회(16:30 ET, 한국 12/17 06:30)", "tickers": [{"name": "Agility Robotics", "market": "US", "code": "AGLT"}], "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416163/0/en/agility-to-host-business-update-call-on-december-16-2026.html"}
+    {
+      "date": "2026-12-08",
+      "event": "K-DEX 2026 개막(12/8~11, 킨텍스) — 현대로템 무인로봇·LIG 4족 보행로봇 등 전시",
+      "tickers": [
+        {
+          "name": "현대로템",
+          "market": "KR",
+          "code": "064350"
+        }
+      ],
+      "source_url": "https://www.ddaily.co.kr/page/view/2026120714534761707"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "FORT Robotics 애널리스트 데이(SPAC 상장 추진, Nasdaq: NTWO→FROB)",
+      "tickers": [
+        {
+          "name": "Newbury Street II Acquisition",
+          "market": "US",
+          "code": "NTWO"
+        }
+      ],
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416271/0/en/fort-robotics-announces-new-board-members-ahead-of-public-listing.html"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Agility Robotics 사업 현황 설명회(16:30 ET, 한국 12/17 06:30)",
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT"
+        }
+      ],
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416163/0/en/agility-to-host-business-update-call-on-december-16-2026.html"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -46,9 +111,18 @@
       "importance": 3,
       "impact": "negative",
       "horizon": "short",
-      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "negative"
+        }
+      ],
       "insight": "휴머노이드 대장주 테슬라의 급락은 옵티머스 기대에 기대 온 국내외 로봇 테마주 심리에도 단기 부담 요인.",
-      "signals": {"segment": "휴머노이드"}
+      "signals": {
+        "segment": "휴머노이드"
+      }
     },
     {
       "category": "humanoid",
@@ -61,9 +135,19 @@
       "importance": 2,
       "impact": "negative",
       "horizon": "mid",
-      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "negative"
+        }
+      ],
       "insight": "합병 기대가 빠지면서 옵티머스 양산 일정·출하 대수 같은 실제 지표가 밸류에이션을 뒷받침해야 하는 국면.",
-      "signals": {"segment": "휴머노이드", "mass_production": "옵티머스 계획 단독 입증 필요"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "옵티머스 계획 단독 입증 필요"
+      }
     },
     {
       "category": "deal",
@@ -77,11 +161,23 @@
       "impact": "mixed",
       "horizon": "long",
       "tickers": [
-        {"name": "AMD", "market": "US", "code": "AMD", "effect": "positive"},
-        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "negative"}
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
       ],
       "insight": "엔비디아 Isaac·Omniverse가 주도해 온 로봇 시뮬레이션 플랫폼에 AMD가 본격 진입, 피지컬 AI 플랫폼 경쟁 구도 변화 신호.",
-      "signals": {"component": "로봇 시뮬레이션·디지털 트윈"}
+      "signals": {
+        "component": "로봇 시뮬레이션·디지털 트윈"
+      }
     },
     {
       "category": "market",
@@ -94,9 +190,19 @@
       "importance": 2,
       "impact": "positive",
       "horizon": "mid",
-      "tickers": [{"name": "유비테크(UBTech)", "market": "GLOBAL", "code": "9880.HK", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "유비테크(UBTech)",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
       "insight": "상위 5개사가 모두 중국 업체로 양산 주도권이 중국에 쏠림. 유비테크 점유율 급등은 출하 가이던스 달성 가능성을 높이는 지표.",
-      "signals": {"segment": "휴머노이드", "mass_production": "3Q 1.6만대+, 누적 3.8만대+"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "3Q 1.6만대+, 누적 3.8만대+"
+      }
     },
     {
       "category": "humanoid",
@@ -110,12 +216,30 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"},
-        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "neutral"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "neutral"
+        }
       ],
       "insight": "공개는 '시연' 단계로 실제 수주·양산은 내년 하반기 실증 이후. CES 전까지 삼성 계열 로봇주 기대감 요인.",
-      "signals": {"segment": "휴머노이드", "customer": "삼성 DX부문 공장·물류(내년 하반기 실증)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "삼성 DX부문 공장·물류(내년 하반기 실증)"
+      }
     },
     {
       "category": "components",
@@ -129,11 +253,24 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "neutral"},
-        {"name": "현대차", "market": "KR", "code": "005380", "effect": "neutral"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "neutral"
+        }
       ],
       "insight": "손은 원가 비중이 큰 핵심 부품이라 액추에이터·감속기·촉각센서 공급망의 부가가치가 커지는 방향.",
-      "signals": {"segment": "부품", "component": "로봇 손(그리퍼)·액추에이터"}
+      "signals": {
+        "segment": "부품",
+        "component": "로봇 손(그리퍼)·액추에이터"
+      }
     },
     {
       "category": "risk",
@@ -147,11 +284,24 @@
       "impact": "negative",
       "horizon": "mid",
       "tickers": [
-        {"name": "XPeng", "market": "US", "code": "XPEV", "effect": "negative"},
-        {"name": "Tesla", "market": "US", "code": "TSLA", "effect": "negative"}
+        {
+          "name": "XPeng",
+          "market": "US",
+          "code": "XPEV",
+          "effect": "negative"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "negative"
+        }
       ],
       "insight": "최대 수요처로 꼽히던 자동차 공장 도입이 지연될 수 있다는 신호로, 휴머노이드 테마 기대치 조정 요인.",
-      "signals": {"segment": "휴머노이드", "customer": "완성차 공장 도입 목표 축소"}
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "완성차 공장 도입 목표 축소"
+      }
     },
     {
       "category": "deal",
@@ -164,9 +314,19 @@
       "importance": 2,
       "impact": "positive",
       "horizon": "mid",
-      "tickers": [{"name": "코닉오토메이션", "market": "KR", "code": "391710", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "코닉오토메이션",
+          "market": "KR",
+          "code": "391710",
+          "effect": "positive"
+        }
+      ],
       "insight": "매출의 36.5%에 달하는 수주로 향후 실적 가시성이 높아짐. 반도체 공장 물류 자동화 수요 확인.",
-      "signals": {"segment": "물류", "customer": "반도체 클린 물류 110억원(매출 대비 36.5%)"}
+      "signals": {
+        "segment": "물류",
+        "customer": "반도체 클린 물류 110억원(매출 대비 36.5%)"
+      }
     },
     {
       "category": "policy",
@@ -180,12 +340,31 @@
       "impact": "mixed",
       "horizon": "mid",
       "tickers": [
-        {"name": "한화에어로스페이스", "market": "KR", "code": "012450", "effect": "positive"},
-        {"name": "현대로템", "market": "KR", "code": "064350", "effect": "positive"},
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+        {
+          "name": "한화에어로스페이스",
+          "market": "KR",
+          "code": "012450",
+          "effect": "positive"
+        },
+        {
+          "name": "현대로템",
+          "market": "KR",
+          "code": "064350",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
       ],
       "insight": "중국의 보행 로봇·관절 부품 수출 허가제(12/29) 시행은 국산 감속기·액추에이터 대체 수요 논리를, 국방 로봇 확대는 방산 수요처를 넓히는 요인.",
-      "signals": {"segment": "부품", "component": "관절 부품(중국 수출 허가제)", "customer": "국방(방사청 폭발물 처리 로봇 2,700억원)"}
+      "signals": {
+        "segment": "부품",
+        "component": "관절 부품(중국 수출 허가제)",
+        "customer": "국방(방사청 폭발물 처리 로봇 2,700억원)"
+      }
     },
     {
       "category": "tech",
@@ -198,9 +377,18 @@
       "importance": 1,
       "impact": "positive",
       "horizon": "long",
-      "tickers": [{"name": "현대로템", "market": "KR", "code": "064350", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "현대로템",
+          "market": "KR",
+          "code": "064350",
+          "effect": "positive"
+        }
+      ],
       "insight": "전시 단계로 수주는 아님. 국방 무인화가 로봇 수요처로 커지는 흐름을 확인하는 정도.",
-      "signals": {"segment": "서비스"}
+      "signals": {
+        "segment": "서비스"
+      }
     },
     {
       "category": "deal",
@@ -213,9 +401,19 @@
       "importance": 1,
       "impact": "neutral",
       "horizon": "long",
-      "tickers": [{"name": "아이엘", "market": "KR", "code": "307180", "effect": "neutral"}],
+      "tickers": [
+        {
+          "name": "아이엘",
+          "market": "KR",
+          "code": "307180",
+          "effect": "neutral"
+        }
+      ],
       "insight": "MOU 단계로 매출과 무관. 테마성 주가 변동 가능성에 유의.",
-      "signals": {"segment": "산업/협동", "customer": "조선소(공동개발 MOU)"}
+      "signals": {
+        "segment": "산업/협동",
+        "customer": "조선소(공동개발 MOU)"
+      }
     },
     {
       "category": "tech",
@@ -228,9 +426,19 @@
       "importance": 1,
       "impact": "positive",
       "horizon": "mid",
-      "tickers": [{"name": "대동", "market": "KR", "code": "000490", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "대동",
+          "market": "KR",
+          "code": "000490",
+          "effect": "positive"
+        }
+      ],
       "insight": "농업 로봇은 아직 소규모(13대 협의) 단계로 실적 영향은 제한적.",
-      "signals": {"segment": "서비스", "customer": "의성군 RT100 13대 협의"}
+      "signals": {
+        "segment": "서비스",
+        "customer": "의성군 RT100 13대 협의"
+      }
     },
     {
       "category": "market",
@@ -244,8 +452,18 @@
       "impact": "mixed",
       "horizon": "short",
       "tickers": [
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"},
-        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"}
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "negative"
+        }
       ],
       "insight": "장중 변동폭이 커 테마 수급 장세. 밤사이 테슬라 급락이 오늘 국내 로봇주 출발에 영향을 줄 수 있음.",
       "signals": {}
@@ -261,9 +479,19 @@
       "importance": 1,
       "impact": "neutral",
       "horizon": "short",
-      "tickers": [{"name": "Newbury Street II Acquisition", "market": "US", "code": "NTWO", "effect": "neutral"}],
+      "tickers": [
+        {
+          "name": "Newbury Street II Acquisition",
+          "market": "US",
+          "code": "NTWO",
+          "effect": "neutral"
+        }
+      ],
       "insight": "로봇 기업의 SPAC 상장 흐름이 이어지며 미국 상장 로봇주 선택지가 늘어나는 중.",
-      "signals": {"segment": "부품", "component": "로봇 안전·제어"}
+      "signals": {
+        "segment": "부품",
+        "component": "로봇 안전·제어"
+      }
     },
     {
       "category": "capital",
@@ -276,9 +504,18 @@
       "importance": 1,
       "impact": "neutral",
       "horizon": "long",
-      "tickers": [{"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
       "insight": "중국 로봇 업계의 엔비디아 젯슨 대체 시도. 양산까지는 시간이 남아 당장 영향은 작음.",
-      "signals": {"component": "로봇용 AI 칩"}
+      "signals": {
+        "component": "로봇용 AI 칩"
+      }
     },
     {
       "category": "market",
@@ -293,7 +530,9 @@
       "horizon": "long",
       "tickers": [],
       "insight": "자금이 완전 자율 로봇으로 몰리고 협동로봇 도입률은 낮아지는 흐름은 협동로봇 중심 업체에 상대적 부담.",
-      "signals": {"segment": "산업/협동"}
+      "signals": {
+        "segment": "산업/협동"
+      }
     },
     {
       "category": "others",
@@ -306,9 +545,191 @@
       "importance": 1,
       "impact": "neutral",
       "horizon": "short",
-      "tickers": [{"name": "Agility Robotics", "market": "US", "code": "AGLT", "effect": "neutral"}],
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "neutral"
+        }
+      ],
       "insight": "상장 휴머노이드 업체의 상업 배치 현황을 확인할 이벤트로, 발표 내용에 따라 주가 변동 가능.",
-      "signals": {"segment": "휴머노이드"}
+      "signals": {
+        "segment": "휴머노이드"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-08T07:19+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "조회공시요구(풍문또는보도)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "391710",
+        "name": "코닉오토메이션",
+        "date": "2026-12-07",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900292",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "TSLA",
+        "name": "Tesla",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 368.12,
+        "change_pct": -10.36,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 428.69,
+        "change_pct": -4.98,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 130.87,
+        "change_pct": -5.72,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 59.1,
+        "change_pct": 1.11,
+        "currency": "HKD",
+        "date": "12/07"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 185500.0,
+        "change_pct": -1.75,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 517000.0,
+        "change_pct": 0.98,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 150100.0,
+        "change_pct": -1.57,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 268000.0,
+        "change_pct": -0.56,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:XPEV": {
+        "symbol": "XPEV",
+        "close": 8.1,
+        "change_pct": 0.37,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:391710": {
+        "symbol": "391710.KS",
+        "close": 1170.0,
+        "change_pct": 4.84,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:012450": {
+        "symbol": "012450.KS",
+        "close": 709000.0,
+        "change_pct": -1.66,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:064350": {
+        "symbol": "064350.KS",
+        "close": 69600.0,
+        "change_pct": 0.43,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:307180": {
+        "symbol": "307180.KS",
+        "close": 3955.0,
+        "change_pct": -0.88,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:000490": {
+        "symbol": "000490.KS",
+        "close": 4470.0,
+        "change_pct": 1.25,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 54900.0,
+        "change_pct": -1.79,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:NTWO": {
+        "symbol": "NTWO",
+        "close": 10.87,
+        "change_pct": -0.55,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 8.87,
+        "change_pct": 3.86,
+        "currency": "USD",
+        "date": "12/07"
+      }
+    },
+    "quotes_as_of": "12/07",
+    "notes": []
+  }
 }
