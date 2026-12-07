@@ -814,5 +814,384 @@
         "segment": "2차전지/ESS"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-08T06:55+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "373220",
+        "name": "LG에너지솔루션",
+        "date": "2026-12-07",
+        "title": "생산중단",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-07",
+        "title": "투자설명서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000031",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-07",
+        "title": "효력발생안내( 2026.11.25. 제출 증권신고서(합병) )",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125100016",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "361610",
+        "name": "SK아이이테크놀로지",
+        "date": "2026-12-07",
+        "title": "의결권대리행사권유참고서류",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000058",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "361610",
+        "name": "SK아이이테크놀로지",
+        "date": "2026-12-07",
+        "title": "주주총회소집공고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000045",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-12-07",
+        "title": "임시주주총회결과",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800468",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "052690",
+        "name": "한전기술",
+        "date": "2026-12-07",
+        "title": "[기재정정]주주총회소집결의",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800374",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "052690",
+        "name": "한전기술",
+        "date": "2026-12-07",
+        "title": "[기재정정]주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800365",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "TSLA",
+        "name": "Tesla",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "LEU",
+        "name": "Centrus Energy",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026077542/leu-20261207.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 302000.0,
+        "change_pct": -2.74,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 441500.0,
+        "change_pct": -2.11,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 368.12,
+        "change_pct": -10.36,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:GM": {
+        "symbol": "GM",
+        "close": 84.35,
+        "change_pct": -0.05,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:247540": {
+        "symbol": "247540.KS",
+        "close": 87100.0,
+        "change_pct": -2.24,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 96900.0,
+        "change_pct": 1.89,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:361610": {
+        "symbol": "361610.KS",
+        "close": 11370.0,
+        "change_pct": 2.16,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:298040": {
+        "symbol": "298040.KS",
+        "close": 2198000.0,
+        "change_pct": 1.43,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:267260": {
+        "symbol": "267260.KS",
+        "close": 556000.0,
+        "change_pct": 5.3,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:010120": {
+        "symbol": "010120.KS",
+        "close": 153000.0,
+        "change_pct": -1.73,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:GEV": {
+        "symbol": "GEV",
+        "close": 731.42,
+        "change_pct": -6.85,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:VRT": {
+        "symbol": "VRT",
+        "close": 174.77,
+        "change_pct": -8.76,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:ETN": {
+        "symbol": "ETN",
+        "close": 328.21,
+        "change_pct": -4.25,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 49550.0,
+        "change_pct": 0.1,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 100800.0,
+        "change_pct": 1.1,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 162.15,
+        "change_pct": -0.09,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 212.02,
+        "change_pct": -0.14,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:FRO": {
+        "symbol": "FRO",
+        "close": 50.43,
+        "change_pct": 4.37,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:DHT": {
+        "symbol": "DHT",
+        "close": 22.91,
+        "change_pct": 4.14,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:VLO": {
+        "symbol": "VLO",
+        "close": 350.93,
+        "change_pct": -1.53,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:MPC": {
+        "symbol": "MPC",
+        "close": 370.3,
+        "change_pct": -1.57,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:EOG": {
+        "symbol": "EOG",
+        "close": 149.61,
+        "change_pct": -0.2,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:LNG": {
+        "symbol": "LNG",
+        "close": 320.56,
+        "change_pct": -1.25,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:EQT": {
+        "symbol": "EQT",
+        "close": 50.23,
+        "change_pct": 0.08,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:AR": {
+        "symbol": "AR",
+        "close": 36.18,
+        "change_pct": -0.88,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:LEU": {
+        "symbol": "LEU",
+        "close": 74.59,
+        "change_pct": -10.67,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:OKLO": {
+        "symbol": "OKLO",
+        "close": 18.52,
+        "change_pct": -6.28,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:SMR": {
+        "symbol": "SMR",
+        "close": 3.24,
+        "change_pct": -8.99,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:BWXT": {
+        "symbol": "BWXT",
+        "close": 129.59,
+        "change_pct": -1.1,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:NNE": {
+        "symbol": "NNE",
+        "close": 7.82,
+        "change_pct": -8.69,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:CEG": {
+        "symbol": "CEG",
+        "close": 243.23,
+        "change_pct": -1.94,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:VST": {
+        "symbol": "VST",
+        "close": 129.21,
+        "change_pct": 0.12,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:TLN": {
+        "symbol": "TLN",
+        "close": 368.77,
+        "change_pct": -3.15,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 25850.0,
+        "change_pct": 1.37,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:052690": {
+        "symbol": "052690.KS",
+        "close": 76000.0,
+        "change_pct": -0.13,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:051600": {
+        "symbol": "051600.KS",
+        "close": 35550.0,
+        "change_pct": 2.3,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:009830": {
+        "symbol": "009830.KS",
+        "close": 22450.0,
+        "change_pct": -4.06,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:336260": {
+        "symbol": "336260.KS",
+        "close": 28700.0,
+        "change_pct": -2.21,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:112610": {
+        "symbol": "112610.KS",
+        "close": 41900.0,
+        "change_pct": -2.56,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:003670": {
+        "symbol": "003670.KS",
+        "close": 172500.0,
+        "change_pct": -3.36,
+        "currency": "KRW",
+        "date": "12/07"
+      }
+    },
+    "quotes_as_of": "12/07",
+    "notes": []
+  }
 }
