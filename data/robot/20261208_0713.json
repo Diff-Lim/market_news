@@ -1,0 +1,314 @@
+{
+  "published_at": "2026-12-08T07:13",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": ["Electrek", "Reuters", "Yahoo Finance", "AMD Newsroom", "Humanoids Daily", "CarBuzz", "글로벌이코노믹", "한국경제", "서울신문", "디지털투데이", "뉴스1", "로봇신문", "GlobeNewswire", "TechNode", "Manufacturing Dive", "아시아뉴스통신"],
+  "briefing": [
+    "SpaceX 합병 결렬로 테슬라 -10% → 옵티머스 기대 프리미엄 재검증, 휴머노이드 테마 심리 악화",
+    "AMD, 로봇 시뮬레이션 Robotec.ai 인수 → 엔비디아 Isaac/Omniverse 독주 구도에 경쟁 가세",
+    "3분기 휴머노이드 출하 1.6만대, 상위 5개 모두 중국 → 유비테크 점유율 19.8%로 급등",
+    "삼성 첫 휴머노이드 CES 공개 확정·로봇 '손' 경쟁 → 삼성전자·레인보우로보틱스·부품주 관심",
+    "닛케이 \"완성차, 휴머노이드 목표 축소\" 보도 → 공장 도입 기대에는 부담 요인"
+  ],
+  "market_snapshot": [
+    {"label": "나스닥 (12/7 11:31 ET 장중)", "value": "23,804 (-1.58%)", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"},
+    {"label": "NVIDIA (12/7 11:31 ET 장중)", "value": "-5.84%", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"},
+    {"label": "Tesla (12/7 11:31 ET 장중)", "value": "-10.39%", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"}
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "10-Q 제출 지연 우려로 장중 -5.8%. AMD의 Robotec.ai 인수, 중국 로봇칩 스타트업 Weifan 투자 유치 등 로봇 플랫폼 경쟁 심화 뉴스가 겹침",
+      "article_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html",
+        "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+        "https://technode.com/2026/12/07/robotics-chip-startup-weifan-raises-hundreds-of-millions-of-yuan-in-angel-funding/"
+      ]
+    }
+  ],
+  "events": [
+    {"date": "2026-12-08", "event": "K-DEX 2026 개막(12/8~11, 킨텍스) — 현대로템 무인로봇·LIG 4족 보행로봇 등 전시", "tickers": [{"name": "현대로템", "market": "KR", "code": "064350"}], "source_url": "https://www.ddaily.co.kr/page/view/2026120714534761707"},
+    {"date": "2026-12-09", "event": "FORT Robotics 애널리스트 데이(SPAC 상장 추진, Nasdaq: NTWO→FROB)", "tickers": [{"name": "Newbury Street II Acquisition", "market": "US", "code": "NTWO"}], "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416271/0/en/fort-robotics-announces-new-board-members-ahead-of-public-listing.html"},
+    {"date": "2026-12-16", "event": "Agility Robotics 사업 현황 설명회(16:30 ET, 한국 12/17 06:30)", "tickers": [{"name": "Agility Robotics", "market": "US", "code": "AGLT"}], "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416163/0/en/agility-to-host-business-update-call-on-december-16-2026.html"}
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "risk",
+      "title": "테슬라(TSLA) 주가 10% 폭락…SpaceX 합병 협상 결렬",
+      "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+      "summary": "테슬라는 8-K 공시에서 양측 특별위원회가 가치평가 등 조건에 합의하지 못해 SpaceX와의 합병 협상이 끝났다고 밝힘. 시가총액 1,500억달러 이상 증발, 개장 전 370달러 안팎 거래. Electrek은 이제 시장이 테슬라를 '로보택시·옵티머스 약속을 가진 자동차·에너지 기업'으로 평가한다고 지적.",
+      "source": "Electrek",
+      "time": "12/07 23:27",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "negative"}],
+      "insight": "휴머노이드 대장주 테슬라의 급락은 옵티머스 기대에 기대 온 국내외 로봇 테마주 심리에도 단기 부담 요인.",
+      "signals": {"segment": "휴머노이드"}
+    },
+    {
+      "category": "humanoid",
+      "title": "SpaceX 합병 무산 후 테슬라, 사이버캡·옵티머스 계획 입증 압박 커져",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-faces-pressure-to-prove-cybercab-optimus-plans-after-spacex-deal-collapse-5071698",
+      "summary": "SpaceX 이사회가 합병 검토 특별위원회를 해산. 테슬라는 월요일 오후 10.2% 하락, 선행 PER 193.9배. JP모건은 목표가를 430달러에서 380달러로 낮췄고 CFRA는 '보유'로 하향. 로이터가 접촉한 투자자 13명 중 12명은 향후 합병 가능성을 열어둠.",
+      "source": "Reuters",
+      "time": "12/08 05:23",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "negative"}],
+      "insight": "합병 기대가 빠지면서 옵티머스 양산 일정·출하 대수 같은 실제 지표가 밸류에이션을 뒷받침해야 하는 국면.",
+      "signals": {"segment": "휴머노이드", "mass_production": "옵티머스 계획 단독 입증 필요"}
+    },
+    {
+      "category": "deal",
+      "title": "AMD, 피지컬 AI·로봇 시뮬레이션 강화 위해 Robotec.ai 인수",
+      "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+      "summary": "AMD가 폴란드 바르샤바의 로봇 시뮬레이션 기업 Robotec.ai(디지털 트윈·물리 시뮬레이션·HIL 테스트)를 인수. 고객이 설계 확정 전 여러 AMD 하드웨어에서 로봇 소프트웨어를 시험할 수 있게 하는 것이 목적. 인수 금액은 비공개.",
+      "source": "AMD Newsroom",
+      "time": "12/08 06:04",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {"name": "AMD", "market": "US", "code": "AMD", "effect": "positive"},
+        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "negative"}
+      ],
+      "insight": "엔비디아 Isaac·Omniverse가 주도해 온 로봇 시뮬레이션 플랫폼에 AMD가 본격 진입, 피지컬 AI 플랫폼 경쟁 구도 변화 신호.",
+      "signals": {"component": "로봇 시뮬레이션·디지털 트윈"}
+    },
+    {
+      "category": "market",
+      "title": "3분기 휴머노이드 출하 애지봇 1위, 유비테크 3위로 도약 — 카운터포인트",
+      "url": "https://www.humanoidsdaily.com/news/counterpoint-q3-2026-humanoid-shipments-agibot-ubtech",
+      "summary": "카운터포인트에 따르면 2026년 3분기 글로벌 휴머노이드 출하는 1만6천대 이상, 연간 누적 3만8천대 돌파. 점유율은 애지봇 28.8%(상반기 43.1%), 유니트리 26.1%, 유비테크 19.8%(상반기 4.4%), 부스터 5.3%, 갤봇 5.0%. 유비테크 연간 출하 가이던스는 5,000대.",
+      "source": "Humanoids Daily",
+      "time": "12/08 02:11",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [{"name": "유비테크(UBTech)", "market": "GLOBAL", "code": "9880.HK", "effect": "positive"}],
+      "insight": "상위 5개사가 모두 중국 업체로 양산 주도권이 중국에 쏠림. 유비테크 점유율 급등은 출하 가이던스 달성 가능성을 높이는 지표.",
+      "signals": {"segment": "휴머노이드", "mass_production": "3Q 1.6만대+, 누적 3.8만대+"}
+    },
+    {
+      "category": "humanoid",
+      "title": "삼성, CES서 '열 손가락 휴머노이드' 공개…피지컬 AI 승부수",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/20261207143042642227fa31d75c_1",
+      "summary": "삼성전자가 CES 2027에서 첫 자체 휴머노이드를 공개(1월 4일 윈 라스베이거스 'The First Look'). 제조·물류용 HR(176cm, 30자유도, 가반하중 5kg)과 연구용 HE 2종. 내년 하반기 DX부문 공장·물류 현장 실증, 2030년 'AI 자율공장' 목표. LG전자는 1월 5일 2족 보행 모델 공개.",
+      "source": "글로벌이코노믹",
+      "time": "12/07 14:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"},
+        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "neutral"}
+      ],
+      "insight": "공개는 '시연' 단계로 실제 수주·양산은 내년 하반기 실증 이후. CES 전까지 삼성 계열 로봇주 기대감 요인.",
+      "signals": {"segment": "휴머노이드", "customer": "삼성 DX부문 공장·물류(내년 하반기 실증)"}
+    },
+    {
+      "category": "components",
+      "title": "카드 집어들고 펜 돌리고…로봇 경쟁 '다리'에서 '손'으로",
+      "url": "https://www.hankyung.com/article/2026120749431",
+      "summary": "공장 투입에 필요한 정교한 손 기술로 휴머노이드 경쟁 축이 이동. 테슬라 UK가 12월 4일 로봇 손 영상을, 중국 갤봇이 12월 3일 펜 돌리기를 공개. 트렌드포스는 로봇 손 시장이 2030년 60억달러에 이를 것으로 전망. 손은 휴머노이드 하드웨어 원가의 20~30%를 차지할 수 있음.",
+      "source": "한국경제",
+      "time": "12/07 18:13",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "neutral"},
+        {"name": "현대차", "market": "KR", "code": "005380", "effect": "neutral"}
+      ],
+      "insight": "손은 원가 비중이 큰 핵심 부품이라 액추에이터·감속기·촉각센서 공급망의 부가가치가 커지는 방향.",
+      "signals": {"segment": "부품", "component": "로봇 손(그리퍼)·액추에이터"}
+    },
+    {
+      "category": "risk",
+      "title": "완성차 업계, 휴머노이드가 결국 사람을 대체하지 못한다는 걸 깨닫다",
+      "url": "https://carbuzz.com/automaker-robots-not-replacing-humans-december-2026",
+      "summary": "닛케이아시아 보도를 인용, 완성차 업체들이 휴머노이드 목표를 크게 낮추고 있다고 전함. 샤오펑은 1년 넘게 IRON을 공장에 투입한 뒤 경제성이 없다고 결론, 손이 가장 비싸고 빨리 마모됨. 피규어와 협력한 BMW도 비용·양산 속도 면에서 대체가 멀다고 판단.",
+      "source": "CarBuzz",
+      "time": "12/08 00:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "XPeng", "market": "US", "code": "XPEV", "effect": "negative"},
+        {"name": "Tesla", "market": "US", "code": "TSLA", "effect": "negative"}
+      ],
+      "insight": "최대 수요처로 꼽히던 자동차 공장 도입이 지연될 수 있다는 신호로, 휴머노이드 테마 기대치 조정 요인.",
+      "signals": {"segment": "휴머노이드", "customer": "완성차 공장 도입 목표 축소"}
+    },
+    {
+      "category": "deal",
+      "title": "코닉오토메이션, 110억원 규모 반도체 클린 물류 자동화 시스템 공급 계약 체결",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=721009",
+      "summary": "코닉오토메이션이 반도체 클린 물류 자동화 시스템 공급 계약(약 94.4억원+15.6억원, 합계 110억원)을 공시. 2025년 매출(약 301억원)의 36.5% 규모. 계약 기간은 2026년 12월 4일~2028년 4월 3일, 계약 상대방은 영업비밀로 2028년 4월까지 유보.",
+      "source": "디지털투데이",
+      "time": "12/07 11:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [{"name": "코닉오토메이션", "market": "KR", "code": "391710", "effect": "positive"}],
+      "insight": "매출의 36.5%에 달하는 수주로 향후 실적 가시성이 높아짐. 반도체 공장 물류 자동화 수요 확인.",
+      "signals": {"segment": "물류", "customer": "반도체 클린 물류 110억원(매출 대비 36.5%)"}
+    },
+    {
+      "category": "policy",
+      "title": "中 전투병, 美 정비병, 韓 대체병… '로봇군' 명 받았습니다",
+      "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/07/20261207500265",
+      "summary": "중국이 주하이 에어쇼에서 군용 휴머노이드와 폭발물 운반 4족 '로봇 늑대'를 공개. 중국은 이달 29일부터 일부 보행 로봇·관절 부품에 수출 허가제를 시행. 국내에선 한화에어로스페이스가 지난해 방사청과 2,700억원 규모 폭발물 처리 로봇 계약을 맺었고, 현대로템은 레인보우로보틱스와 군 대테러 로봇개를 공급.",
+      "source": "서울신문",
+      "time": "12/07 19:06",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "한화에어로스페이스", "market": "KR", "code": "012450", "effect": "positive"},
+        {"name": "현대로템", "market": "KR", "code": "064350", "effect": "positive"},
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+      ],
+      "insight": "중국의 보행 로봇·관절 부품 수출 허가제(12/29) 시행은 국산 감속기·액추에이터 대체 수요 논리를, 국방 로봇 확대는 방산 수요처를 넓히는 요인.",
+      "signals": {"segment": "부품", "component": "관절 부품(중국 수출 허가제)", "customer": "국방(방사청 폭발물 처리 로봇 2,700억원)"}
+    },
+    {
+      "category": "tech",
+      "title": "현대로템, K-DEX서 미래 지상무기 로드맵 공개…궤도형 무인로봇 첫선",
+      "url": "https://www.news1.kr/industry/general-industry/6378203",
+      "summary": "현대로템이 K-DEX 2026에서 피지컬 AI를 적용한 중소형 궤도형 무인로봇을 처음 공개. K2 전차·장갑차의 방호·지원용으로, 개량형 K2 전차와 함께 전시. 현대위아·기아와 공동 부스 운영. 구체 사양·수치는 미공개.",
+      "source": "뉴스1",
+      "time": "12/07 12:56",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [{"name": "현대로템", "market": "KR", "code": "064350", "effect": "positive"}],
+      "insight": "전시 단계로 수주는 아님. 국방 무인화가 로봇 수요처로 커지는 흐름을 확인하는 정도.",
+      "signals": {"segment": "서비스"}
+    },
+    {
+      "category": "deal",
+      "title": "아이엘, 캐나다 로봇기업과 조선소용 AI 용접로봇 공동개발 추진",
+      "url": "https://hankyung.com/article/202612073635i",
+      "summary": "코스닥 상장사 아이엘이 캐나다 테트라젠 로보틱스와 조선소용 휴머노이드·이동형 용접로봇 공동개발 MOU를 체결(11월 16일). 숙련 용접공 부족 대응과 자동차 부품 외 피지컬 AI 사업 확장이 목적. 계약 금액은 없음.",
+      "source": "한국경제",
+      "time": "12/07 10:50",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [{"name": "아이엘", "market": "KR", "code": "307180", "effect": "neutral"}],
+      "insight": "MOU 단계로 매출과 무관. 테마성 주가 변동 가능성에 유의.",
+      "signals": {"segment": "산업/협동", "customer": "조선소(공동개발 MOU)"}
+    },
+    {
+      "category": "tech",
+      "title": "대동, 로봇·드론 앞세워 과수농업 시장 공략 본격화",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49975",
+      "summary": "대동이 11월 20일~12월 3일 의성·순천·거창에서 자율주행 운반로봇 RT100(적재 300kg)과 제초 키트, 드론, 소형 트랙터 현장 실증을 진행. 의성군에 RT100 제초키트 13대 공급을 협의 중이며 내년 납품 목표.",
+      "source": "로봇신문",
+      "time": "12/07 10:37",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [{"name": "대동", "market": "KR", "code": "000490", "effect": "positive"}],
+      "insight": "농업 로봇은 아직 소규모(13대 협의) 단계로 실적 영향은 제한적.",
+      "signals": {"segment": "서비스", "customer": "의성군 RT100 13대 협의"}
+    },
+    {
+      "category": "market",
+      "title": "레인보우로보틱스 주가 5,000원 상승 후 장마감",
+      "url": "https://www.anewsa.com/detail.php?number=3225717",
+      "summary": "12월 7일 레인보우로보틱스는 전일 대비 5,000원(약 1%) 올라 마감. 장중 55만원까지 올랐다가 상승폭을 반납. 같은 날 두산로보틱스는 1,000원 하락 마감(장중 54,200~59,200원).",
+      "source": "아시아뉴스통신",
+      "time": "12/07 15:36",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"},
+        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"}
+      ],
+      "insight": "장중 변동폭이 커 테마 수급 장세. 밤사이 테슬라 급락이 오늘 국내 로봇주 출발에 영향을 줄 수 있음.",
+      "signals": {}
+    },
+    {
+      "category": "capital",
+      "title": "FORT Robotics, 상장 앞두고 신규 이사진 선임",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416271/0/en/fort-robotics-announces-new-board-members-ahead-of-public-listing.html",
+      "summary": "로봇 안전·제어 기업 FORT가 SPAC(Newbury Street II, Nasdaq: NTWO) 합병으로 상장 추진, 예정 티커 FROB. 특허 25건, 배치 2만3천대+, 고객 680곳+. 벡나 로보틱스 CEO, DHL 서플라이체인 글로벌 CIO 등이 이사로 합류.",
+      "source": "GlobeNewswire",
+      "time": "12/07 22:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [{"name": "Newbury Street II Acquisition", "market": "US", "code": "NTWO", "effect": "neutral"}],
+      "insight": "로봇 기업의 SPAC 상장 흐름이 이어지며 미국 상장 로봇주 선택지가 늘어나는 중.",
+      "signals": {"segment": "부품", "component": "로봇 안전·제어"}
+    },
+    {
+      "category": "capital",
+      "title": "로봇 칩 스타트업 Weifan, 수억 위안 엔젤 투자 유치",
+      "url": "https://technode.com/2026/12/07/robotics-chip-startup-weifan-raises-hundreds-of-millions-of-yuan-in-angel-funding/",
+      "summary": "베이징대 뇌모사 칩 연구실 출신으로 2025년 5월 설립된 로봇 칩 스타트업 Weifan이 수억 위안 규모 엔젤 투자를 유치(정확한 금액 비공개). RISC-V 기반 GPU·뇌모사 연산 결합 칩 BiGPU를 2027년 테이프아웃 목표.",
+      "source": "TechNode",
+      "time": "12/07 17:04",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [{"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "negative"}],
+      "insight": "중국 로봇 업계의 엔비디아 젯슨 대체 시도. 양산까지는 시간이 남아 당장 영향은 작음.",
+      "signals": {"component": "로봇용 AI 칩"}
+    },
+    {
+      "category": "market",
+      "title": "2026년 피지컬 AI 투자 급증…베이조스의 프로메테우스가 견인",
+      "url": "https://manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554",
+      "summary": "S&P글로벌 집계로 2026년 1~10월 제조기술 투자 자금의 86% 이상(약 150억달러)이 산업 자동화·로봇에 몰림(2024년 약 38%, 15억달러). 프로메테우스는 120억달러 시리즈B 유치. 완전 자율 로봇을 쓰는 제조업체 비중은 27%(2020년 14%)로 늘고 협동로봇 도입률은 16%로 하락.",
+      "source": "Manufacturing Dive",
+      "time": "12/08 02:07",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "자금이 완전 자율 로봇으로 몰리고 협동로봇 도입률은 낮아지는 흐름은 협동로봇 중심 업체에 상대적 부담.",
+      "signals": {"segment": "산업/협동"}
+    },
+    {
+      "category": "others",
+      "title": "Agility, 12월 16일 사업 현황 설명회 개최",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416163/0/en/agility-to-host-business-update-call-on-december-16-2026.html",
+      "summary": "나스닥 상장사 Agility Robotics(AGLT)가 12월 16일 오후 4시30분(ET)에 사업 현황 설명회를 열어 상업화 성과·전략·운영을 설명할 예정. Digit의 실사용 운영 시간은 6만5천 시간 이상. 재무 수치는 미공개.",
+      "source": "GlobeNewswire",
+      "time": "12/07 21:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [{"name": "Agility Robotics", "market": "US", "code": "AGLT", "effect": "neutral"}],
+      "insight": "상장 휴머노이드 업체의 상업 배치 현황을 확인할 이벤트로, 발표 내용에 따라 주가 변동 가능.",
+      "signals": {"segment": "휴머노이드"}
+    }
+  ]
+}
