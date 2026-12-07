@@ -694,5 +694,218 @@
         "demand_driver": "AI 에이전트 거버넌스"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-08T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "373220",
+        "name": "LG에너지솔루션",
+        "date": "2026-12-07",
+        "title": "생산중단",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800244",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "064400",
+        "name": "LG씨엔에스",
+        "date": "2026-12-07",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800394",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "263860",
+        "name": "지니언스",
+        "date": "2026-12-07",
+        "title": "교환청구권행사",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900737",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "OTEX",
+        "name": "OpenText",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1002638/000100263826000105/otex-20261204.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 302000.0,
+        "change_pct": -2.74,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:064400": {
+        "symbol": "064400.KS",
+        "close": 86000.0,
+        "change_pct": 1.18,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 150100.0,
+        "change_pct": -1.57,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 70700.0,
+        "change_pct": 29.96,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 192700.0,
+        "change_pct": 15.81,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:170790": {
+        "symbol": "170790.KQ",
+        "close": 16640.0,
+        "change_pct": 30.0,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:067920": {
+        "symbol": "067920.KQ",
+        "close": 9680.0,
+        "change_pct": 29.93,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:053300": {
+        "symbol": "053300.KS",
+        "close": 10940.0,
+        "change_pct": 29.93,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:465480": {
+        "symbol": "465480.KQ",
+        "close": 4825.0,
+        "change_pct": 29.88,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 62400.0,
+        "change_pct": -1.89,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:093050": {
+        "symbol": "093050.KS",
+        "close": 23100.0,
+        "change_pct": 1.54,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 458.57,
+        "change_pct": 1.9,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "GLOBAL:WOW.AX": {
+        "symbol": "WOW.AX",
+        "close": 41.72,
+        "change_pct": 0.0,
+        "currency": "AUD",
+        "date": "12/07"
+      },
+      "US:NRG": {
+        "symbol": "NRG",
+        "close": 98.69,
+        "change_pct": -0.7,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:PFG": {
+        "symbol": "PFG",
+        "close": 107.19,
+        "change_pct": -2.31,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:DASH": {
+        "symbol": "DASH",
+        "close": 180.59,
+        "change_pct": 5.37,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:IBM": {
+        "symbol": "IBM",
+        "close": 268.08,
+        "change_pct": -0.93,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:OTEX": {
+        "symbol": "OTEX",
+        "close": 22.32,
+        "change_pct": -0.93,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 362.3,
+        "change_pct": -5.65,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 245.47,
+        "change_pct": -8.17,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 273.85,
+        "change_pct": -7.78,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 208.74,
+        "change_pct": -8.61,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 455.14,
+        "change_pct": -2.46,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 168.39,
+        "change_pct": -5.53,
+        "currency": "USD",
+        "date": "12/07"
+      }
+    },
+    "quotes_as_of": "12/07",
+    "notes": []
+  }
 }
