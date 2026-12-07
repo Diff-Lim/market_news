@@ -820,5 +820,171 @@
         "competition": "오픈웨이트 공세 둔화 → 미국 폐쇄형 모델사 상대적 수혜"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-08T06:28+09:00",
+    "filings": [],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 130.87,
+        "change_pct": -5.72,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1253000.0,
+        "change_pct": -6.28,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 188800.0,
+        "change_pct": -6.07,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 678.12,
+        "change_pct": -6.73,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 310.22,
+        "change_pct": -2.19,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:CRWV": {
+        "symbol": "CRWV",
+        "close": 45.23,
+        "change_pct": -5.65,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:NBIS": {
+        "symbol": "NBIS",
+        "close": 93.71,
+        "change_pct": -7.81,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 458.57,
+        "change_pct": 1.9,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 255.26,
+        "change_pct": 0.29,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:GEV": {
+        "symbol": "GEV",
+        "close": 731.42,
+        "change_pct": -6.85,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:402340": {
+        "symbol": "402340.KS",
+        "close": 793000.0,
+        "change_pct": -6.82,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:018260": {
+        "symbol": "018260.KS",
+        "close": 238000.0,
+        "change_pct": 2.37,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:064400": {
+        "symbol": "064400.KS",
+        "close": 85000.0,
+        "change_pct": -6.39,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 70200.0,
+        "change_pct": -1.27,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 44350.0,
+        "change_pct": 0.8,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 287.75,
+        "change_pct": 0.83,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 94.8,
+        "change_pct": -2.79,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:HPE": {
+        "symbol": "HPE",
+        "close": 43.97,
+        "change_pct": -4.87,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 63600.0,
+        "change_pct": -5.5,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 162200.0,
+        "change_pct": -4.36,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 30450.0,
+        "change_pct": -4.09,
+        "currency": "KRW",
+        "date": "12/07"
+      }
+    },
+    "quotes_as_of": "12/07",
+    "notes": [
+      "DART 조회 실패 SK하이닉스: <urlopen error timed out>",
+      "DART 조회 실패 삼성전자: <urlopen error timed out>",
+      "DART 조회 실패 SK스퀘어: <urlopen error timed out>",
+      "DART 조회 실패 삼성에스디에스: <urlopen error timed out>",
+      "DART 조회 실패 LG씨엔에스: <urlopen error timed out>",
+      "DART 조회 실패 SK텔레콤: <urlopen error timed out>",
+      "DART 조회 실패 KT: <urlopen error timed out>",
+      "DART 조회 실패 NHN: <urlopen error timed out>",
+      "DART 조회 실패 NAVER: <urlopen error timed out>",
+      "DART 조회 실패 카카오: <urlopen error timed out>"
+    ]
+  }
 }
