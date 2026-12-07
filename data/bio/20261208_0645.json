@@ -617,5 +617,303 @@
       "tickers": [],
       "source_url": "https://dailypharm.com/user/news/345440"
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-08T06:46+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "950160",
+        "name": "코오롱티슈진",
+        "date": "2026-12-07",
+        "title": "기업설명회(IR)개최",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900908",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "950160",
+        "name": "코오롱티슈진",
+        "date": "2026-12-07",
+        "title": "투자판단관련주요경영사항(임상시험결과)              (TGC 12301 Study 탑라인 데이터 )",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900850",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-07",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800519",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "293780",
+        "name": "압타바이오",
+        "date": "2026-12-07",
+        "title": "기업설명회(IR)개최",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900232",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "053950",
+        "name": "경남제약",
+        "date": "2026-12-07",
+        "title": "기타시장안내              (최대주주의 의무보유 대상 확인 관련)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900842",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "053950",
+        "name": "경남제약",
+        "date": "2026-12-07",
+        "title": "최대주주변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900753",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "053950",
+        "name": "경남제약",
+        "date": "2026-12-07",
+        "title": "증권발행결과(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900710",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "950210",
+        "name": "프레스티지바이오파마",
+        "date": "2026-12-07",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800904",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "226950",
+        "name": "올릭스",
+        "date": "2026-12-07",
+        "title": "투자판단관련주요경영사항(임상시험결과)              (OLX75016(비알코올성지방간염 치료제)의 제1상 임상시험 결과보고서(CSR) 수령)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900427",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "LLY",
+        "name": "Eli Lilly",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "Novo Nordisk",
+        "date": "2026-12-07",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/f6k_120726.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "EPRX",
+        "name": "Eupraxia",
+        "date": "2026-12-07",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1581178/000117184326007925/f6k_120726.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MMSI",
+        "name": "Merit Medical",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/856982/000085698226000054/mmsi-20261206x8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "BSX",
+        "name": "Boston Scientific",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000081/bsx-20261207.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "RARE",
+        "name": "Ultragenyx",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526488949/rare-20261204.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:950160": {
+        "symbol": "950160.KQ",
+        "close": 12460.0,
+        "change_pct": -1.74,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1428.54,
+        "change_pct": 0.31,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 40.91,
+        "change_pct": -0.78,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "KR:298380": {
+        "symbol": "298380.KS",
+        "close": 45750.0,
+        "change_pct": 3.27,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:456160": {
+        "symbol": "456160.KQ",
+        "close": 48700.0,
+        "change_pct": -6.35,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1338000.0,
+        "change_pct": 1.83,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 217500.0,
+        "change_pct": -0.23,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 63600.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:293780": {
+        "symbol": "293780.KS",
+        "close": 4385.0,
+        "change_pct": 1.98,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:053950": {
+        "symbol": "053950.KQ",
+        "close": 1496.0,
+        "change_pct": 0.81,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:950210": {
+        "symbol": "950210.KS",
+        "close": 4020.0,
+        "change_pct": 1.52,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:226950": {
+        "symbol": "226950.KS",
+        "close": 104900.0,
+        "change_pct": -4.38,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:096530": {
+        "symbol": "096530.KQ",
+        "close": 26850.0,
+        "change_pct": 6.34,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 91400.0,
+        "change_pct": 1.22,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "KR:000100": {
+        "symbol": "000100.KS",
+        "close": 77400.0,
+        "change_pct": 0.26,
+        "currency": "KRW",
+        "date": "12/07"
+      },
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 289.37,
+        "change_pct": -0.06,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:GMAB": {
+        "symbol": "GMAB",
+        "close": 56.25,
+        "change_pct": -1.09,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:EPRX": {
+        "symbol": "EPRX",
+        "close": 2.56,
+        "change_pct": -59.17,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:MMSI": {
+        "symbol": "MMSI",
+        "close": 91.09,
+        "change_pct": 10.04,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:BSX": {
+        "symbol": "BSX",
+        "close": 44.2,
+        "change_pct": -1.71,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:NVS": {
+        "symbol": "NVS",
+        "close": 157.03,
+        "change_pct": 0.4,
+        "currency": "USD",
+        "date": "12/07"
+      },
+      "US:RARE": {
+        "symbol": "RARE",
+        "close": 19.27,
+        "change_pct": 2.39,
+        "currency": "USD",
+        "date": "12/07"
+      }
+    },
+    "quotes_as_of": "12/07",
+    "notes": []
+  }
 }
