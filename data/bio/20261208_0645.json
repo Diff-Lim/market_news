@@ -1,0 +1,621 @@
+{
+  "published_at": "2026-12-08T06:45",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "BioPharma Dive",
+    "Investing.com",
+    "RTTNews",
+    "Reuters(Investing.com)",
+    "SEC EDGAR",
+    "StockAnalysis",
+    "데일리팜",
+    "비즈니스포스트",
+    "이데일리",
+    "한국경제",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "코오롱티슈진 TG-C 美 3상 두 번째 실패, 시간외 하한가 → 950160 개장 충격 주의",
+    "릴리 레타트루타이드, 젭바운드 직접비교 25.7% vs 20.3% → LLY 비만 주도권 강화, NVO 부담",
+    "에이비엘 ABL503 FDA 패스트트랙, 장중 14%↑ 후 +3%대 마감 → 기대 선반영 주의",
+    "지투지바이오 삼성에피스 추가 L/O에도 조건 비공개로 -6% → 계약 규모 공개가 관건",
+    "애브비·젠맙 엡킨리 1차 DLBCL 신청 지연 → ABBV·GMAB 단기 부담"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "clinical",
+      "title": "코오롱티슈진, 인보사 미국 3상 실패…1차 지표 미충족",
+      "url": "https://dailypharm.com/user/news/345460",
+      "source": "데일리팜",
+      "time": "12/07 17:32",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "long",
+      "summary": "무릎 골관절염 TG-C 미국 3상(TGC-12301, 535명) 탑라인에서 12개월 VAS(-2.4mm, p=0.427)·WOMAC(-1.6점, p=0.438) 모두 위약 대비 통계적으로 유의한 개선을 확인하지 못함. 약물 관련 이상반응 33.8% vs 14.2%. 7월 첫 3상(TGC-15302)에 이어 두 번째 실패.",
+      "tickers": [
+        {
+          "name": "코오롱티슈진",
+          "market": "KR",
+          "code": "950160",
+          "effect": "negative"
+        }
+      ],
+      "insight": "두 번째 3상까지 1차 지표 미충족으로 미국 허가 경로가 불투명해짐. 시간외 하한가로 8일 개장 충격 예상, 회사는 통합 데이터로 FDA 협의 예정.",
+      "signals": {
+        "stage": "3상",
+        "event": "탑라인, 1차 평가변수 미충족",
+        "indication": "무릎 골관절염 / 세포유전자치료",
+        "next_catalyst": "12/15 개인투자자 설명회, FDA 협의"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "코오롱티슈진 TG-C, 두 번째 美 3상도 실패…주가 하한가 직행",
+      "url": "https://www.hankyung.com/article/2026120750767",
+      "source": "한국경제",
+      "time": "12/07 19:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "위약(식염수)군도 비슷하게 개선되며 1차 지표를 충족하지 못함. 주가는 시간외 거래에서 하한가인 8,880원까지 밀림.",
+      "tickers": [
+        {
+          "name": "코오롱티슈진",
+          "market": "KR",
+          "code": "950160",
+          "effect": "negative"
+        }
+      ],
+      "insight": "시간외 하한가가 정규장으로 이어질지가 단기 관건. 국내 세포·유전자치료 테마 심리에도 부담.",
+      "signals": {
+        "event": "3상 실패 후 시간외 하한가"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "일라이릴리 차세대 비만약 레타트루타이드, 직접비교 임상서 젭바운드 능가",
+      "url": "https://www.investing.com/news/stock-market-news/lillys-nextgeneration-obesity-drug-tops-its-current-best-seller-in-headtohead-trial-5070577",
+      "source": "Reuters(Investing.com)",
+      "time": "12/07 20:55",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "3상 TRIUMPH-5(863명, 80주)에서 레타트루타이드 평균 체중 감소 25.7%로 젭바운드 20.3%를 웃돎. 부작용 중단율 7.9% vs 3.9%. 2027년 1분기 허가 신청 계획.",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        },
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "negative"
+        }
+      ],
+      "insight": "자사 1위 제품을 직접비교로 넘어서며 비만 시장 차세대 주도권을 강화. 다만 높은 중단율은 처방 확대 시 변수.",
+      "signals": {
+        "stage": "3상",
+        "event": "직접비교 우월성 결과",
+        "indication": "비만 / GLP-1·GIP·글루카곤 삼중작용제",
+        "next_catalyst": "2027년 1분기 FDA 허가 신청"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "릴리 월 1회 비만 주사 브레니파타이드, 초기 임상서 최대 13.7% 체중 감소",
+      "url": "https://stockanalysis.com/news/lilly-monthly-obesity-shot-brenipatide-early-data/",
+      "source": "StockAnalysis",
+      "time": "12/08 04:01",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "이노베이션데이에서 월 1회 브레니파타이드 확장 1상 20주 체중 감소 9.7~13.7% 공개, 내년 등록 임상 착수 계획. 15개 파이프라인을 3개월 1회 투여로 개발. 300억달러 자사주 매입과 분기배당 15% 인상도 발표. 주가는 장중 약 -0.2%.",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "투여 주기 연장이 차세대 비만약 경쟁 축으로 부상. 주주환원 확대에도 연초 대비 32% 오른 주가는 보합.",
+      "signals": {
+        "stage": "1상",
+        "indication": "비만 / 장기지속형",
+        "next_catalyst": "2027년 등록 임상 착수"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "'ABL503', 말단 흑색종 치료제로 美 패스트트랙 지정",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81423",
+      "source": "히트뉴스",
+      "time": "12/07 08:50",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "FDA가 에이비엘바이오의 PD-L1x4-1BB 이중항체 ABL503을 말단 흑색종 치료제로 패스트트랙 지정. 한국·미국에서 단독 및 PD-1 병용 1상 진행 중.",
+      "tickers": [
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "패스트트랙은 허가 심사 가속 장치일 뿐 효능 입증은 아님. 주가는 장중 14% 급등 후 +3%대로 상승폭 반납.",
+      "signals": {
+        "stage": "1상",
+        "event": "FDA 패스트트랙 지정",
+        "indication": "말단 흑색종 / 이중항체"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "지투지바이오, 삼성바이오에피스에 추가 기술이전",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81428",
+      "source": "히트뉴스",
+      "time": "12/07 11:24",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "삼성바이오에피스가 3월 계약의 옵션을 행사해 지투지바이오 InnoLAMP 플랫폼 기반 두 번째 장기지속형 대사질환 파이프라인 기술이전을 확정. 물질명·선급금·총액 비공개. 주가는 약 6% 하락.",
+      "tickers": [
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "계약 조건 비공개로 가치 산정이 어려워 '뉴스에 매도'로 반응. 장기지속형 비만·대사 제형 수요 확인 사례.",
+      "signals": {
+        "event": "옵션 행사로 추가 기술이전",
+        "indication": "대사질환 / 장기지속형 주사",
+        "deal": "선급금·총액 비공개"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "셀트리온, 허쥬마SC 임상1상서 오리지널과 유사한 약물 특성 확인",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81429",
+      "source": "히트뉴스",
+      "time": "12/07 11:28",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "ESMO 아시아에서 CT-P6 SC 1상(건강인 200명) 결과 발표. 1차 평가변수 Cmax·AUC가 약동학적 동등성 기준을 충족했고 중대한 이상반응 없음. 유럽·국내 허가는 상반기 신청 완료.",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "피하주사 제형 전환 바이오시밀러 포트폴리오 확대. 허가 시점이 다음 촉매.",
+      "signals": {
+        "stage": "허가신청",
+        "event": "1상 1차 평가변수 충족(학회 발표)",
+        "indication": "HER2 유방암 / 피하주사 바이오시밀러",
+        "next_catalyst": "유럽·국내 허가"
+      }
+    },
+    {
+      "category": "others",
+      "title": "김용주 리가켐바이오 창업자, 8개월 만에 경영 일선 복귀",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81442",
+      "source": "히트뉴스",
+      "time": "12/07 16:13",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "summary": "오리온그룹이 박세진 대표 내정자 사퇴 후 김용주 창업자를 대표로 선임, 내년 3월 주총에서 정식 선임 예정. 리가켐바이오 누적 기술이전 12건, 총 83억달러 이상.",
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "창업자 복귀로 사업개발(L/O) 연속성 우려를 일부 해소할 수 있으나 지배구조 변동은 지켜볼 부분.",
+      "signals": {
+        "next_catalyst": "2027년 3월 주총"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "마더스제약, 코스닥 상장 철회…제약·바이오 IPO 한파 장기화되나",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02515766645676224",
+      "source": "이데일리",
+      "time": "12/07 14:13",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "마더스제약이 수요예측에서 희망밴드(11,000~14,500원) 하단 미만 주문이 많아 상장을 철회. 아델·이노보테라퓨틱스에 이은 철회로, 올해 제약·헬스케어 상장사 15곳 중 14곳이 공모가를 밑돈다는 집계도 나옴.",
+      "tickers": [],
+      "insight": "흑자 제약사도 밸류에이션을 인정받지 못해 바이오 공모시장 위축 신호. 비상장 바이오 자금조달 여건에 부담.",
+      "signals": {}
+    },
+    {
+      "category": "clinical",
+      "title": "압타바이오, 경구용 황반변성 신약 국내 1상 신청",
+      "url": "https://dailypharm.com/user/news/345429",
+      "source": "데일리팜",
+      "time": "12/07 09:45",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "NOX 저해제 ABF-101의 국내 환자 대상 1상(Part C, 12주 투여)을 식약처에 신청, 적응증을 황반변성에서 당뇨병성 황반부종으로 확대. 미국 건강인 대상 Part A·B는 연내 종료 예정.",
+      "tickers": [
+        {
+          "name": "압타바이오",
+          "market": "KR",
+          "code": "293780",
+          "effect": "positive"
+        }
+      ],
+      "insight": "환자 데이터를 기술이전 협상에 활용하겠다는 계획. 12/10~11 NDR 예정.",
+      "signals": {
+        "stage": "1상",
+        "indication": "황반변성·당뇨병성 황반부종 / 경구 저분자",
+        "next_catalyst": "12/10~11 NDR"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "비대면 진료 제도화 초읽기…7일 처방·30% 상한 빗장",
+      "url": "https://dailypharm.com/user/news/345440",
+      "source": "데일리팜",
+      "time": "12/07 12:04",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "개정 의료법이 12월 24일 시행. 비대면 초진 처방 7일 제한, 기관별 비대면 진료 비중 30% 상한, 비만치료제·마약류·응급피임약 처방 법적 금지. 새 수가 체계는 2027년 1월 적용.",
+      "tickers": [],
+      "insight": "비대면 진료 플랫폼과 비대면 비만약 처방 채널에 제약 요인. 제도화로 불확실성은 줄어듦.",
+      "signals": {
+        "event": "12/24 시행"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "[HIT알공] 경남제약 최대주주 '엑스'로 변경",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81457",
+      "source": "히트뉴스",
+      "time": "12/07 18:27",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "경남제약 40억원 제3자배정 유증으로 최대주주가 '엑스'(31.40%)로 변경. 프레스티지바이오파마는 트라스투주맙 바이오시밀러 투즈뉴 캐나다 독점 판권을 JAMP에 부여. 올릭스 OLX75016 호주 1상 보고서에서 양호한 내약성 확인. 프롬바이오 공모 철회.",
+      "tickers": [
+        {
+          "name": "경남제약",
+          "market": "KR",
+          "code": "053950",
+          "effect": "mixed"
+        },
+        {
+          "name": "프레스티지바이오파마",
+          "market": "KR",
+          "code": "950210",
+          "effect": "positive"
+        },
+        {
+          "name": "올릭스",
+          "market": "KR",
+          "code": "226950",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "중소형 바이오의 지배구조 변경·자금조달 공시가 이어짐. 공시 내용별 개별 확인 필요.",
+      "signals": {}
+    },
+    {
+      "category": "market",
+      "title": "[주식] 디앤디파마텍 8%대 급락...앱클론·지투지도 동반 약세",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81447",
+      "source": "히트뉴스",
+      "time": "12/07 16:38",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "KOSPI -0.34%, KOSDAQ -0.58% 속 디앤디파마텍 -8.54%, 앱클론 -6.41%, 지투지바이오 -5.96%. 영진약품 +10.65%, 씨젠 +6.73%, 메디포스트 +7.13% 상승. 에이비엘바이오 +3.61%.",
+      "tickers": [
+        {
+          "name": "씨젠",
+          "market": "KR",
+          "code": "096530",
+          "effect": "positive"
+        },
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "positive"
+        },
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160",
+          "effect": "negative"
+        }
+      ],
+      "insight": "진단주 강세와 대형 바이오 보합으로 업종 내 순환매 양상. 개별 재료 중심 장세.",
+      "signals": {}
+    },
+    {
+      "category": "market",
+      "title": "하나증권 \"AI 기술주 변동성에 제약·헬스케어로 매수세 이동, 관련주 SK바이오팜 유한양행\"",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453803",
+      "source": "비즈니스포스트",
+      "time": "12/07 08:47",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "하나증권은 미국 헬스케어 ETF XLV가 12월 4일 1.6% 오르는 등 AI 기술주 변동성 속 방어적 헬스케어로 자금이 이동한다고 분석. 미국뇌전증학회(12/4~8)와 세노바메이트 미국 매출을 연결해 SK바이오팜을 관련주로 제시.",
+      "tickers": [
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "positive"
+        },
+        {
+          "name": "유한양행",
+          "market": "KR",
+          "code": "000100",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI주 조정 국면에서 헬스케어가 대안으로 부각될지가 단기 수급 포인트. 증권사 분석 인용.",
+      "signals": {
+        "event": "미국뇌전증학회(~12/8)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "애브비·젠맙, 데이터 '불일치'로 엡킨리 1차 림프종 허가 신청 지연",
+      "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+      "source": "BioPharma Dive",
+      "time": "12/07 22:23",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "summary": "FDA 사전 미팅 피드백에 따라 3상 EPCORE DLBCL-2(엡킨리+R-CHOP) 중간 무진행 결과의 '데이터 불일치'에 대해 추가 독립 평가를 진행하기로 함. 새 신청 일정은 미제시. 젠맙은 금요일 5% 하락.",
+      "tickers": [
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "negative"
+        },
+        {
+          "name": "Genmab",
+          "market": "US",
+          "code": "GMAB",
+          "effect": "negative"
+        }
+      ],
+      "insight": "TD코웬은 '큰 문제라기보다 지연'으로 평가. 1차 치료 확대 시점이 밀리며 매출 기대 조정 가능.",
+      "signals": {
+        "stage": "3상",
+        "event": "허가 신청 지연, 독립 재평가",
+        "indication": "미만성 거대B세포림프종 / 이중항체"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "유프락시아, 2b상 긍정적 결과에도 주가 62% 폭락",
+      "url": "https://rttnews.com/story.aspx?Id=3721034",
+      "source": "RTTNews",
+      "time": "12/08 02:35",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "호산구성 식도염 EP-104GI 2b상 RESOLVE 중간분석에서 120mg군이 24주 시점 1차 평가변수를 충족(\"met the primary endpoint\")했다고 발표했으나 주가는 6.27달러에서 2.405달러로 61.6% 하락.",
+      "tickers": [
+        {
+          "name": "Eupraxia",
+          "market": "US",
+          "code": "EPRX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "1차 지표 충족에도 시장 기대에 못 미치면 급락하는 사례. 세부 데이터 품질이 주가를 좌우.",
+      "signals": {
+        "stage": "2상",
+        "event": "중간분석 1차 평가변수 충족",
+        "indication": "호산구성 식도염"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "메리트메디컬, 보스턴사이언티픽 색전 코일 사업 7.5억달러에 인수",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000856982/000085698226000054/mmsi-ex99d1.htm",
+      "source": "SEC EDGAR",
+      "time": "12/07 21:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "메리트메디컬이 보스턴사이언티픽의 말초 색전 코일 포트폴리오(2026년 매출 약 2.4억달러)를 현금 7.5억달러에 인수하는 최종 계약 체결. 보스턴사이언티픽의 페넘브라 인수와 함께 2027년 초 종결 예상.",
+      "tickers": [
+        {
+          "name": "Merit Medical",
+          "market": "US",
+          "code": "MMSI",
+          "effect": "positive"
+        },
+        {
+          "name": "Boston Scientific",
+          "market": "US",
+          "code": "BSX",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "대형 의료기기 M&A의 반독점 정리 차원의 사업 매각. 인수 후 순레버리지 약 2.1배.",
+      "signals": {
+        "deal": "현금 7.5억달러"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "스위스, 미국 무역 압박 속 의약품 가격 결정 2027년으로 연기 전망",
+      "url": "https://investing.com/news/stock-market-news/switzerland-set-to-defer-pharmaceutical-pricing-decision-until-2027--bloomberg-5071068",
+      "source": "Investing.com",
+      "time": "12/07 22:37",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "블룸버그에 따르면 스위스 연방평의회가 의약품 가격 결정을 2027년으로 미룰 전망. 미국은 스위스 제약 지원을 이유로 추가 관세를 제안한 상태이며, 영국은 혁신 신약 가격 25% 인상으로 보호를 확보함.",
+      "tickers": [
+        {
+          "name": "Novartis",
+          "market": "US",
+          "code": "NVS",
+          "effect": "mixed"
+        },
+        {
+          "name": "Roche",
+          "market": "GLOBAL",
+          "code": "ROG.SW",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "미국의 MFN·관세 압박이 유럽 약가 인상으로 번지는 흐름. 스위스 빅파마 약가·관세 불확실성 지속.",
+      "signals": {
+        "next_catalyst": "12/11 연방평의회 결정 가능"
+      }
+    },
+    {
+      "category": "others",
+      "title": "울트라제닉스 창업자 CEO 퇴임, 유전자치료 스타트업으로",
+      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+      "source": "BioPharma Dive",
+      "time": "12/08 02:17",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "에밀 카키스 CEO가 16년 만에 퇴임하고 알츠하이머 유전자치료 스타트업을 이끌기로 함. 하워드 혼 CFO가 임시 CEO. 3분기 매출 1.73억달러, 순손실 1.18억달러.",
+      "tickers": [
+        {
+          "name": "Ultragenyx",
+          "market": "US",
+          "code": "RARE",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "올해 앤젤만 증후군 핵심 임상 실패 뒤 경영진 교체. 회사는 내년 흑자 전환 경로를 강조.",
+      "signals": {}
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-08",
+      "event": "J&J 엔터프라이즈 비즈니스 리뷰(파이프라인 설명, 한국시간 22:30~)",
+      "tickers": [
+        "JNJ"
+      ],
+      "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-enterprise-business-review/2026"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "SABCS 2026(~12/11): EMBER-3 최종 OS, SERENA-4 등",
+      "tickers": [
+        "LLY",
+        "AZN"
+      ],
+      "source_url": "https://www.targetedonc.com/view/sabcs-2026-preview-breast-cancer-data-to-watch"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "압타바이오 NDR(~12/11)",
+      "tickers": [
+        "293780"
+      ],
+      "source_url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81457"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "스위스 연방평의회 의약품 가격 결정 가능일",
+      "tickers": [
+        "NVS",
+        "ROG.SW"
+      ],
+      "source_url": "https://investing.com/news/stock-market-news/switzerland-set-to-defer-pharmaceutical-pricing-decision-until-2027--bloomberg-5071068"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH 2026 개막(뉴올리언스, ~12/15) — 애브비 EPCORE NHL-5 등",
+      "tickers": [
+        "ABBV"
+      ],
+      "source_url": "https://news.abbvie.com/2026-12-07-AbbVie-Showcases-Leadership-in-Hematology-at-ASH-2026-With-New-Data-Across-Its-Next-Generation-Blood-Cancer-Portfolio"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "FDA PDUFA: 반다 임시돌리맙(전신 농포성 건선)",
+      "tickers": [
+        "VNDA"
+      ],
+      "source_url": "https://biotechcatalystcalendar.substack.com/p/issue-7-a-tale-of-two-meetings-dec-7-13-2026"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "코오롱티슈진 개인투자자 온라인 설명회(15:00)",
+      "tickers": [
+        "950160"
+      ],
+      "source_url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81457"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "美 생물보안법 '우려 바이오기업' 첫 명단 발표 시한(OMB)",
+      "tickers": [
+        "207940"
+      ],
+      "source_url": "https://cogentlaw.com/biosecure-act-dec-18-list-biotech-companies"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "비대면 진료 제도화 개정 의료법 시행",
+      "tickers": [],
+      "source_url": "https://dailypharm.com/user/news/345440"
+    }
+  ]
+}
