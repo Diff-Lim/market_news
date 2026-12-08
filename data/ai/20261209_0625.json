@@ -1,0 +1,800 @@
+{
+  "published_at": "2026-12-09T06:25",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "AI타임스",
+    "GuruFocus",
+    "Motley Fool",
+    "ROI-NJ",
+    "Reuters (Investing.com)",
+    "Reuters (MarketScreener)",
+    "TechCrunch",
+    "TipRanks",
+    "Yahoo Finance",
+    "뉴스1",
+    "뉴스핌",
+    "아시아경제",
+    "인베스팅닷컴",
+    "지디넷코리아",
+    "핀포인트뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "엔비디아 10-Q 오늘(12/9) 기한·GPU 우회수출 기소 → NVDA 4일 -16%, HBM주 심리 분기점",
+    "코어위브 95억달러 자금 확보·2027년 소요 충당 → CRWV 유동성 우려 완화",
+    "MS 'AI 안전법' 제안에 +3%, 하이퍼스케일러 반등·칩주 부진 → 칩→클라우드 순환매",
+    "오픈AI·엔비디아·MS 에이전트 표준 → 코난테크·솔트룩스 등 국내 AI SW주 급등",
+    "번스타인 메모리 정점론에 삼전·하닉 목표가 반토막 → 외국인 매도에도 하닉 +2.9% 마감"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스피 (12/8 종가)",
+      "value": "5,328.41 (+2.00%)",
+      "source": "글로벌이코노믹",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612081547031135923c501012_1"
+    },
+    {
+      "label": "코스닥 (12/8 종가)",
+      "value": "729.53 (+3.15%)",
+      "source": "글로벌이코노믹",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612081547031135923c501012_1"
+    },
+    {
+      "label": "SK하이닉스 (12/8 종가)",
+      "value": "1,270,000원 (+2.92%)",
+      "source": "핀포인트뉴스",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512167"
+    },
+    {
+      "label": "삼성전자 (12/8 종가)",
+      "value": "187,000원 (+0.81%)",
+      "source": "핀포인트뉴스",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512167"
+    },
+    {
+      "label": "NVDA (12/8 종가)",
+      "value": "$131.36 (+0.4%대)",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/u-s-stocks-close-higher-and-snap-losing-streak"
+    },
+    {
+      "label": "나스닥 (12/8)",
+      "value": "+0.84%",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/u-s-stocks-close-higher-and-snap-losing-streak"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "10-Q 제출 기한 12/9, GPU 25억달러 우회수출 기소(회사는 미기소), 12/8 소폭 반등",
+      "article_urls": [
+        "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/",
+        "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+        "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "번스타인 목표가 160만원으로 하향(매수 유지), 외국인 4,966억원 매도에도 +2.92% 마감",
+      "article_urls": [
+        "https://kr.investing.com/news/stock-market-news/article-2202239",
+        "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512167"
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "note": "번스타인 목표가 23만원으로 하향(매수 유지), 187,000원(+0.81%) 마감",
+      "article_urls": [
+        "https://kr.investing.com/news/stock-market-news/article-2202239",
+        "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512167"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-09",
+      "event": "엔비디아 10-Q 최종 제출 기한",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "코어위브-제인스트리트 30억달러 투자 거래 마감",
+      "tickers": [
+        "CRWV"
+      ],
+      "source_url": "https://www.roi-nj.com/2026/12/08/tech/coreweave-enhances-financing-strategy-to-support-customer-demand-and-fund-backlog-through-2027/"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "인터엑스 일반청약(12/9~10), 12/21 코스닥 상장",
+      "tickers": [],
+      "source_url": "https://www.newspim.com/news/view/20261208001064"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "FOMC 금리 결정(미 동부 기준, 한국시간 12/10 새벽)",
+      "tickers": [],
+      "source_url": "https://gvwire.com/2026/12/08/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision/"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "브로드컴 FY4Q 실적 발표(미 장 마감 후, AI 반도체 매출 가이던스 217억달러)",
+      "tickers": [
+        "AVGO"
+      ],
+      "source_url": "https://www.heygotrade.com/en/news/broadcom-earnings-preview-ai-revenue-guidance/"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "젠슨 황 美 하원 정보위 비공개 브리핑",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "한국 텍사스 AI 발전소 2차 76억달러 납입 기한",
+      "tickers": [],
+      "source_url": "https://www.investing.com/news/economy-news/south-korea-says-us-asked-for-76-billion-second-payment-for-texas-ai-power-plant-5072682"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "deal",
+      "title": "코어위브, 95억달러 이상 신규 자금 확보…2027년까지 모회사 자금 소요 충당",
+      "url": "https://www.roi-nj.com/2026/12/08/tech/coreweave-enhances-financing-strategy-to-support-customer-demand-and-fund-backlog-through-2027/",
+      "summary": "제인스트리트 30억달러(주당 60달러·25% 할증+95달러 워런트, 12/9 마감), ATM 6.5억달러, 고객 선급금 15억달러+, 43억달러 텀론(SOFR+300bp)으로 자금 확보. 백로그 1,325억달러, 2026년 매출 가이던스 130~133억달러 재확인. 시간외 주가 +5.9%(El Fondo).",
+      "source": "ROI-NJ",
+      "time": "12/08 19:00",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "네오클라우드 자금조달 우려의 핵심이던 2027년 자금 공백을 메워 단기 유동성 리스크는 완화. 다만 부채·리스 약 700억달러 부담은 남음.",
+      "signals": {
+        "value_chain": "데이터센터/클라우드",
+        "capex": "2027년까지 백로그 자금 확보",
+        "monetization": "백로그 1,325억달러"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "엔비디아, 12월 9일까지 10-Q 제출해야…기한 놓치면 어떻게 되나",
+      "url": "https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/",
+      "summary": "원래 기한 12/4에서 SEC 5일 연장으로 12/9가 최종 기한. 미제출 시 나스닥 결함 통지 → 60일 내 이행계획, 최대 180일 내 제출 가능. 회사는 중대한 내부통제 취약점과 경영진 '톤 앳 더 톱'을 언급했지만 과거 재무제표 왜곡은 없다고 밝힘.",
+      "source": "Motley Fool",
+      "time": "12/09 02:21",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "오늘 제출 여부가 4거래일 -16% 급락한 NVDA 심리의 분기점. 제출 시 불확실성 해소, 지연 시 HBM 공급망까지 추가 부담.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "NVDA 거버넌스 리스크 → 커스텀칩 진영 상대 부각"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "미 법무부, 엔비디아 GPU 약 25억달러어치 메가스피드로 빼돌린 3명 기소",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "summary": "뉴욕 연방 추가 공소장에 따르면 3명이 B200·H200 등 약 25억달러 서버 장비를 수출통제를 위반해 메가스피드에 재판매하려 함. 엔비디아·메가스피드 관계자는 기소되지 않음. 젠슨 황은 12/10 하원 정보위 비공개 브리핑 예정.",
+      "source": "TechCrunch",
+      "time": "12/09 02:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "회사 기소는 없었지만 우회 수출·고객확인(KYC) 문제가 12/10 의회 출석 쟁점으로 커질 수 있음.",
+      "signals": {
+        "value_chain": "GPU/가속기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "AI 에이전트 표준 논의에…관련주 무더기 상한가",
+      "url": "https://www.hankyung.com/article/2026120857416",
+      "summary": "오픈AI·엔비디아·MS·노션이 AI 에이전트 간 맥락 공유 표준 'Interoperable Context' 발표. 12/8 오전 코난테크놀로지 +29.96%, 인스피언 +29.95%, 폴라리스AI핸디 +26.16%, 폴라리스AI +18.64%, 솔트룩스 +17.21%, 셀바스AI +12.27%.",
+      "source": "한국경제",
+      "time": "12/08 09:25",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "코난테크놀로지",
+          "market": "KR",
+          "code": "402030",
+          "effect": "positive"
+        },
+        {
+          "name": "솔트룩스",
+          "market": "KR",
+          "code": "304100",
+          "effect": "positive"
+        },
+        {
+          "name": "셀바스AI",
+          "market": "KR",
+          "code": "108860",
+          "effect": "positive"
+        },
+        {
+          "name": "폴라리스AI",
+          "market": "KR",
+          "code": "039980",
+          "effect": "positive"
+        },
+        {
+          "name": "인스피언",
+          "market": "KR",
+          "code": "465480",
+          "effect": "positive"
+        }
+      ],
+      "insight": "실적보다 테마 기대에 따른 급등이라 변동성이 큼. 국내 AI 소프트웨어주가 글로벌 에이전트 뉴스에 민감하게 반응함을 확인.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "에이전트 생태계 표준화 → 국내 AI SW 테마 수혜 기대"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "MS 사장, 클라우드 기업을 '관문'으로 만드는 AI 안전법 제안…주가 상승",
+      "url": "https://www.tipranks.com/news/microsoft-stock-ticks-up-as-msft-president-pitches-ai-safety-law-that-turns-cloud-giants-into-gatekeepers",
+      "summary": "브래드 스미스가 2027년 중반까지 5개 항목 AI 안전법 통과를 의회에 촉구. 암호 해독 AI 민간 개발 금지, 프런티어 모델 정부 평가 의무화, 대량 컴퓨팅 구매 고객 신원확인 의무 등 포함. MSFT는 장중 +3.1%(472.59달러).",
+      "source": "TipRanks",
+      "time": "12/09 01:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "positive"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "mixed"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "클라우드 사업자에 고객 검증 책임을 지우는 규제는 대형 하이퍼스케일러의 진입장벽을 높이는 방향. 법제화 여부는 장기 변수.",
+      "signals": {
+        "value_chain": "클라우드",
+        "competition": "대형 클라우드 유리, 네오클라우드·소형 사업자 규제 부담"
+      }
+    },
+    {
+      "category": "market",
+      "title": "미 증시, S&P500·나스닥 상승…하이퍼스케일러가 반등 주도, 칩주는 부진",
+      "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221",
+      "summary": "12/8 오전 NVDA -1.1%(4거래일 -16% 이상), MSFT +2.2%, AMZN +1.5%, META +1.7%, 필라델피아반도체지수 약 -0.9%. 한 전략가는 '칩 실적 정점' 가능성과 하이퍼스케일러의 확실성을 언급. TipRanks 기준 마감은 나스닥 +0.84%, NVDA 131.36달러.",
+      "source": "Reuters (MarketScreener)",
+      "time": "12/09 00:41",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "positive"
+        },
+        {
+          "name": "Meta",
+          "market": "US",
+          "code": "META",
+          "effect": "positive"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "자금이 AI 칩에서 AI를 쓰는 하이퍼스케일러로 이동하는 순환매 신호. 국내 HBM주에는 상대적 부담.",
+      "signals": {
+        "value_chain": "클라우드 vs GPU",
+        "competition": "하이퍼스케일러 > 칩"
+      }
+    },
+    {
+      "category": "market",
+      "title": "번스타인 \"메모리값 6~12개월 내 정점\"…삼성전자·SK하이닉스 목표가 반토막에도 '매수' 유지",
+      "url": "https://kr.investing.com/news/stock-market-news/article-2202239",
+      "summary": "번스타인이 삼성전자 목표가 44만→23만원, SK하이닉스 270만→160만원으로 하향하고 Outperform 유지. NAND 약 6개월, DRAM 약 12개월 내 가격 정점 후 2028년까지 정상화 전망. 마이크론은 Market Perform·목표가 760달러로 하향. 하향은 할인율 상향(공급 집중·수출통제·중간선거) 때문.",
+      "source": "인베스팅닷컴",
+      "time": "12/08 11:13",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        }
+      ],
+      "insight": "실적 추정보다 밸류에이션 할인 요인이 커진 것. 'AI 메모리 사이클 정점' 논쟁이 주가 상단을 누를 수 있음.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "AI 투자 전망 흔들려도 HBM은 버팀목…삼성전자·SK하이닉스 반등 이어갈까",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512167",
+      "summary": "12/8 삼성전자는 -2.7% 출발 후 +0.81%(187,000원), SK하이닉스는 -3.97% 출발 후 +2.92%(1,270,000원) 마감. 외국인이 SK하이닉스 4,966억원, 삼성전자 1,906억원 순매도.",
+      "source": "핀포인트뉴스",
+      "time": "12/08 16:14",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "외국인 대량 매도에도 장중 반등. HBM 실수요 신뢰가 아직 주가 하단을 받치는 모습.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "메리츠證 \"삼성SDS, AI 보안 실질 수혜주\"…목표가 32만원↑",
+      "url": "https://www.news1.kr/finance/general-stock/6379135",
+      "summary": "메리츠증권이 삼성SDS 목표가를 29만→32만원으로 상향. 금융권 보안 수요로 3분기 대외 MSP 매출 전년비 +110%, 2027년 은행 정보보호 예산 약 60% 증가 전망. 현금 7조원 활용한 AI 모델 직접 운영 시 수익성 개선 가능.",
+      "source": "뉴스1",
+      "time": "12/08 09:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성SDS",
+          "market": "KR",
+          "code": "018260",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI발 보안 수요가 IT서비스 매출로 연결되는 구체 지표(MSP +110%)가 나온 것이 포인트.",
+      "signals": {
+        "value_chain": "클라우드",
+        "monetization": "대외 MSP 매출 +110%"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "\"LG CNS, 금융권 AX 수주에 GPU 사업까지…목표가 유지\"",
+      "url": "https://view.asiae.co.kr/article/2026120817244676766",
+      "summary": "신영증권이 LG CNS 매수·목표가 11만원 유지. 12/8 종가 89,600원(+4.19%). GPUaaS 사업에 약 3,814억원 투자, 금융권 코어뱅킹 교체에 AI 에이전트 적용 기대. 2031년 AI 인프라 순이익 1,726억원 추정.",
+      "source": "아시아경제",
+      "time": "12/08 18:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "LG CNS",
+          "market": "KR",
+          "code": "064400",
+          "effect": "positive"
+        }
+      ],
+      "insight": "SI에서 GPU 임대(GPUaaS)로 사업모델을 넓히는 국내 사례. 투자 회수 속도가 관건.",
+      "signals": {
+        "value_chain": "데이터센터/클라우드",
+        "capex": "GPUaaS 약 3,814억원",
+        "monetization": "금융권 AX 수주"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "AI 데이터센터에 보안까지…삼성SDS·LG CNS 눈길",
+      "url": "https://www.hankyung.com/article/202612086916i",
+      "summary": "신영증권은 AI 데이터센터와 보안을 IT서비스 기업 새 성장동력으로 제시. 미국의 동남아 GPU 수출 제한, 2027년 3월 시행 AI 데이터센터 특별법이 근거. 3대 SI의 2027년 IT서비스 영업이익 합계 1,913억원(+21.3%) 전망.",
+      "source": "한국경제",
+      "time": "12/08 16:14",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성SDS",
+          "market": "KR",
+          "code": "018260",
+          "effect": "positive"
+        },
+        {
+          "name": "LG CNS",
+          "market": "KR",
+          "code": "064400",
+          "effect": "positive"
+        },
+        {
+          "name": "현대오토에버",
+          "market": "KR",
+          "code": "307950",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 데이터센터 특별법 시행이 IT서비스 업종의 중장기 수주 모멘텀이 될 수 있음.",
+      "signals": {
+        "value_chain": "데이터센터/전력"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218206",
+      "summary": "SKT가 리벨리온 2세대 NPU 'Rebel100' 탑재 추론 서버 40대를 AI 데이터센터에 도입. 1세대 대비 토큰 처리량 약 8배, 전력효율 약 4.5배. '모두의 AI' 일부와 세무회계 AI 에이전트 등에 활용.",
+      "source": "AI타임스",
+      "time": "12/08 11:49",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국산 NPU의 상용 추론 레퍼런스 확보. 리벨리온(비상장) 상장 기대와 통신사 AI 인프라 비용 절감 관점.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "추론용 국산 NPU 대체 시도"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점 나서",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218230",
+      "summary": "KT와 엔비디아가 마이크로 AI 엣지, 시맨틱 통신, AI-RAN 분야 6G 핵심기술을 공동 연구. KT는 내년부터 일부 통신국사에서 엔비디아 GPU 기반 가속 컴퓨팅을 시험할 계획.",
+      "source": "AI타임스",
+      "time": "12/08 16:27",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "AI-RAN은 통신망을 GPU 수요처로 바꾸는 장기 테마. 단기 실적 영향은 제한적.",
+      "signals": {
+        "value_chain": "서버/네트워크"
+      }
+    },
+    {
+      "category": "others",
+      "title": "카카오, 분할 한 차례 더 연기…내년 3월 1일로",
+      "url": "https://zdnet.co.kr/view/?no=20261208150635",
+      "summary": "카카오가 분할기일을 2027년 2월 1일에서 3월 1일로 연기. 재상장 예비심사 시간 필요. 신주 상장일 2/25→3/23, 주주확정 기준일 12/18→1/12, 주총 1/15→2/12. 카카오AI·카카오X 분할비율은 0.39:0.61.",
+      "source": "지디넷코리아",
+      "time": "12/08 15:08",
+      "region": "KR",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "AI 사업 분리(카카오AI) 일정 지연으로 관련 재평가 이벤트도 한 달 늦춰짐.",
+      "signals": {
+        "value_chain": "모델/앱"
+      }
+    },
+    {
+      "category": "model",
+      "title": "네이버, '서울 월드 모델 2' 공개…AI가 실제 도시 시뮬레이션",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218221",
+      "summary": "네이버가 KAIST·서울대와 도시 규모 시뮬레이터 SWM2 공개. 66개 도시 시나리오 성공률 31.8%→83.3%, 항공 카메라 오차 65.9% 감소. 가중치·코드 추후 공개 예정.",
+      "source": "AI타임스",
+      "time": "12/08 15:23",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "월드 모델·피지컬 AI 기술력 과시 성격. 매출 연결 시점은 불확실.",
+      "signals": {
+        "value_chain": "모델"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "네오클라우드 프로젝트 '지연'…MS의 174억달러 네비우스 계약이 걸려 있다",
+      "url": "https://finance.yahoo.com/technology/ai/articles/neocloud-projects-slipped-microsoft-17-153540214.html",
+      "summary": "블룸버그 인텔리전스가 전력·공급사·가동 지연을 이유로 2027~30년 네오클라우드 지출 전망을 40% 낮춘 7,548억달러로 제시. 12/7 CRWV -5.65%, NBIS -7.81%, IREN -8.36%. 네비우스는 MS 뉴저지 잔여 용량을 2027년 2분기로 이연.",
+      "source": "Yahoo Finance",
+      "time": "12/09 00:35",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Nebius",
+          "market": "US",
+          "code": "NBIS",
+          "effect": "negative"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "mixed"
+        },
+        {
+          "name": "IREN",
+          "market": "US",
+          "code": "IREN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "수요보다 전력·가동 지연이 병목. 네오클라우드 매출 인식 시점이 늦어질 수 있음.",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "네오클라우드 지출 전망 40% 하향"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "한국 \"미국, 텍사스 AI 발전소 2차 76억달러 납입 요청\"",
+      "url": "https://www.investing.com/news/economy-news/south-korea-says-us-asked-for-76-billion-second-payment-for-texas-ai-power-plant-5072682",
+      "summary": "미국이 10/15 텍사스 AI 데이터센터용 6.47GW 가스발전소(총 223억달러) 2차 76억달러 납입을 요청, 기한은 12/22. 한미 전략투자위원회(3,500억달러 틀)가 12월 말 결정.",
+      "source": "Reuters (Investing.com)",
+      "time": "12/08 16:15",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "대미 투자 패키지가 AI 전력 인프라로 집행되는 사례. 국내 발전·전력기기 업체 참여 여부가 다음 관전 포인트.",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "총 223억달러 발전소"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "팔란티어, 폴란드 국방부와 3억달러 계약…주가 상승",
+      "url": "https://www.gurufocus.com/news/9245052/whats-going-on-with-palantir-stock-tuesday",
+      "summary": "폴란드 국방부가 5년 약 3억달러 규모 Maven Smart System 계약 체결. 번스타인 목표가 274달러로 커버리지 개시, 바클레이즈 273달러로 상향, 스티펠 205달러로 개시. 주가 오전 +3%.",
+      "source": "GuruFocus",
+      "time": "12/09 02:50",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Palantir",
+          "market": "US",
+          "code": "PLTR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "유럽 국방 AI 수요가 실계약으로 확인. AI 앱 계층의 수익화 사례.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "monetization": "5년 3억달러 계약"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "앤트로픽, 널리 쓰이는 암호의 취약점 연구에 클로드 사용 금지",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "앤트로픽이 Mythos 5.2·Opus 5.5·Fable 5.2 등에서 범용 암호 취약점 연구를 사이버 검증 프로그램 포함 전 사용자에게 금지. NSA의 12/2 양자내성암호 경고와 12/5 앤트로픽·오픈AI 공동 성명 후속 조치.",
+      "source": "TechCrunch",
+      "time": "12/09 04:45",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "MS가 제안한 AI 안전법(암호 해독 AI 금지)과 같은 흐름. 프런티어 모델 이용 제한이 규제 표준이 될 가능성.",
+      "signals": {
+        "value_chain": "모델"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "뉴욕타임스, 그록 학습에 저작물 무단 사용 혐의로 스페이스X AI 제소",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "summary": "NYT가 그록이 자사 기사로 학습됐다며 SpaceXAI를 제소. 오픈AI·MS·퍼플렉시티에 이은 소송이며, 기사에서는 앤트로픽의 15억달러 저작권 합의가 선례로 언급됨.",
+      "source": "TechCrunch",
+      "time": "12/09 00:01",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "New York Times",
+          "market": "US",
+          "code": "NYT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "저작권 합의금이 모델 기업의 상시 비용이 되는 흐름. 콘텐츠 보유 기업에는 라이선스 수익 기회.",
+      "signals": {
+        "competition": "콘텐츠 보유사 협상력 상승"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "앤트로픽 주가, IPO 후 40% 상승…다음이 투자자를 놀라게 할 수도",
+      "url": "https://www.fool.com/investing/2026/12/08/anthropic-stock-up-40-since-ipo-what-happens-next/",
+      "summary": "11월 IPO로 주당 83달러에 813억달러 조달. 12/7 종가 115.68달러(-8.19%), 시총 약 1.55조달러. 3분기 매출 170억달러, 10월 연환산 매출 810억달러. 애널리스트 목표가 중앙값 135달러, 매출 대비 59배.",
+      "source": "Motley Fool",
+      "time": "12/08 18:48",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "모델 기업 밸류에이션(매출 59배) 부담이 오픈AI 매출 정체 이슈와 맞물려 변동성 요인.",
+      "signals": {
+        "value_chain": "모델",
+        "monetization": "연환산 매출 810억달러"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "인터엑스, 공모가 8000원 확정…이달 21일 코스닥 상장",
+      "url": "https://www.newspim.com/news/view/20261208001064",
+      "summary": "제조 AX 기업 인터엑스 공모가가 희망밴드(1만~1.3만원) 하단보다 20% 낮은 8,000원으로 확정. 공모 192억원, 시가총액 약 1,120억원. 일반청약 12/9~10, 코스닥 상장 12/21.",
+      "source": "뉴스핌",
+      "time": "12/08 16:22",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "밴드 하단 미달 확정은 AI 공모주 수요가 식었다는 신호. 연말 AI IPO 투자심리 가늠자.",
+      "signals": {
+        "value_chain": "앱/SaaS"
+      }
+    }
+  ]
+}
