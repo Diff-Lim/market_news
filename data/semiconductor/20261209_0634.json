@@ -839,5 +839,205 @@
         "segment": "팹리스"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-09T06:35+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "조회공시요구(풍문또는보도)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800248",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-08",
+        "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "039440",
+        "name": "에스티아이",
+        "date": "2026-12-07",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900249",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "095610",
+        "name": "테스",
+        "date": "2026-12-07",
+        "title": "단일판매ㆍ공급계약체결(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900631",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003160",
+        "name": "디아이",
+        "date": "2026-12-08",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000078",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AMD",
+        "name": "AMD",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 185500.0,
+        "change_pct": -1.75,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1234000.0,
+        "change_pct": -1.52,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 665.15,
+        "change_pct": -1.91,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "GLOBAL:285A.T": {
+        "symbol": "285A.T",
+        "close": 10140.0,
+        "change_pct": 4.07,
+        "currency": "JPY",
+        "date": "12/08"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2140.0,
+        "change_pct": -5.31,
+        "currency": "TWD",
+        "date": "12/08"
+      },
+      "KR:039440": {
+        "symbol": "039440.KQ",
+        "close": 20900.0,
+        "change_pct": -3.91,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:095610": {
+        "symbol": "095610.KQ",
+        "close": 88200.0,
+        "change_pct": -5.26,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:240810": {
+        "symbol": "240810.KS",
+        "close": 70100.0,
+        "change_pct": -2.64,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:084370": {
+        "symbol": "084370.KQ",
+        "close": 76000.0,
+        "change_pct": -4.04,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:003160": {
+        "symbol": "003160.KS",
+        "close": 25650.0,
+        "change_pct": -3.39,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:086390": {
+        "symbol": "086390.KQ",
+        "close": 10200.0,
+        "change_pct": -5.64,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:092870": {
+        "symbol": "092870.KS",
+        "close": 56900.0,
+        "change_pct": -11.09,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 129.86,
+        "change_pct": -0.77,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:SMCI": {
+        "symbol": "SMCI",
+        "close": 22.34,
+        "change_pct": -3.21,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "KR:000990": {
+        "symbol": "000990.KS",
+        "close": 75000.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 418.96,
+        "change_pct": -2.27,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 72100.0,
+        "change_pct": 2.71,
+        "currency": "KRW",
+        "date": "12/08"
+      }
+    },
+    "quotes_as_of": "12/08",
+    "notes": []
+  }
 }
