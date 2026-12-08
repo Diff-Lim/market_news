@@ -1,0 +1,635 @@
+{
+  "published_at": "2026-12-09T06:45",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "GlobeNewswire",
+    "GuruFocus",
+    "Reuters",
+    "SEC EDGAR",
+    "Yahoo Finance",
+    "바이오스펙테이터",
+    "치킨스탁",
+    "파이낸셜뉴스",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "한미약품 대표 9개월 만에 사임 → 한미약품 -6.86%, 차기 대표 인선이 변수",
+    "FDA, 코젠트 베주클라스티닙에 REMS 요구 → COGT 약 -33%, 결정일 연장 예상",
+    "이뮤닉 MS 3상 2건 1차 평가변수 미충족 → IMUX 개발 중단·전략 검토",
+    "J&J 2027 EPS 10.90~11.10달러·2032년까지 연 7~9% 성장 제시 → JNJ 긍정",
+    "미국 중국 바이오 지분투자 제한안에 빅파마 반발 → 딜 구조 변화 주시"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-09",
+      "event": "MBX 바이오사이언스 월 1회 비만 치료제 MBX 4291 1상 12주 탑라인 발표(미 동부 8시)",
+      "tickers": [
+        "MBX"
+      ],
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH 2026 개막(~12/15, 뉴올리언스) — HLB 베리스모 SynKIR-310 구두발표, 큐로셀·지씨셀·큐리언트 발표",
+      "tickers": [
+        "028300",
+        "372320",
+        "144510",
+        "115180"
+      ],
+      "source_url": "https://www.biospectator.com/news/view/30314"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "반다/애납티스 이믹시돌리맙(GPP) FDA 결정일",
+      "tickers": [
+        "VNDA",
+        "ANAB"
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "화이자 2027년 가이던스 웹캐스트",
+      "tickers": [
+        "PFE"
+      ],
+      "source_url": "https://pfizer.com/news/press-release/press-release-detail/pfizer-invites-public-view-and-listen-webcast-december-15"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "이수앱지스 제3자배정 유상증자 납입일",
+      "tickers": [
+        "086890"
+      ],
+      "source_url": "https://www.chickstockfi.com/news/wire/filing-kr-20261208800328"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "코어셉트 렐라코릴란트(쿠싱증후군) FDA 결정일",
+      "tickers": [
+        "CORT"
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "미네랄리스 로룬드로스타트(고혈압) FDA 결정일",
+      "tickers": [
+        "MLYS"
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "아셀렉스/길리어드 anito-cel(다발골수종) FDA 결정일",
+      "tickers": [
+        "ACLX",
+        "GILD"
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "005950",
+      "name": "이수화학",
+      "date": "2026-12-08",
+      "title": "유상증자결정(종속회사의주요경영사항) — 이수앱지스",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800328"
+    }
+  ],
+  "articles": [
+    {
+      "category": "risk",
+      "title": "[주식] 한미약품 대표, 취임 9개월 만에 사임… 주가 7% 급락",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81501",
+      "summary": "한미약품 대표가 취임 약 9개월 만에 사임하면서 12월 8일 한미약품 주가가 6.86% 하락 마감했다. 같은 날 KOSPI는 2.00%, KOSDAQ은 3.15% 올랐다.",
+      "source": "히트뉴스",
+      "time": "12/08 18:07",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "negative"
+        },
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "지수 강세 속 단독 급락으로 경영 불확실성이 주가에 즉시 반영됨. 차기 대표 선임과 경영 방향이 단기 변수.",
+      "signals": {
+        "event": "대표이사 사임, 주가 -6.86%",
+        "next_catalyst": "이사회 차기 대표 결정"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "한미약품 \"이사회, 차기 대표이사 조만간 결정\"",
+      "url": "https://www.biospectator.com/news/view/30665",
+      "summary": "한미약품은 황상연 대표 사임이 경영권 분쟁과 무관한 개인적 사안이라고 밝혔다. 후임 선정 절차에 들어갔고 이사회가 최대한 빨리 결정할 예정이며, 그동안 본부장들이 업무를 맡는다. 최근 행보를 두고 이사회 내 이견이 있었고 해임 표결 대신 사임을 받아들였다고 설명했다.",
+      "source": "바이오스펙테이터",
+      "time": "12/08 16:08",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "회사는 분쟁과 선을 그었지만 이사회 이견이 공개된 만큼 후임 인선 결과가 지배구조 불확실성 해소 여부를 가를 전망.",
+      "signals": {
+        "next_catalyst": "이사회 차기 대표이사 결정(시점 미정)"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "애브비, 할로자임과 '다수 면역질환' SC제형 개발 딜",
+      "url": "https://www.biospectator.com/news/view/30654",
+      "summary": "할로자임이 애브비에 인핸즈(ENHANZE) 기술로 여러 면역질환 타깃의 피하주사(SC) 제형을 개발할 권리를 주는 글로벌 계약을 발표했다. 타깃 수·선급금·총 계약규모는 공개되지 않았다. 2015년 계약의 첫 프로그램(휴미라)은 1상 목표 미달로 중단된 바 있다.",
+      "source": "바이오스펙테이터",
+      "time": "12/08 13:16",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Halozyme",
+          "market": "US",
+          "code": "HALO",
+          "effect": "positive"
+        },
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "SC 제형 전환 수요가 빅파마에서 이어진다는 신호. 같은 히알루로니다아제 플랫폼을 가진 알테오젠에는 경쟁 구도 참고 사항.",
+      "signals": {
+        "indication": "면역질환 / SC 제형 전환(ENHANZE)",
+        "deal": "선급금·총액 비공개"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "'국제학술지에 연구결과 등재' 에이비엘바이오, 9% 하락 딛고 8%대 반등",
+      "url": "https://www.fnnews.com/news/202612081456599408",
+      "summary": "에이비엘바이오 주가가 오전 9% 넘게 빠진 뒤 오후 2시50분 4만9450원(+8.09%)으로 반등했다. ABL103(B7-H4×4-1BB) 전임상 결과가 Frontiers in Immunology에 실렸고, 영장류 독성시험에서 간 효소·염증성 사이토카인의 유의한 상승이 없었다. 환자 데이터가 아닌 전임상 결과이며, 키트루다·탁산 병용 1b/2상이 진행 중이다.",
+      "source": "파이낸셜뉴스",
+      "time": "12/08 15:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "4-1BB 계열의 약점인 간독성 우려를 낮춘 전임상 근거로 변동성이 컸음. 임상 1b/2상 데이터가 실제 검증 포인트.",
+      "signals": {
+        "stage": "전임상(논문) / 1b·2상 진행",
+        "indication": "고형암, 이중항체(B7-H4×4-1BB)",
+        "next_catalyst": "1b/2상 병용 데이터"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "LG화학, 獨머크 심혈관질환 치료제 '콩코르' 판권 도입",
+      "url": "https://www.biospectator.com/news/view/30662",
+      "summary": "LG화학이 2027년 1월 1일부터 머크의 고혈압·심혈관 치료제 콩코르(비소프롤롤)의 국내 독점 판매를 맡는다. 2024년 글루코파지에 이은 머크와의 두 번째 도입 계약이며 금액은 공개되지 않았다.",
+      "source": "바이오스펙테이터",
+      "time": "12/08 14:01",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG화학",
+          "market": "KR",
+          "code": "051910",
+          "effect": "positive"
+        }
+      ],
+      "insight": "만성질환 도입 품목으로 생명과학 부문 국내 매출 기반을 넓힘. 계약 금액 비공개로 실적 기여는 가늠하기 어려움.",
+      "signals": {
+        "stage": "시판",
+        "indication": "심혈관(비소프롤롤)",
+        "deal": "금액 비공개"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "씨어스, 심전도 솔루션 '모비케어' 호주 \"품목허가\"",
+      "url": "https://www.biospectator.com/news/view/30659",
+      "summary": "씨어스테크놀로지의 웨어러블 심전도 솔루션 모비케어가 12월 3일 호주 TGA 허가를 받았다. 미국 FDA 510(k)(6월), 캐나다(9월)에 이은 것이다. 호주 홀터 심전도 청구는 연 약 51만 건, 약 8700만 호주달러 규모이고 검사당 수가는 170.50호주달러로 국내의 약 2.5배다.",
+      "source": "바이오스펙테이터",
+      "time": "12/08 10:48",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "수가가 국내보다 높은 시장 진입으로 해외 매출 확대 여지. 실제 기여는 현지 판매망과 처방 확보 속도에 달림.",
+      "signals": {
+        "stage": "허가(호주 TGA)",
+        "indication": "의료기기 / 웨어러블 심전도"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "유바이오로직스, 서울 백신연구소 개소..항원·플랫폼 개발",
+      "url": "https://www.biospectator.com/news/view/30657",
+      "summary": "유바이오로직스가 서울 송파구에 백신연구소를 열고 12월 7일 업무를 시작했다. AI 기반 항원 설계와 암·퇴행성·대사질환 면역치료제로 연구 범위를 넓히고, 춘천 연구소는 공정 개발을 맡는다.",
+      "source": "바이오스펙테이터",
+      "time": "12/08 10:43",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "유바이오로직스",
+          "market": "KR",
+          "code": "206650",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "장기 파이프라인 확장 의도는 보이나 재무 수치가 없어 단기 주가 영향은 제한적.",
+      "signals": {
+        "stage": "연구",
+        "indication": "백신 / AI 항원 설계"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "이수화학 종속회사 이수앱지스, 200억원 제3자배정 유상증자 결정",
+      "url": "https://www.chickstockfi.com/news/wire/filing-kr-20261208800328",
+      "summary": "이수앱지스가 신주 620만1550주를 주당 3225원에 제3자배정해 약 200억원을 조달하기로 했다. 전액 운영자금이며 납입일은 12월 15일, 보호예수 1년이다. 2027년 30억원, 2028년 이후 170억원을 파이프라인에 쓸 계획이다.",
+      "source": "치킨스탁",
+      "time": "12/08 14:28",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "이수앱지스",
+          "market": "KR",
+          "code": "086890",
+          "effect": "mixed"
+        },
+        {
+          "name": "이수화학",
+          "market": "KR",
+          "code": "005950",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "모회사 측 배정이라 오버행 부담은 상대적으로 작지만 지분 희석은 발생. 조달 자금의 파이프라인 투입 성과가 관건.",
+      "signals": {
+        "deal": "200억원 제3자배정 유증(3225원)",
+        "next_catalyst": "12/15 납입"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "[HIT알공] 코아스템켐온, 350억 전환사채 발행 철회…경영지배인 해임",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81502",
+      "summary": "코아스템켐온이 인수자의 자금 조달 능력에 의문이 있다며 350억원 규모 5회차 CB 발행을 철회하고 경영지배인을 해임했다. 메타바이오메드는 지투지바이오의 공개매수(12/3~22) 중 자사주 28만5013주(약 10억원)를 사들였고, 지아이이노베이션은 CB 전환가를 9753원에서 9619원으로 낮췄다.",
+      "source": "히트뉴스",
+      "time": "12/08 18:05",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "코아스템켐온",
+          "market": "KR",
+          "code": "166480",
+          "effect": "negative"
+        },
+        {
+          "name": "메타바이오메드",
+          "market": "KR",
+          "code": "059210",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중소형 바이오의 자금조달 차질과 지배구조 이벤트가 잇따름. 코아스템켐온은 대체 조달 방안이 단기 변수.",
+      "signals": {
+        "deal": "350억원 CB 철회"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "코젠트 바이오사이언시스, FDA의 베주클라스티닙 REMS 요구에 주가 33% 급락",
+      "url": "https://finance.yahoo.com/healthcare/articles/cogent-biosciences-shares-fall-33-151000966.html",
+      "summary": "FDA가 비진행성 전신 비만세포증 대상 베주클라스티닙 승인 시 간효소 모니터링 등을 포함한 REMS가 필요하다고 통보했다. 회사는 Hy's law 사례는 없었다고 밝혔고, 12월 30일 목표일이 연장될 것으로 예상했다. 주가는 장중 38.47달러에서 25.46달러로 약 33% 하락했다.",
+      "source": "Yahoo Finance",
+      "time": "12/09 00:10",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "REMS는 처방 장벽과 상업화 속도 저하로 이어질 수 있어 피크 매출 기대가 낮아짐. 심사 기한 연장도 일정 리스크.",
+      "signals": {
+        "stage": "허가 심사",
+        "event": "FDA REMS 요구, PDUFA 연장 예상",
+        "indication": "비진행성 전신 비만세포증",
+        "next_catalyst": "연장된 FDA 결정일"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "이뮤닉, 재발형 다발성경화증 3상 2건 모두 1차 평가변수 미충족",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001280776/000119380526001583/e665951_ex99-1.htm",
+      "summary": "이뮤닉은 ENSURE-1·2 3상에서 \"Neither trial met its primary endpoint of time to first relapse up to 72 weeks compared with placebo\"라고 밝혔다(HR 0.88, p=0.269 / HR 0.87, p=0.245). 재발형 MS 개발을 중단하고 전략적 대안을 검토한다. 9월 말 현금은 약 1.32억달러.",
+      "source": "SEC EDGAR",
+      "time": "12/08 21:00",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Immunic",
+          "market": "US",
+          "code": "IMUX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "핵심 자산 실패로 기업가치가 현금 수준으로 재평가될 가능성. 전략적 검토 결과(매각·합병 등)가 남은 변수.",
+      "signals": {
+        "stage": "3상",
+        "event": "1차 평가변수 미충족(2건)",
+        "indication": "재발형 다발성경화증",
+        "next_catalyst": "전략적 대안 검토 결과"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "J&J, 2027년 가이던스와 2032년까지 장기 목표 제시",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/a2026ebrpressrelease1282.htm",
+      "summary": "J&J는 2027년 영업 매출 성장률 5~6%(53주차 제외 6~7%), 조정 EPS 10.90~11.10달러를 제시했다. 2026~2032년 매출 연평균 7~9% 성장, 2032년 혁신의약품 매출 1000억달러 이상, 2029년 잉여현금흐름 300억달러를 목표로 했다.",
+      "source": "SEC EDGAR",
+      "time": "12/08 20:20",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "특허 만료 구간에도 중기 성장 가시성을 숫자로 제시. 다잘렉스 파스프로·트렘피아 등 대형 품목 의존도는 점검 포인트.",
+      "signals": {
+        "event": "2027 가이던스·장기 목표 발표",
+        "next_catalyst": "4분기 실적 발표"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "사이토키네틱스, 마이코르조 50여 개국 판권 메디슨에 이전…주가 9% 하락",
+      "url": "https://www.gurufocus.com/news/9245322/cytokinetics-cytk-stock-falls-9-on-medison-myqorzo-global-deal",
+      "summary": "사이토키네틱스가 비후성 심근병증 치료제 마이코르조(아피캄텐)의 약 50개국 권리를 메디슨에 넘겼다. 선급금 1억달러, 허가 마일스톤 최대 1억달러, 판매 마일스톤 최대 3.85억달러(총 최대 5.85억달러)와 30%대 초반 로열티 조건이다. 주가는 오전 약 9% 내린 54.71달러.",
+      "source": "GuruFocus",
+      "time": "12/09 01:59",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Cytokinetics",
+          "market": "US",
+          "code": "CYTK",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "선급금으로 현금은 확보했지만 시장은 해외 직접 판매 포기로 해석해 하락. 미국·유럽 처방 추이가 핵심.",
+      "signals": {
+        "stage": "시판",
+        "indication": "비후성 심근병증",
+        "deal": "선급금 1억달러 / 총 최대 5.85억달러 + 로열티"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "화이자·J&J·BMS·노바티스, 미국의 중국 바이오 거래 제한안에 우려",
+      "url": "https://www.investing.com/news/stock-market-news/big-pharma-warns-of-impact-from-proposed-us-curbs-on-china-biotech-deals-5073278",
+      "summary": "미 재무부 규칙안은 중국 바이오 기업에 대한 미국의 지분투자·합작을 막을 수 있지만 라이선스 거래는 허용한다. 최종 규칙은 3월까지 나온다. 화이자는 기존 계약의 지분투자 약정 재협상 가능성을, J&J는 \"불확실성만으로도 딜이 위축된다\"고 밝혔다.",
+      "source": "Reuters",
+      "time": "12/08 20:51",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Pfizer",
+          "market": "US",
+          "code": "PFE",
+          "effect": "negative"
+        },
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "negative"
+        },
+        {
+          "name": "Bristol-Myers Squibb",
+          "market": "US",
+          "code": "BMY",
+          "effect": "negative"
+        },
+        {
+          "name": "Novartis",
+          "market": "US",
+          "code": "NVS",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국발 신약 도입 구조가 지분 결합형에서 순수 라이선스형으로 바뀔 수 있음. 한국 바이오에는 상대적 대안 수요가 생길 여지.",
+      "signals": {
+        "next_catalyst": "최종 규칙 발표(3월까지)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "인벤티바, MASH 3상 NATiV3 생검 판독 신뢰성 문제로 탑라인 지연",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417763/0/en/inventiva-provides-update-on-phase-3-nativ3-clinical-trial-of-lanifibranor-in-mash.html",
+      "summary": "인벤티바는 라니피브라노 3상(1009명)의 간 생검 조직 판독이 \"cannot be reliably interpreted\"라며 FDA와 재판독을 논의한다고 밝혔다. 4분기 예정이던 탑라인은 미뤄지고 2027년 1분기에 일정을 다시 알린다. 안전성 문제는 아니며 현금은 2027년 2분기 말까지 버틸 수 있다.",
+      "source": "GlobeNewswire",
+      "time": "12/09 06:01",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Inventiva",
+          "market": "US",
+          "code": "IVA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "데이터 공개 지연과 현금 소진 시점이 겹쳐 자금조달 압박이 커질 수 있음. MASH 경쟁 구도에도 일정 공백.",
+      "signals": {
+        "stage": "3상",
+        "event": "탑라인 지연(생검 판독 문제)",
+        "indication": "MASH",
+        "next_catalyst": "2027년 1분기 일정 업데이트"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "오큘러 테라퓨틱스, 습성 황반변성 AXPAXLI FDA 패스트트랙 지정·NDA 순차 제출 시작",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417066/0/en/ocular-therapeutix-announces-fda-fast-track-designation-and-initiation-of-nda-submission-process-for-axpaxli-in-wet-amd.html",
+      "summary": "오큘러가 AXPAXLI의 패스트트랙 지정을 받고 505(b)(2) 경로로 NDA 순차 제출을 시작했다. SOL-1 3상은 36주 1차 평가변수를 충족했다(시력 유지 74.1%, 애플리버셉트 대비 17.5%p 차이, p=0.0006).",
+      "source": "GlobeNewswire",
+      "time": "12/08 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Ocular Therapeutix",
+          "market": "US",
+          "code": "OCUL",
+          "effect": "positive"
+        },
+        {
+          "name": "Regeneron",
+          "market": "US",
+          "code": "REGN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "장기지속형 제형이 허가 단계에 근접해 기존 항VEGF 주사 시장에 경쟁 요인. NDA 완료 시점은 미공개.",
+      "signals": {
+        "stage": "허가신청(순차 제출)",
+        "event": "FDA 패스트트랙",
+        "indication": "습성 황반변성"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "재스퍼, 브리퀼리맙 SCID 이식 전처치 연구서 1차 평가변수 충족(외부 대조군 비교)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001788028/000121390026127455/ea031473601ex99-1.htm",
+      "summary": "2년 시점 면역글로불린 대체요법 독립 비율이 치료군 11명 중 45.5%, 레지스트리 대조군 29명 중 3.4%로 1차 평가변수를 충족했다(p=0.0017). 무작위 비교가 아닌 단일군 대 레지스트리 비교다. 2027년 1분기 pre-BLA 미팅, 연말 BLA 제출 계획.",
+      "source": "SEC EDGAR",
+      "time": "12/08 22:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Jasper Therapeutics",
+          "market": "US",
+          "code": "JSPR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "희귀질환 허가 경로가 열렸지만 외부 대조군 설계라 FDA 협의 결과가 관건.",
+      "signals": {
+        "stage": "허가신청 준비",
+        "event": "1차 평가변수 충족(외부 대조군)",
+        "indication": "SCID 이식 전처치, 항-cKIT 항체",
+        "next_catalyst": "2027년 1분기 pre-BLA 미팅"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "노보 위고비, 폐경 전·중·후 모두 체중 감소…랜싯 추가 분석",
+      "url": "https://globenewswire.com/news-release/2026/12/08/3416923/0/en/novo-s-wegovy-shows-substantial-weight-loss-before-during-and-after-menopause-according-to-new-analyses-published-in-the-lancet.html",
+      "summary": "세마글루타이드 2.4mg은 68주 평균 16.5~17.8%, 7.2mg(STEP UP)은 72주 19.7~22.6% 체중 감소를 폐경 단계별로 보였다는 탐색적 분석이 랜싯에 실렸다.",
+      "source": "GlobeNewswire",
+      "time": "12/08 16:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "positive"
+        }
+      ],
+      "insight": "고용량 위고비의 처방 근거를 넓히는 데이터지만 탐색적 분석이라 주가 영향은 제한적.",
+      "signals": {
+        "stage": "시판",
+        "event": "학술지 탐색적 분석",
+        "indication": "비만 GLP-1"
+      }
+    },
+    {
+      "category": "market",
+      "title": "서밋 테라퓨틱스, 회사 뉴스 없이 10% 하락",
+      "url": "https://www.gurufocus.com/news/9245455/summit-therapeutics-smmt-stock-is-down-102-today-without-company-news",
+      "summary": "서밋 주가가 오후 1시(ET) 25.50달러로 10.2% 내렸다. 11월 16일 아이보네시맙 CRL 때 16.5% 급락한 바 있다. 같은 날 레볼루션 메디슨 -4.4%, 모더나 -3.7%, 리제네론 +1.8%.",
+      "source": "GuruFocus",
+      "time": "12/09 03:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Summit Therapeutics",
+          "market": "US",
+          "code": "SMMT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "CRL 이후 회복이 더딘 가운데 바이오 업종 약세가 겹침. 국내 PD-1×VEGF 이중항체 개발사 심리에도 참고.",
+      "signals": {
+        "indication": "PD-1×VEGF 이중항체"
+      }
+    }
+  ]
+}
