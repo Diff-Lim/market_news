@@ -631,5 +631,308 @@
         "indication": "PD-1×VEGF 이중항체"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-09T06:45+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "086890",
+        "name": "이수앱지스",
+        "date": "2026-12-07",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000313",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086890",
+        "name": "이수앱지스",
+        "date": "2026-12-07",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000312",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005950",
+        "name": "이수화학",
+        "date": "2026-12-08",
+        "title": "유상증자결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800328",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-12-08",
+        "title": "[기재정정]주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900700",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-12-08",
+        "title": "[기재정정]주주총회소집결의              (임시주주총회-철회)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900663",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-12-08",
+        "title": "투자판단관련주요경영사항              (경영지배인 해임의 건)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900626",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-12-08",
+        "title": "기타주요경영사항              (제5회 무기명식 무보증 사모 전환사채권 발행결정 철회)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900625",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "166480",
+        "name": "코아스템켐온",
+        "date": "2026-12-08",
+        "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000319",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059210",
+        "name": "메타바이오메드",
+        "date": "2026-12-08",
+        "title": "자기주식취득결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000004",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "IMUX",
+        "name": "Immunic",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1280776/000119380526001583/e665951_8k-immunic.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "JNJ",
+        "name": "Johnson & Johnson",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CYTK",
+        "name": "Cytokinetics",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/d130110d8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "JSPR",
+        "name": "Jasper Therapeutics",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K) — CURRENT REPORT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026127455/ea0314736-8k_jasper.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "Novo Nordisk",
+        "date": "2026-12-07",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/f6k_120726.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 448000.0,
+        "change_pct": -6.86,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 53000.0,
+        "change_pct": -7.83,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "US:HALO": {
+        "symbol": "HALO",
+        "close": 100.62,
+        "change_pct": -0.52,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 290.91,
+        "change_pct": 0.53,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "KR:298380": {
+        "symbol": "298380.KS",
+        "close": 50000.0,
+        "change_pct": 9.29,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:051910": {
+        "symbol": "051910.KS",
+        "close": 247500.0,
+        "change_pct": 10.0,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:206650": {
+        "symbol": "206650.KS",
+        "close": 8850.0,
+        "change_pct": 1.72,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:086890": {
+        "symbol": "086890.KQ",
+        "close": 3595.0,
+        "change_pct": 5.74,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:005950": {
+        "symbol": "005950.KS",
+        "close": 9140.0,
+        "change_pct": 5.42,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:166480": {
+        "symbol": "166480.KS",
+        "close": 1373.0,
+        "change_pct": 2.54,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "KR:059210": {
+        "symbol": "059210.KQ",
+        "close": 4605.0,
+        "change_pct": 0.11,
+        "currency": "KRW",
+        "date": "12/08"
+      },
+      "US:COGT": {
+        "symbol": "COGT",
+        "close": 26.2,
+        "change_pct": -31.89,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:IMUX": {
+        "symbol": "IMUX",
+        "close": 1.08,
+        "change_pct": -85.97,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 267.84,
+        "change_pct": -0.03,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:CYTK": {
+        "symbol": "CYTK",
+        "close": 52.24,
+        "change_pct": -13.27,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:PFE": {
+        "symbol": "PFE",
+        "close": 28.73,
+        "change_pct": -0.66,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:BMY": {
+        "symbol": "BMY",
+        "close": 62.08,
+        "change_pct": -4.03,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:NVS": {
+        "symbol": "NVS",
+        "close": 156.25,
+        "change_pct": -0.5,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:IVA": {
+        "symbol": "IVA",
+        "close": 2.97,
+        "change_pct": -11.61,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:OCUL": {
+        "symbol": "OCUL",
+        "close": 5.51,
+        "change_pct": -4.34,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:REGN": {
+        "symbol": "REGN",
+        "close": 1060.48,
+        "change_pct": 2.44,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:JSPR": {
+        "symbol": "JSPR",
+        "close": 13.35,
+        "change_pct": -13.14,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 40.74,
+        "change_pct": -0.42,
+        "currency": "USD",
+        "date": "12/08"
+      },
+      "US:SMMT": {
+        "symbol": "SMMT",
+        "close": 25.54,
+        "change_pct": -10.35,
+        "currency": "USD",
+        "date": "12/08"
+      }
+    },
+    "quotes_as_of": "12/08",
+    "notes": []
+  }
 }
