@@ -934,5 +934,401 @@
         "value_chain": "HBM/메모리"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-10T06:28+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-09",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-09",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-09",
+        "title": "유상증자결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-09",
+        "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-09",
+        "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000475",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-09",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000448",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-08",
+        "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800566",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "105560",
+        "name": "KB금융",
+        "date": "2026-12-09",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800427",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "105560",
+        "name": "KB금융",
+        "date": "2026-12-09",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800372",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-09",
+        "title": "공정거래자율준수프로그램운영현황(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800458",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-12-08",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000199",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-12-08",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000197",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-12-08",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000195",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-12-08",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000194",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-12-08",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000192",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MOD",
+        "name": "Modexus Solutions",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MSFT",
+        "name": "Microsoft",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "META",
+        "name": "Meta",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ADBE",
+        "name": "Adobe",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CRWV",
+        "name": "CoreWeave",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "RIVN",
+        "name": "Rivian",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000076/rivn-20261208.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 187000.0,
+        "change_pct": 0.81,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "US:MOD": {
+        "symbol": "MOD",
+        "close": 251.0,
+        "change_pct": 22.7,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1270000.0,
+        "change_pct": 2.92,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 739.08,
+        "change_pct": 11.11,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 132.82,
+        "change_pct": 2.28,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1200.0,
+        "change_pct": -1.88,
+        "currency": "EUR",
+        "date": "12/09"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 457.89,
+        "change_pct": -3.98,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 282.54,
+        "change_pct": -0.71,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:CRM": {
+        "symbol": "CRM",
+        "close": 174.77,
+        "change_pct": -4.7,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:META": {
+        "symbol": "META",
+        "close": 651.17,
+        "change_pct": -1.43,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:ADBE": {
+        "symbol": "ADBE",
+        "close": 208.1,
+        "change_pct": -5.66,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:SNOW": {
+        "symbol": "SNOW",
+        "close": 292.24,
+        "change_pct": -2.02,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 246.37,
+        "change_pct": -4.22,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:NOW": {
+        "symbol": "NOW",
+        "close": 83.98,
+        "change_pct": -2.54,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 257.55,
+        "change_pct": -0.72,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:CRWV": {
+        "symbol": "CRWV",
+        "close": 46.94,
+        "change_pct": 4.61,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:NBIS": {
+        "symbol": "NBIS",
+        "close": 100.11,
+        "change_pct": 8.19,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 99.35,
+        "change_pct": 2.23,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "KR:105560": {
+        "symbol": "105560.KS",
+        "close": 154700.0,
+        "change_pct": 3.62,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:138930": {
+        "symbol": "138930.KS",
+        "close": 13750.0,
+        "change_pct": 3.93,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 72400.0,
+        "change_pct": 0.42,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 45350.0,
+        "change_pct": 1.0,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:032640": {
+        "symbol": "032640.KS",
+        "close": 15920.0,
+        "change_pct": 1.08,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 162900.0,
+        "change_pct": 0.99,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 31250.0,
+        "change_pct": 1.3,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "US:RIVN": {
+        "symbol": "RIVN",
+        "close": 10.81,
+        "change_pct": -8.7,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:UBER": {
+        "symbol": "UBER",
+        "close": 61.57,
+        "change_pct": -1.3,
+        "currency": "USD",
+        "date": "12/09"
+      }
+    },
+    "quotes_as_of": "12/09",
+    "notes": []
+  }
 }
