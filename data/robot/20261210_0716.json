@@ -705,5 +705,310 @@
         "component": "로봇 AI 플랫폼"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-10T07:17+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-09",
+        "title": "기업설명회(IR)개최(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800422",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "264850",
+        "name": "이랜시스",
+        "date": "2026-12-08",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900237",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-09",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-09",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-09",
+        "title": "유상증자결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-09",
+        "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-07",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "471800",
+        "name": "에이엘로봇",
+        "date": "2026-12-09",
+        "title": "조회공시요구(현저한시황변동)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900659",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "454910",
+        "name": "두산로보틱스",
+        "date": "2026-12-09",
+        "title": "[기재정정]특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000479",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "064350",
+        "name": "현대로템",
+        "date": "2026-12-09",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800562",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036570",
+        "name": "NC",
+        "date": "2026-12-09",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000011",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "date": "2026-12-09",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "TSLA",
+        "name": "Tesla",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "JNJ",
+        "name": "Johnson & Johnson",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 376500.0,
+        "change_pct": 9.13,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:307950": {
+        "symbol": "307950.KS",
+        "close": 416500.0,
+        "change_pct": 2.71,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 274500.0,
+        "change_pct": 1.48,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:212560": {
+        "symbol": "212560.KS",
+        "close": 11930.0,
+        "change_pct": 26.91,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:264850": {
+        "symbol": "264850.KQ",
+        "close": 7190.0,
+        "change_pct": 26.81,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:058610": {
+        "symbol": "058610.KQ",
+        "close": 102400.0,
+        "change_pct": 0.59,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 529000.0,
+        "change_pct": 1.93,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 182400.0,
+        "change_pct": -2.46,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 149000.0,
+        "change_pct": -2.04,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:053080": {
+        "symbol": "053080.KS",
+        "close": 8960.0,
+        "change_pct": 13.27,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 58700.0,
+        "change_pct": 0.17,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:060720": {
+        "symbol": "060720.KQ",
+        "close": 17230.0,
+        "change_pct": 9.75,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:437730": {
+        "symbol": "437730.KS",
+        "close": 66800.0,
+        "change_pct": 9.33,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:177830": {
+        "symbol": "177830.KS",
+        "close": 2250.0,
+        "change_pct": 8.17,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 71700.0,
+        "change_pct": -0.97,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 46150.0,
+        "change_pct": 1.76,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:064350": {
+        "symbol": "064350.KS",
+        "close": 68600.0,
+        "change_pct": -0.44,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:036570": {
+        "symbol": "036570.KS",
+        "close": 186800.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 132.82,
+        "change_pct": 2.28,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 349.02,
+        "change_pct": -4.3,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:ISRG": {
+        "symbol": "ISRG",
+        "close": 412.63,
+        "change_pct": -2.49,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 266.58,
+        "change_pct": -0.47,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:ROK": {
+        "symbol": "ROK",
+        "close": 399.31,
+        "change_pct": 1.29,
+        "currency": "USD",
+        "date": "12/09"
+      }
+    },
+    "quotes_as_of": "12/09",
+    "notes": []
+  }
 }
