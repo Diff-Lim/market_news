@@ -782,5 +782,442 @@
       ],
       "insight": "재무 영향은 없고 릴리와의 협력 접점 확대 의미 정도. 이날 주가는 -4.1%."
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-10T06:46+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "347850",
+        "name": "디앤디파마텍",
+        "date": "2026-12-09",
+        "title": "투자판단관련주요경영사항              (경구용 비만치료제 기술이전 계약 해지청구권 행사 통지)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900388",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "004310",
+        "name": "현대약품",
+        "date": "2026-12-09",
+        "title": "투자판단관련주요경영사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800193",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "950160",
+        "name": "코오롱티슈진",
+        "date": "2026-12-09",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "950160",
+        "name": "코오롱티슈진",
+        "date": "2026-12-07",
+        "title": "기업설명회(IR)개최",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900908",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "950160",
+        "name": "코오롱티슈진",
+        "date": "2026-12-07",
+        "title": "투자판단관련주요경영사항(임상시험결과)              (TGC 12301 Study 탑라인 데이터 )",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900850",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "002020",
+        "name": "코오롱",
+        "date": "2026-12-09",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800559",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "002020",
+        "name": "코오롱",
+        "date": "2026-12-09",
+        "title": "주요사항보고서(교환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000069",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "002020",
+        "name": "코오롱",
+        "date": "2026-12-09",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800155",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "002020",
+        "name": "코오롱",
+        "date": "2026-12-09",
+        "title": "유상증자결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800153",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "002020",
+        "name": "코오롱",
+        "date": "2026-12-09",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800007",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006280",
+        "name": "녹십자",
+        "date": "2026-12-09",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800655",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "950210",
+        "name": "프레스티지바이오파마",
+        "date": "2026-12-09",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800203",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "950210",
+        "name": "프레스티지바이오파마",
+        "date": "2026-12-07",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800904",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-07",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800519",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "196170",
+        "name": "알테오젠",
+        "date": "2026-12-08",
+        "title": "[첨부정정]증권신고서(합병)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000014",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "196170",
+        "name": "알테오젠",
+        "date": "2026-12-07",
+        "title": "[기재정정]주요사항보고서(회사합병결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "196170",
+        "name": "알테오젠",
+        "date": "2026-12-07",
+        "title": "[기재정정]증권신고서(합병)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000414",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "185490",
+        "name": "아이진",
+        "date": "2026-12-08",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000313",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "LLY",
+        "name": "Eli Lilly",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MBX",
+        "name": "MBX Biosciences",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-20261209.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "Novo Nordisk",
+        "date": "2026-12-07",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/f6k_120726.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "DNTH",
+        "name": "Dianthus Therapeutics",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-20261209.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "DNTH",
+        "name": "Dianthus Therapeutics",
+        "date": "2026-12-07",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000044/dnth-20261206.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "SNY",
+        "name": "Sanofi",
+        "date": "2026-12-09",
+        "title": "해외기업 수시보고(6-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312526491732/d98484d6k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NRIX",
+        "name": "Nurix Therapeutics",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/nrix-20261202.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:347850": {
+        "symbol": "347850.KS",
+        "close": 37500.0,
+        "change_pct": -6.02,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "US:PFE": {
+        "symbol": "PFE",
+        "close": 28.37,
+        "change_pct": -1.25,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "KR:087010": {
+        "symbol": "087010.KQ",
+        "close": 69700.0,
+        "change_pct": -8.05,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1407.69,
+        "change_pct": -1.15,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "KR:004310": {
+        "symbol": "004310.KS",
+        "close": 8380.0,
+        "change_pct": 29.92,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:950160": {
+        "symbol": "950160.KQ",
+        "close": 10200.0,
+        "change_pct": 16.84,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:002020": {
+        "symbol": "002020.KS",
+        "close": 22400.0,
+        "change_pct": 6.92,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 462000.0,
+        "change_pct": 3.12,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 59000.0,
+        "change_pct": 11.32,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:006280": {
+        "symbol": "006280.KS",
+        "close": 125200.0,
+        "change_pct": -1.03,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:950210": {
+        "symbol": "950210.KS",
+        "close": 4360.0,
+        "change_pct": 1.16,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1430000.0,
+        "change_pct": 4.84,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:298380": {
+        "symbol": "298380.KS",
+        "close": 47950.0,
+        "change_pct": -4.1,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 180000.0,
+        "change_pct": -1.91,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 222000.0,
+        "change_pct": 1.14,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:069620": {
+        "symbol": "069620.KS",
+        "close": 97800.0,
+        "change_pct": 0.41,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "KR:185490": {
+        "symbol": "185490.KQ",
+        "close": 1781.0,
+        "change_pct": 2.71,
+        "currency": "KRW",
+        "date": "12/09"
+      },
+      "US:MBX": {
+        "symbol": "MBX",
+        "close": 80.38,
+        "change_pct": 64.07,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 41.51,
+        "change_pct": 1.89,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:DNTH": {
+        "symbol": "DNTH",
+        "close": 98.09,
+        "change_pct": 20.96,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:IONS": {
+        "symbol": "IONS",
+        "close": 29.66,
+        "change_pct": 2.28,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "GLOBAL:4578.T": {
+        "symbol": "4578.T",
+        "close": 13050.0,
+        "change_pct": -0.38,
+        "currency": "JPY",
+        "date": "12/09"
+      },
+      "US:SNY": {
+        "symbol": "SNY",
+        "close": 53.97,
+        "change_pct": 0.47,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:INSM": {
+        "symbol": "INSM",
+        "close": 170.26,
+        "change_pct": -0.3,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "US:NRIX": {
+        "symbol": "NRIX",
+        "close": 16.26,
+        "change_pct": 14.03,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "GLOBAL:SOBI.ST": {
+        "symbol": "SOBI.ST",
+        "close": 522.5,
+        "change_pct": -0.95,
+        "currency": "SEK",
+        "date": "12/09"
+      },
+      "GLOBAL:6938.HK": {
+        "symbol": "6938.HK",
+        "close": 39.84,
+        "change_pct": -4.87,
+        "currency": "HKD",
+        "date": "12/09"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 141.91,
+        "change_pct": -1.35,
+        "currency": "USD",
+        "date": "12/09"
+      },
+      "GLOBAL:6990.HK": {
+        "symbol": "6990.HK",
+        "close": 456.6,
+        "change_pct": 1.42,
+        "currency": "HKD",
+        "date": "12/09"
+      }
+    },
+    "quotes_as_of": "12/09",
+    "notes": []
+  }
 }
