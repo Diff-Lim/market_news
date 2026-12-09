@@ -1,0 +1,709 @@
+{
+  "published_at": "2026-12-10T07:16",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "Business Insider",
+    "TechCrunch",
+    "ad-hoc-news.de",
+    "aktiencheck.de",
+    "뉴스1",
+    "더구루",
+    "더퍼블릭",
+    "로봇신문",
+    "세계일보",
+    "아시아경제",
+    "와이드경제",
+    "핀포인트뉴스",
+    "한국경제",
+    "한국신용신문"
+  ],
+  "briefing": [
+    "보스턴다이나믹스 美청문회 단독 증언 → 현대모비스 +9%, 현대차그룹 로봇주 동반 강세",
+    "삼성 휴머노이드 공급망 기대 → 이랜시스·에스피지 등 감속기 부품주 급등(수주 확인 전)",
+    "네오오토 로봇 감속기 양산라인 투자(2028년 양산) → 감속기 국산화 공급처 확대",
+    "에이엘로봇 이틀 급등에 거래소 조회공시 요구 → 테마 과열 경계",
+    "ISRG 소모품 가격 인하·경쟁 우려로 -2.49% → 수술로봇 밸류 부담"
+  ],
+  "market_snapshot": [
+    {
+      "label": "KOSPI (12/9)",
+      "value": "5,260.88 (-1.27%)",
+      "source": "뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html"
+    },
+    {
+      "label": "KOSDAQ (12/9)",
+      "value": "724.63 (-0.67%)",
+      "source": "뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950331.html"
+    },
+    {
+      "label": "ISRG 종가 (12/9)",
+      "value": "$412.63 (-2.49%)",
+      "source": "aktiencheck.de",
+      "url": "https://aktiencheck.de/artikel/intuitive-surgical-aktie-nasdaq100-verlierer-am-abend-2026-12-09"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "5거래일 연속 하락(129.90달러), 10-Q 지연·대중 우회수출 의혹 부담. 중동 휴머노이드 ETF 최대 비중(3.6%).",
+      "article_urls": [
+        "https://www.segye.com/newsView/20261209502298",
+        "https://www.creditnews.kr/news/articleView.html?idxno=33575"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-15",
+      "event": "EU 회원국, 테슬라 주행보조(FSD) 소프트웨어 승인 표결",
+      "tickers": [
+        "TSLA"
+      ],
+      "source_url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-tesla-shares-at-335-just-watched-it-fall-3-despite-germany-signaling-eu-approval-for-musks-self-driving-tech-heres-whats-left-of-his-30000-gain/"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "네오오토 임시주총 — 오토인더스트리 완전자회사화(주식교환) 안건",
+      "tickers": [
+        "212560"
+      ],
+      "source_url": "https://www.widedaily.com/news/articleView.html?idxno=306010"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Agility Robotics 사업 현황 설명회(16:30 ET, 한국 12/17 06:30)",
+      "tickers": [],
+      "source_url": "https://www.quiverquant.com/news/Agility+Robotics+Announces+Dec.+16+Conference+Call+to+Provide+Business+Update"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "중국 보행로봇·관련 부품·소프트웨어 수출통제 시행",
+      "tickers": [
+        "9880.HK"
+      ],
+      "source_url": "https://www.creditnews.kr/news/articleView.html?idxno=33511"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "471800",
+      "name": "에이엘로봇",
+      "date": "2026-12-09",
+      "title": "조회공시요구(현저한시황변동)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900659"
+    },
+    {
+      "market": "KR",
+      "code": "160190",
+      "name": "하이젠알앤엠",
+      "date": "2026-12-09",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000289"
+    }
+  ],
+  "articles": [
+    {
+      "category": "market",
+      "title": "\"美로보틱스 청문회 유일 등장\"…현대모비스·그룹주 주가 '불기둥'",
+      "url": "https://www.hankyung.com/article/202612099759i",
+      "summary": "보스턴다이나믹스가 美 하원 로보틱스 청문회에 유일한 기업 증인으로 참석하며 현대차그룹 로봇사업 기대가 커졌다. 12/9 현대모비스 +9.13%(376,500원), 현대오토에버 +2.71%, 현대차 +1.48%로 마감. 아틀라스 원가구조의 70%를 현대모비스가 차지한다는 분석.",
+      "source": "한국경제",
+      "time": "12/09 16:52",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "현대오토에버",
+          "market": "KR",
+          "code": "307950",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "코스피 -1.27% 약세장에서 현대모비스가 액추에이터 공급사로 재평가. CES 2027 전까지 그룹 로봇 모멘텀이 주가 변수.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "액추에이터(현대모비스→아틀라스)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "\"中 공습에 안보 뚫려\" 현대차 보스턴다이내믹스, 美 의회서 '국가 로봇 전략' 강력 촉구",
+      "url": "https://www.theguru.co.kr/news/article.html?no=110799",
+      "summary": "美 하원 외교위 소위 청문회(12/9)에서 보스턴다이나믹스 브렌던 슐만 부사장이 유일한 민간 증인으로 출석. 경쟁국이 30년 로봇 개발을 9개월 만에 따라올 수 있다며 국가로봇위원회법 통과, 공급망 리쇼어링 세제 혜택, 美산 로봇 정부 조달을 요청했다.",
+      "source": "더구루",
+      "time": "12/09 08:50",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        }
+      ],
+      "insight": "美 로봇 산업정책이 구체화되면 미국 내 생산 거점을 가진 현대차그룹(HMGMA)과 비중국 공급망에 수혜, 중국 업체엔 견제 요인.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[단독] 기어 강자의 공격적 투자…네오오토, 국내 최대 로봇 감속기 양산라인 구축",
+      "url": "https://www.hankyung.com/article/202612099133i",
+      "summary": "네오오토가 예산공장에 로봇용 유성감속기 양산라인을 구축한다. 투자 규모는 수백억원대로 추정, 2027년 7월 시험설비 도입, 2028년 초 본격 양산 목표. 연 4000만개 유성기어 생산 역량, 2025년 매출 2321억원, 수주잔고 1조689억원. 국내외 로봇업체 다수와 협의 중.",
+      "source": "한국경제",
+      "time": "12/09 14:05",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "네오오토",
+          "market": "KR",
+          "code": "212560",
+          "effect": "positive"
+        }
+      ],
+      "insight": "자동차 기어 업체의 실제 설비투자로 감속기 국산화 공급처가 늘어남. 다만 양산은 2028년이라 실적 반영까지는 시간이 걸림.",
+      "signals": {
+        "segment": "부품",
+        "component": "유성감속기",
+        "mass_production": "2028년 초 양산 목표"
+      }
+    },
+    {
+      "category": "components",
+      "title": "로봇 대장주보다 더 튄 부품株…'휴머노이드 경쟁' 불붙어[핫종목]",
+      "url": "https://www.news1.kr/finance/market-exr/6381432",
+      "summary": "12/9 이랜시스가 26.81% 급등했고 에스피지·에스비비테크도 13~15% 올라 12/4 급락분을 회복했다. 현대모비스도 9% 넘게 상승. 삼성·현대차의 휴머노이드 사업 가속과 CES 2027 삼성 첫 휴머노이드 공개 기대가 배경.",
+      "source": "뉴스1",
+      "time": "12/09 16:19",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "이랜시스",
+          "market": "KR",
+          "code": "264850",
+          "effect": "positive"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        }
+      ],
+      "insight": "완제품보다 감속기·모터 등 부품주로 수급이 이동. 수주 확인 전 테마 매수라 변동성이 큼.",
+      "signals": {
+        "segment": "부품",
+        "component": "감속기·정밀모터"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[특징주] 이랜시스, 삼성 휴머노이드 공급망 접촉 소식에 26%대 급등",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306002",
+      "summary": "이랜시스가 장중 26.28% 오른 7,160원(거래대금 648억원). 삼성 휴머노이드 공급망을 구축 중인 레인보우로보틱스가 이랜시스·에스피지에 감속기 부품을 타진했다는 소식이 배경. 3분기 별도 매출 479억원, 영업이익 33억원. 아직 수주로 이어지진 않았다.",
+      "source": "와이드경제",
+      "time": "12/09 10:53",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "이랜시스",
+          "market": "KR",
+          "code": "264850",
+          "effect": "positive"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "삼성 휴머노이드 공급사 후보군이 거론되는 단계. '접촉'과 '수주'는 다르므로 공시 확인 전까지 테마성으로 봐야 함.",
+      "signals": {
+        "segment": "부품",
+        "component": "감속기",
+        "customer": "삼성(레인보우로보틱스) 공급망 타진"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "로봇 사업 힘주는 삼성·현대차·LG… 감속기·액추에이터 확보 경쟁 '본격화'",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=330695",
+      "summary": "삼성은 현대차그룹 협력사·감속기 업체와 부품 공급을 협의 중이며 레인보우로보틱스(지분 35%)가 핵심. 현대차는 2028년부터 HMGMA 부품 분류 공정에 아틀라스를 투입하고 2028년 연 3만대 생산 목표, 액추에이터는 현대모비스가 공급. LG는 CES 2027 전날 2족 보행 클로이드를 공개한다.",
+      "source": "더퍼블릭",
+      "time": "12/09 18:52",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        }
+      ],
+      "insight": "대기업 3사의 부품 확보전으로 국내 감속기·액추에이터 업체의 협상력이 올라가는 구도.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "감속기·액추에이터",
+        "mass_production": "현대차 2028년 연 3만대 목표"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[특징주] 네오오토, 로봇·전기차 부품 모멘텀 부각에 급등...피니언 기어 양산 역량 주목",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306010",
+      "summary": "네오오토가 장중 12.66% 오른 10,590원. 삼성증권은 유성기어가 QDD 액추에이터 감속기에 쓰일 수 있고 휴머노이드 1대에 피니언 기어 400~500개가 들어간다고 분석. 12/16 임시주총에서 오토인더스트리 완전자회사화 안건을 다룬다.",
+      "source": "와이드경제",
+      "time": "12/09 11:04",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "네오오토",
+          "market": "KR",
+          "code": "212560",
+          "effect": "positive"
+        }
+      ],
+      "insight": "휴머노이드 1대당 기어 수요가 커 부품 단가보다 물량이 관건. 12/16 주총 결과도 확인 필요.",
+      "signals": {
+        "segment": "부품",
+        "component": "피니언·유성기어"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"춤추는 로봇은 끝났다\"…케이엔솔·씨메스로보틱스, 실제 공정 투입 기대에 '고공행진'",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512503",
+      "summary": "공장·물류 휴머노이드 투입 기대로 12/9 로봇주가 강세. 13:40 기준 에이엘로봇 +26.08%, 케이엔솔 +16.94%, 씨메스로보틱스 +12.53%, 레인보우로보틱스·두산로보틱스·클로봇도 상승. 수주·양산 능력 확인이 필요하다는 의견.",
+      "source": "핀포인트뉴스",
+      "time": "12/09 13:42",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에이엘로봇",
+          "market": "KR",
+          "code": "471800",
+          "effect": "positive"
+        },
+        {
+          "name": "케이엔솔",
+          "market": "KR",
+          "code": "053080",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "positive"
+        }
+      ],
+      "insight": "로봇 테마가 263개 테마 중 상위권. 실제 공정 투입 계약이 확인되지 않은 종목은 되돌림 위험이 큼.",
+      "signals": {
+        "segment": "휴머노이드·산업"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "[특징주] 에이엘로봇, 로봇 부품주 순환매 속 15% 넘게 올라...힘·토크센서 기술 부각",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306005",
+      "summary": "11/18 상장한 힘·토크센서 업체 에이엘로봇이 전일 +22.02%에 이어 장중 15.82% 상승, 거래대금 2,138억원이 시총(2,419억원)에 육박. 개별 공시는 없었다. 같은 날 거래소가 현저한 시황변동 조회공시를 요구했다.",
+      "source": "와이드경제",
+      "time": "12/09 10:57",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에이엘로봇",
+          "market": "KR",
+          "code": "471800",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "신규 상장 후 이틀 급등에 조회공시 요구까지 나와 과열 신호. 답변 공시 내용이 단기 방향을 가를 수 있음.",
+      "signals": {
+        "segment": "부품",
+        "component": "힘·토크센서"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[특징주] KH바텍, 로봇 테마 강세·삼성 휴머노이드 공급망 기대 속 정밀 금속부품 부각에 10%대 급등",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306050",
+      "summary": "KH바텍이 장중 10.64% 오른 17,370원(거래대금 585억원). 최근 24시간 공시·뉴스 없이 삼성 휴머노이드 공급망 기대와 로봇 테마(평균 +3.34%) 강세가 배경. 11월 코스닥 상승률 1위(+50.9%)였다.",
+      "source": "와이드경제",
+      "time": "12/09 13:27",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "KH바텍",
+          "market": "KR",
+          "code": "060720",
+          "effect": "positive"
+        }
+      ],
+      "insight": "삼성 협력사라는 기대만으로 오른 사례. 공급 확인 전 테마 수급 비중이 큼.",
+      "signals": {
+        "segment": "부품"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[특징주] 삼현, 휴머노이드·로봇 구동 부품 기대감에 장중 13% 넘게 올라",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306047",
+      "summary": "모터·제어기·감속기 일체형 액추에이터를 만드는 삼현이 장중 13.91% 오른 69,600원(거래대금 797억원). 개별 공시 없이 로봇·피지컬AI 테마 수급이 원인.",
+      "source": "와이드경제",
+      "time": "12/09 13:22",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼현",
+          "market": "KR",
+          "code": "437730",
+          "effect": "positive"
+        }
+      ],
+      "insight": "일체형 액추에이터는 휴머노이드 핵심 부품이나 로봇向 수주 규모는 아직 확인되지 않음.",
+      "signals": {
+        "segment": "부품",
+        "component": "일체형 액추에이터"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "파버나인, 삼성 납품 AMR 기업에 로봇 부품 공급…신사업 본격화",
+      "url": "https://view.asiae.co.kr/article/2026120911332276804",
+      "summary": "파버나인이 삼성전자에 물류 AMR을 공급한 ING로보틱스에 제조·물류·서빙용 AMR 알루미늄 부품을 공급한다. 후속 모델 샘플을 생산 중이며 로봇 바디·하우징으로 확대 계획. 계약 금액은 공개되지 않았고 주가는 6.01% 오른 2,205원.",
+      "source": "아시아경제",
+      "time": "12/09 11:33",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "파버나인",
+          "market": "KR",
+          "code": "177830",
+          "effect": "positive"
+        }
+      ],
+      "insight": "실제 공급 사례지만 금액 미공개로 실적 기여도는 판단 어려움.",
+      "signals": {
+        "segment": "물류",
+        "customer": "ING로보틱스(삼성전자 AMR 납품사)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50028",
+      "summary": "삼성전자가 5G SA AI-RAN으로 피지컬 AI를 실증했다. SKT와 SK인천석유화학에서 4족 순찰로봇 영상으로 화재·이상행동을 실시간 감지, KT와 HD현대삼호에서 4족 용접로봇의 선박 협소공간 용접을 시연. 과기정통부·NIA 과제로, KT는 내년 다른 로봇 서비스로 확대 계획.",
+      "source": "로봇신문",
+      "time": "12/09 15:56",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "neutral"
+        },
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "통신망이 로봇 연산을 나누는 구조가 상용화되면 통신장비·통신사에 로봇 관련 신규 수요가 생김. 아직 실증 단계.",
+      "signals": {
+        "segment": "산업/서비스",
+        "component": "로봇 AI(AI-RAN 엣지 추론)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "현대로템, 국방 소버린 AI 개발... NC AI·HD현대중공업·대한항공과 협력",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50027",
+      "summary": "현대로템이 K-DEX 2026에서 NC AI·HD현대중공업·대한항공과 다영역 무인체계 AI 동맹 MOU를 맺었다. 유무인 복합 플랫폼을 무인차량 HR-SHERPA, 다족보행 로봇, K2 후속 유무인 복합 전차에 적용. NC AI가 VLA 모델·디지털트윈을 맡는다. 금액은 미공개.",
+      "source": "로봇신문",
+      "time": "12/09 15:27",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대로템",
+          "market": "KR",
+          "code": "064350",
+          "effect": "positive"
+        },
+        {
+          "name": "엔씨소프트",
+          "market": "KR",
+          "code": "036570",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국방 무인로봇은 정부 조달 기반의 장기 수요. MOU 단계라 단기 실적 영향은 제한적.",
+      "signals": {
+        "segment": "서비스(국방)",
+        "component": "로봇 AI(VLA 모델)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "엔비디아 다음은 레인보우로보틱스…중동 로봇ETF서 테슬라와 '2위'",
+      "url": "https://www.creditnews.kr/news/articleView.html?idxno=33575",
+      "summary": "루네이트의 휴머노이드 ETF 'ROBOTS'가 12/8 아부다비거래소에 상장. 41종목 중 엔비디아 3.6%, 레인보우로보틱스·테슬라 각 3.3%. 로봇 부품 비중 42.7%. 첫날 거래대금 125만 디르함으로 ADX ETF 거래의 61.3%. 루네이트는 휴머노이드 출하가 2025년 2만대에서 2035년 1000만대로 늘 것으로 전망.",
+      "source": "한국신용신문",
+      "time": "12/10 03:12",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "해외 테마 ETF 편입으로 패시브 수급 유입 여지. 규모가 작아 영향은 제한적.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "market",
+      "title": "인튜이티브 서지컬 주가: 나스닥100 하락 1위 – 수술로봇 경쟁 부각",
+      "url": "https://aktiencheck.de/artikel/intuitive-surgical-aktie-nasdaq100-verlierer-am-abend-2026-12-09",
+      "summary": "ISRG가 12/9 412.63달러로 마감(전일 423.17달러, -2.49%), 나스닥100 하락률 1위. 기사는 소모품(매출 약 59%) 가격 3~5% 인하 보도, J&J 오타바의 FDA 허가, HSBC의 신중론을 언급했으나 확인되지 않은 사유라고 밝혔다.",
+      "source": "aktiencheck.de",
+      "time": "12/10 06:41",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Intuitive Surgical",
+          "market": "US",
+          "code": "ISRG",
+          "effect": "negative"
+        },
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "수술로봇 경쟁 심화와 소모품 가격 압박 우려가 겹침. 소모품 단가 인하가 사실이면 마진에 직접 부담.",
+      "signals": {
+        "segment": "의료/수술"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "로크웰 오토메이션, AGILOX 인수 독일 합병심사 착수",
+      "url": "https://ad-hoc-news.de/boerse/news/corporate-news/rockwell-automation-stock-enters-german-merger-review/70660523",
+      "summary": "독일 연방카르텔청이 로크웰(OTTO Motors)의 오스트리아 자율이동로봇 업체 AGILOX 인수 건을 12/4 등록(사건번호 B5-134/26)하고 심사 중이다. AGILOX는 2,500대 이상 로봇을 배치했으며 인수 시 로크웰의 모바일로봇 사업이 두 배 이상 커진다.",
+      "source": "ad-hoc-news.de",
+      "time": "12/10 01:08",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Rockwell Automation",
+          "market": "US",
+          "code": "ROK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "산업자동화 대형사의 물류 AMR 확장. 규제 승인 진행이 인수 완료(회계 2027년 2분기 예상)의 관건.",
+      "signals": {
+        "segment": "물류",
+        "customer": "AGILOX 2,500대+ 배치"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "리플렉션 로보틱스 새 모델, 전자제품 제조 작업을 원샷 학습 목표",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "summary": "리플렉션 로보틱스가 기존 공장 로봇팔에서 돌아가는 트랜스포머 파운데이션 모델 RM-1을 공개. 짧은 시연만으로 분류·나사 체결을 서브밀리미터 정밀도로 학습한다. 엔비디아·메타 출신 창업, 7월 1200만달러 시드. 6~12개월·수백만달러 드는 자동화 구축 기간 단축이 목표.",
+      "source": "TechCrunch",
+      "time": "12/09 21:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "기존 산업용 로봇팔에 소프트웨어만 얹는 방식이 확산되면 로봇 하드웨어 교체 없이 자동화 수요가 늘어 기존 로봇팔 업체에 우호적.",
+      "signals": {
+        "segment": "산업/협동",
+        "component": "로봇 AI 모델(RM-1)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "Anthropic, 사내에서 로봇 제작 중…삭제된 채용공고로 드러나",
+      "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+      "summary": "Anthropic의 '로보틱스 보안 연구원' 채용공고(12/7자)에 '사내 로봇 빌드' 문구가 있었고 연봉 최대 40.5만달러, 로봇 탑재 모델 가중치 보호 등이 업무였다. BI 문의 후 공고는 삭제됐고 회사는 언급을 거부. OpenAI·메타도 휴머노이드를 추진 중.",
+      "source": "Business Insider",
+      "time": "12/09 08:40",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "프런티어 AI 기업들이 로봇 하드웨어까지 직접 다루는 흐름. 로봇 AI 경쟁 구도 변화 신호로 참고.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 AI 모델"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아 닷새째 하락…젠슨황 복귀 상승분 89% 반납",
+      "url": "https://www.segye.com/newsView/20261209502298",
+      "summary": "엔비디아가 8일(현지) 0.8% 내린 129.90달러로 5거래일 연속 하락. 10월 고점(239.20달러) 대비 -45.7%로 시총 4위로 밀렸다. 내부통제 결함에 따른 10-Q 제출 지연과 싱가포르 경유 대중 칩 우회 의혹이 부담.",
+      "source": "세계일보",
+      "time": "12/09 07:28",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "로봇 플랫폼(GR00T) 핵심 기업의 지배구조·규제 리스크가 주가를 누르는 중. 로봇 사업과 직접 관련된 악재는 아님.",
+      "signals": {
+        "component": "로봇 AI 플랫폼"
+      }
+    }
+  ]
+}
