@@ -1,0 +1,716 @@
+{
+  "published_at": "2026-12-11T06:45",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "BioSpace",
+    "Fierce Biotech",
+    "OncLive",
+    "PR Newswire",
+    "Reuters(CP24)",
+    "StockTitan",
+    "Targeted Oncology",
+    "뉴데일리",
+    "메디코파마",
+    "브릿지경제",
+    "서울경제",
+    "아주경제",
+    "이투데이",
+    "파이낸셜뉴스",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "한올 IMVT-1402 RA 2b상 600㎎ 유의성 달성 → 목표가 상향 2건, 주가는 -8% (009420 혼조)",
+    "BMS 할리아 18억달러·키닉사 AC이뮨 8.2억달러 → NLRP3 딜 연타 (BMY·ACIU 긍정)",
+    "바슈, 반다에 주당 7달러 적대적 인수 제안·반다 포이즌필 → VNDA +35%, 12/12 FDA 결정 주목",
+    "FDA, J&J 텍베일리·탈베이 조기 라인 승인 → 다발골수종 경쟁 심화 (JNJ 긍정, 12/23 anito-cel 대기)",
+    "리가켐 IKS014 엔허투 경험 환자 ORR 47% → ADC 차별화 근거 (141080 긍정, ASH 12/12 개막)"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-11",
+      "event": "코스닥150 정기변경 반영(큐리언트·에이프릴바이오 등 신규 편입)",
+      "tickers": [],
+      "source_url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70897"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH 2026 개막(~12/15, 뉴올리언스) — BMS·J&J·베이원·젠맙/애브비 혈액암 3상 데이터",
+      "tickers": [
+        "BMY",
+        "JNJ",
+        "ABBV"
+      ],
+      "source_url": "https://www.prnewswire.com/news-releases/phase-3-blood-cancer-data-take-center-stage-as-ash-2026-opens-saturday-in-new-orleans-302959265.html"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "ASH: 아스트라제네카 65개 이상 초록(AMPLIFY 5년, AZD0120 CAR-T 첫 데이터)",
+      "tickers": [
+        "AZN"
+      ],
+      "source_url": "https://investing.com/news/company-news/astrazeneca-to-present-65-abstracts-at-ash-2026-meeting-93CH-5073381"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "FDA 결정일: 반다 이믹시돌리맙(전신 농포성 건선) — 바슈헬스 인수 제안 진행 중",
+      "tickers": [
+        "VNDA"
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "FDA 결정일: 코어셉트 렐라코릴란트(고코르티솔증)",
+      "tickers": [
+        "CORT"
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "美 생물보안법 '우려 바이오기업' 명단 발표 시한",
+      "tickers": [
+        "207940"
+      ],
+      "source_url": "https://supple.kr/news/cmxfcqfs596umdgw00kdx0e29"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "복지부 약제 결정·조정 기준 개정안(양도양수 약가) 의견 제출 마감",
+      "tickers": [],
+      "source_url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81595"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "코오롱티슈진 1000억 유상증자 납입일",
+      "tickers": [
+        "950160"
+      ],
+      "source_url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81541"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "FDA 결정일: 미네랄리스 로룬드로스타트(고혈압)",
+      "tickers": [
+        "MLYS"
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "FDA 결정일: 아셀렉스/길리어드 anito-cel(다발골수종)",
+      "tickers": [
+        "ACLX",
+        "GILD"
+      ],
+      "source_url": "https://www.prnewswire.com/news-releases/a-run-of-fda-target-dates-fills-the-biotech-calendar-from-late-november-to-year-end-302937803.html"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "382150",
+      "name": "온코크로스",
+      "date": "2026-12-10",
+      "title": "투자판단관련주요경영사항(에이프릴바이오 및 오믹스에이아이와 이중표적 ADC 후보물질 공동연구개발 계약 체결)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210901014"
+    },
+    {
+      "market": "KR",
+      "code": "216080",
+      "name": "제테마",
+      "date": "2026-12-10",
+      "title": "투자판단관련주요경영사항(제테마더톡신주100단위 아랍에미리트 품목허가 획득)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900682"
+    },
+    {
+      "market": "KR",
+      "code": "137310",
+      "name": "에스디바이오센서",
+      "date": "2026-12-10",
+      "title": "소송등의판결ㆍ결정(일정금액이상의청구)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210801004"
+    },
+    {
+      "market": "KR",
+      "code": "049180",
+      "name": "셀루메드",
+      "date": "2026-12-10",
+      "title": "조회공시요구(풍문또는보도)(대표이사 등 현직 임원의 횡령·배임 피소설)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900532"
+    },
+    {
+      "market": "KR",
+      "code": "229000",
+      "name": "젠큐릭스",
+      "date": "2026-12-10",
+      "title": "투자판단관련주요경영사항(GenesWell BCT의 일본 IP 양수도계약 체결)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900877"
+    }
+  ],
+  "articles": [
+    {
+      "category": "clinical",
+      "title": "\"레인보우로보틱스, 삼성전자 매출이 전체의 44%\"…한올바이오파마, 난치성 류마티스관절염 임상 성공 [株토피아]",
+      "url": "https://www.fnnews.com/news/202612101005194358",
+      "source": "파이낸셜뉴스",
+      "time": "12/10 10:26",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "이뮤노반트가 개발 중인 IMVT-1402의 난치성 류마티스관절염(D2T RA) 2b상 탑라인에서 \"600㎎ 고용량 투여군이 28주차에 위약군 대비 통계적 유의성을 달성해 주요 평가지표를 충족\"했으나 300㎎ 저용량군은 유지 효과가 없었음. 현대차증권은 목표주가를 9만3000원→10만원으로 올리고 3상 개시를 2027년 상반기로 예상.",
+      "tickers": [
+        {
+          "name": "한올바이오파마",
+          "market": "KR",
+          "code": "009420",
+          "effect": "positive"
+        }
+      ],
+      "insight": "FcRn 계열 신규 적응증 확장 근거가 생겨 파이프라인 가치 재평가 요인. 다만 저용량 무효와 당일 -8.0% 마감은 용량 의존성·차익실현을 시장이 함께 반영했음을 보여줌.",
+      "signals": {
+        "stage": "2b상",
+        "event": "탑라인 — 600㎎군 1차 평가지표 충족, 300㎎군 미충족",
+        "indication": "난치성 류마티스관절염 / FcRn 항체",
+        "next_catalyst": "3상 개시(2027년 상반기 예상)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "다올證 \"한올바이오파마, 신약 출시 앞당겨지고 시장 확대…목표가 상향\"",
+      "url": "https://www.ajunews.com/view/20261210080915580",
+      "source": "아주경제",
+      "time": "12/10 08:13",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "다올투자증권은 한올바이오파마 목표주가를 6만8000원에서 7만7000원으로 13.2% 상향. IMVT-1402 신약 가치를 2조9400억원→3조4200억원으로 높였고 미국 RA 잠재 환자 수를 8만3000명→10만5000명, 그레이브스병 출시 시점을 2029년→2028년 말로 조정.",
+      "tickers": [
+        {
+          "name": "한올바이오파마",
+          "market": "KR",
+          "code": "009420",
+          "effect": "positive"
+        }
+      ],
+      "insight": "증권사 두 곳이 같은 날 목표가를 올려 RA 데이터가 밸류에이션에 반영되기 시작. 다음 분기점은 2027년 중반 그레이브스병 결과.",
+      "signals": {
+        "next_catalyst": "그레이브스병 결과(2027년 중반 예상)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "리가켐바이오 ADC, 엔허투 치료 경험 환자서 47% 반응률",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81552",
+      "source": "히트뉴스",
+      "time": "12/10 08:51",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "리가켐바이오 파트너 익수다 테라퓨틱스가 HER2 ADC IKS014(LCB14) 글로벌 1상 결과를 SABCS 포스터 스포트라이트에서 발표. 엔허투 치료 경험 HER2 양성 유방암 평가 가능 환자 15명 중 7명이 반응, \"객관적 반응률(ORR)은 47%였다\"(확정·미확정 PR 포함).",
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "positive"
+        }
+      ],
+      "insight": "엔허투 이후 치료 공백을 겨냥한 데이터로 차세대 HER2 ADC 차별화 근거. 단일군·소수 환자 초기 데이터라 확증 전까지 해석은 제한적.",
+      "signals": {
+        "stage": "1상",
+        "event": "SABCS 포스터 발표",
+        "indication": "HER2+ 유방암 / ADC"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[바이오 마감 브리핑]반등장서 비켜선 제약주…코오롱티슈진 上·디앤디파마텍 14.8%↓",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70897",
+      "source": "메디코파마",
+      "time": "12/10 16:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "12/10 코오롱티슈진은 상한가(1만3260원, +30.0%), 디앤디파마텍은 멧세라 경구 비만약 계약 해지 통보 여파로 -14.8%(3만1950원). 듀켐바이오는 릴리 알츠하이머 치료제 국내 도입에 따른 아밀로이드 PET 수요 기대로 +14.9%. 한올바이오파마 -8.0%. 11일 코스닥150 신규 편입 예정 큐리언트 +7.7%, 에이프릴바이오 +6.6%.",
+      "tickers": [
+        {
+          "name": "코오롱티슈진",
+          "market": "KR",
+          "code": "950160",
+          "effect": "positive"
+        },
+        {
+          "name": "디앤디파마텍",
+          "market": "KR",
+          "code": "347850",
+          "effect": "negative"
+        },
+        {
+          "name": "듀켐바이오",
+          "market": "KR",
+          "code": "176750",
+          "effect": "positive"
+        }
+      ],
+      "insight": "임상 실패·계약 해지 같은 개별 악재 이후 변동성이 큰 장. 코스닥150 편입 종목은 11일 지수 반영에 따른 패시브 수급 영향이 있을 수 있음."
+    },
+    {
+      "category": "approval",
+      "title": "[특징주] 루닛, AI 유방암 예측 솔루션 FDA 허가 재신청에 8% 급등",
+      "url": "https://www.viva100.com/article/20261210500290",
+      "source": "브릿지경제",
+      "time": "12/10 09:51",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "루닛은 5년 내 유방암 발병 위험을 예측하는 '루닛 인사이트 IBR'의 FDA 510(k)를 11월 재신청했고 내년 허가를 목표로 함. 미국의사협회(AMA)는 유방암 위험 예측 관련 신규 CPT 코드를 2027년 1월 1일부터 적용. 주가는 장중 +8.00%.",
+      "tickers": [
+        {
+          "name": "루닛",
+          "market": "KR",
+          "code": "328130",
+          "effect": "positive"
+        }
+      ],
+      "insight": "허가와 수가 코드가 함께 맞물리면 미국 매출화 경로가 생김. 실제 매출 기여는 허가 시점과 보험 적용 범위에 달림.",
+      "signals": {
+        "stage": "허가신청",
+        "event": "FDA 510(k) 재신청",
+        "indication": "의료AI / 유방암 위험 예측",
+        "next_catalyst": "신규 CPT 코드 적용(2027-01-01)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "재평가 대상 의약품 양도양수 때 45% 아닌 단계적 약가 인하",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81595",
+      "source": "히트뉴스",
+      "time": "12/11 06:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "보건복지부가 12/10 약제 결정·조정 기준 개정안을 행정예고. 재평가 대상 의약품을 양도양수할 때 45%로 바로 낮추지 않고 기존 단계적 인하를 유지하며, 재평가 대상이 아닌 품목은 45%로 등재. 양도양수 품목 약가 재산정 규정 시행은 2027년 8월 1일로 유예, 의견 제출은 21일까지.",
+      "tickers": [],
+      "insight": "제네릭 품목 인수로 포트폴리오를 늘리는 중견 제약사의 약가 부담이 일부 완화되는 방향. 확정 전 의견수렴 결과를 지켜볼 필요."
+    },
+    {
+      "category": "licensing",
+      "title": "한국비엔씨, 日기업·프로앱텍과 ADC 공동개발 계약",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81575",
+      "source": "히트뉴스",
+      "time": "12/10 16:04",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "한국비엔씨·프로앱텍·일본 KH네오켐이 12/7 글리칸 링커 기반 이중표적 ADC 3자 공동개발 계약 체결. 프로앱텍은 KH네오켐으로부터 기술료를 받고, 개념증명 성공 시 KH네오켐이 라이선스 우선협상권을 가짐. 계약 금액·선급금·마일스톤은 비공개.",
+      "tickers": [],
+      "insight": "이중표적 ADC 공동개발이 국내 중소형사로 확산되는 흐름. 금액 비공개 초기 단계라 실적 영향은 제한적.",
+      "signals": {
+        "stage": "전임상",
+        "indication": "이중표적 ADC",
+        "deal": "비공개(기술료·우선협상권 구조)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "美 임상 3상 CRO·시험기관 선정한 비보존 … '어나프라주' FDA 허가 도전",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050221.html",
+      "source": "뉴데일리",
+      "time": "12/10 13:50",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "비보존이 비마약성 진통제 오피란제린(어나프라주) 미국 확증 3상을 위한 CRO와 시험기관을 선정. 12/1 FDA와 3상 전 미팅을 진행했고 2018년 패스트트랙 지정 이력. 개시 시점·환자 수·비용은 비공개이며 3상 전용 자금 조달을 계획.",
+      "tickers": [],
+      "insight": "미국 진출 절차가 진척됐지만 자금 조달 계획이 함께 언급돼 향후 증자 등 희석 가능성도 점검 포인트.",
+      "signals": {
+        "stage": "3상 준비",
+        "indication": "비마약성 진통제",
+        "next_catalyst": "3상 개시·자금조달"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "한번 맞고 효과 쭉…국내 바이오, 장기지속형 주사제 기술 '각축'",
+      "url": "https://www.etoday.co.kr/news/view/2658221",
+      "source": "이투데이",
+      "time": "12/11 05:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "summary": "지투지바이오는 삼성바이오에피스가 두 번째 후보물질 옵션을 행사(조건 비공개)했고, 메타바이오메드 공개매수(최대 489억원)가 12/3 시작됐으나 메타바이오메드 경영진이 반대. 펩트론은 10월 릴리와의 평가가 상업 계약 없이 종료된 뒤 11/26 페링과 평가 계약 체결.",
+      "tickers": [
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160",
+          "effect": "mixed"
+        },
+        {
+          "name": "펩트론",
+          "market": "KR",
+          "code": "087010",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "장기지속형 제형은 비만·만성질환 시장과 맞물린 테마지만, 실제 본계약 전환 여부가 주가 방향을 가를 변수.",
+      "signals": {
+        "indication": "장기지속형 주사제 플랫폼"
+      }
+    },
+    {
+      "category": "others",
+      "title": "내년 JP모건 헬스케어 공식 무대, K-바이오 5개사 뜬다",
+      "url": "https://m.sedaily.com/article/20125186",
+      "source": "서울경제",
+      "time": "12/10 14:43",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "2027 JP모건 헬스케어 컨퍼런스(1/11~14)에서 삼성바이오로직스·셀트리온이 1/12 메인 트랙, 한미약품·롯데바이오로직스·SK바이오팜이 1/14 아시아태평양 트랙에서 발표.",
+      "tickers": [
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "neutral"
+        },
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "neutral"
+        },
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "JPM은 연초 수주·기술이전·가이던스 발표가 몰리는 이벤트로, 발표 기업 중심의 기대감이 1월 초 형성되는 경향.",
+      "signals": {
+        "next_catalyst": "JPM 헬스케어 컨퍼런스(2027-01-11~14)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "BMS, NLRP3 인플라마좀 억제제 확보 위해 할리아 18억달러 인수",
+      "url": "https://www.fiercebiotech.com/biotech/bms-inks-18b-halia-buyout-bag-nlrp3-inflammasome-inhibitor",
+      "source": "Fierce Biotech",
+      "time": "12/10 21:40",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "BMS가 비상장 할리아 테라퓨틱스를 현금 18억달러 선급으로 인수하기로 함. 상업 마일스톤 등 추가 지급은 비공개. 핵심 자산은 저위험 골수이형성증후군(MDS) 대상 NLRP3 억제제 오피르노플라스트(HT-6184)로 2a상에서 가능성을 보였고 연말까지 2b상 개시 예정. 기존 레블로질과 보완 관계.",
+      "tickers": [
+        {
+          "name": "Bristol Myers Squibb",
+          "market": "US",
+          "code": "BMY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "같은 날 NLRP3 관련 딜이 두 건 나와 염증 표적 M&A 수요가 확인됨. 특허 만료에 대비한 빅파마의 볼트온 인수 기조가 이어지는 신호.",
+      "signals": {
+        "stage": "2a상 완료(2b상 예정)",
+        "indication": "저위험 MDS / NLRP3 억제제",
+        "deal": "선급 현금 18억달러 + 비공개 마일스톤"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "AC 이뮨, 항염증 NLRP3 파이프라인을 키닉사에 8억1800만달러 규모로 이전",
+      "url": "https://www.fiercebiotech.com/biotech/kiniksa-pays-818m-ac-immunes-anti-inflammatory-nlrp3-pipeline",
+      "source": "Fierce Biotech",
+      "time": "12/11 00:15",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "키닉사가 AC 이뮨의 NLRP3 파이프라인을 선급금 5640만달러, 마일스톤 포함 최대 8억1800만달러와 로열티 조건으로 도입. 선도 물질은 2상 진입 준비 단계 경구 NLRP3 억제제 KPL-630(ACI-19764)으로, 키닉사는 심혈관 중기 임상을 계획.",
+      "tickers": [
+        {
+          "name": "AC Immune",
+          "market": "US",
+          "code": "ACIU",
+          "effect": "positive"
+        },
+        {
+          "name": "Kiniksa",
+          "market": "US",
+          "code": "KNSA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "총액 대비 선급 비중이 약 7%로 마일스톤 의존도가 큰 구조. RTTNews에 따르면 같은 날 NLRP3 개발사 바이오에이지(BIOA)도 +29% 오르는 등 테마 파급이 나타남.",
+      "signals": {
+        "stage": "2상 준비",
+        "indication": "심혈관 염증 / 경구 NLRP3",
+        "deal": "선급 5640만달러 / 총 최대 8억1800만달러"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "바슈헬스, 반다 파마슈티컬스에 주당 7달러 전액 현금 인수 제안",
+      "url": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
+      "source": "PR Newswire",
+      "time": "12/10 22:00",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "바슈헬스가 반다에 주당 7.00달러 현금 인수를 제안(11/30 종가 4.21달러 대비 66% 프리미엄, 구속력 없음). 반다 이사회는 만장일치로 \"substantially undervalues\"라며 거절하고 10%(소극적 투자자 20%) 기준 한시적 포이즌필을 도입. RTTNews 기준 VNDA는 +34.64%(5.75달러).",
+      "tickers": [
+        {
+          "name": "Vanda Pharmaceuticals",
+          "market": "US",
+          "code": "VNDA",
+          "effect": "positive"
+        },
+        {
+          "name": "Bausch Health",
+          "market": "US",
+          "code": "BHC",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "적대적 인수 시도로 제안가와 주가 간 괴리(약 1.25달러)가 핵심 변수. 12/12 이믹시돌리맙 FDA 결정 결과가 협상력에 영향을 줄 수 있음.",
+      "signals": {
+        "deal": "주당 7.00달러 현금(약 4.5억달러, RTTNews)",
+        "next_catalyst": "이믹시돌리맙 FDA 결정(12/12)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "FDA, 존슨앤드존슨 텍베일리 조기 재발·불응성 다발골수종 단독요법 승인",
+      "url": "https://www.onclive.com/view/fda-approves-teclistamab-for-early-r-r-myeloma",
+      "source": "OncLive",
+      "time": "12/11 04:39",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "FDA가 IMiD·항CD38 포함 1차 치료 후 또는 2차 이상 치료 후 재발·불응성 다발골수종에 텍베일리(테클리스타맙) 단독요법을 승인. 3상 MajesTEC-9에서 PVd/Kd 대비 무진행생존 중앙값 미도달 vs 8.2개월, HR 0.29(95% CI 0.23–0.38; P<.0001).",
+      "tickers": [
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "이중항체가 후기 라인에서 조기 라인으로 이동하며 처방 대상 환자 풀이 커짐. 다발골수종 CAR-T·이중항체 경쟁사(12/23 anito-cel 결정 등)와의 경쟁 구도 변화 포인트.",
+      "signals": {
+        "stage": "시판(적응증 확대)",
+        "event": "FDA 승인",
+        "indication": "다발골수종 / BCMAxCD3 이중항체"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "FDA, 탈베이 병용요법 승인 및 단독요법 정식 승인 전환",
+      "url": "https://www.onclive.com/view/fda-approves-talquetamab-based-combinations-for-r-r-myeloma",
+      "source": "OncLive",
+      "time": "12/11 04:51",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "FDA가 1차 이상 치료 후 재발·불응성 다발골수종에 탈베이(탈쿠타맙)+다잘렉스 파스프로(±포말리도마이드) 병용을 승인하고, 4차 이상 단독요법은 정식 승인으로 전환. MonumenTAL-3에서 DPd 대비 PFS HR 0.33(TAL-D), 0.28(TAL-D-Pom), 모두 P<.0001.",
+      "tickers": [
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "같은 날 두 건의 승인으로 J&J의 다발골수종 포트폴리오(다잘렉스 병용 축)가 조기 라인까지 확장.",
+      "signals": {
+        "stage": "시판(적응증 확대)",
+        "event": "FDA 승인",
+        "indication": "다발골수종 / GPRC5DxCD3 이중항체"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "이매진바이오, FDA 전면 임상 보류…2b상 습진 데이터 우려",
+      "url": "https://www.fiercebiotech.com/biotech/imagenebio-hit-full-fda-hold-raising-fears-phase-2b-eczema-dataset",
+      "source": "Fierce Biotech",
+      "time": "12/10 17:40",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "summary": "FDA가 이매진바이오의 항OX40 항체 올레바프루바트에 전면 임상 보류를 결정. 쿄와기린 로카티리맙·사노피 암리텔리맙에서 카포시육종이 관찰된 계열 전반의 안전성 우려가 사유이며 올레바프루바트에서는 보고되지 않음. 습진 2b상·탈모 2상 투약 중단, 주가는 장전 -25%.",
+      "tickers": [],
+      "insight": "OX40 계열 전체에 대한 규제 리스크가 커진 신호로, 같은 기전 자산을 보유한 빅파마 파이프라인 가치에도 부담 요인.",
+      "signals": {
+        "event": "FDA 전면 임상 보류",
+        "indication": "아토피피부염·탈모 / 항OX40"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "보이저, 1상서 타우 축적 감소 실패한 알츠하이머 신약 개발 중단",
+      "url": "https://www.fiercebiotech.com/biotech/voyager-trims-sails-cutting-anti-tau-vy7523-alzheimers-lineup",
+      "source": "Fierce Biotech",
+      "time": "12/11 00:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "summary": "보이저가 경도 알츠하이머 환자 56명 대상 항타우 항체 VY7523 다회 투여 1상에서 1차 안전성 평가변수는 충족하고 뇌척수액 타우를 70% 넘게 낮췄으나, PET상 병리적 타우 축적을 늦추지 못해 개발을 중단. 타우 저하 유전자치료제 VY1706 1상은 지속.",
+      "tickers": [
+        {
+          "name": "Voyager Therapeutics",
+          "market": "US",
+          "code": "VYGR",
+          "effect": "negative"
+        }
+      ],
+      "insight": "체액 바이오마커 개선이 영상 지표로 이어지지 않은 사례로 항타우 항체 접근법 전반의 불확실성을 키움.",
+      "signals": {
+        "stage": "1상",
+        "event": "탑라인 — PET 타우 축적 감소 실패, 개발 중단",
+        "indication": "알츠하이머 / 항타우 항체"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "SABCS 2026: 유방암 신규 ADC·면역항암 데이터",
+      "url": "https://www.targetedonc.com/view/sabcs-2026-new-adc-and-immunotherapy-data-in-breast-cancer",
+      "source": "Targeted Oncology",
+      "time": "12/11 02:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "SABCS에서 Mabwell의 넥틴-4 ADC 불룸타투그 푸베도틴이 ADC 경험 삼중음성 유방암(n=44)에서 1.25/1.5 mg/kg 용량별 ORR 27.3%/50.0%. 이자브렌+토리팔리맙 1차 TNBC ORR 73.2%, 무진행생존 중앙값 11.3개월. KEYNOTE-522 T2N0 하위군 7년 EFS 85.2% vs 72.2%(HR 0.51).",
+      "tickers": [
+        {
+          "name": "Merck",
+          "market": "US",
+          "code": "MRK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "ADC 내성 이후 다른 표적 ADC로 순차 치료하는 데이터가 쌓이며 ADC 플랫폼 경쟁이 심화. 키트루다 수술 전후 요법의 장기 데이터는 머크 유방암 매출 방어 요인.",
+      "signals": {
+        "event": "SABCS 학회 발표",
+        "indication": "유방암 / ADC·면역항암"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "셀덱스, 2억5000만달러 규모 보통주 공모가 확정",
+      "url": "https://www.biospace.com/press-releases/celldex-announces-pricing-of-250-million-underwritten-offering-of-common-stock",
+      "source": "BioSpace",
+      "time": "12/10 21:53",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "셀덱스가 보통주 895만주를 주당 28.00달러에 공모해 총 2억5060만달러를 조달. 만성 자발성 두드러기 치료제 바르졸볼리맙의 미국 출시 준비 자금으로 사용 예정.",
+      "tickers": [
+        {
+          "name": "Celldex Therapeutics",
+          "market": "US",
+          "code": "CLDX",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "출시 자금 확보로 상업화 리스크는 줄지만 단기 희석 부담이 공존.",
+      "signals": {
+        "indication": "만성 자발성 두드러기 / KIT 항체"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "애브비·레이턴트랩스, 신약 설계 AI 파트너십 발표",
+      "url": "https://www.stocktitan.net/news/ABBV/abb-vie-and-latent-labs-announce-ai-partnership-to-advance-design-of-ant25rob6opi.html",
+      "source": "StockTitan",
+      "time": "12/10 22:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "애브비가 알파폴드2 공동개발자들이 설립한 레이턴트랩스와 AI 파트너십을 체결. 레이턴트랩스는 면역·신경·종양 분야에서 애브비 전용 de novo 바이오의약품 설계 모델을 구축. 재무 조건은 비공개.",
+      "tickers": [
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "빅파마의 AI 신약설계 내재화 흐름의 연장선. 조건 비공개로 단기 실적 영향은 제한적.",
+      "signals": {
+        "indication": "AI 기반 바이오의약품 설계"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "노보 노디스크·美 NIH, 롱코비드 대상 세마글루타이드 연구 착수",
+      "url": "https://cp24.com/news/world/2026/12/10/novo-nordisk-and-us-nih-to-study-semaglutide-for-long-covid",
+      "source": "Reuters(CP24)",
+      "time": "12/11 03:26",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "summary": "노보 노디스크와 미국 NIH가 RECOVER 프로그램에서 롱코비드 대상 세마글루타이드 중기 임상을 진행. 성인·청소년 최대 774명이 6개월간 약물 또는 위약을 투여받으며 전체 기간은 약 2년.",
+      "tickers": [
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "GLP-1 적응증 확장 시도의 하나로 장기 옵션 성격. 결과까지 약 2년이 걸려 단기 주가 영향은 크지 않음.",
+      "signals": {
+        "stage": "2상",
+        "indication": "롱코비드 / GLP-1"
+      }
+    },
+    {
+      "category": "others",
+      "title": "알리고스·알루미스, 핵심 자산 중심 재편 위해 인력 감축",
+      "url": "https://www.fiercebiotech.com/biotech/aligos-alumis-lay-employees-refocus-pipelines-most-prized-assets",
+      "source": "Fierce Biotech",
+      "time": "12/10 18:42",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "알리고스는 CSO를 포함한 인력 약 60%를 감축하고 B형간염에 집중(현금 3110만달러, 2b상 결과 2027년 3분기). 알루미스는 TYK2 억제제 엔부듀시티닙 건선 NDA 제출 후 인력 약 3분의 1을 줄이고 CLE·쇼그렌 개발을 중단(현금 4억3130만달러).",
+      "tickers": [],
+      "insight": "자금 여력에 따라 파이프라인을 압축하는 중소 바이오 구조조정이 이어짐. 알루미스는 NDA 심사가 다음 촉매."
+    }
+  ]
+}
