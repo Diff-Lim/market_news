@@ -761,5 +761,183 @@
         "demand_driver": "AI 에이전트 트래픽·PQC 전환"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-11T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "373220",
+        "name": "LG에너지솔루션",
+        "date": "2026-12-08",
+        "title": "[기재정정]생산중단",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800200",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "PANW",
+        "name": "Palo Alto Networks",
+        "date": "2026-12-10",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/d141289d8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AVGO",
+        "name": "Broadcom",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "S",
+        "name": "SentinelOne",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000067/s-20261203.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:064400": {
+        "symbol": "064400.KS",
+        "close": 95400.0,
+        "change_pct": 3.58,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 340000.0,
+        "change_pct": 2.26,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 155000.0,
+        "change_pct": 4.03,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:023530": {
+        "symbol": "023530.KS",
+        "close": 82400.0,
+        "change_pct": -0.36,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:216050": {
+        "symbol": "216050.KS",
+        "close": 5870.0,
+        "change_pct": 1.73,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 67400.0,
+        "change_pct": 5.64,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:000810": {
+        "symbol": "000810.KS",
+        "close": 568000.0,
+        "change_pct": -0.18,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 72100.0,
+        "change_pct": 7.77,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:158430": {
+        "symbol": "158430.KS",
+        "close": 9680.0,
+        "change_pct": 5.56,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:018260": {
+        "symbol": "018260.KS",
+        "close": 294000.0,
+        "change_pct": 5.76,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 171.39,
+        "change_pct": -2.51,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 439.12,
+        "change_pct": -3.67,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "GLOBAL:REL.L": {
+        "symbol": "REL.L",
+        "close": 3275.0,
+        "change_pct": -1.71,
+        "currency": "GBp",
+        "date": "12/10"
+      },
+      "GLOBAL:NESN.SW": {
+        "symbol": "NESN.SW",
+        "close": 86.37,
+        "change_pct": -0.56,
+        "currency": "CHF",
+        "date": "12/10"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 234.57,
+        "change_pct": -4.79,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 322.66,
+        "change_pct": 1.99,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:S": {
+        "symbol": "S",
+        "close": 31.92,
+        "change_pct": -0.59,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:SAIC": {
+        "symbol": "SAIC",
+        "close": 164.67,
+        "change_pct": 1.29,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 262.33,
+        "change_pct": -4.63,
+        "currency": "USD",
+        "date": "12/10"
+      }
+    },
+    "quotes_as_of": "12/10",
+    "notes": []
+  }
 }
