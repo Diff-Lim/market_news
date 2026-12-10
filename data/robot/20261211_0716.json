@@ -1,0 +1,719 @@
+{
+  "published_at": "2026-12-11T07:16",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "CASRAI",
+    "Investing.com",
+    "Robotics & Automation News",
+    "Tech Startups",
+    "Tech.eu",
+    "TechNode China",
+    "TokenPost",
+    "ㅍㅍㅅㅅ",
+    "글로벌이코노믹",
+    "뉴스핌",
+    "로봇신문",
+    "와이드경제",
+    "이투데이",
+    "재경일보",
+    "핀포인트뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "삼성 휴머노이드 손·관절 부품 기대 → 삼현 +24.7%, 한국피아이엠 +20.8% 급등(수주 확인 전)",
+    "美 NDAA, 중국산 로봇 조달금지 AMR·AGV까지 확대 → 국내 로봇·부품주 중장기 수혜 논리",
+    "티로보틱스, 포드에너지향 133억원(매출 30%) AGV 수주 → 실제 수주 확인된 물류로봇",
+    "소프트뱅크 계열 SYM 블록딜·美 증시 -3% → 심보틱·테라다인 7%대 급락",
+    "엔비디아 -5.46%, 로봇 칩(Jetson) 수출통제 확대 논의 → 로봇 플랫폼 규제 리스크"
+  ],
+  "market_snapshot": [
+    {
+      "label": "KOSPI (12/10)",
+      "value": "5,351.09 (+1.71%)",
+      "source": "마켓타임스",
+      "url": "https://markettimes.co.kr/2026/12/10/krx-%EB%A7%88%EA%B0%90-12%EC%9B%94-10%EC%9D%BC-%EC%BD%94%EC%8A%A4%ED%94%BC-5350%EC%84%A0-%ED%9A%8C%EB%B3%B5-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%9B%88%ED%92%8D%EC%97%90-171-%EC%83%81%EC%8A%B9/"
+    },
+    {
+      "label": "KOSDAQ (12/10)",
+      "value": "733.78 (+1.26%)",
+      "source": "마켓타임스",
+      "url": "https://markettimes.co.kr/2026/12/10/krx-%EB%A7%88%EA%B0%90-12%EC%9B%94-10%EC%9D%BC-%EC%BD%94%EC%8A%A4%ED%94%BC-5350%EC%84%A0-%ED%9A%8C%EB%B3%B5-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%9B%88%ED%92%8D%EC%97%90-171-%EC%83%81%EC%8A%B9/"
+    },
+    {
+      "label": "나스닥 (12/10)",
+      "value": "23,334.34 (-3.03%)",
+      "source": "AP via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+    },
+    {
+      "label": "필라델피아 반도체지수 (12/10)",
+      "value": "8,794.95 (-4.69%)",
+      "source": "서울경제",
+      "url": "https://www.sedaily.com/article/20125455"
+    },
+    {
+      "label": "NVDA 종가 (12/10)",
+      "value": "$125.57 (-5.46%)",
+      "source": "재경일보",
+      "url": "https://news.jkn.co.kr/editions/english/post/1157374"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "12/10 -5.46%(125.57달러). 황 CEO 청문회·10-Q 수출통제 벌금 가능성 부담. 하원 로봇 청문회에서 Jetson·Isaac 등 로봇 플랫폼 통제 공백 지적, 노블머신즈 제조 파트너로 언급.",
+      "article_urls": [
+        "https://news.jkn.co.kr/editions/english/post/1157374",
+        "https://casrai.org/news/house-robotics-hearing-nvidia-unitree-export-controls-december-2026",
+        "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-11",
+      "event": "액트로 무상증자 신주배정 기준일",
+      "tickers": [
+        "290740"
+      ],
+      "source_url": "https://www.widedaily.com/news/articleView.html?idxno=306098"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "Agility Robotics 사업 현황 컨퍼런스콜(16:30 ET, 한국 12/17 06:30)",
+      "tickers": [
+        "AGLT"
+      ],
+      "source_url": "https://globenewswire.com/news-release/2026/12/07/3416163/0/en/agility-to-host-business-update-call-on-december-16-2026.html"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "중국 보행·바퀴형 로봇, 관절·다지 손·소프트웨어 수출허가제 시행",
+      "tickers": [
+        "9880.HK"
+      ],
+      "source_url": "https://www.irobotnews.com/news/articleView.html?idxno=50045"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "117730",
+      "name": "티로보틱스",
+      "date": "2026-12-10",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900192"
+    }
+  ],
+  "articles": [
+    {
+      "category": "humanoid",
+      "title": "삼성 휴머노이드 손가락 부품 공급사는?…로봇 테마주 '불기둥' [종목+]",
+      "url": "https://www.hankyung.com/article/2026121024386",
+      "source": "한국경제",
+      "time": "12/11 06:30",
+      "region": "KR",
+      "summary": "12/10 삼현 +24.70%(83,300원), 한국피아이엠 +20.82%(70,800원) 마감. 삼성 첫 휴머노이드는 CES 2027 공개 예정으로 손 하나에 모터 약 20개가 들어가며, 초소형 감속기 국내 공급처가 부족하다는 분석. iM은 에스피지 목표가 17만원·한국피아이엠 8.5만원 제시.",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼현",
+          "market": "KR",
+          "code": "437730",
+          "effect": "positive"
+        },
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "positive"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        }
+      ],
+      "insight": "삼성 휴머노이드 손·관절용 초소형 감속기·모터 공급사 기대가 주가를 이끄는 단계. 실제 공급 계약 공시 전이라 변동성 큼.",
+      "signals": {
+        "segment": "휴머노이드·부품",
+        "component": "초소형 감속기, 손가락 모터(손당 약 20개)",
+        "customer": "삼성전자(공급사 미확정)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "미국, 중국산 로봇 규제 휴머노이드 넘어 AMR·AGV까지 확대",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50045",
+      "source": "로봇신문",
+      "time": "12/10 12:07",
+      "region": "US",
+      "summary": "12/8 공개된 FY2027 NDAA 통합안이 중국·러시아·이란·북한산 지상로봇의 국방부 조달을 금지하고 범위를 휴머노이드·4족·AMR·AGV로 확대. 유니트리 등 6개사는 1년 내 안보 위험 평가 대상. 12월 법안 확정 시 2027년 12월부터 금지. 중국의 로봇 관절 수출허가제는 12/29 시행.",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미·중 로봇 공급망 분리가 법제화 단계로 진입. 상·하원 표결과 서명이 남아 있지만 한국 완제품·부품사의 대미 대체 수요 근거가 생김.",
+      "signals": {
+        "segment": "휴머노이드·물류(AMR/AGV)",
+        "customer": "미 국방부 조달 시장"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "티로보틱스, 美 ESS 시장서 잇단 대규모 수주…포드에너지향 누적 수주액 약 360억원",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50051",
+      "source": "로봇신문",
+      "time": "12/10 16:46",
+      "region": "KR",
+      "summary": "티로보틱스가 Ford Energy Battery LLC와 AGV 포크리프트 공급계약(132.9억원, 2025년 매출의 30.33%, 2026.12.10~2028.12.10)을 공시. 6월 이후 포드에너지향 4번째 계약으로 누적 약 360억원이며 일부는 미국 현지 생산. 12/10 주가 +5.82% 마감.",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "티로보틱스",
+          "market": "KR",
+          "code": "117730",
+          "effect": "positive"
+        }
+      ],
+      "insight": "단일 계약이 연매출의 30%로 실제 수주가 확인된 물류로봇 사례. 미국 ESS 공장 증설에 따른 반복 수주 여부가 관전 포인트.",
+      "signals": {
+        "segment": "물류",
+        "customer": "Ford Energy Battery(누적 약 360억원)",
+        "mass_production": "2026.12~2028.12 납품, 일부 미국 생산"
+      }
+    },
+    {
+      "category": "market",
+      "title": "심보틱 주가는 왜 오늘 하락하나 (Why is Symbotic stock sliding today?)",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-symbotic-stock-sliding-today-93CH-5080058",
+      "source": "Investing.com",
+      "time": "12/11 02:34",
+      "region": "US",
+      "summary": "소프트뱅크그룹 계열사가 SYM 850만주(약 2.84억달러)를 주당 33.45달러(전일 종가 대비 약 6% 할인)에 블록딜로 매각. 장중 약 7.8% 하락한 32.82달러. 이사 2명의 소량 매도도 있었고, UBS의 투자의견 상향(중립, 목표가 45달러)은 매물 압력에 묻힘.",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Symbotic",
+          "market": "US",
+          "code": "SYM",
+          "effect": "negative"
+        },
+        {
+          "name": "SoftBank Group",
+          "market": "GLOBAL",
+          "code": "9984.T",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "최대주주 측 블록딜은 오버행 우려로 단기 수급 악재. 펀더멘털 변화보다 지분 매각 이슈라는 점은 구분해 볼 필요.",
+      "signals": {
+        "segment": "물류"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"로봇 붐은 온다\"…내년 CES 앞두고 국내 로봇·부품주 주목",
+      "url": "https://www.etoday.co.kr/news/view/2659499",
+      "source": "이투데이",
+      "time": "12/11 06:00",
+      "region": "KR",
+      "summary": "12/10 레인보우로보틱스 +3.97%(55만원), 에스피지 +6.64%(10.92만원), 네오오토 +15.00%, 로보티즈 -0.70%. iM 목표가 레인보우 68만원·로보티즈 37.5만원. KB는 CES 2027에 휴머노이드 밸류체인 112개사 참가, 보스턴다이나믹스는 2027년 국내 공급사 발주를 시작할 계획이라고 분석.",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "neutral"
+        },
+        {
+          "name": "네오오토",
+          "market": "KR",
+          "code": "212560",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CES 2027(1/6~9)까지 이벤트 기대가 로봇주 수급을 지배. 보스턴다이나믹스의 국내 발주 시점이 부품주 실적 전환 시점.",
+      "signals": {
+        "segment": "휴머노이드·부품",
+        "customer": "보스턴다이나믹스 2027년 국내 발주 계획"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[모닝 리포트] 에스피지, 레인보우로보틱스 수혜…\"목표주가 17만원\"",
+      "url": "https://www.newspim.com/news/view/20261210000117",
+      "source": "뉴스핌",
+      "time": "12/10 08:38",
+      "region": "KR",
+      "summary": "iM증권이 에스피지 목표가를 16만→17만원으로 상향(밸류 방식 P/E→P/S). 3Q26 매출 825억원(-1.9%), 영업이익 34.3억원(-30.5%). 로봇 감속기·액추에이터 매출은 4Q26 35억원에서 2027년 190억원으로 전망. 레인보우 RB-Y1에 하모닉 감속기 20개·유성 감속기 2개 탑재.",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "본업 이익은 감소 중이고 로봇 매출 비중은 아직 작아 P/S로 밸류를 바꾼 점이 핵심. 2027년 로봇 매출 190억원 달성 여부가 검증 포인트.",
+      "signals": {
+        "segment": "부품",
+        "component": "하모닉·유성 감속기, 액추에이터",
+        "customer": "레인보우로보틱스 RB-Y1"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "[특징주] 레인보우로보틱스, 삼성전자와 로봇 분담 기대.. '강세'",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/20261210094009240244093b5d4e_1",
+      "source": "글로벌이코노믹",
+      "time": "12/10 09:47",
+      "region": "KR",
+      "summary": "레인보우로보틱스가 장중 56.7만원(+7.18%)까지 상승(종가 +3.97%). iM증권은 레인보우가 R&D·초기 공급, 삼성이 상용화·양산을 맡는 '투트랙' 구조로 삼성 자체 휴머노이드가 레인보우 사업 축소를 뜻하지 않는다고 분석.",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "삼성 자체 휴머노이드 발표가 레인보우 잠식 우려로 번지는 것을 차단하는 논리. 실제 역할 분담은 CES 2027 공개 내용에서 확인 필요.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "삼성전자(3Q 삼성 관련 매출 61.2억원, 이투데이)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "DS투자증권 \"미국, 중국산 로봇 퇴출 본격화…레인보우로보틱스·두산로보틱스 기회 잡나\"",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513064",
+      "source": "핀포인트뉴스",
+      "time": "12/10 16:41",
+      "region": "KR",
+      "summary": "DS투자증권은 미국 NDAA 통합안의 중국산 로봇 조달 금지 확대로 레인보우로보틱스·두산로보틱스·로보티즈·뉴로메카와 보스턴다이나믹스(현대차그룹)를 수혜 후보로 제시. 목표가 제시는 없고, 상·하원 표결과 대통령 서명이 남았으며 민간 판매를 즉시 금지하는 것은 아님.",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "positive"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        },
+        {
+          "name": "뉴로메카",
+          "market": "KR",
+          "code": "348340",
+          "effect": "positive"
+        }
+      ],
+      "insight": "정책 수혜 논리는 국방 조달 시장에서 출발해 민간으로 번지기까지 시간이 걸림. 단기 테마보다 2027년 시행 일정에 맞춘 중장기 관점.",
+      "signals": {
+        "segment": "휴머노이드·협동"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[오늘의 특징주] 코오롱티슈진 상한가…1000억 증자·한국피아이엠 로봇사업 기대",
+      "url": "https://ppss.kr/news/articleView.html?idxno=325976",
+      "source": "ㅍㅍㅅㅅ",
+      "time": "12/10 18:35",
+      "region": "KR",
+      "summary": "한국피아이엠은 iM증권 매수·목표가 8.5만원 신규 제시에 +20.82%. 4월 8mm 휴머노이드 감속기 시제품을 제작. 삼현은 북미 휴머노이드 업체에 양산용 시제품 관절모듈을 이달 출하할 계획(2027년 1분기에서 앞당김)으로 +24.70%, 창원 2공장에 약 4천억원 투자 계획.",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "positive"
+        },
+        {
+          "name": "삼현",
+          "market": "KR",
+          "code": "437730",
+          "effect": "positive"
+        }
+      ],
+      "insight": "삼현의 북미 고객향 관절모듈 출하는 시연이 아닌 공급 단계 진입 신호. 한국피아이엠은 시제품·추정치 단계라 기대 선반영 폭에 유의.",
+      "signals": {
+        "segment": "부품",
+        "component": "8mm 초소형 감속기, 관절모듈",
+        "customer": "북미 휴머노이드 업체(삼현)",
+        "mass_production": "삼현 시제품 12월 출하"
+      }
+    },
+    {
+      "category": "market",
+      "title": "테라다인, 미 증시 약세 속 7% 넘게 하락 (Teradyne Shares Fall More Than 7% as U.S. Markets Weaken)",
+      "url": "https://www.tokenpost.com/news/investing/72422",
+      "source": "TokenPost",
+      "time": "12/11 06:40",
+      "region": "US",
+      "summary": "협동로봇 유니버설로봇을 보유한 테라다인(TER)이 12/10 17.22달러 내린 211.44달러로 마감(-7% 이상). 기사는 개별 악재 없이 S&P500 ETF 약 -3%, 기술주 ETF -3% 등 시장 전반 약세를 원인으로 지목.",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Teradyne",
+          "market": "US",
+          "code": "TER",
+          "effect": "negative"
+        }
+      ],
+      "insight": "개별 이슈 없는 매크로 매도. 금리 인상 재개 우려 속 고밸류 로봇·자동화주의 베타가 크게 나타남.",
+      "signals": {
+        "segment": "산업/협동"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "미 하원 로봇 청문회, 엔비디아-유니트리 관계와 칩 통제 공백 지적 (House robotics hearing questions Nvidia-Unitree ties and gaps in chip controls)",
+      "url": "https://casrai.org/news/house-robotics-hearing-nvidia-unitree-export-controls-december-2026",
+      "source": "CASRAI",
+      "time": "12/11 03:30",
+      "region": "US",
+      "summary": "12/9 하원 외교위 소위 청문회에서 엔비디아 Isaac GR00T 레퍼런스 휴머노이드가 유니트리 H2 Plus·Sharpa 손·Jetson Thor 조합이라는 점이 지적됨. 증인은 현행 통제가 데이터센터 칩만 다루고 Jetson 등 엣지 프로세서·로봇 소프트웨어는 빠져 있다고 주장. 중국 로봇 수출허가제는 12/29 시행.",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "엔비디아 로봇 플랫폼(Jetson·Isaac)이 수출통제 대상으로 확대될 수 있는 규제 리스크. 중국 하드웨어 의존 레퍼런스 설계도 정치적 부담.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "Jetson Thor, Isaac GR00T(로봇 AI 플랫폼)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아, 젠슨 황 하원 청문회서 해외판매 방식 개편 설명 후 5.5% 하락",
+      "url": "https://news.jkn.co.kr/editions/english/post/1157374",
+      "source": "재경일보",
+      "time": "12/11 06:49",
+      "region": "US",
+      "summary": "NVDA가 12/10 125.57달러(-5.46%)로 마감, 52주 고점(243.37달러) 대비 48.4% 낮음. 황 CEO는 비공개 청문회에서 해외 지역 클라우드에 칩을 직접 팔지 않고 시스템을 소유한 채 공급하는 방식으로 바꾸겠다고 설명. 가트너는 50~70억달러 매출 영향 추정, 10-Q는 수출통제 벌금 가능성을 언급.",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "로봇 플랫폼 기대보다 지배구조·수출통제 리스크가 주가를 좌우하는 국면. 로봇 테마 내 엔비디아 비중 높은 ETF에도 부담.",
+      "signals": {
+        "component": "로봇 AI 플랫폼(GR00T·Jetson)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[특징주] 한라캐스트, 탈중국 로봇 공급망 수혜·3분기 매출 성장에 13%대 급등",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306078",
+      "source": "와이드경제",
+      "time": "12/10 10:49",
+      "region": "KR",
+      "summary": "한라캐스트가 장중 최고 +18.46%까지 오르며 탈중국 로봇 공급망 수혜 기대가 부각(종가 +18.95%, 마켓타임스). 3분기 누적 매출 1,427억원(+24%), 시가총액 약 5,059억원.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한라캐스트",
+          "market": "KR",
+          "code": "125490",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미·중 로봇 규제 뉴스에 연동된 테마성 급등. 로봇향 수주 확인 전까지는 이벤트성으로 봐야 함.",
+      "signals": {
+        "segment": "부품"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "[특징주] 해성에어로보틱스, 고정밀 사이클로이드 감속기 기술력 부각되며 강세",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306099",
+      "source": "와이드경제",
+      "time": "12/10 13:28",
+      "region": "KR",
+      "summary": "해성에어로보틱스가 장중 25% 넘게 오른 뒤 +13%대 거래(종가 +12.39%), 3거래일 연속 상승. 시가총액 593억원. 당일 신규 공시는 없고, 12/9 소액주주 소송 등 지배구조 이슈가 보도됨.",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "해성에어로보틱스",
+          "market": "KR",
+          "code": "059270",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "소형주 감속기 테마 순환매. 지배구조 분쟁이 겹쳐 변동성 리스크가 큼.",
+      "signals": {
+        "segment": "부품",
+        "component": "사이클로이드 감속기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[특징주] 액트로, 자율주행·휴머노이드 자동화 설비 투자 부각되며 매수세 유입",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306098",
+      "source": "와이드경제",
+      "time": "12/10 13:27",
+      "region": "KR",
+      "summary": "액트로가 장중 +15.98%(5,770원)까지 상승(종가 +9.15%). 12/10 무상증자 권리락 기준가가 4,975원으로 조정돼 상승분 일부는 권리락 착시일 수 있으며, 신규 계약은 없음. 신주배정 기준일은 12/11.",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "액트로",
+          "market": "KR",
+          "code": "290740",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "무상증자 권리락 효과가 섞인 상승으로 로봇 사업 실체 변화는 아님.",
+      "signals": {
+        "segment": "부품"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "로봇 운영에서 물류 시스템 구축까지…클로봇의 승부수 통할까",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513143",
+      "source": "핀포인트뉴스",
+      "time": "12/10 19:10",
+      "region": "KR",
+      "summary": "클로봇이 물류자동화 기업 DLS 지분 100%를 667억원에 인수(8/31 완료)하고 주당 20,600원 유상증자로 1,132억원을 조달. 3분기 말 영업권 540억원, 태국 관련 충당부채 499억원. 미래에셋 12/10 리포트는 의견·목표가 미제시.",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "클로봇",
+          "market": "KR",
+          "code": "466100",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "로봇 소프트웨어에서 물류 시스템 통합으로 확장했지만 영업권·충당부채가 커 인수 효과 검증이 필요.",
+      "signals": {
+        "segment": "물류·서비스"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "노블머신즈, 산업용 휴머노이드 Moby 사전주문 개시 (Noble Machines opens pre-orders for Moby industrial humanoid robot)",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/",
+      "source": "Robotics & Automation News",
+      "time": "12/11 06:23",
+      "region": "GLOBAL",
+      "summary": "건설·물류·제조용 휴머노이드 Moby 사전주문을 시작, 2027년 2분기 출하 예정. 파나소닉·리코·시미즈 등이 전략적 투자자로 합류(금액 비공개). 제조 파트너는 셰플러·ADLINK·엔비디아이며 CES 2027 셰플러 부스에서 시연.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Ricoh",
+          "market": "GLOBAL",
+          "code": "7752.T",
+          "effect": "neutral"
+        },
+        {
+          "name": "Schaeffler",
+          "market": "GLOBAL",
+          "code": "SHA.DE",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "일본 대기업 CVC의 휴머노이드 투자가 이어지는 흐름. 셰플러는 액추에이터 공급 파트너로 부품 밸류체인 수혜 후보.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "2027년 2분기 출하 예정(사전주문)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "슬립로보틱스, 화물 상하차 자동화로 6천만달러 시리즈C 유치",
+      "url": "https://techstartups.com/2026/12/10/slip-robotics-raises-60m-in-series-c-to-automate-heavy-freight-movement-and-eliminate-forklifts/",
+      "source": "Tech Startups",
+      "time": "12/11 03:56",
+      "region": "US",
+      "summary": "트레일러 상하차 로봇 기업 슬립로보틱스가 6천만달러 시리즈C를 유치(누적 1.05억달러). 상차 시간을 45분에서 5분으로 줄인다고 밝혔으며, 2023년 이후 17억 파운드 이상 화물을 자율 운반. 고객사는 존디어·GE어플라이언스·닛산·발레오.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Deere",
+          "market": "US",
+          "code": "DE",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "물류 도크 자동화로 자본 유입이 지속. 포크리프트 대체 수요는 국내 물류로봇(AGV/AMR) 업체에도 우호적 흐름.",
+      "signals": {
+        "segment": "물류",
+        "customer": "존디어·GE어플라이언스·닛산·발레오"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "블랙포레스트랩스, 미믹 로보틱스를 억 달러대 규모에 인수",
+      "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
+      "source": "Tech.eu",
+      "time": "12/10 19:15",
+      "region": "GLOBAL",
+      "summary": "FLUX 이미지 모델 개발사 블랙포레스트랩스가 취리히의 mimic robotics(60여 명)를 '9자리 수(억 달러대)' 규모로 인수, 유럽 최대 로봇 스타트업 인수라고 밝힘. mimic의 월드-액션 모델은 아우디에서 시험·배치됨.",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "생성 AI 기업이 로봇 파운데이션 모델로 진입하는 사례. 피지컬 AI 인재·모델 확보 경쟁이 비상장 영역에서 가열.",
+      "signals": {
+        "segment": "산업/협동",
+        "component": "로봇 AI 모델(월드-액션 모델)",
+        "customer": "아우디"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "地平线发布HWM-0，让机器人从人类视频中学习操作 (호라이즌로보틱스, 인간 영상으로 로봇 조작 학습하는 HWM-0 공개)",
+      "url": "https://cn.technode.com/post/2026-12-10/horizon-hwm-0-robot-world-model/",
+      "source": "TechNode China",
+      "time": "12/10 15:58",
+      "region": "GLOBAL",
+      "summary": "호라이즌로보틱스가 약 10.7만 시간(1인칭 인간 영상 약 9.8만 시간, 실제 로봇 약 7천 시간, 시뮬레이션 약 2,200시간) 데이터로 학습한 임바디드 월드모델 HWM-0을 공개. 자체 기준 DROID 8개 실제 과제 평균 진척률 75.75%.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Horizon Robotics",
+          "market": "GLOBAL",
+          "code": "9660.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 자율주행 칩 업체가 로봇 파운데이션 모델로 확장. 성능은 자체 벤치마크라 외부 검증 전 참고 수준.",
+      "signals": {
+        "segment": "휴머노이드·산업",
+        "component": "로봇 AI 모델(월드모델)"
+      }
+    }
+  ]
+}
