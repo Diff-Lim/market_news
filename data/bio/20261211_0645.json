@@ -712,5 +712,220 @@
       "tickers": [],
       "insight": "자금 여력에 따라 파이프라인을 압축하는 중소 바이오 구조조정이 이어짐. 알루미스는 NDA 심사가 다음 촉매."
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-11T06:46+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "950160",
+        "name": "코오롱티슈진",
+        "date": "2026-12-09",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000047",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "347850",
+        "name": "디앤디파마텍",
+        "date": "2026-12-09",
+        "title": "투자판단관련주요경영사항              (경구용 비만치료제 기술이전 계약 해지청구권 행사 통지)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900388",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ACIU",
+        "name": "AC Immune",
+        "date": "2026-12-10",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326019074/dp258407_6k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "JNJ",
+        "name": "Johnson & Johnson",
+        "date": "2026-12-08",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "VYGR",
+        "name": "Voyager Therapeutics",
+        "date": "2026-12-10",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526492671/d70198d8k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:009420": {
+        "symbol": "009420.KS",
+        "close": 61700.0,
+        "change_pct": -8.05,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 64400.0,
+        "change_pct": -2.28,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:950160": {
+        "symbol": "950160.KQ",
+        "close": 13260.0,
+        "change_pct": 30.0,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:347850": {
+        "symbol": "347850.KS",
+        "close": 31950.0,
+        "change_pct": -14.8,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:176750": {
+        "symbol": "176750.KS",
+        "close": 7000.0,
+        "change_pct": 14.94,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:328130": {
+        "symbol": "328130.KS",
+        "close": 17080.0,
+        "change_pct": 8.44,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:456160": {
+        "symbol": "456160.KQ",
+        "close": 50800.0,
+        "change_pct": 1.7,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:087010": {
+        "symbol": "087010.KQ",
+        "close": 68300.0,
+        "change_pct": -2.01,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1460000.0,
+        "change_pct": 2.1,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 220500.0,
+        "change_pct": -0.68,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 473500.0,
+        "change_pct": 2.49,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 89100.0,
+        "change_pct": -1.55,
+        "currency": "KRW",
+        "date": "12/10"
+      },
+      "US:BMY": {
+        "symbol": "BMY",
+        "close": 61.0,
+        "change_pct": -2.17,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:ACIU": {
+        "symbol": "ACIU",
+        "close": 2.0,
+        "change_pct": -2.44,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:KNSA": {
+        "symbol": "KNSA",
+        "close": 101.17,
+        "change_pct": -8.77,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:VNDA": {
+        "symbol": "VNDA",
+        "close": 5.61,
+        "change_pct": 31.5,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:BHC": {
+        "symbol": "BHC",
+        "close": 8.46,
+        "change_pct": -7.74,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 257.19,
+        "change_pct": -3.52,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:VYGR": {
+        "symbol": "VYGR",
+        "close": 1.13,
+        "change_pct": -34.01,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 139.48,
+        "change_pct": -1.71,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:CLDX": {
+        "symbol": "CLDX",
+        "close": 28.06,
+        "change_pct": -0.21,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 293.04,
+        "change_pct": 0.51,
+        "currency": "USD",
+        "date": "12/10"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 40.57,
+        "change_pct": -2.26,
+        "currency": "USD",
+        "date": "12/10"
+      }
+    },
+    "quotes_as_of": "12/10",
+    "notes": []
+  }
 }
