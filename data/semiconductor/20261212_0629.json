@@ -1,0 +1,491 @@
+{
+  "published_at": "2026-12-12T06:29",
+  "industry": "semiconductor",
+  "title": "반도체 투자 브리핑",
+  "emoji": "💾",
+  "sources": [
+    "Benzinga",
+    "News On Japan",
+    "글로벌이코노믹",
+    "디지털데일리",
+    "서울신문",
+    "아시아경제",
+    "이데일리",
+    "핀포인트뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "12월 1~10일 반도체 수출 181억달러(+243.8%) 역대 최대 → 삼전·하이닉스 실적 근거",
+    "엔스케일 데이터센터 중단 충격에 코스피 -5.36%, 하이닉스 -8% → 소부장 동반 급락",
+    "밤사이 SOX +4.2% 반등, 브로드컴 +8%·마이크론 상승 → 국내 반도체 되돌림 기대",
+    "엔비디아 52주 최저·美 원격접속 허가제·동남아 출하 중단 → HBM 공급사 밸류 부담",
+    "12/17 마이크론 실적·12/18 일본은행 회의 → 다음 주 메모리주 방향 분기점"
+  ],
+  "market_snapshot": [
+    {
+      "label": "필라델피아 반도체지수(12/11, 잠정)",
+      "value": "9,167.84 (+4.24%)",
+      "source": "Nasdaq",
+      "url": "https://indexes.nasdaqomx.com/Index/History/SOX"
+    },
+    {
+      "label": "12월 1~10일 반도체 수출",
+      "value": "181억달러 (+243.8%)",
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026121109473609594"
+    },
+    {
+      "label": "코스피(12/11)",
+      "value": "5,064.32 (-5.36%)",
+      "source": "서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184"
+    },
+    {
+      "label": "SK하이닉스(12/11)",
+      "value": "1,165,000원 (-8.12%)",
+      "source": "서울신문",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "수출 호조에도 -5.89%, 외국인 9262억 순매도",
+      "article_urls": [
+        "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184",
+        "https://www.g-enews.com/article/Economy/2026/12/202612111609344512923c501012_1"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "-8.12% 급락, 말레이시아 후공정 거점 추진, 디아이티 장비 478.8억 발주",
+      "article_urls": [
+        "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184",
+        "https://view.asiae.co.kr/article/2026121110024001116",
+        "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02505926645677536"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "52주 최저(125.57달러) 경신, 美 원격접속 사전허가·동남아 출하 중단",
+      "article_urls": [
+        "https://benzinga.com/markets/prediction-markets/26/12/64089526/nvidia-polymarket-ai-bubble-burst",
+        "https://ddaily.co.kr/page/view/2026121108442286846"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "한미반도체 등 HBM 장비주 -8% 내외 급락",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026121137566"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-17",
+      "event": "마이크론 FY27 1분기 실적(미국 장 마감 후, 한국 12/18 오전)",
+      "tickers": [
+        "MU"
+      ],
+      "source_url": "https://invezz.com/news/2026/12/11/why-is-micron-stock-rallying-on-friday/"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "일본은행 금융정책회의 결과(12/17~18, 인상 전망)",
+      "tickers": [
+        "8035.T",
+        "6857.T"
+      ],
+      "source_url": "https://newsonjapan.com/article/151698.php"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "올해 누적수출 1조895억달러…전년比 65%↑(상보)",
+      "url": "https://view.asiae.co.kr/article/2026121109473609594",
+      "summary": "관세청 12월 1~10일 수출 377억달러(+83.4%)로 같은 기간 역대 최대. 반도체 181억달러(+243.8%)로 역대 최대, 수출 비중 48.1%(+22.4%p). 연초~12/10 누적 수출 1조895억달러(+65.0%).",
+      "source": "아시아경제",
+      "time": "12/11 09:47",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "주가 급락과 별개로 메모리 출하·가격은 여전히 강하다는 선행지표. 4분기 실적 가시성을 뒷받침함.",
+      "signals": {
+        "segment": "메모리",
+        "price": "12월 초순 반도체 수출 +243.8%"
+      }
+    },
+    {
+      "category": "market",
+      "title": "SK하이닉스 -8% '털썩'…코스피 5%대 급락 마감",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184",
+      "summary": "코스피 5064.32(-5.36%), 코스닥 707.88(-3.53%), 장 초반 매도 사이드카 발동. 삼성전자 175,900원(-5.89%), SK하이닉스 1,165,000원(-8.12%), SK스퀘어 -8.60%. 외국인 2조6909억, 기관 5391억 순매도.",
+      "source": "서울신문",
+      "time": "12/11 15:33",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK스퀘어",
+          "market": "KR",
+          "code": "402340",
+          "effect": "negative"
+        }
+      ],
+      "insight": "수출 호조에도 'AI 투자 자금난' 우려가 반도체 대형주를 끌어내림. 밤사이 SOX 반등이 월요일 되돌림 여부의 변수.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "자사주 매입·저가 매수도 역부족…외국인, 삼전·닉스 1.8조 '팔자'",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612111609344512923c501012_1",
+      "summary": "12/11 외국인은 삼성전자 9262억원, SK하이닉스 9371억원 순매도. 개인은 삼성전자 1조901억원, SK하이닉스 3919억원 순매수. 키움증권은 다음 주 오라클·마이크론 실적을 반등 계기로 거론.",
+      "source": "글로벌이코노믹",
+      "time": "12/11 16:43",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "외국인 매도가 두 종목에 집중됨. 12/17 마이크론 실적이 메모리 수급 심리의 다음 분기점.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "equipment",
+      "title": "엔스케일 데이터센터 중단 충격…삼성전자·SK하이닉스 직격탄",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513470",
+      "summary": "엔스케일이 앤트로픽용 미국 데이터센터 공사를 중단하고 텍사스 AI 사업 18건이 감사를 받게 됨. 장비주 주성엔지니어링 -9.33%, 이오테크닉스 -8.51%, 리노공업 -7.02%, 원익IPS -4.51%.",
+      "source": "핀포인트뉴스",
+      "time": "12/11 16:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "주성엔지니어링",
+          "market": "KR",
+          "code": "036930",
+          "effect": "negative"
+        },
+        {
+          "name": "이오테크닉스",
+          "market": "KR",
+          "code": "039030",
+          "effect": "negative"
+        },
+        {
+          "name": "리노공업",
+          "market": "KR",
+          "code": "058470",
+          "effect": "negative"
+        },
+        {
+          "name": "원익IPS",
+          "market": "KR",
+          "code": "240810",
+          "effect": "negative"
+        }
+      ],
+      "insight": "네오클라우드 자금 경색이 고객 CAPEX 축소로 번질지가 장비·부품주 밸류에이션의 핵심 변수.",
+      "signals": {
+        "segment": "장비",
+        "capacity": "美 데이터센터 공사 중단(엔스케일)"
+      }
+    },
+    {
+      "category": "equipment",
+      "title": "엔비디아 경고 현실로?…잘나가던 종목 줄줄이 날벼락",
+      "url": "https://www.hankyung.com/article/2026121137566",
+      "summary": "엔스케일은 웨스트버지니아 데이터센터 재개를 2027년 1분기 이후로 예상. 12/11 장 초반 한미반도체 -8.16%, 심텍 -8.11%, 대덕전자 -8.00%, 이수페타시스 -7.58%, 삼성전기 -7.28% 등 소부장주 급락.",
+      "source": "한국경제",
+      "time": "12/11 09:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미반도체",
+          "market": "KR",
+          "code": "042700",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전기",
+          "market": "KR",
+          "code": "009150",
+          "effect": "negative"
+        }
+      ],
+      "insight": "엔비디아 10-Q의 '고객 자금난' 경고가 실제 사례로 확인되며 HBM 장비·AI 기판주 프리미엄이 흔들림.",
+      "signals": {
+        "segment": "후공정/패키징"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "디아이티, SK하이닉스에 479억원 반도체 장비 공급…작년 매출의 44.4%",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02505926645677536",
+      "summary": "디아이티가 SK하이닉스와 478.8억원 규모 반도체 장비 단일판매·공급계약 공시. 지난해 연결 매출 1079억원의 44.37%, 계약기간 2026-12-10~2028-01-26.",
+      "source": "이데일리",
+      "time": "12/11 11:27",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "디아이티",
+          "market": "KR",
+          "code": "110990",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "매출 대비 44% 규모 수주로 실적 가시성 확대. 하이닉스 투자 집행이 지속되고 있다는 신호.",
+      "signals": {
+        "segment": "장비",
+        "capacity": "SK하이닉스 장비 발주 478.8억원"
+      }
+    },
+    {
+      "category": "foundry",
+      "title": "SK하이닉스, 말레이시아에 첫 메모리 후공정 거점 구축…공급망 다변화 박차(종합)",
+      "url": "https://view.asiae.co.kr/article/2026121110024001116",
+      "summary": "SK하이닉스가 이사회에서 말레이시아 범용 메모리 패키징·테스트·모듈 공장 건설을 승인한 것으로 알려짐. 부지·투자액·일정은 미정. 충칭이 낸드 패키징 물량 약 40%를 담당.",
+      "source": "아시아경제",
+      "time": "12/11 10:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중국 후공정 의존을 낮춰 지정학 리스크를 줄이는 조치. 투자 규모 확정 시 CAPEX 부담 확인 필요.",
+      "signals": {
+        "segment": "후공정/패키징",
+        "capacity": "말레이시아 후공정 공장 추진",
+        "trade": "중국 의존도 축소"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 수출 통제 강화에 중국 AI 업계 우회 총력…엔비디아 칩 암시장 30% 급등",
+      "url": "https://ddaily.co.kr/page/view/2026121108442286846",
+      "summary": "미 상무부가 해외 데이터센터 원격 접속에 사전 허가를 의무화(GB300 약 200개 이상 규모). 엔비디아는 동남아 4개국 서버 출하 중단. 중국 암시장 B300 서버 호가는 대당 270만달러로 5월보다 약 30% 상승.",
+      "source": "디지털데일리",
+      "time": "12/11 08:45",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "우회 수요 차단이 강화돼 엔비디아의 동남아·중국 관련 매출 불확실성이 커짐.",
+      "signals": {
+        "segment": "팹리스",
+        "trade": "원격접속 사전허가, 동남아 출하 중단"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "삼성 반도체 기술 빼돌려 SK하이닉스 납품·중국 진출 구상까지…대형 로펌 전 대표 구속기소",
+      "url": "https://www.ddaily.co.kr/page/view/2026121111411144891",
+      "summary": "삼성전자·세메스가 국산화한 OHT(무인이송시스템) 설계자료 유출 혐의로 개인 5명·법인 2곳 기소. 개발비 최소 3900억원, 유출 자료로 OHT 39대 제작.",
+      "source": "디지털데일리",
+      "time": "12/11 13:54",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "장비 국산화 기술 보호 이슈. 단기 주가 영향은 제한적.",
+      "signals": {
+        "segment": "장비"
+      }
+    },
+    {
+      "category": "market",
+      "title": "브로드컴 주가 11월 이후 최고…AI 붐에 매수세 지속",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64087721/broadcom-stock-hits-highest-level-since-november-as-ai-boom-keeps-buyers-coming-whats-going-on",
+      "summary": "12/11 AVGO +8.02%(348.55달러)로 11/19 이후 최고, 거래량 평소 2배 이상. FQ4 매출 354.4억달러, AI 반도체 매출 223억달러(+245%), FY27 AI 매출 전망 1250억달러. JP모건 목표가 600달러로 상향.",
+      "source": "Benzinga",
+      "time": "12/12 03:05",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "전날 급락 후 실적 확인된 AI 칩주로 매수 복귀. 월요일 국내 반도체주 반등 근거.",
+      "signals": {
+        "segment": "팹리스"
+      }
+    },
+    {
+      "category": "memory",
+      "title": "마이크론 주가가 금요일 급등하는 이유는?",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64068546/why-is-micron-stock-surging-friday",
+      "summary": "칩스법 보조금에 따른 자사주 매입 제한이 12/9 만료. 마이크론은 차량용 LPDDR6 인증 샘플을 처음 출하했다고 밝힘. 프리마켓 732달러(+3.1%). 멜리우스는 FY27 자사주 매입 약 910억달러 추정.",
+      "source": "Benzinga",
+      "time": "12/11 21:50",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "12/17 실적을 앞두고 자사주 매입이 하방을 지지. 메모리 동종주 심리에 긍정적.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아, 폴리마켓 'AI 버블' 베팅 발동까지 3% 남아",
+      "url": "https://benzinga.com/markets/prediction-markets/26/12/64089526/nvidia-polymarket-ai-bubble-burst",
+      "summary": "NVDA는 12/10 125.57달러(-5.5%)로 마감해 10/6 사상 최고 종가(239.24달러) 대비 약 48% 하락, 52주 최저 123.88달러 기록. 폴리마켓 'AI 버블 붕괴' 확률은 28%에서 66%로 상승.",
+      "source": "Benzinga",
+      "time": "12/12 03:32",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "엔비디아가 고점 대비 반토막에 근접. HBM 공급사 밸류에이션에 부담이 이어짐.",
+      "signals": {
+        "segment": "팹리스"
+      }
+    },
+    {
+      "category": "market",
+      "title": "닛케이, AI주 이탈에 금요일 5만8000선 붕괴",
+      "url": "https://newsonjapan.com/article/151698.php",
+      "summary": "닛케이지수 57,564.61(-3.76%) 마감. 어드밴테스트·도쿄일렉트론·소프트뱅크 등이 약 1,144포인트 하락을 주도, 키옥시아·이비덴·레조낙도 급락. 엔스케일 자금난, 엔화 약세, 일본은행 금리 인상 전망이 원인.",
+      "source": "News On Japan",
+      "time": "12/11 15:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Advantest",
+          "market": "GLOBAL",
+          "code": "6857.T",
+          "effect": "negative"
+        },
+        {
+          "name": "Tokyo Electron",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "일본 장비·테스트주도 동반 급락. 12/17~18 일본은행 회의가 추가 변수.",
+      "signals": {
+        "segment": "장비"
+      }
+    }
+  ]
+}
