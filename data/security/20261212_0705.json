@@ -1,0 +1,432 @@
+{
+  "published_at": "2026-12-12T07:05",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "BleepingComputer",
+    "SecurityWeek",
+    "The Record",
+    "데일리시큐",
+    "디지털데일리",
+    "보안뉴스",
+    "전자신문",
+    "지디넷코리아"
+  ],
+  "briefing": [
+    "Principal 공격 2주째 계좌 접근 제한·집단소송 → PFG 악재, 금융 복원력 수요",
+    "MS IIS 'NemesIIS' 3,247대 침해·추가 제로데이 → MSFT 신뢰 부담, EDR 수요",
+    "GitHub 고객 데이터 유출 확인 → MSFT 악재, 공급망 보안 수요 부각",
+    "금융위 2차 인증 의무·AI 보안점검 허용, 알뜰폰 모의해킹 → 국내 보안주 수요 기대",
+    "PQC 2031년 조기 전환 논의·IBM 양자 300억달러 목표 → 암호·인증주 장기 모멘텀"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-13",
+      "event": "CISA KEV 연방기관 패치 기한(MS IIS CVE-2026-105519)",
+      "tickers": [
+        "MSFT"
+      ],
+      "source_url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+    },
+    {
+      "date": "2026-12-13",
+      "event": "CISA KEV 연방기관 패치 기한(JetBrains TeamCity CVE-2026-136858)",
+      "tickers": [],
+      "source_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "CISA KEV 연방기관 패치 기한(Acronis Backup cPanel 플러그인)",
+      "tickers": [],
+      "source_url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "CISA KEV 연방기관 패치 기한(팔로알토 PAN-OS CVE-2026-0342)",
+      "tickers": [
+        "PANW"
+      ],
+      "source_url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "breach",
+      "title": "Principal, 사이버공격 여파로 수백만 고객 퇴직계좌 접근 제한 지속…집단소송 제기",
+      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "summary": "12/2 공격 탐지 후 12/3 고객용 시스템을 내린 Principal이 금요일 현재도 계좌 접근을 제한 중이며 완전 복구 일정은 미정. 수표 지급·일부 보험금 청구가 지연되고 있고 수요일 고객 집단소송이 제기됨. 고객 약 8,400만명, 운용자산 약 7,850억달러(원문 게시 시각 미표기, 12/11자).",
+      "source": "The Record",
+      "time": "12/12 00:00",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Principal Financial Group",
+          "market": "US",
+          "code": "PFG",
+          "effect": "negative"
+        }
+      ],
+      "insight": "장기화된 서비스 중단에 집단소송까지 겹쳐 PFG는 고객 이탈·소송·규제 비용 리스크. 금융권 복원력(백업·복구) 투자 수요 사례.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: Principal(PFG)",
+        "demand_driver": "금융권 사이버 복원력"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210159",
+      "summary": "IIS/.NET 취약점 'NemesIIS'(CVE-2026-142748, CVSS 9.8)가 12/9부터 악용돼 Hunt.io 집계 2,945개 조직 서버 3,247대가 침해(12/10 기준). 웹셸 설치, 클라우드 자격증명·machineKey 탈취에 Cynet은 Mallox 랜섬웨어 실행도 확인. MS는 별도 IIS 취약점(CVE-2026-105519)도 12/10 긴급 패치.",
+      "source": "데일리시큐",
+      "time": "12/11 09:23",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "패치 직후 대량 침해로 번지며 MS 서버 제품 신뢰도 이슈. 웹셸·자격증명 탈취 대응(EDR·클라우드 보안) 수요 자극 요인.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "벤더: Microsoft / 수혜: EDR·클라우드 보안",
+        "demand_driver": "긴급 패치·침해 대응"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "마이크로소프트, 또 다른 악용 IIS 취약점에 긴급 패치 배포",
+      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "summary": "IIS 경로 동등성 제로데이 CVE-2026-105519(CVSS 8.1)는 ASP.NET Forms 인증 등 특정 설정에서 원격코드실행 가능. Censys 기준 인터넷 노출 IIS 약 197만~200만대 중 약 7.25만대가 해당 설정. CISA가 KEV에 추가해 연방기관 패치 기한은 12/13. 사흘 새 세 번째 IIS 취약점.",
+      "source": "SecurityWeek",
+      "time": "12/11 17:56",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "연속된 IIS 제로데이로 MS 서버 스택 보안 부담이 부각. 단기 이벤트성이나 패치·취약점관리 수요 확대 신호.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "벤더: Microsoft"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "깃허브, 5월 사이버공격으로 고객 데이터 탈취 확인",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "summary": "GitHub이 엔터프라이즈 고객에게 통지 시작. 공격자는 내부 비공개 저장소 약 4,300개(초기 보고보다 약 500개 많음)와 일부 고객 계정관리·연락처 정보를 복사. 5/18 악성 Nx Console VS Code 확장 업데이트로 시작, TeamPCP가 주장. GHES 업데이트 서명키도 교체.",
+      "source": "SecurityWeek",
+      "time": "12/11 22:32",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "개발도구 공급망 공격이 고객 데이터 유출로 확대. 소프트웨어 공급망·코드 보안 수요 논거 강화.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: GitHub(MSFT)",
+        "demand_driver": "소프트웨어 공급망 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "라이언에어, 결제대행사 침해로 승객 50만명 정보 유출",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "summary": "제3자 결제대행사 APEXX가 12/3경 무단 접근을 당해 라이언에어 승객 약 50만명의 이름·연락처·예약번호가 노출. 라이언에어는 결제정보는 유출되지 않았다고 밝힘.",
+      "source": "BleepingComputer",
+      "time": "12/12 05:16",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Ryanair",
+          "market": "US",
+          "code": "RYAAY",
+          "effect": "negative"
+        }
+      ],
+      "insight": "결제정보 제외로 직접 손실은 제한적이나 EU GDPR 조사 가능성. 제3자(벤더) 리스크 관리 수요 사례.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: Ryanair",
+        "demand_driver": "서드파티 리스크 관리"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "CU도 털렸다…BGF리테일, 해킹으로 개인정보 497건 유출",
+      "url": "https://zdnet.co.kr/view/?no=20261211164553",
+      "summary": "BGF리테일 고객센터 시스템이 사이버공격을 받아 고객 497명의 이름(330건)·휴대폰번호(44건)·이메일(156건)이 유출. 12/2부터 유출 추정, 12/10 확인 후 KISA·개인정보위 신고 및 해당 시스템 중단. 포렌식 진행 중.",
+      "source": "지디넷코리아",
+      "time": "12/11 17:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "BGF리테일",
+          "market": "KR",
+          "code": "282330",
+          "effect": "negative"
+        }
+      ],
+      "insight": "유출 규모는 작아 주가 영향은 제한적이나, 유통 대기업까지 잇단 사고로 국내 기업 보안 투자 확대 분위기 강화.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: BGF리테일"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "한국예탁결제원, 해킹으로 주주 63명 개인정보 유출",
+      "url": "https://www.etnews.com/20261211000224",
+      "summary": "12/8 증권대행 웹사이트 해킹으로 주주 63명의 암호화된 실명번호·이름·주소가 유출. 계좌번호·배당내역은 유출되지 않았고 결제·주주권리 업무 영향 없음. 일시 폐쇄한 사이트는 다음 주 초 재개 예정.",
+      "source": "전자신문",
+      "time": "12/11 13:34",
+      "region": "KR",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "규모는 작지만 증시 인프라 기관까지 뚫리며 금융권 보안 규제 강화 명분 추가.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "금융 인프라 보안"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "전자금융·온투업체 40곳서 해킹 등 침해사고 47건…60억원 무단이체 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210186",
+      "summary": "9월 말 이후 약 2개월간 전자금융업체 35곳·온투업체 5곳에서 침해사고 47건, 회사자금 약 60억원 무단이체(관리자 계정 탈취 8건). 당국은 IP 화이트리스트·2차 인증 의무화, 금융보안원 24시간 무상 관제를 추진하고 내년 1분기까지 외부 AI 보안점검 허용을 위한 망분리 규제 완화 계획. AI 점검 시범사업에서 금융사 10곳 취약점 458건 발견.",
+      "source": "데일리시큐",
+      "time": "12/11 15:15",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "2차 인증 의무화·AI 보안점검 허용은 인증·관제·취약점 진단 수요로 연결될 수 있는 제도 변화.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "인증 의무화, 망분리 완화(AI 보안점검)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "알뜰폰 업계, KISA 모의해킹 받는다... 전수 체크리스트 점검도",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147952",
+      "summary": "알뜰폰 개인정보 유출이 잇따르자 과기정통부가 12/11 KISA·알뜰통신사업자협회·주요 21개사와 긴급점검 회의. 연내 KISA 모의해킹·민관 합동점검, 전 사업자 자체점검 체크리스트 배포, 보안 인력·투자·관리체계 조사 예정. 가입자 1,000만명 이상.",
+      "source": "보안뉴스",
+      "time": "12/11 17:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "통신 하위 사업자까지 점검 확대로 모의해킹·보안 컨설팅 수요 증가 여지.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "정부 합동점검·모의해킹"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "AI전략위 \"AI발 암호체계 위협 긴급 진단\"…양자내성암호 전환 가속 논의",
+      "url": "https://www.ddaily.co.kr/page/view/2026121109382681911",
+      "summary": "국가인공지능전략위원회가 12/11 과기정통부·국정원·개인정보위·금융위·KISA·ETRI 등과 세미나 개최. 핵심 시스템 PQC 전환 목표는 지난달 2035년에서 2031년으로 앞당겨졌으며, 분야별 우선순위와 사이버 복원력 TF 운영을 논의.",
+      "source": "디지털데일리",
+      "time": "12/11 17:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "PQC 전환 시계가 4년 당겨지며 국내 암호·인증 기업에 중장기 정책 모멘텀. 구체 예산은 아직 미확인.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "양자내성암호(PQC) 전환"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210164",
+      "summary": "사이게임즈가 12/10 게임 이용 데이터 유출을 공지하고 우마무스메·그랑블루판타지 등 5종 인프라를 AWS로 이전하기로 함. 테코러스는 이메일 발송(MMDS)과 일부 호스팅 모니터링을 중단했고, 최초 경로 외 추가 무단 접근도 확인.",
+      "source": "데일리시큐",
+      "time": "12/11 10:24",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NHN",
+          "market": "KR",
+          "code": "181710",
+          "effect": "negative"
+        }
+      ],
+      "insight": "고객사의 타 클라우드 이전이 현실화돼 NHN 클라우드 사업의 고객 이탈 리스크가 구체화.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: NHN(일본 계열사)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "IBM, 암호 현대화 압력 속 300억달러 양자 사업 겨냥",
+      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "summary": "IBM은 10년 내 연 300억달러 양자 매출, 2030년 양자 수주 약 50억달러를 전망하고 5년간 100억달러 이상 투자 계획. 약 350개 조직이 양자 워크로드를 운영 중. NSA 양자내성 권고와 함께 OpenAI·Anthropic은 마이그레이션 기한을 2027년 상반기로 앞당김.",
+      "source": "SecurityWeek",
+      "time": "12/11 23:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "IBM",
+          "market": "US",
+          "code": "IBM",
+          "effect": "positive"
+        }
+      ],
+      "insight": "양자 상용화 가시화가 PQC 전환 수요를 앞당기는 구조적 동인. 암호·인증 보안 기업에 장기 수요 근거.",
+      "signals": {
+        "event_type": "신제품",
+        "demand_driver": "PQC 전환"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "인텔 'Etherscape' 공격, 네트워크 카드를 VM 탈출 경로로 악용",
+      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+      "summary": "블랙햇 유럽에서 공개. SR-IOV NIC 드라이버 결함을 통해 클라우드 테넌트가 하이퍼바이저와 무관하게 VM을 탈출할 수 있음(인텔 800 시리즈 리눅스 드라이버 CVE-2024-23497 등). 후속 조사에서 고위험 드라이버 결함 25개 이상 발견, GPU·DPU로 확산 가능성 경고.",
+      "source": "SecurityWeek",
+      "time": "12/11 18:33",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Intel",
+          "market": "US",
+          "code": "INTC",
+          "effect": "negative"
+        }
+      ],
+      "insight": "멀티테넌트 클라우드 격리의 하드웨어 계층 취약점으로, 하이퍼스케일러 패치 부담과 클라우드 보안 수요 이슈.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "벤더: Intel"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "강남언니, 7월에도 172만명 정보 유출...수술정보·사진 등",
+      "url": "https://zdnet.co.kr/view/?no=20261211152453",
+      "summary": "운영사 힐링페이퍼가 7/2~7/6 유출 사실을 공지. 국내 약 125만명·해외 약 47만명 피해로 상담신청 연동 API 취약점이 원인이며 9월 사고(21만9,665명)와 같은 유형. 수술 기록·상담 사진·결제수단 정보 포함, 개인정보위가 9월 사고 조사 중 발견.",
+      "source": "지디넷코리아",
+      "time": "12/11 15:33",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "비상장사지만 민감정보 대량 유출로 개인정보위의 대규모 과징금 선례가 될 수 있어 API 보안 수요와 규제 강도 가늠자.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "개인정보 과징금, API 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210192",
+      "summary": "대형 GA 글로벌금융판매의 영업지원시스템 API 취약점으로 12/8 협력사 계정 무단 접근, 약 23.5시간 뒤 인지. 고객 이름·연락처·증권번호와 설계사 주민번호·주소·계좌 노출 가능성. 피해 규모 미공개, 개인정보위·금융위·금보원·KISA 신고.",
+      "source": "데일리시큐",
+      "time": "12/11 20:27",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "비상장 GA지만 다수 보험사 상품 판매 채널이라 보험업권 보안 점검 확대로 이어질 수 있음.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "금융권 API 보안"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "엔키화이트햇, 11일 코스닥 상장... 공모 흥행에 시총 1749억",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147947",
+      "summary": "공격 기반 보안 전문기업 엔키화이트햇이 12/11 코스닥 상장. 공모가 밴드 상단 16,500원, 상장 시총 1,749억원, 공모자금 280.5억원. 수요예측 933.57대 1, 일반청약 523.63대 1(증거금 약 1.836조원). 2025년 매출 142억원·영업이익 35억원.",
+      "source": "보안뉴스",
+      "time": "12/11 14:53",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "해킹 사고 연쇄 속 보안 신규 상장주로 테마 수급이 몰린 사례. 과열 국면의 변동성 유의.",
+      "signals": {
+        "event_type": "상장(IPO)",
+        "metric": "2025년 매출 142억원, 영업이익 35억원"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "FBI 채용 포털 해킹으로 최소 10만명 개인정보 유출, 하원의원 밝혀",
+      "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+      "summary": "2026년 9월 FBIJobs.gov 해킹으로 최소 10만명 정보가 유출됐고 백악관 직원·판사·의회 직원 신원조사 자료 포함. ShinyHunters가 주장. 래스킨 의원은 패치되지 않은 알려진 취약점을 원인으로 지목하며 국장 증언을 요구.",
+      "source": "SecurityWeek",
+      "time": "12/11 17:15",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "미 연방기관 침해가 잇따르며 정부 보안 예산 확대 압력 요인. 다만 CISA 인력·예산 삭감 기조와 상충.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "미 연방 보안 예산"
+      }
+    }
+  ]
+}
