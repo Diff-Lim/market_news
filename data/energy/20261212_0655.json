@@ -825,5 +825,310 @@
         "commodity": "헨리허브 4달러 상회"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-12T06:56+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "010950",
+        "name": "S-Oil",
+        "date": "2026-12-11",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800354",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-10",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000143",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-10",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800049",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009830",
+        "name": "한화솔루션",
+        "date": "2026-12-11",
+        "title": "[기재정정]타인에대한담보제공결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801296",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009830",
+        "name": "한화솔루션",
+        "date": "2026-12-11",
+        "title": "타법인주식및출자증권처분결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800965",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009830",
+        "name": "한화솔루션",
+        "date": "2026-12-11",
+        "title": "[기재정정]타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800944",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009830",
+        "name": "한화솔루션",
+        "date": "2026-12-11",
+        "title": "영업양수결정(자율공시)(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800784",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009830",
+        "name": "한화솔루션",
+        "date": "2026-12-11",
+        "title": "영업양도결정(자율공시)(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800780",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "051600",
+        "name": "한전KPS",
+        "date": "2026-12-10",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800462",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010120",
+        "name": "엘에스일렉트릭",
+        "date": "2026-12-11",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800206",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010060",
+        "name": "OCI홀딩스",
+        "date": "2026-12-10",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800937",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010060",
+        "name": "OCI홀딩스",
+        "date": "2026-12-10",
+        "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800942",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010060",
+        "name": "OCI홀딩스",
+        "date": "2026-12-09",
+        "title": "주식소각결정(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800748",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010060",
+        "name": "OCI홀딩스",
+        "date": "2026-12-09",
+        "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800746",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "247540",
+        "name": "에코프로비엠",
+        "date": "2026-12-09",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000204",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99100.0,
+        "change_pct": -4.07,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 94500.0,
+        "change_pct": -4.35,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 26500.0,
+        "change_pct": -2.75,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 152.54,
+        "change_pct": -5.26,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 198.47,
+        "change_pct": -5.53,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:HAL": {
+        "symbol": "HAL",
+        "close": 27.82,
+        "change_pct": -7.97,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:009830": {
+        "symbol": "009830.KS",
+        "close": 21950.0,
+        "change_pct": -5.79,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 47750.0,
+        "change_pct": -4.4,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:051600": {
+        "symbol": "051600.KS",
+        "close": 35350.0,
+        "change_pct": -2.21,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:052690": {
+        "symbol": "052690.KS",
+        "close": 72900.0,
+        "change_pct": -5.2,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 330000.0,
+        "change_pct": -2.94,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:010120": {
+        "symbol": "010120.KS",
+        "close": 142900.0,
+        "change_pct": -6.91,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:010060": {
+        "symbol": "010060.KS",
+        "close": 171300.0,
+        "change_pct": -6.7,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:298040": {
+        "symbol": "298040.KS",
+        "close": 2080000.0,
+        "change_pct": -6.26,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:267260": {
+        "symbol": "267260.KS",
+        "close": 511000.0,
+        "change_pct": -4.13,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:247540": {
+        "symbol": "247540.KS",
+        "close": 93300.0,
+        "change_pct": -5.76,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:GEV": {
+        "symbol": "GEV",
+        "close": 684.93,
+        "change_pct": -0.99,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "GLOBAL:ENR.DE": {
+        "symbol": "ENR.DE",
+        "close": 123.02,
+        "change_pct": -1.85,
+        "currency": "EUR",
+        "date": "12/11"
+      },
+      "US:OKLO": {
+        "symbol": "OKLO",
+        "close": 18.13,
+        "change_pct": -1.47,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:SMR": {
+        "symbol": "SMR",
+        "close": 2.74,
+        "change_pct": -1.44,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 349.17,
+        "change_pct": 0.37,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:FLNC": {
+        "symbol": "FLNC",
+        "close": 5.0,
+        "change_pct": -0.79,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:LNG": {
+        "symbol": "LNG",
+        "close": 309.21,
+        "change_pct": -3.62,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
