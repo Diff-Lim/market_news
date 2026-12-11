@@ -414,5 +414,150 @@
         "segment": "의료/수술"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-12T07:15+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "454910",
+        "name": "두산로보틱스",
+        "date": "2026-12-09",
+        "title": "[기재정정]특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000479",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "160190",
+        "name": "하이젠알앤엠",
+        "date": "2026-12-09",
+        "title": "주요사항보고서(자기주식처분결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000289",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "160190",
+        "name": "하이젠알앤엠",
+        "date": "2026-12-09",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900135",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "date": "2026-12-09",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:448900": {
+        "symbol": "448900.KS",
+        "close": 84400.0,
+        "change_pct": 44.03,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:420610": {
+        "symbol": "420610.KQ",
+        "close": 10280.0,
+        "change_pct": 29.96,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:468670": {
+        "symbol": "468670.KQ",
+        "close": 16620.0,
+        "change_pct": 28.64,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 58500.0,
+        "change_pct": -1.02,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 551000.0,
+        "change_pct": 0.18,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:058610": {
+        "symbol": "058610.KQ",
+        "close": 109200.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:160190": {
+        "symbol": "160190.KS",
+        "close": 30300.0,
+        "change_pct": 19.76,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 289500.0,
+        "change_pct": 2.66,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 349.17,
+        "change_pct": 0.37,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 127.53,
+        "change_pct": 1.56,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "GLOBAL:2020.HK": {
+        "symbol": "2020.HK",
+        "close": 82.4,
+        "change_pct": 0.61,
+        "currency": "HKD",
+        "date": "12/11"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 10.41,
+        "change_pct": 14.07,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "GLOBAL:SHA0.DE": {
+        "symbol": "SHA0.DE",
+        "close": 5.07,
+        "change_pct": -0.98,
+        "currency": "EUR",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
