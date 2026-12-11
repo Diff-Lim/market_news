@@ -428,5 +428,81 @@
         "demand_driver": "미 연방 보안 예산"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-12T07:06+09:00",
+    "filings": [
+      {
+        "market": "US",
+        "code": "PFG",
+        "name": "Principal Financial Group",
+        "date": "2026-12-11",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926136587/tm2631756d2_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MSFT",
+        "name": "Microsoft",
+        "date": "2026-12-09",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:PFG": {
+        "symbol": "PFG",
+        "close": 89.64,
+        "change_pct": -8.63,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 439.91,
+        "change_pct": -0.38,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:RYAAY": {
+        "symbol": "RYAAY",
+        "close": 59.54,
+        "change_pct": 6.95,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:282330": {
+        "symbol": "282330.KS",
+        "close": 137200.0,
+        "change_pct": 2.31,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 63300.0,
+        "change_pct": -6.08,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:IBM": {
+        "symbol": "IBM",
+        "close": 275.3,
+        "change_pct": -1.11,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 54.65,
+        "change_pct": 2.57,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
