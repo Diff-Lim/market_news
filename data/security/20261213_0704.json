@@ -342,5 +342,104 @@
         "demand_driver": "SaaS 보안"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-13T07:05+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "017810",
+        "name": "풀무원",
+        "date": "2026-12-11",
+        "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800813",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "017810",
+        "name": "풀무원",
+        "date": "2026-12-11",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800808",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000270",
+        "name": "기아",
+        "date": "2026-12-11",
+        "title": "특수관계인으로부터기타유가증권매수",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000357",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:036800": {
+        "symbol": "036800.KQ",
+        "close": 7600.0,
+        "change_pct": -0.39,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:060250": {
+        "symbol": "060250.KQ",
+        "close": 15200.0,
+        "change_pct": 11.27,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:017810": {
+        "symbol": "017810.KS",
+        "close": 7820.0,
+        "change_pct": -1.88,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 63300.0,
+        "change_pct": -6.08,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:000270": {
+        "symbol": "000270.KS",
+        "close": 97400.0,
+        "change_pct": -0.81,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:095720": {
+        "symbol": "095720.KS",
+        "close": 1201.0,
+        "change_pct": -0.66,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "GLOBAL:JET2.L": {
+        "symbol": "JET2.L",
+        "close": 1439.0,
+        "change_pct": 3.53,
+        "currency": "GBp",
+        "date": "12/11"
+      },
+      "GLOBAL:WIZZ.L": {
+        "symbol": "WIZZ.L",
+        "close": 1225.0,
+        "change_pct": 8.7,
+        "currency": "GBp",
+        "date": "12/11"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 439.91,
+        "change_pct": -0.38,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
