@@ -712,5 +712,203 @@
         "value_chain": "GPU/가속기"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-13T06:24+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-10",
+        "title": "주요사항보고서(자기주식처분결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-11",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000364",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-11",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000350",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-11",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000341",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-11",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000092",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-11",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000089",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-11",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000388",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 439.91,
+        "change_pct": -0.38,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 97.18,
+        "change_pct": 0.43,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "GLOBAL:9984.T": {
+        "symbol": "9984.T",
+        "close": 3318.0,
+        "change_pct": -4.05,
+        "currency": "JPY",
+        "date": "12/11"
+      },
+      "US:CRWV": {
+        "symbol": "CRWV",
+        "close": 40.75,
+        "change_pct": -7.24,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 127.53,
+        "change_pct": 1.56,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 252.39,
+        "change_pct": 1.0,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1165000.0,
+        "change_pct": -8.12,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:NBIS": {
+        "symbol": "NBIS",
+        "close": 84.29,
+        "change_pct": -6.58,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 350.8,
+        "change_pct": 8.72,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 756.75,
+        "change_pct": 6.62,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:ANT": {
+        "symbol": "ANT",
+        "close": 121.64,
+        "change_pct": 4.68,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 268.85,
+        "change_pct": -1.15,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:META": {
+        "symbol": "META",
+        "close": 687.34,
+        "change_pct": 5.85,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 71800.0,
+        "change_pct": -2.18,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 30350.0,
+        "change_pct": -5.16,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 45300.0,
+        "change_pct": -1.09,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 159000.0,
+        "change_pct": -3.34,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 175900.0,
+        "change_pct": -5.89,
+        "currency": "KRW",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
