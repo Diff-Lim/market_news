@@ -3,7 +3,19 @@
   "industry": "robot",
   "title": "로봇 투자 브리핑",
   "emoji": "🦾",
-  "sources": ["이투데이", "아시아경제", "한국경제", "알파경제", "CBC뉴스", "글로벌이코노믹", "머니투데이", "Yahoo Finance", "GuruFocus", "MarketBeat", "Wisevoter"],
+  "sources": [
+    "이투데이",
+    "아시아경제",
+    "한국경제",
+    "알파경제",
+    "CBC뉴스",
+    "글로벌이코노믹",
+    "머니투데이",
+    "Yahoo Finance",
+    "GuruFocus",
+    "MarketBeat",
+    "Wisevoter"
+  ],
   "briefing": [
     "증권가 '2027 휴머노이드 양산 원년' 전망 → 에스피지·삼현·로보티즈 등 부품주 주목",
     "로봇 액티브 ETF, 완성품→부품주로 비중 이동 → 로보티즈·레인보우 8.1%로 확대",
@@ -12,13 +24,39 @@
     "AHN, 다빈치5 24대 8천만달러 도입 → ISRG 장비 수요 견조 신호"
   ],
   "market_snapshot": [
-    {"label": "KOSDAQ (12/11 종가)", "value": "707.88 (-3.53%)", "source": "CBC뉴스", "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635703"},
-    {"label": "나스닥 (12/11 종가)", "value": "23,587.96 (+1.09%)", "source": "VistaPGlobal", "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta"},
-    {"label": "TIGER 코리아휴머노이드로봇산업 1개월 수익률", "value": "+33.22%", "source": "머니투데이(서플)", "url": "https://supple.kr/news/cmxkwrzhkig53vrxhvzoj4prb"}
+    {
+      "label": "KOSDAQ (12/11 종가)",
+      "value": "707.88 (-3.53%)",
+      "source": "CBC뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635703"
+    },
+    {
+      "label": "나스닥 (12/11 종가)",
+      "value": "23,587.96 (+1.09%)",
+      "source": "VistaPGlobal",
+      "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta"
+    },
+    {
+      "label": "TIGER 코리아휴머노이드로봇산업 1개월 수익률",
+      "value": "+33.22%",
+      "source": "머니투데이(서플)",
+      "url": "https://supple.kr/news/cmxkwrzhkig53vrxhvzoj4prb"
+    }
   ],
   "watchlist_notes": [],
   "events": [
-    {"date": "2026-12-16", "event": "애질리티 로보틱스 사업 현황 업데이트 컨퍼런스콜 (미 동부 16:30, 한국 12/17 06:30)", "tickers": [{"name": "Agility Robotics", "market": "US", "code": "AGLT"}], "source_url": "https://www.quiverquant.com/news/Agility+Robotics+Announces+Dec.+16+Conference+Call+to+Provide+Business+Update"}
+    {
+      "date": "2026-12-16",
+      "event": "애질리티 로보틱스 사업 현황 업데이트 컨퍼런스콜 (미 동부 16:30, 한국 12/17 06:30)",
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT"
+        }
+      ],
+      "source_url": "https://www.quiverquant.com/news/Agility+Robotics+Announces+Dec.+16+Conference+Call+to+Provide+Business+Update"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -35,14 +73,44 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "에스피지", "market": "KR", "code": "058610", "effect": "positive"},
-        {"name": "삼현", "market": "KR", "code": "437730", "effect": "positive"},
-        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "positive"},
-        {"name": "한국피아이엠", "market": "KR", "code": "448900", "effect": "positive"},
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        },
+        {
+          "name": "삼현",
+          "market": "KR",
+          "code": "437730",
+          "effect": "positive"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        },
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
       ],
       "insight": "삼성 자체 수요와 중국 수출통제가 겹쳐 국산 감속기·액추에이터 수요 기대가 커짐. 다만 아직 전망 단계이고, 힘줄 구동 손은 감속기 수를 줄일 수 있는 리스크.",
-      "signals": {"segment": "부품", "component": "감속기·액추에이터", "customer": "삼성 2030년 3,000대(기본 시나리오)", "mass_production": "삼성 2027년 하반기 라인 실증"}
+      "signals": {
+        "segment": "부품",
+        "component": "감속기·액추에이터",
+        "customer": "삼성 2030년 3,000대(기본 시나리오)",
+        "mass_production": "삼성 2027년 하반기 라인 실증"
+      }
     },
     {
       "category": "humanoid",
@@ -56,14 +124,43 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
-        {"name": "현대차", "market": "KR", "code": "005380", "effect": "positive"},
-        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
-        {"name": "에스피지", "market": "KR", "code": "058610", "effect": "positive"},
-        {"name": "한국피아이엠", "market": "KR", "code": "448900", "effect": "positive"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        },
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "positive"
+        }
       ],
       "insight": "삼성은 수직계열화, 현대차는 모비스 부품 내재화로 공급망 구조가 달라 수혜 부품사도 갈림. 목표가는 iM증권 인용.",
-      "signals": {"segment": "휴머노이드", "customer": "삼성·현대차 자체 공장", "mass_production": "삼성 2027년 하반기, 현대차 2028년"}
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "삼성·현대차 자체 공장",
+        "mass_production": "삼성 2027년 하반기, 현대차 2028년"
+      }
     },
     {
       "category": "market",
@@ -77,11 +174,24 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "positive"},
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
       ],
       "insight": "액티브 펀드 자금이 완성품에서 부품 전문주로 옮겨가는 수급 흐름. 로보티즈는 3분기 액추에이터 약 32만대 판매로 실적 가시성이 근거.",
-      "signals": {"segment": "부품", "component": "액추에이터(다이나믹셀)"}
+      "signals": {
+        "segment": "부품",
+        "component": "액추에이터(다이나믹셀)"
+      }
     },
     {
       "category": "tech",
@@ -95,12 +205,30 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
-        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "positive"},
-        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        }
       ],
       "insight": "CES는 로봇주 단기 기대 이벤트. 시연·공개는 실제 수주와 다르므로 행사 후 차익실현 변동성에 유의.",
-      "signals": {"segment": "휴머노이드", "component": "손 모터 40개(삼성)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "손 모터 40개(삼성)"
+      }
     },
     {
       "category": "market",
@@ -114,13 +242,35 @@
       "impact": "mixed",
       "horizon": "short",
       "tickers": [
-        {"name": "하이젠알앤엠", "market": "KR", "code": "160190", "effect": "positive"},
-        {"name": "한국피아이엠", "market": "KR", "code": "448900", "effect": "positive"},
-        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"},
-        {"name": "원익홀딩스", "market": "KR", "code": "030530", "effect": "negative"}
+        {
+          "name": "하이젠알앤엠",
+          "market": "KR",
+          "code": "160190",
+          "effect": "positive"
+        },
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "negative"
+        },
+        {
+          "name": "원익홀딩스",
+          "market": "KR",
+          "code": "030530",
+          "effect": "negative"
+        }
       ],
       "insight": "지수 급락에도 테마 상위 종목은 버텼지만 종목별로 크게 갈림. 테마 과열 구간이라 변동성 확대 신호로 볼 수 있음.",
-      "signals": {"segment": "부품"}
+      "signals": {
+        "segment": "부품"
+      }
     },
     {
       "category": "policy",
@@ -134,11 +284,23 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "삼현", "market": "KR", "code": "437730", "effect": "positive"},
-        {"name": "에스피지", "market": "KR", "code": "058610", "effect": "positive"}
+        {
+          "name": "삼현",
+          "market": "KR",
+          "code": "437730",
+          "effect": "positive"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        }
       ],
       "insight": "현재 규제는 국방 조달에 한정돼 민간 시장 영향은 제한적. 민간까지 넓히는 법안이 나오는지가 국산 부품주 탈중국 수혜의 관건.",
-      "signals": {"segment": "부품"}
+      "signals": {
+        "segment": "부품"
+      }
     },
     {
       "category": "humanoid",
@@ -153,7 +315,10 @@
       "horizon": "long",
       "tickers": [],
       "insight": "국내 휴머노이드 현장 실증이 제도적으로 열리고 있으나 성과 데이터가 없어 상용화 판단은 이른 단계.",
-      "signals": {"segment": "휴머노이드", "customer": "로브로스 20대(실증 승인)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "로브로스 20대(실증 승인)"
+      }
     },
     {
       "category": "market",
@@ -167,11 +332,23 @@
       "impact": "mixed",
       "horizon": "short",
       "tickers": [
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"},
-        {"name": "Tesla", "market": "US", "code": "TSLA", "effect": "negative"}
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "negative"
+        }
       ],
       "insight": "국내 로봇주와 미국 휴머노이드주의 흐름이 크게 엇갈림. 국내는 삼성 이벤트 기대가 크게 반영돼 CES 전후 변동성이 커질 수 있음.",
-      "signals": {"segment": "휴머노이드"}
+      "signals": {
+        "segment": "휴머노이드"
+      }
     },
     {
       "category": "market",
@@ -184,9 +361,19 @@
       "importance": 2,
       "impact": "positive",
       "horizon": "short",
-      "tickers": [{"name": "Agility Robotics", "market": "US", "code": "AGLT", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "positive"
+        }
+      ],
       "insight": "새 수주가 아닌 이벤트 기대에 따른 상승. 12/16 발표에서 실제 배치 대수·매출 가이던스가 나오는지가 관건.",
-      "signals": {"segment": "휴머노이드", "customer": "미 공군 점검 200만달러(기발표)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "미 공군 점검 200만달러(기발표)"
+      }
     },
     {
       "category": "market",
@@ -199,9 +386,18 @@
       "importance": 1,
       "impact": "positive",
       "horizon": "short",
-      "tickers": [{"name": "Teradyne", "market": "US", "code": "TER", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "Teradyne",
+          "market": "US",
+          "code": "TER",
+          "effect": "positive"
+        }
+      ],
       "insight": "유니버설로봇 모회사로 한 달간 급락한 뒤의 기술적 반등 성격. 펀더멘털 변화는 확인되지 않음.",
-      "signals": {"segment": "산업/협동"}
+      "signals": {
+        "segment": "산업/협동"
+      }
     },
     {
       "category": "market",
@@ -215,12 +411,29 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "Teradyne", "market": "US", "code": "TER", "effect": "positive"},
-        {"name": "PROCEPT BioRobotics", "market": "US", "code": "PRCT", "effect": "positive"},
-        {"name": "Ouster", "market": "US", "code": "OUST", "effect": "neutral"}
+        {
+          "name": "Teradyne",
+          "market": "US",
+          "code": "TER",
+          "effect": "positive"
+        },
+        {
+          "name": "PROCEPT BioRobotics",
+          "market": "US",
+          "code": "PRCT",
+          "effect": "positive"
+        },
+        {
+          "name": "Ouster",
+          "market": "US",
+          "code": "OUST",
+          "effect": "neutral"
+        }
       ],
       "insight": "나스닥 +1.09% 반등과 함께 낙폭이 컸던 로봇주가 동반 반등. 월요일 국내 로봇주 투자심리에 우호적.",
-      "signals": {"segment": "산업/협동·의료/수술"}
+      "signals": {
+        "segment": "산업/협동·의료/수술"
+      }
     },
     {
       "category": "deal",
@@ -233,9 +446,19 @@
       "importance": 1,
       "impact": "positive",
       "horizon": "mid",
-      "tickers": [{"name": "Intuitive Surgical", "market": "US", "code": "ISRG", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "Intuitive Surgical",
+          "market": "US",
+          "code": "ISRG",
+          "effect": "positive"
+        }
+      ],
       "insight": "병원 그룹 단위의 다빈치5 대량 도입 사례로 장비 수요가 견조하다는 신호. 다만 회사 전체 실적 대비 규모는 작음.",
-      "signals": {"segment": "의료/수술", "customer": "AHN 24대·8천만달러"}
+      "signals": {
+        "segment": "의료/수술",
+        "customer": "AHN 24대·8천만달러"
+      }
     },
     {
       "category": "capital",
@@ -248,9 +471,19 @@
       "importance": 1,
       "impact": "positive",
       "horizon": "long",
-      "tickers": [{"name": "UBTech", "market": "GLOBAL", "code": "9880.HK", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "UBTech",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
       "insight": "자금 유입이 실제 출하 증가로 이어지는 중국 업체 사례. 유비테크 출하 속도가 국내 부품주 가격 경쟁의 기준점이 됨.",
-      "signals": {"segment": "휴머노이드", "mass_production": "유비테크 1H26 921대"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "유비테크 1H26 921대"
+      }
     },
     {
       "category": "risk",
@@ -263,9 +496,185 @@
       "importance": 2,
       "impact": "negative",
       "horizon": "mid",
-      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "negative"
+        }
+      ],
       "insight": "주가가 로보택시·옵티머스 기대에 기대고 있어 옵티머스 일정 지연 시 밸류에이션 부담이 커짐. 미국 휴머노이드 ETF 약세와 같은 흐름.",
-      "signals": {"segment": "휴머노이드"}
+      "signals": {
+        "segment": "휴머노이드"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-13T07:14+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "437730",
+        "name": "삼현",
+        "date": "2026-12-10",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000299",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-11",
+        "title": "특수관계인으로부터기타유가증권매수",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:058610": {
+        "symbol": "058610.KQ",
+        "close": 109200.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:437730": {
+        "symbol": "437730.KS",
+        "close": 81400.0,
+        "change_pct": -2.28,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 289500.0,
+        "change_pct": 2.66,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:448900": {
+        "symbol": "448900.KS",
+        "close": 84400.0,
+        "change_pct": 44.03,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 551000.0,
+        "change_pct": 0.18,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 175900.0,
+        "change_pct": -5.89,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 271500.0,
+        "change_pct": -2.34,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 374000.0,
+        "change_pct": -2.09,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 145700.0,
+        "change_pct": -6.0,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:160190": {
+        "symbol": "160190.KS",
+        "close": 30300.0,
+        "change_pct": 19.76,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 58500.0,
+        "change_pct": -1.02,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:030530": {
+        "symbol": "030530.KQ",
+        "close": 29700.0,
+        "change_pct": -6.6,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 349.17,
+        "change_pct": 0.37,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 10.42,
+        "change_pct": 14.13,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:TER": {
+        "symbol": "TER",
+        "close": 225.77,
+        "change_pct": 6.78,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:PRCT": {
+        "symbol": "PRCT",
+        "close": 27.81,
+        "change_pct": 9.4,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:OUST": {
+        "symbol": "OUST",
+        "close": 27.84,
+        "change_pct": 0.58,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:ISRG": {
+        "symbol": "ISRG",
+        "close": 402.67,
+        "change_pct": 1.78,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 63.1,
+        "change_pct": 0.4,
+        "currency": "HKD",
+        "date": "12/11"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 127.53,
+        "change_pct": 1.56,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
