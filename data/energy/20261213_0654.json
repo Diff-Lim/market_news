@@ -545,5 +545,238 @@
         "policy": "원전 폐쇄 철회·발전세 폐지 검토"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-13T06:55+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "010950",
+        "name": "S-Oil",
+        "date": "2026-12-11",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800354",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-10",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000143",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-10",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800049",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "051600",
+        "name": "한전KPS",
+        "date": "2026-12-10",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800462",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "UEC",
+        "name": "Uranium Energy",
+        "date": "2026-12-10",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039288/uec20261209_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "UEC",
+        "name": "Uranium Energy",
+        "date": "2026-12-10",
+        "title": "분기보고서(10-Q) — FORM 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1334933/000143774926039279/uec20261031_10q.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CEG",
+        "name": "Constellation Energy",
+        "date": "2026-12-11",
+        "title": "8-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:VST": {
+        "symbol": "VST",
+        "close": 125.45,
+        "change_pct": -4.69,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 252.39,
+        "change_pct": 1.0,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:CCJ": {
+        "symbol": "CCJ",
+        "close": 63.53,
+        "change_pct": 1.49,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 26500.0,
+        "change_pct": -2.75,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 47750.0,
+        "change_pct": -4.4,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 152.54,
+        "change_pct": -5.26,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 198.47,
+        "change_pct": -5.53,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99100.0,
+        "change_pct": -4.07,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 94500.0,
+        "change_pct": -4.35,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:VLO": {
+        "symbol": "VLO",
+        "close": 332.46,
+        "change_pct": -3.65,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:EQT": {
+        "symbol": "EQT",
+        "close": 49.23,
+        "change_pct": -3.34,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:LNG": {
+        "symbol": "LNG",
+        "close": 309.21,
+        "change_pct": -3.62,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:NRG": {
+        "symbol": "NRG",
+        "close": 96.77,
+        "change_pct": -1.49,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:TLN": {
+        "symbol": "TLN",
+        "close": 360.81,
+        "change_pct": 0.79,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:OKLO": {
+        "symbol": "OKLO",
+        "close": 18.13,
+        "change_pct": -1.47,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:SMR": {
+        "symbol": "SMR",
+        "close": 2.74,
+        "change_pct": -1.44,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:UEC": {
+        "symbol": "UEC",
+        "close": 5.16,
+        "change_pct": 2.18,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:CEG": {
+        "symbol": "CEG",
+        "close": 225.93,
+        "change_pct": -3.1,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:052690": {
+        "symbol": "052690.KS",
+        "close": 72900.0,
+        "change_pct": -5.2,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:051600": {
+        "symbol": "051600.KS",
+        "close": 35350.0,
+        "change_pct": -2.21,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "GLOBAL:RWE.DE": {
+        "symbol": "RWE.DE",
+        "close": 58.36,
+        "change_pct": -2.54,
+        "currency": "EUR",
+        "date": "12/11"
+      },
+      "GLOBAL:TTE.PA": {
+        "symbol": "TTE.PA",
+        "close": 76.13,
+        "change_pct": -4.56,
+        "currency": "EUR",
+        "date": "12/11"
+      },
+      "US:JKS": {
+        "symbol": "JKS",
+        "close": 6.87,
+        "change_pct": 2.84,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
