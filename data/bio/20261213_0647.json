@@ -595,5 +595,170 @@
         "event": "주간 공시 요약"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-13T06:48+09:00",
+    "filings": [
+      {
+        "market": "US",
+        "code": "VNDA",
+        "name": "Vanda Pharmaceuticals",
+        "date": "2026-12-11",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1347178/000119312526493922/d194220d8k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 290.78,
+        "change_pct": -0.77,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:GMAB": {
+        "symbol": "GMAB",
+        "close": 55.74,
+        "change_pct": -1.01,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:BMY": {
+        "symbol": "BMY",
+        "close": 59.9,
+        "change_pct": -1.8,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 258.48,
+        "change_pct": 0.5,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:COGT": {
+        "symbol": "COGT",
+        "close": 24.9,
+        "change_pct": -2.2,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:BEAM": {
+        "symbol": "BEAM",
+        "close": 27.94,
+        "change_pct": 1.79,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:VRTX": {
+        "symbol": "VRTX",
+        "close": 521.38,
+        "change_pct": -0.61,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:CRSP": {
+        "symbol": "CRSP",
+        "close": 42.98,
+        "change_pct": -3.68,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:KURA": {
+        "symbol": "KURA",
+        "close": 7.26,
+        "change_pct": -0.82,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "GLOBAL:4151.T": {
+        "symbol": "4151.T",
+        "close": 2654.0,
+        "change_pct": -0.38,
+        "currency": "JPY",
+        "date": "12/11"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1374.86,
+        "change_pct": 0.36,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:LEGN": {
+        "symbol": "LEGN",
+        "close": 16.79,
+        "change_pct": 2.38,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:GILD": {
+        "symbol": "GILD",
+        "close": 166.23,
+        "change_pct": -1.87,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:IRON": {
+        "symbol": "IRON",
+        "close": 82.68,
+        "change_pct": -0.59,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:VNDA": {
+        "symbol": "VNDA",
+        "close": 5.82,
+        "change_pct": 3.56,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:BHC": {
+        "symbol": "BHC",
+        "close": 8.57,
+        "change_pct": 1.3,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 217500.0,
+        "change_pct": -1.36,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:028300": {
+        "symbol": "028300.KQ",
+        "close": 26950.0,
+        "change_pct": -4.26,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:317450": {
+        "symbol": "317450.KS",
+        "close": 42350.0,
+        "change_pct": -1.97,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:950160": {
+        "symbol": "950160.KQ",
+        "close": 11330.0,
+        "change_pct": -14.56,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:067630": {
+        "symbol": "067630.KQ",
+        "close": 2105.0,
+        "change_pct": -4.54,
+        "currency": "KRW",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
