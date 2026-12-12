@@ -1,0 +1,599 @@
+{
+  "published_at": "2026-12-13T06:47",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "PR Newswire",
+    "Fierce Pharma",
+    "Business Wire(StockTitan)",
+    "GlobeNewswire",
+    "GlobeNewswire(StockTitan)",
+    "Business Wire(FinancialContent)",
+    "Nasdaq",
+    "메디코파마뉴스",
+    "메디파나뉴스"
+  ],
+  "briefing": [
+    "ASH 개막: J&J 탈베이+테크베일리 PFS·OS 모두 유의 → JNJ 긍정, 경쟁 BMY 부담",
+    "BMS 이베르도마이드 확증 3상 PFS 위험 51%↓ → BMY 정식 승인 전환 기대",
+    "애브비·젠맙 엡킨리 3상 PFS 충족, OS 차이 없음 → GMAB 해석 엇갈림",
+    "반다 이믹시돌리맙 제조 이슈로 FDA CRL → VNDA 시간외 하락, 바슈 인수전 변수",
+    "국내: 셀트리온 허쥬마 SC CHMP 긍정, HLB 리픽투 특허 2041년까지 등재"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-15",
+      "event": "ASH 레이트브레이커 발표(로슈 CELESTIMO, 노보 에타보피바트, 디스크 비토페르틴 APOLLO, 화이자 엘라나타맙)",
+      "tickers": [
+        "ROG.SW",
+        "NVO",
+        "IRON",
+        "PFE"
+      ],
+      "source_url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "쿠라 온콜로지 ASH 투자자 콜(08:30 ET)",
+      "tickers": [
+        "KURA"
+      ],
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/12/3420310/35186/en/kura-oncology-and-kyowa-kirin-advance-ziftomenib-as-a-potential-cornerstone-of-combination-therapy-in-aml-at-ash-2026.html"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "디스크 메디슨 컨퍼런스콜(08:00 EST)",
+      "tickers": [
+        "IRON"
+      ],
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/12/3420329/0/en/disc-medicine-presents-updated-positive-phase-2-rally-mf-data-of-selcodebart-in-anemia-of-myelofibrosis-at-68th-american-society-of-hematology-ash-annual-meeting-demonstrating-robu.html"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "FDA 결정일: 오노 티라브루티닙(중추신경계 림프종)",
+      "tickers": [
+        "4528.T"
+      ],
+      "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    },
+    {
+      "date": "2026-12-19",
+      "event": "FDA 결정일: 한사 이미리파제(imlifidase, 신장이식 탈감작)",
+      "tickers": [],
+      "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "FDA 결정일: 미네랄리스 로룬드로스타트(고혈압)",
+      "tickers": [
+        "MLYS"
+      ],
+      "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "FDA 결정일: 길리어드(카이트) 아니토셀(재발·불응성 다발골수종)",
+      "tickers": [
+        "GILD"
+      ],
+      "source_url": "https://www.financialcontent.com/article/bizwire-2026-12-12-anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "FDA 결정일: 프락시스 렐루트리진(SCN2A/SCN8A 발달성 뇌전증)",
+      "tickers": [
+        "PRAX"
+      ],
+      "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "clinical",
+      "title": "에프코리타맙+레날리도마이드, 3상서 재발·불응성 DLBCL 환자의 질병 진행·사망 위험을 표준 화학면역요법 대비 감소",
+      "url": "https://www.prnewswire.com/news-releases/epcoritamab-plus-lenalidomide-reduced-the-risk-of-disease-progression-or-death-compared-to-standard-chemoimmunotherapy-for-relapsedrefractory-diffuse-large-b-cell-lymphoma-in-phase-3-trial-302966017.html",
+      "summary": "애브비·젠맙이 ASH에서 3상 결과 발표. R-GemOx 대비 PFS에서 '통계적으로 유의하고 임상적으로 의미 있는 개선'(미국 기준 HR 0.40, p<0.0001). 전체생존(OS)은 미성숙 상태로 HR 0.998(P=0.495).",
+      "source": "PR Newswire",
+      "time": "12/12 22:00",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "positive"
+        },
+        {
+          "name": "Genmab",
+          "market": "US",
+          "code": "GMAB",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "1차 평가변수는 충족했지만 OS 차이가 없어 2차 치료 라벨 확대·처방 확산 속도에 대한 시장 해석이 갈릴 수 있음.",
+      "signals": {
+        "stage": "3상",
+        "event": "ASH, PFS 1차 평가변수 충족·OS 미성숙",
+        "indication": "재발·불응성 DLBCL / CD20xCD3 이중항체",
+        "next_catalyst": "규제당국과 다음 단계 협의"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "ASH: 생존 이점 부재가 엡킨리의 60% 진행 감소 성과를 흐리다",
+      "url": "https://www.fiercepharma.com/pharma/ash-lack-survival-edge-dampens-abbvie-genmab-60-progression-win-epkinly-second-line-dlbcl",
+      "summary": "무진행생존 중앙값 16.5개월 vs 3.4개월, 완전관해 51.4% vs 28.3%. 3/4등급 이상반응 89% vs 74%, CRS 54%. 1차 치료(Epcore DLBCL-2) 미국 신청은 데이터 불일치로 지연. 로슈 룬수미오-폴리비 FDA 결정일은 2027년 2월 9일.",
+      "source": "Fierce Pharma",
+      "time": "12/12 22:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Genmab",
+          "market": "US",
+          "code": "GMAB",
+          "effect": "mixed"
+        },
+        {
+          "name": "Roche",
+          "market": "GLOBAL",
+          "code": "ROG.SW",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "효능 대비 안전성·OS 부재가 부각돼 로슈 등 DLBCL 이중항체 경쟁 구도에서 상업적 우위가 제한될 수 있다는 시각.",
+      "signals": {
+        "event": "ASH 상세 데이터, 안전성 쟁점",
+        "indication": "DLBCL 2차 치료"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "BMS 젠벡서스(이베르도마이드)+다라투무맙·덱사메타손, 3상 EXCALIBER-RRMM서 진행·사망 위험 51% 감소",
+      "url": "https://www.stocktitan.net/news/BMY/zenbexustm-iberdomide-in-combination-with-daratumumab-and-q1qtrinq5qhi.html",
+      "summary": "ASH 발표. 이중 1차 평가변수 중 PFS 중간분석에서 ZDd가 DVd 대비 진행·사망 위험 51% 감소(HR 0.49, p<0.000001). MRD 음성 완전관해 40.3% vs 23.5%. 이미 FDA 가속승인을 받은 약물의 확증 임상.",
+      "source": "Business Wire(StockTitan)",
+      "time": "12/12 22:30",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Bristol-Myers Squibb",
+          "market": "US",
+          "code": "BMY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "가속승인의 확증 근거가 확보돼 정식 승인 전환과 다발골수종 차세대 CELMoD 매출 기대를 뒷받침함.",
+      "signals": {
+        "stage": "3상(가속승인 후 확증)",
+        "event": "ASH, PFS 중간분석 HR 0.49",
+        "indication": "재발·불응성 다발골수종 / CELMoD",
+        "next_catalyst": "정식 승인 전환"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "J&J, 탈베이+테크베일리 병용 3상 MonumenTAL-6서 표준요법 대비 진행 위험 89% 감소·1년 생존율 91%",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420299/0/en/johnson-johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-talvey-talquetamab-plus-teclistamab-versus-standard-of-care.html",
+      "summary": "탈쿼타맙+테클리스타맙 PFS HR 0.11(p<0.0001), OS HR 0.38(p<0.0001). 12개월 PFS 88.6% vs 30.4%, 12개월 OS 91.3% vs 79.6%. 탈쿼타맙+포말리도마이드군은 PFS HR 0.27, OS HR 0.55(p=0.0044).",
+      "source": "GlobeNewswire",
+      "time": "12/12 22:40",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "positive"
+        },
+        {
+          "name": "Bristol-Myers Squibb",
+          "market": "US",
+          "code": "BMY",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "이중항체 병용이 OS 개선까지 보여 J&J 다발골수종 포트폴리오 우위가 강화되고, CAR-T·CELMoD 경쟁사엔 부담 요인.",
+      "signals": {
+        "stage": "3상",
+        "event": "ASH, PFS·OS 모두 유의",
+        "indication": "다발골수종 / BCMA·GPRC5D 이중항체 병용"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "코젠트, ASH서 베주클라스티닙 SUMMIT·APEX 업데이트 결과 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420302/0/en/cogent-biosciences-announces-updated-clinical-results-for-bezuclastinib-from-summit-and-apex-clinical-trials-at-2026-ash-annual-meeting.html",
+      "summary": "SUMMIT에서 평균 증상점수(TSS)가 5.0→2.8(24주)로 개선. ALT/AST 상승 9.7%, 3등급 1건(0.9%). FDA가 간 위험 관리 조치를 요구해 회사는 12월 30일 결정일이 연기될 것으로 예상.",
+      "source": "GlobeNewswire",
+      "time": "12/12 23:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "간 안전성 수치가 공개됐지만 허가 일정 지연 예상이 유지돼 단기 주가는 FDA 소통 결과에 좌우될 전망.",
+      "signals": {
+        "stage": "허가신청",
+        "event": "ASH 업데이트, 간 안전성",
+        "indication": "비진행성 전신 비만세포증 / KIT 억제제",
+        "next_catalyst": "12/30 PDUFA(연기 예상)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "빔 테라퓨틱스, ASH 구두발표서 겸상적혈구병 리스토셀 BEACON 1/2상 업데이트",
+      "url": "https://www.stocktitan.net/news/BEAM/beam-therapeutics-reports-updated-data-from-beacon-phase-1-2-trial-1l0ij74lynfh.html",
+      "summary": "49명 투여, 추적 중앙값 13.6개월. 평균 태아혈색소 60% 이상, 생착 후 연구자 보고 중증 혈관폐색위기 없음, 호중구 생착 중앙값 17일. BLA 제출은 '이르면 2026년 말' 예상.",
+      "source": "GlobeNewswire(StockTitan)",
+      "time": "12/13 00:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Beam Therapeutics",
+          "market": "US",
+          "code": "BEAM",
+          "effect": "positive"
+        },
+        {
+          "name": "Vertex",
+          "market": "US",
+          "code": "VRTX",
+          "effect": "negative"
+        },
+        {
+          "name": "CRISPR Therapeutics",
+          "market": "US",
+          "code": "CRSP",
+          "effect": "negative"
+        }
+      ],
+      "insight": "염기편집 치료제의 첫 BLA가 임박해 카스거비(버텍스·크리스퍼)와의 겸상적혈구병 유전자치료 경쟁이 본격화될 수 있음.",
+      "signals": {
+        "stage": "1/2상(BLA 준비)",
+        "event": "ASH 구두발표",
+        "indication": "겸상적혈구병 / 염기편집",
+        "next_catalyst": "BLA 제출(이르면 2026년 말)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "쿠라·교와기린, ASH서 AML 병용요법 기반 치료제로 지프토메닙 데이터 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420310/35186/en/kura-oncology-and-kyowa-kirin-advance-ziftomenib-as-a-potential-cornerstone-of-combination-therapy-in-aml-at-ash-2026.html",
+      "summary": "KOMET-008(지프토메닙+길테리티닙) 600mg 용량 ORR 67%(n=24), 이전 치료 1회 환자 CR/CRh 56%(n=9). 3등급 분화증후군 10%, 4/5등급 없음. 12월 15일 투자자 콜 예정.",
+      "source": "GlobeNewswire",
+      "time": "12/13 00:30",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Kura Oncology",
+          "market": "US",
+          "code": "KURA",
+          "effect": "positive"
+        },
+        {
+          "name": "Kyowa Kirin",
+          "market": "GLOBAL",
+          "code": "4151.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "메닌 억제제 병용 확장성 데이터로, 소규모 표본이라 후속 데이터 확인이 필요함.",
+      "signals": {
+        "stage": "1상",
+        "event": "ASH",
+        "indication": "AML / 메닌 억제제",
+        "next_catalyst": "12/15 투자자 콜"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "릴리, 기존 치료 골수섬유증 환자 대상 계열 첫 2형 JAK2 억제제 1상 결과 ASH서 발표",
+      "url": "https://www.prnewswire.com/news-releases/lilly-to-present-phase-1-findings-for-its-investigational-first-in-class-type-ii-jak2-inhibitor-in-patients-with-previously-treated-myelofibrosis-at-the-2026-ash-annual-meeting-302964966.html",
+      "summary": "LY5830966 74명 대상. 비장 부피 35% 감소(SVR35) 용량증량군 74%, 75mg 확장군 63%. 증상 반응(TSS50) 63%, 50%. 2027년 75mg 1일1회 3상 착수 계획.",
+      "source": "PR Newswire",
+      "time": "12/13 05:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "릴리가 비만 외 혈액암 파이프라인을 넓히는 신호로, 기존 JAK 억제제 시장 경쟁 변수.",
+      "signals": {
+        "stage": "1상",
+        "event": "ASH",
+        "indication": "골수섬유증 / 2형 JAK2 억제제",
+        "next_catalyst": "2027년 3상 착수"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "레전드 바이오텍, 조기 치료 다발골수종서 카빅티 지속 효과 재확인 신규 데이터 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420328/0/en/legend-biotech-announces-new-carvykti-data-reinforcing-durable-outcomes-in-earlier-line-multiple-myeloma-and-informing-strategies-to-optimize-patient-care.html",
+      "summary": "CARTITUDE-4 다라투무맙 불응 환자(n=33) 30개월 PFS 57.6%, ORR 100%, CR 이상 87.9%. CITADEL에서 파킨슨증 발생률 1.6%(과거 2.9%).",
+      "source": "GlobeNewswire",
+      "time": "12/13 05:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Legend Biotech",
+          "market": "US",
+          "code": "LEGN",
+          "effect": "positive"
+        },
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "신경독성 지표 개선 데이터가 CAR-T 조기 치료 확대의 안전성 우려를 일부 완화할 수 있음.",
+      "signals": {
+        "event": "ASH",
+        "indication": "다발골수종 / BCMA CAR-T"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "아니토셀, 다발골수종 데이터 성숙과 함께 지속적 질병 통제 입증",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-12-anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures",
+      "summary": "카이트(길리어드) iMMagine-1 독립평가 ORR 96%(112/117), CR/sCR 76%. 18개월 추정 PFS 69%, PFS 중앙값 26.5개월. FDA 목표 결정일 2026년 12월 23일.",
+      "source": "Business Wire(FinancialContent)",
+      "time": "12/13 05:03",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD",
+          "effect": "positive"
+        },
+        {
+          "name": "Legend Biotech",
+          "market": "US",
+          "code": "LEGN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "12/23 FDA 결정 직전 공개된 성숙 데이터로, 승인 시 카빅티와 BCMA CAR-T 시장 경쟁이 심화될 전망.",
+      "signals": {
+        "stage": "허가신청",
+        "event": "ASH 장기 추적",
+        "indication": "재발·불응성 다발골수종 / BCMA CAR-T",
+        "next_catalyst": "12/23 FDA 결정"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "디스크 메디슨, ASH서 골수섬유증 빈혈 대상 셀코데바트 2상 RALLY-MF 긍정적 업데이트 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420329/0/en/disc-medicine-presents-updated-positive-phase-2-rally-mf-data-of-selcodebart-in-anemia-of-myelofibrosis-at-68th-american-society-of-hematology-ash-annual-meeting-demonstrating-robu.html",
+      "summary": "84명 대상. 비수혈의존 환자 주요 혈액학적 반응 54%, ORR 71%. 저수혈부담군 77%, 고수혈부담군 43%가 수혈 독립 달성. 2027년 중반까지 3상(ELEVATE) 착수, 12/16 컨퍼런스콜.",
+      "source": "GlobeNewswire",
+      "time": "12/13 05:15",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Disc Medicine",
+          "market": "US",
+          "code": "IRON",
+          "effect": "positive"
+        }
+      ],
+      "insight": "12/15 비토페르틴 3상 레이트브레이커 발표를 앞두고 파이프라인 가치를 보강하는 데이터.",
+      "signals": {
+        "stage": "2상",
+        "event": "ASH",
+        "indication": "골수섬유증 빈혈 / 헵시딘 조절",
+        "next_catalyst": "12/15 APOLLO 3상 LBA, 12/16 컨퍼런스콜"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "반다, '퀴밀자' 허가신청에 FDA 보완요구서(CRL) 수령…시간외 주가 하락",
+      "url": "https://www.nasdaq.com/articles/vanda-receives-fda-complete-response-letter-quimilza-application-stock-drops-after-hours",
+      "summary": "FDA가 전신 농포성 건선 치료제 이믹시돌리맙에 CRL. 제3자 제조시설 실사 지적과 바이알 캡핑·크림핑 공정 검증 보완 요구. 유효성·안전성 우려는 제기하지 않았고 라벨에는 동의. 시간외 8.17% 하락.",
+      "source": "Nasdaq",
+      "time": "12/12 11:00",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Vanda Pharmaceuticals",
+          "market": "US",
+          "code": "VNDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Bausch Health",
+          "market": "US",
+          "code": "BHC",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "제조 이슈 CRL이라 재신청으로 해소 가능성이 있으나, 바슈헬스의 주당 7달러 인수 제안 협상력에 변수가 됨.",
+      "signals": {
+        "stage": "허가신청",
+        "event": "FDA CRL(제조 이슈)",
+        "indication": "전신 농포성 건선 / IL-36R 항체",
+        "next_catalyst": "재신청 일정"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "셀트리온 허쥬마, 유럽 CHMP 긍정 의견…EC 최종 결정 대기",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70923",
+      "summary": "셀트리온 허쥬마(트라스투주맙) 600mg 피하주사(SC) 제형이 CHMP 긍정 의견을 받아 EC 최종 결정만 남음. 투여시간을 약 90분에서 5분 이내로 단축. 경쟁사 어코드는 SC 제형 신청을 철회.",
+      "source": "메디코파마뉴스",
+      "time": "12/12 08:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "경쟁사 철회로 유럽 트라스투주맙 SC 바이오시밀러 시장 선점 여지가 커짐.",
+      "signals": {
+        "stage": "허가신청",
+        "event": "CHMP 긍정 의견",
+        "indication": "HER2 유방암 / 바이오시밀러 SC 제형",
+        "next_catalyst": "EC 최종 허가"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "HLB '리픽투' 美 특허 2건 등재…2041년 만료·5년 독점권 확보",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70919",
+      "summary": "HLB 미국 자회사 엘레바가 보유한 담관암 치료제 리라푸그라티닙의 특허 2건이 오렌지북에 등재(2040년 5월, 2041년 11월 만료). 신물질 독점권은 2031년 9월 23일까지.",
+      "source": "메디코파마뉴스",
+      "time": "12/12 08:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "HLB",
+          "market": "KR",
+          "code": "028300",
+          "effect": "positive"
+        }
+      ],
+      "insight": "FDA 승인 품목의 특허 보호 기간이 2041년까지 확인돼 장기 매출 가시성에 긍정적.",
+      "signals": {
+        "stage": "시판",
+        "event": "오렌지북 특허 등재",
+        "indication": "FGFR2 융합 담관암 / FGFR2 억제제"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "FDA, OX40 항체 임상 전면 보류…아이엠바이오 신약도 안전성 변수",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70913",
+      "summary": "FDA가 타사 OX40 항체에 전면 임상보류를 통보해 아토피·원형탈모 임상이 중단됨. 아이엠바이오로직스 파트너 내비게이터 메디슨의 OX40L 자산 3종(NAV-240 등)은 보류되지 않았으며, 총 계약규모 12억6200만달러 중 9월까지 수령액은 약 2650만달러(선급금+개발 마일스톤).",
+      "source": "메디코파마뉴스",
+      "time": "12/12 08:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "insight": "OX40 계열 전반의 안전성 우려로 번지면 관련 기술이전 자산의 가치 할인 요인이 될 수 있음.",
+      "signals": {
+        "stage": "2a상(NAV-240)",
+        "event": "경쟁 약물 FDA 전면 임상보류",
+        "indication": "아토피 피부염 / OX40L 항체",
+        "deal": "총 12.62억달러, 수령 약 2650만달러",
+        "next_catalyst": "NAV-240 2a상 결과(2027년 3분기)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "명인제약 조현병 신약, 내년 3상 결과 잇따라 공개…국내 상용화 시험대",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70922",
+      "summary": "파트너 뉴론이 에베나마이드 글로벌 3상 결과를 2027년 세 차례(1·2·3분기) 발표 예정. ENIGMA-TRS 1은 618명, 1차 평가변수 12주 PANSS 변화. FDA는 미국 내 등록 보류를 유지 중(투약군 사망 4건 vs 위약 1건 검토).",
+      "source": "메디코파마뉴스",
+      "time": "12/12 08:30",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "명인제약",
+          "market": "KR",
+          "code": "317450",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "2027년 연속 데이터가 상용화 기대 촉매이지만 FDA 안전성 보류가 핵심 리스크로 남아 있음.",
+      "signals": {
+        "stage": "3상",
+        "indication": "치료저항성 조현병",
+        "next_catalyst": "2027년 1분기 ENIGMA-TRS 1 12주 결과"
+      }
+    },
+    {
+      "category": "others",
+      "title": "[제약공시 책갈피] 12월 2주차 - 마더스제약·현대약품 外",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423997",
+      "summary": "12월 2주차 공시 정리. 마더스제약 수요예측 부진으로 코스닥 상장 철회, 코오롱티슈진 TG-C 두 번째 미국 3상 1차 평가변수 미충족 및 약 1000억원 제3자배정 유상증자, HLB생명과학 합병 증권신고서 정정 요구, 메디포스트의 이뮤닉 흡수합병 등.",
+      "source": "메디파나뉴스",
+      "time": "12/13 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "코오롱티슈진",
+          "market": "KR",
+          "code": "950160",
+          "effect": "negative"
+        },
+        {
+          "name": "HLB생명과학",
+          "market": "KR",
+          "code": "067630",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "주간 공시 흐름상 IPO 철회·임상 실패 후 증자 등 자금조달 부담 이슈가 이어지고 있음.",
+      "signals": {
+        "event": "주간 공시 요약"
+      }
+    }
+  ]
+}
