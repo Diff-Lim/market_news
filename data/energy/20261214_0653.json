@@ -1,0 +1,368 @@
+{
+  "published_at": "2026-12-14T06:53",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "FinancialMarkets.com",
+    "Tesla Newswire",
+    "The Company Chronicle",
+    "WiseVoter",
+    "gCaptain(로이터)",
+    "mGrid",
+    "글로벌이코노믹",
+    "이투데이",
+    "파이낸셜뉴스"
+  ],
+  "briefing": [
+    "이란 \"호르무즈 유조선 5척 기뢰 피격\" 주장 → 금요일 6% 급락한 유가 주초 반등 변수(미확인)",
+    "美 232조 배터리·ESS 안보조사 → 중국 견제로 K배터리 반사익 vs 한국산 무면제 리스크 공존",
+    "원전 공론화 17일 권고안(2040 원전 16~48%) → 두산에너빌리티 등 원전주 방향성 이벤트",
+    "체코 두코바니 시공사 재선정 착수 → 삼성물산·현대건설·대우건설 수주전, 일정 지연은 리스크",
+    "AI 데이터센터 ESS 2027년 61GWh(+114%) 전망 → 테슬라 메가팩·LG엔솔 미국 셀 수요 뒷받침"
+  ],
+  "market_snapshot": [
+    {
+      "label": "브렌트 2월물 (12/11)",
+      "value": "84.77달러 (약 -6%)",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/iran-says-3-tankers-hit-mines-hormuz-december-13-2026"
+    },
+    {
+      "label": "WTI 1월물 (12/11)",
+      "value": "77.20달러 (약 -6%)",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/iran-says-3-tankers-hit-mines-hormuz-december-13-2026"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-16",
+      "event": "美 상무부 232조 수입 배터리·ESS 조사 관보 게재(이후 21일 의견수렴)",
+      "tickers": [
+        "373220",
+        "006400",
+        "FLNC",
+        "TSLA"
+      ],
+      "source_url": "https://www.etoday.co.kr/news/view/2660114"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "원전 공론화위원회 권고안 발표(12차 전력수급기본계획 반영)",
+      "tickers": [
+        "034020",
+        "015760"
+      ],
+      "source_url": "https://www.fnnews.com/news/202612131210170661"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "oilgas",
+      "title": "이란 \"호르무즈 해협서 유조선 5척 기뢰 피격·화재\"",
+      "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+      "summary": "이란 혁명수비대 해군은 13일(현지) 새벽부터 두 차례 성명을 통해 호르무즈 해협에서 유조선 5척이 기뢰에 부딪혀 화재가 났다고 주장. 일부 선박은 미군 항공기 호위 중이었다고 밝힘. 로이터는 독립적으로 확인하지 못했다고 전함.",
+      "source": "gCaptain(로이터)",
+      "time": "12/14 01:07",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엑손모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "셰브론",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "금요일 이란 평화 기대에 유가가 6% 급락한 직후 나온 공급 위협 주장이라, 주초 유가 반등과 정유·에너지주 변동성 확대 요인. 미확인 주장이라 지속성은 검증 필요.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 금요일 84.77달러 마감 후 호르무즈 리스크 재부각"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "이란 \"유조선 3척 기뢰 피격\" 주장…영국 해사기구 목록엔 새 경보 없어",
+      "url": "https://thecompanychronicle.com/story/iran-says-3-tankers-hit-mines-hormuz-december-13-2026",
+      "summary": "AP를 인용해 이란 혁명수비대가 미군 호위에도 유조선 3척이 기뢰에 부딪혔다고 주장했으나 독립 확인은 없다고 보도. UKMTO 경보 목록(13일 08:35 갱신)에는 12~13일 항목이 없었고, 12월 11일까지 한 주간 확인된 사건은 8건. 브렌트(2월물) 84.77달러, WTI(1월물) 77.20달러는 이 주장을 반영하지 않은 금요일 종가.",
+      "source": "The Company Chronicle",
+      "time": "12/13 22:36",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엑손모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "mixed"
+        },
+        {
+          "name": "셰브론",
+          "market": "US",
+          "code": "CVX",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "UKMTO 확인 여부가 유가 반응 크기를 가를 변수. 과거 미확인 주장(12/4 등)은 유가를 크게 못 올린 전례가 있어 반등 폭은 제한될 수 있음.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 84.77·WTI 77.20달러(12/11 종가)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "미국, 수입 배터리 대상 안보조사 착수⋯관세ㆍ수량 제한 검토",
+      "url": "https://www.etoday.co.kr/news/view/2660114",
+      "summary": "미 상무부가 11일 무역확장법 232조에 따라 수입 배터리·고성능 ESS와 부품(셀, 양·음극재, 전해질, 인버터 등)에 대한 국가안보 조사를 발표(11월 3일 개시). 16일 관보 게재 후 21일 의견수렴을 거쳐 내년 1월 6일 의견 접수를 마감. 동맹국 면제가 명시되지 않아 LG에너지솔루션·삼성SDI·SK온 영향 가능성이 거론됨.",
+      "source": "이투데이",
+      "time": "12/13 09:47",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중국산 견제 성격이 강해 미국 현지 생산 ESS를 가진 K배터리엔 반사이익 여지가 있으나, 한국산 면제가 없어 수출 물량엔 관세 리스크가 공존.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "무역확장법 232조 배터리·ESS 조사, 관세·수량제한 검토"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "상무부 수입 배터리 국가안보 조사, 자동차 배터리보다 훨씬 넓은 범위",
+      "url": "https://www.financialmarkets.com/article/commerce-opened-a-national-security-probe-of-imported-batteries-it-covers-far-mo",
+      "summary": "232조 조사 범위는 셀·전극·전해질·계통용 저장장치·인버터·커패시터·BMS 소프트웨어까지 포함. 고시 자체는 관세를 부과하지 않으며 보고서 기한은 2027년 7월 31일. 중국이 세계 배터리의 약 80%를 생산(카네기 추정). 11일 종가 엔페이즈 20.28달러(+2.94%), 플루언스 5.00달러(-0.79%), 테슬라 349.17달러(+0.37%).",
+      "source": "FinancialMarkets.com",
+      "time": "12/14 00:39",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Fluence Energy",
+          "market": "US",
+          "code": "FLNC",
+          "effect": "negative"
+        },
+        {
+          "name": "Enphase Energy",
+          "market": "US",
+          "code": "ENPH",
+          "effect": "mixed"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "인버터까지 범위에 들어가 중국 셀 의존 ESS 통합업체(플루언스 등)의 원가 리스크가 커짐. 최종 조치는 내년 하반기라 당장은 불확실성 할인 요인.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "232조 조사 범위: 셀~인버터·BMS, 보고서 기한 2027-07-31"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "원전 공론화 17일 권고안…'번갈아 이탈' 대표성 논란 불가피",
+      "url": "https://www.fnnews.com/news/202612131210170661",
+      "summary": "원전 공론화위원회가 11~13일 시민참여단 350명 숙의토론을 마치고 17일 권고안을 발표해 기후에너지환경부에 제출할 예정. 기후부는 이를 12차 전력수급기본계획에 반영할 방침. 2040년 원전 비중은 확대 측 39~48%, 감축 측 16~25%로 최대 32%p 차이(11차 전기본 2038년 35.2%). 양측 전문위원 이탈로 대표성 논란이 예상됨.",
+      "source": "파이낸셜뉴스",
+      "time": "12/13 15:31",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "mixed"
+        },
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "17일 권고안의 원전 비중 방향이 신규 원전 발주 기대와 원전주 심리를 좌우할 단기 이벤트. 절차 논란으로 전기본 확정이 더 늦어질 수도 있음.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "12차 전기본 원전 비중(2040년 16~48% 범위) 권고안 12/17"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "체코 부총리, 두코바니 원전 \"향후 6개월 핵심\" 경고…한수원 시공사 재선정 착수",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121406065019482bd56fbc3c_1",
+      "summary": "체코 하블리체크 부총리가 추가 지연은 한계라며 향후 6개월의 시공사 재선정·인허가가 핵심이라고 언급. 일정은 2027년 4월 건설허가 신청, 7월 제한경쟁입찰로 새 시공사 확정, 2029년 11월 착공. 기존 대우건설·두산에너빌리티 컨소시엄과 협상은 10월 말 종료됐고, 한수원은 12월 10일 삼성물산·현대건설·대우건설 등에 사전 입찰설명회를 엶. 총사업비 4070억 코루나(약 23.8조원).",
+      "source": "글로벌이코노믹",
+      "time": "12/14 06:11",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "neutral"
+        },
+        {
+          "name": "대우건설",
+          "market": "KR",
+          "code": "047040",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성물산",
+          "market": "KR",
+          "code": "028260",
+          "effect": "mixed"
+        },
+        {
+          "name": "현대건설",
+          "market": "KR",
+          "code": "000720",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "시공사 재선정 결과(2027년 7월)가 국내 건설사 원전 수주 모멘텀을 가름. 주기기 공급 구도는 유지돼 두산에너빌리티 영향은 제한적이나 일정 지연은 리스크.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "두코바니 총사업비 약 23.8조원, 시공사 2027년 7월 확정 예정"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "테슬라 메가팩 2027년 물량 거의 매진…AI 데이터센터 61GWh 필요",
+      "url": "https://teslanewswire.com/articles/tesla-megapack-nearly-sold-out-2027-trendforce-61-gwh-ai-data-center-storage-114-percent-dec-2026",
+      "summary": "트렌드포스는 2027년 AI 데이터센터향 배터리 출하가 약 61GWh로 114% 증가할 것으로 전망. 테슬라는 2026년 1~9월 스페이스X에 메가팩 6.26억달러를 판매했고, 3분기 에너지 매출은 가격 하락 등으로 16% 감소한 28.8억달러. 텍사스 메가팩토리로 연산 110GWh까지 확대 가능하며, LG에너지솔루션과 43억달러 계약으로 2027년부터 미시간 셀을 공급받는 것으로 전해짐.",
+      "source": "Tesla Newswire",
+      "time": "12/14 02:02",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "positive"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 데이터센터 ESS 수요가 물량을 견인하고 있어 미국 내 셀 공급사(LG엔솔 미시간)의 ESS 가동률 개선 근거. 다만 메가팩 판가 하락으로 매출 성장은 둔화 중.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "LG엔솔-테슬라 43억달러 셀 공급(2027년~)",
+        "commodity": "메가팩 판가 하락으로 3Q 에너지 매출 -16%"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "페인스빌, 석탄발전 퇴출 위한 3,890만달러·20MW 테슬라 배터리 착공",
+      "url": "https://mgrid.org/2026/12/13/painesville-breaks-ground-on-a-38-9-million-20-mw-tesla-battery-meant-to-help-retire-its-coal-plant",
+      "summary": "미국 오하이오주 페인스빌시가 12월 8일 테슬라 메가팩 2XL을 쓰는 3,890만달러·20MW 배터리 저장설비를 착공. EPA 기후오염저감 보조금 일부를 활용하며 2027년 말 가동 예정. 2028년 25MW 태양광도 계획돼 있고 시는 석탄발전소를 폐쇄할 방침.",
+      "source": "mGrid",
+      "time": "12/14 03:52",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "소규모지만 지자체 석탄 대체용 ESS 수요 사례로, 유틸리티급 저장장치 수요 저변 확대를 보여줌.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "20MW, 3,890만달러"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "제너럴아토믹스 CEO \"AI 데이터센터 수요 위해 원전 필수\"",
+      "url": "https://wisevoter.com/world/us/2026/12/13/nuclear-power-ai-data-centre-demand",
+      "summary": "비벡 랄 제너럴아토믹스 글로벌 CEO가 13일 마이애미 I20 투자서밋에서 AI·데이터센터 전력 수요 대응에 원전이 필수라고 발언. IEA 추정 인용 시 데이터센터 전력 사용은 2025년 485TWh에서 2030년 950TWh로 증가. 아마존-탈렌(서스쿼해나 최대 1,920MW), 구글-컨스텔레이션(890MW, 20년 PPA) 계약 사례를 언급.",
+      "source": "WiseVoter",
+      "time": "12/14 03:26",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Constellation Energy",
+          "market": "US",
+          "code": "CEG",
+          "effect": "positive"
+        },
+        {
+          "name": "Talen Energy",
+          "market": "US",
+          "code": "TLN",
+          "effect": "positive"
+        }
+      ],
+      "insight": "원전주 조정 국면에서도 데이터센터 전력 수요 논리는 유지되고 있음을 확인하는 업계 발언. 신규 계약 뉴스는 아님.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    }
+  ]
+}
