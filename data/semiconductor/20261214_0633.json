@@ -1,0 +1,592 @@
+{
+  "published_at": "2026-12-14T06:33",
+  "industry": "semiconductor",
+  "title": "반도체 투자 브리핑",
+  "emoji": "💾",
+  "sources": [
+    "Chip Dispatch",
+    "GuruFocus",
+    "PreMarket Daily",
+    "Taipei Times",
+    "TipRanks",
+    "Tom's Hardware",
+    "Yahoo Finance",
+    "디지털타임스",
+    "시사저널e",
+    "이투데이",
+    "파이낸셜뉴스",
+    "헤럴드경제"
+  ],
+  "briefing": [
+    "카운터포인트 3Q HBM 점유율 SK 44%·삼성 35% → 삼성 긍정, 하이닉스 프리미엄 부담",
+    "SK하이닉스 자사주 매입 15일께 종료 예상 → 수급 공백에 단기 변동성 주의",
+    "지난주 외국인 코스피 5.8조 순매도, 74%가 반도체 투톱 → 수급 회복 확인 필요",
+    "이번 주 오라클(14일)·마이크론(17일) 실적 → 메모리 고점 논란 분수령",
+    "美 칩 보안법 진전·17일 러트닉 청문회 → 엔비디아 등 AI 칩주 규제 리스크"
+  ],
+  "market_snapshot": [
+    {
+      "label": "필라델피아 반도체지수(12/11)",
+      "value": "9,167.84 (+4.24%)",
+      "source": "자유시보(LTN)",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670520"
+    },
+    {
+      "label": "DDR5 16Gb 현물가(12/11)",
+      "value": "$55.00 (30일 -8.7%)",
+      "source": "VLSI Korea",
+      "url": "https://www.vlsi.kr/ko/memory-spot-correction-dec26-mb-ko/"
+    },
+    {
+      "label": "NAND 512Gb TLC 웨이퍼 현물가(12/11)",
+      "value": "$12.66 (30일 -21.6%)",
+      "source": "VLSI Korea",
+      "url": "https://www.vlsi.kr/ko/memory-spot-correction-dec26-mb-ko/"
+    },
+    {
+      "label": "12월 1~10일 반도체 수출",
+      "value": "181.2억달러 (+243.8%)",
+      "source": "시사저널e",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425758"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "3Q HBM 점유율 35%로 격차 9%p 축소, 리벨리온 3000억 지분투자 검토, 16일·23일 글로벌 전략회의",
+      "article_urls": [
+        "https://www.etoday.co.kr/news/view/2660181",
+        "https://www.etoday.co.kr/news/view/2660184",
+        "https://biz.heraldcorp.com/article/10967676"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "HBM 점유율 44%로 하락, 자사주 매입 94% 소진(15일께 종료), 공매도 잔고 5670억원으로 증가",
+      "article_urls": [
+        "https://www.etoday.co.kr/news/view/2660181",
+        "https://fnnews.com/news/202612131830583774",
+        "https://fnnews.com/news/202612131830570758",
+        "https://www.etoday.co.kr/news/view/2659982"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "11일 127.53달러로 연중 저점, 칩 보안법 진전·17일 러트닉 청문회·당국 조사 공개",
+      "article_urls": [
+        "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
+        "https://www.gurufocus.com/news/9254243/chip-security-act-advances-ai-chip-tracking-plan-puts-nvda-in-focus",
+        "https://chipdispatch.com/articles/senate-panel-to-question-lutnick-on-nvidia-linked-export-enforcement",
+        "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-13"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "3사 모두 3Q부터 HBM4 매출 발생, 점유율 경쟁 본격화",
+      "article_urls": [
+        "https://www.etoday.co.kr/news/view/2660181"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-15",
+      "event": "오라클 실적(미국 12/14 장 마감 후) — AI 인프라 투자 가늠자",
+      "tickers": [
+        "ORCL"
+      ],
+      "source_url": "https://premarketdaily.com/2026/12/13/micron-carries-49-of-this-weeks-earnings-weight-ahead-of-thursday-report/"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "SK하이닉스 자사주 매입 종료 예상(남은 약 87만주)",
+      "tickers": [
+        "000660"
+      ],
+      "source_url": "https://fnnews.com/news/202612131830583774"
+    },
+    {
+      "date": "2026-12-16",
+      "event": "삼성전자 DX부문 글로벌 전략회의(16~18일)",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://biz.heraldcorp.com/article/10967676"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "마이크론 FY27 1분기 실적(미국 장 마감 후, 한국 12/18 오전)",
+      "tickers": [
+        "MU",
+        "000660",
+        "005930"
+      ],
+      "source_url": "https://premarketdaily.com/2026/12/13/micron-carries-49-of-this-weeks-earnings-weight-ahead-of-thursday-report/"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "러트닉 상무장관 상원 은행위 수출통제 청문회",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "source_url": "https://www.dt.co.kr/article/12100291"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "삼성전자 DS부문 글로벌 전략회의(HBM4·HBM4E, 테일러 팹)",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://biz.heraldcorp.com/article/10967676"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "memory",
+      "title": "HBM 시장 지각변동…삼성전자 맹추격에 SK하이닉스와 격차 '한 자릿수'로",
+      "url": "https://www.etoday.co.kr/news/view/2660181",
+      "summary": "카운터포인트 기준 3분기 HBM 매출 점유율은 SK하이닉스 44%(1년 전보다 12%p↓), 삼성전자 35%(12%p↑), 마이크론 21%. 양사 격차는 33%p에서 9%p로 축소. 3분기부터 3사 모두 HBM4 매출이 발생.",
+      "source": "이투데이",
+      "time": "12/13 15:55",
+      "region": "KR",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "HBM 독점 프리미엄이 줄며 SK하이닉스 밸류에이션 논리에 부담, 삼성전자는 HBM4 점유율 회복이 재평가 근거가 될 수 있음.",
+      "signals": {
+        "segment": "HBM",
+        "price": "3Q HBM 매출 점유율 SK 44%·삼성 35%·MU 21%"
+      }
+    },
+    {
+      "category": "market",
+      "title": "SK하닉 자사주 매입 마무리… 수급공백 커지는 연말 증시",
+      "url": "https://fnnews.com/news/202612131830583774",
+      "summary": "11일 기준 SK하이닉스는 자사주 1492만주 중 1405만주(94.17%)를 매입해 약 87만주만 남음. 지난주 거래량의 23.69%가 자사주 매입이었고, 현재 속도면 12월 15일께 매입이 끝남. 지난 1차 종료 뒤 5거래일 공백 동안 주가가 급락했던 전례가 있음.",
+      "source": "파이낸셜뉴스",
+      "time": "12/13 18:31",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "거래량의 4분의 1을 받치던 자사주 매수가 이번 주 초 끝나면 외국인 매도를 흡수할 주체가 줄어 단기 변동성이 커질 수 있음."
+    },
+    {
+      "category": "market",
+      "title": "[주간수급리포트] 외인·기관, SK하이닉스만 4조 팔았다⋯개미도 '팔자'",
+      "url": "https://www.etoday.co.kr/news/view/2659982",
+      "summary": "12월 7~11일 외국인은 코스피에서 약 5조7800억원 순매도. SK하이닉스는 외국인 약 2조9600억원·기관 약 9910억원·개인 약 2560억원이 모두 순매도(합계 약 3조9500억원). 삼성전자는 외국인 약 1조3200억원 순매도를 개인이 약 1조7800억원 순매수로 받음.",
+      "source": "이투데이",
+      "time": "12/14 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "개인까지 매도에 가세한 SK하이닉스는 수급이 가장 취약한 상태로, 반등에는 외국인 매도 진정 확인이 필요함."
+    },
+    {
+      "category": "market",
+      "title": "반도체 투톱, 대차거래 줄었지만 공매도는 엇갈려",
+      "url": "https://fnnews.com/news/202612131830570758",
+      "summary": "삼성전자·SK하이닉스 대차잔고 합계가 3일 38조2611억원에서 11일 31조0912억원으로 7조원 넘게 감소. SK하이닉스 공매도 잔고는 11월 25일 82억원에서 12월 9일 5670억원으로 9월 4일 이후 최대, 삼성전자 공매도 잔고는 6438억원으로 약 5개월 만에 최저.",
+      "source": "파이낸셜뉴스",
+      "time": "12/13 18:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "공매도 압력이 SK하이닉스에 집중되는 반면 삼성전자는 줄어 두 종목의 단기 수급 차별화가 이어지는 신호."
+    },
+    {
+      "category": "capital",
+      "title": "삼성전자, '5조 몸값' 리벨리온에 3000억대 지분 투자 검토",
+      "url": "https://www.etoday.co.kr/news/view/2660184",
+      "summary": "삼성전자가 미국 법인을 통해 AI 반도체 팹리스 리벨리온의 제3자배정 유상증자에 약 3000억원 투자를 검토 중. 리벨리온 기업가치는 약 5조원으로 평가되며, 차세대 데이터센터 칩은 삼성 파운드리가 생산. 투자 방식과 금액은 미정.",
+      "source": "이투데이",
+      "time": "12/13 16:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "지분 투자로 국내 AI 칩 고객을 묶어 두려는 행보로, 점유율이 밀리는 삼성 파운드리의 수주 기반 강화 성격.",
+      "signals": {
+        "segment": "파운드리"
+      }
+    },
+    {
+      "category": "others",
+      "title": "삼성전자, 16일부터 글로벌 전략회의…내년 전략 집중 논의",
+      "url": "https://biz.heraldcorp.com/article/10967676",
+      "summary": "삼성전자 DX부문은 16~18일, DS부문은 23일 전영현 부회장 주재로 글로벌 전략회의를 연다. DS 회의에서는 HBM4 공급 현황과 HBM4E 경쟁력, 내년 가동하는 테일러 1팹의 수주·가동률, 테일러 2팹 투자·생산 계획을 논의.",
+      "source": "헤럴드경제",
+      "time": "12/13 08:55",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "23일 DS 회의 뒤 흘러나올 HBM4E·테일러 팹 투자 계획이 내년 CAPEX와 장비주 발주 기대를 가늠할 단서.",
+      "signals": {
+        "segment": "HBM · 파운드리",
+        "capacity": "테일러 1팹 내년 가동, 2팹 투자 계획 논의"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[증시전망대] 오라클·마이크론 실적이 분수령…AI 투자·메모리 업황 시험대",
+      "url": "https://www.dt.co.kr/article/12100291",
+      "summary": "지난주 외국인은 코스피에서 5조7752억원을 순매도했고 SK하이닉스 2조9610억원, 삼성전자 1조3381억원이 중심. 미국 11일 장에서 브로드컴 +8.72%, 마이크론 +6.62%. 증권가 예상 코스피 밴드는 5000~5900이며, 17일 러트닉 상무장관이 엔비디아 수출통제 관련 상원 청문회에 출석.",
+      "source": "디지털타임스",
+      "time": "12/13 10:36",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "이번 주 국내 반도체주 방향은 오라클(AI 투자)과 마이크론(메모리 업황) 실적이 함께 결정할 가능성이 큼."
+    },
+    {
+      "category": "market",
+      "title": "美 반도체주 반등에 코스피 회복 기대···오라클·마이크론 실적 분수령",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425758",
+      "summary": "외국인 순매도 5조7752억원 중 74.4%가 SK하이닉스·삼성전자에 집중. 필라델피아반도체지수는 10일 4.69% 하락 뒤 11일 4.24% 반등. 12월 1~10일 반도체 수출은 181억2300만달러로 243.8% 늘어 같은 기간 기준 역대 최대.",
+      "source": "시사저널e",
+      "time": "12/13 16:36",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "수출 지표는 역대 최대로 견조해 주가 급락이 업황보다 수급·심리 요인이라는 해석에 힘을 싣는 근거.",
+      "signals": {
+        "segment": "메모리",
+        "price": "12/1~10 반도체 수출 181.2억달러(+243.8%)"
+      }
+    },
+    {
+      "category": "foundry",
+      "title": "TSMC 파운드리 점유율 74%로 상승",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869401",
+      "summary": "트렌드포스 집계 3분기 파운드리 점유율은 TSMC 74%(직전 72.5%), 매출 467억달러(+16.2% QoQ). 삼성 파운드리 5.4%(직전 5.9%, 매출 34.3억달러), SMIC 5.1%, UMC 3.7%, 글로벌파운드리 3.0%. 상위 10개사 매출은 사상 최대 609.4억달러(+13.9%).",
+      "source": "Taipei Times",
+      "time": "12/14 04:08",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SMIC",
+          "market": "GLOBAL",
+          "code": "0981.HK",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "TSMC 쏠림이 심화되며 삼성 파운드리 점유율은 다시 하락, 리벨리온 투자 등 고객 확보 노력의 시급성을 보여줌.",
+      "signals": {
+        "segment": "파운드리",
+        "capacity": "상위 10개사 3Q 매출 609.4억달러 사상 최대"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "칩 보안법 진전: AI 칩 위치추적 계획에 엔비디아 주목",
+      "url": "https://www.gurufocus.com/news/9254243/chip-security-act-advances-ai-chip-tracking-plan-puts-nvda-in-focus",
+      "summary": "미 의회에서 상무부가 첨단 AI 칩에 위치 추적을 의무화하도록 하는 초당적 법안이 진전. 국방수권법에 붙을 가능성이 있으나 표결 일정은 미정. IFP는 중국 AI 연산의 22%가 밀수 칩에서 나온다고 추정했고, 엔비디아는 업계 공통 밀수 방지 규정을 지지.",
+      "source": "GuruFocus",
+      "time": "12/14 05:55",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        }
+      ],
+      "insight": "밀수 차단 규제가 강화되면 중국 간접 수요가 줄고 준수 비용이 늘어 GPU 업체 중국 매출 기대에 부담.",
+      "signals": {
+        "trade": "AI 칩 위치추적 의무화 법안(Chip Security Act)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 상원, 엔비디아 관련 수출통제 집행 두고 러트닉 장관 증언 청취 예정",
+      "url": "https://chipdispatch.com/articles/senate-panel-to-question-lutnick-on-nvidia-linked-export-enforcement",
+      "summary": "러트닉 상무장관이 이번 주 상원 은행위에서 수출통제 집행과 젠슨 황과의 관계에 대해 증언할 예정. 케네디 의원은 베선트·루비오 장관 소환 가능성도 언급. 지난주 법무부는 싱가포르 메가스피드와 연계된 엔비디아 칩 우회 혐의로 중국인 1명을 기소.",
+      "source": "Chip Dispatch",
+      "time": "12/14 04:11",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        }
+      ],
+      "insight": "17일 청문회에서 대중 수출 허가 축소가 거론되면 엔비디아 등 AI 칩주와 HBM 공급망 심리에 단기 악재가 될 수 있음.",
+      "signals": {
+        "trade": "12/17 러트닉 상원 청문회, 엔비디아 칩 우회 수출 수사"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "지난주 정리와 이번 주 전망: 거시·시장 (12월 13일)",
+      "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-13",
+      "summary": "엔비디아가 지연 제출한 10-Q에서 메가스피드 관련 SEC·법무부·상무부 조사가 공개됐고, 증언 과정에서 2020년 멜라녹스 인수(69억달러)에 붙은 미공개 중국 측 조건도 드러남. 마이크론 17일 실적 컨센서스는 EPS 38.29달러, 매출 618.3억달러.",
+      "source": "TipRanks",
+      "time": "12/13 18:31",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "엔비디아가 복수 당국 조사 대상임이 공식 확인돼 규제 리스크 할인이 당분간 이어질 수 있음.",
+      "signals": {
+        "trade": "엔비디아 메가스피드 관련 SEC·DOJ·상무부 조사"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "마이크론, 목요일 실적 앞두고 이번 주 실적 발표 비중의 49% 차지",
+      "url": "https://premarketdaily.com/2026/12/13/micron-carries-49-of-this-weeks-earnings-weight-ahead-of-thursday-report/",
+      "summary": "마이크론은 17일(목) 장 마감 후 실적 발표. 매출 컨센서스 약 618억달러, EPS 약 38달러이며 회사 가이던스는 매출 615억달러±15억달러. 시가총액 약 8560억달러로 이번 주 발표 기업군의 49.6%. 오라클은 14일 장 마감 후 발표(매출 컨센서스 213.2억달러).",
+      "source": "PreMarket Daily",
+      "time": "12/13 23:03",
+      "region": "US",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "neutral"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "현물가 하락 속 마이크론 가이던스가 메모리 고점 논란의 판가름이 되어 SK하이닉스·삼성전자 주가에 직결될 전망.",
+      "signals": {
+        "segment": "메모리",
+        "price": "MU FQ1 매출 컨센서스 약 618억달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "'일단 비켜서자': 엔비디아 2026년 저점 터치에 투자자들 AI 트레이드 매도",
+      "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
+      "summary": "엔비디아는 지난주 8% 내려 11일 127.53달러로 마감하며 2026년 저점을 기록, 연초 대비 32% 하락. 기술주 ETF XLK도 주간 2% 넘게 하락. 연준은 수요일 0.25%p 인상하고 추가 2차례 인상 가능성을 시사.",
+      "source": "Yahoo Finance",
+      "time": "12/13 23:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "금리 인상과 AI 투자 회의론이 겹쳐 AI 대장주 이탈이 이어지는 흐름으로, HBM 공급사 투자심리에도 부담.",
+      "signals": {
+        "segment": "팹리스"
+      }
+    },
+    {
+      "category": "others",
+      "title": "SMIC 공동창업자 \"중국, TSMC에 5~6년 뒤처져…최고 1년 격차에서 벌어져\"",
+      "url": "https://tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+      "summary": "SMIC 공동창업자 셰즈펑은 텐센트뉴스 인터뷰에서 중국과 TSMC의 격차가 약 1년에서 5~6년으로 벌어졌다며 미국의 장비 규제를 원인으로 꼽음. SMIC N+3는 2025년 말 나와 TSMC N6보다 약 5년 늦었고, 메모리 부족은 약 10년 지속될 것으로 봄.",
+      "source": "Tom's Hardware",
+      "time": "12/13 22:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SMIC",
+          "market": "GLOBAL",
+          "code": "0981.HK",
+          "effect": "negative"
+        },
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        }
+      ],
+      "insight": "장비 수출통제가 중국 첨단 공정 추격을 실제로 늦추고 있다는 내부 평가로, TSMC 기술 우위의 지속성을 뒷받침.",
+      "signals": {
+        "segment": "파운드리 · 장비",
+        "trade": "미국 장비 수출규제 효과"
+      }
+    }
+  ]
+}
