@@ -364,5 +364,153 @@
         "segment": "원전/SMR"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-14T06:54+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "010950",
+        "name": "S-Oil",
+        "date": "2026-12-11",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800354",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "047040",
+        "name": "대우건설",
+        "date": "2026-12-11",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801339",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CEG",
+        "name": "Constellation Energy",
+        "date": "2026-12-11",
+        "title": "8-K/A",
+        "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 152.54,
+        "change_pct": -5.26,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 198.47,
+        "change_pct": -5.53,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99100.0,
+        "change_pct": -4.07,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 330000.0,
+        "change_pct": -2.94,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 453500.0,
+        "change_pct": -4.12,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 94500.0,
+        "change_pct": -4.35,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:FLNC": {
+        "symbol": "FLNC",
+        "close": 5.0,
+        "change_pct": -0.79,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:ENPH": {
+        "symbol": "ENPH",
+        "close": 20.28,
+        "change_pct": 2.94,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 349.17,
+        "change_pct": 0.37,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 47750.0,
+        "change_pct": -4.4,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 26500.0,
+        "change_pct": -2.75,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:047040": {
+        "symbol": "047040.KS",
+        "close": 11370.0,
+        "change_pct": -7.71,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:028260": {
+        "symbol": "028260.KS",
+        "close": 296500.0,
+        "change_pct": -4.66,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:000720": {
+        "symbol": "000720.KS",
+        "close": 77600.0,
+        "change_pct": -3.48,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:CEG": {
+        "symbol": "CEG",
+        "close": 225.93,
+        "change_pct": -3.1,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:TLN": {
+        "symbol": "TLN",
+        "close": 360.81,
+        "change_pct": 0.79,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
