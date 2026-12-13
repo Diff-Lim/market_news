@@ -1,0 +1,328 @@
+{
+  "published_at": "2026-12-14T07:02",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "데일리시큐",
+    "파이낸셜뉴스",
+    "뉴스핌",
+    "아주경제",
+    "뉴스1",
+    "Benzinga",
+    "Startup Fortune",
+    "The Motley Fool"
+  ],
+  "briefing": [
+    "나이스정보통신, 해킹 유출 4만5,980건 공식 발표 → 036800 단기 악재, PG업계 제재 리스크",
+    "NHN클라우드 침해 후폭풍 일본까지 확산, 카페24는 페이코 신규 신청 중단 → NHN 악재 지속",
+    "유통가 과징금 리스크 부각(쿠팡 6,247억) → 풀무원·BGF리테일 부담, 보안 투자 수요 확대",
+    "美 보안주 연중 급등(PANW +137%)에 버리·크레이머 경계론 → 고밸류 변동성 주의",
+    "NSA 양자내성암호 전환 촉구 이후 PQC 테마 지속 → PANW·NET 등 수혜 논의"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "requests": [],
+  "filings": [],
+  "events": [
+    {
+      "date": "2026-12-14",
+      "event": "CISA KEV 연방기관 패치 기한: Vite 실제 악용 취약점(CVE-2026-140097)",
+      "tickers": [],
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "BlackBerry FY27 3분기 실적 발표(미국 동부 17:30)",
+      "tickers": [
+        {
+          "name": "BlackBerry",
+          "market": "US",
+          "code": "BB"
+        }
+      ],
+      "source_url": "https://investingnews.com/blackberry-to-announce-fiscal-third-quarter-2027-results-on-december-17-2026/"
+    }
+  ],
+  "articles": [
+    {
+      "category": "breach",
+      "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지",
+      "url": "https://dailysecu.com/news/articleView.html?idxno=210213",
+      "summary": "나이스정보통신은 13일 외부 해킹으로 가맹점·본사·대리점 임직원 개인정보 45,980건이 유출됐다고 공식 발표. 12/9 23:28경부터 머니플러스·단말기 출고관리 시스템에 접근, 10일 확인 후 차단. 카드·계좌·주민번호는 미포함, 개인정보위·금융위·금감원 신고, 금융사기 보상보험 가입비 무상 지원.",
+      "source": "데일리시큐",
+      "time": "12/13 22:23",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "나이스정보통신",
+          "market": "KR",
+          "code": "036800",
+          "effect": "negative"
+        }
+      ],
+      "insight": "대형 PG사가 유출 규모를 처음 공식화해 월요일 장에서 단기 주가 부담과 금융당국 제재·보상 비용 리스크가 커짐.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 나이스정보통신 / 수혜: 금융 보안관제·계정보안",
+        "demand_driver": "전자금융 침해 신고·제재"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산",
+      "url": "https://www.fnnews.com/news/202612131212464151",
+      "summary": "NHN클라우드 광주 데이터센터 침해(12/6 공개, GPU 드라이버 취약점 악용 추정) 이후 페이코 개인 약 570만·가맹점 약 36만명, 기아샵 약 90만명 정보 유출 확인. 일본 NHN테코러스 사고로 사이게임즈가 게임 5종을 AWS로 이전, 닛폰햄 파이터스 이메일 장애.",
+      "source": "파이낸셜뉴스",
+      "time": "12/13 12:12",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NHN",
+          "market": "KR",
+          "code": "181710",
+          "effect": "negative"
+        }
+      ],
+      "insight": "클라우드 본업의 신뢰 훼손이 국내외 고객 이탈(AWS 이전)로 번져 NHN 클라우드 매출 전망에 중기 부담.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: NHN(클라우드·페이코) / 수혜: 클라우드 보안",
+        "demand_driver": "클라우드 공급망 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "NHN페이코 해킹 여파 확산…카페24, 간편결제 신규 신청 중단",
+      "url": "https://www.newspim.com/news/view/20261213000012",
+      "summary": "카페24가 NHN페이코 가맹점 정보 유출 여파로 PAYCO 간편결제 신규 신청을 일시 중단. 606만명 피해자 중 가맹점 회원 약 36만명 포함. 기존 쇼핑몰 결제는 유지되며 재개 일정은 미정.",
+      "source": "뉴스핌",
+      "time": "12/13 10:08",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NHN",
+          "market": "KR",
+          "code": "181710",
+          "effect": "negative"
+        },
+        {
+          "name": "카페24",
+          "market": "KR",
+          "code": "042000",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "파트너사가 신규 연동을 멈춘 첫 사례로, 페이코 결제 거래액 회복이 지연될 수 있다는 신호.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: NHN(페이코) / 파트너: 카페24"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[유통가 보안 비상] 신뢰도 추락, 과징금 리스크…보안 재정비 나선 유통·식품업계",
+      "url": "https://www.ajunews.com/view/20261213154546292",
+      "summary": "샵풀무원 해킹 대상 57만명 중 69%(약 39만3천명)가 휴면 회원. 업계가 휴면 DB 정리에 나섬. 올해 쿠팡(6,246억8,100만원)·GS리테일(128억3,600만원) 과징금 부과, 내년 7월부터 ISMS-P 의무화와 전체 매출 최대 10% 과징금 제도 시행 예정이라고 보도.",
+      "source": "아주경제",
+      "time": "12/13 16:41",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "풀무원",
+          "market": "KR",
+          "code": "017810",
+          "effect": "negative"
+        },
+        {
+          "name": "BGF리테일",
+          "market": "KR",
+          "code": "282330",
+          "effect": "negative"
+        }
+      ],
+      "insight": "매출 기준 과징금·ISMS-P 의무화가 시행되면 유통사 비용 리스크는 커지고 인증·관제·DB보안 수요는 구조적으로 늘어남.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "피해: 풀무원·BGF리테일 등 유통 / 수혜: 국내 보안 솔루션·컨설팅",
+        "demand_driver": "ISMS-P 의무화, 매출 10% 과징금"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "레드팀 가동·셧다운 시나리오 마련…제조업 보안 강화 움직임",
+      "url": "https://www.news1.kr/industry/general-industry/6384871",
+      "summary": "LG에너지솔루션이 사이버 공격으로 전 공장 가동을 멈춘 뒤 제조업계가 보안 강화에 나섬. 현대차그룹은 레드팀을 가동하고 생산시설 셧다운에 대비, HD현대는 24시간 관제와 방산 부문 망 분리·공격 훈련을 언급.",
+      "source": "뉴스1",
+      "time": "12/13 07:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "negative"
+        }
+      ],
+      "insight": "대형 제조사의 OT(생산설비) 보안 투자 확대가 확인돼, 관제·모의해킹·OT 보안 업체의 내년 수주 동인으로 작용할 수 있음.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: LG에너지솔루션 / 수혜: OT 보안·관제",
+        "demand_driver": "제조 OT 보안, 레드팀"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다",
+      "url": "https://www.fnnews.com/news/202612130811157834",
+      "summary": "안랩 '2026년 사이버 위협 동향·2027년 전망' 보고서 인용. 10월 국내 금융권 연쇄 해킹에 쓰인 것으로 알려진 AI 공격 프레임워크 '아르텍스(ARTEX)'를 언급하고, 폴란드 발전소·프랑스 슈퍼마켓 냉장설비 공격과 LG에너지솔루션 랜섬웨어 추정 공격으로 공장 가동이 중단된 사례를 소개.",
+      "source": "파이낸셜뉴스",
+      "time": "12/13 08:11",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 기반 공격과 OT 공격이 내년 핵심 위협으로 제시돼 AI 보안·OT 보안 제품 수요 논리를 뒷받침.",
+      "signals": {
+        "event_type": "신제품",
+        "demand_driver": "AI 보안, OT 보안"
+      }
+    },
+    {
+      "category": "market",
+      "title": "팔로알토·크라우드스트라이크, AI 사이버 공포에 급등…크레이머·버리가 사지 않는 이유",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64104190/palo-alto-crowdstrike-stocks-are-soaring-on-ai-cyber-fears-heres-why-cramer-burry-arent-buying",
+      "summary": "PANW 연초 대비 137%, CRWD 95%, FTNT 116% 상승. 짐 크레이머는 PANW·CRWD 비중 축소, 마이클 버리는 두 종목 공매도 언급. Non-GAAP 선행 PER은 PANW 102.7배, CRWD 180배, FTNT 48배. 딜로이트는 내년 AI 보안 지출 약 50% 증가, IDC는 보안시장 2026년 3,080억→2029년 4,300억달러 전망.",
+      "source": "Benzinga",
+      "time": "12/13 07:40",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "mixed"
+        },
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "mixed"
+        },
+        {
+          "name": "Fortinet",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "수요 전망은 견조하나 선행 PER 100~180배 수준에서 유명 투자자의 경계론이 나와 단기 변동성 확대 가능성.",
+      "signals": {
+        "event_type": "시장",
+        "demand_driver": "AI 보안 지출 확대",
+        "metric": "Non-GAAP 선행 PER PANW 102.7·CRWD 180·FTNT 48"
+      }
+    },
+    {
+      "category": "market",
+      "title": "AI주 매도 속 사이버보안주만 상승…버리는 \"과하다\"",
+      "url": "https://startupfortune.com/cybersecurity-stocks-climb-while-the-rest-of-ai-sells-off-and-burry-says-its-too-much/",
+      "summary": "FourWeekMBA 집계로 보안주 15개 시총이 11/17~12/11 약 1,960억달러 증가(나스닥100은 2.55% 하락), 이 중 PANW가 약 1,070억달러. 한 세션에 NET 약 10%, PANW 8%+, CRWD·ZS 7%+ 상승. CRWD의 11/23 전액 주식 방식 Zscaler 인수는 ZS 가치를 약 439억달러로 평가.",
+      "source": "Startup Fortune",
+      "time": "12/13 14:28",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "mixed"
+        },
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "mixed"
+        },
+        {
+          "name": "Zscaler",
+          "market": "US",
+          "code": "ZS",
+          "effect": "mixed"
+        },
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "AI 섹터 약세 속 보안주로 수급이 쏠린 상태라, 수급 반전 시 낙폭도 클 수 있는 구간. CRWD-ZS 통합은 플랫폼화 경쟁의 기준점.",
+      "signals": {
+        "event_type": "M&A",
+        "demand_driver": "AI 보안·플랫폼화"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "NSA 경고가 암호화폐를 흔들었다…2027년 공포에서 수혜 볼 보안주 2종",
+      "url": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/",
+      "summary": "NSA가 12/2 국가안보시스템 운영자에 양자내성암호(PQC) 전환 가속을 촉구한 뒤 비트코인이 12/3 장중 약 14% 하락. 기사는 PANW(1분기 매출 39% 증가 34.4억달러)와 Cloudflare(3분기 매출 39% 증가 7억8,250만달러)를 수혜 후보로 거론.",
+      "source": "The Motley Fool",
+      "time": "12/13 14:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        }
+      ],
+      "insight": "PQC 전환 의무화는 다년간 암호 교체 수요로 이어질 수 있어 네트워크·엣지 보안 기업의 장기 수요 동인.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "양자내성암호(PQC) 전환",
+        "metric": "PANW 매출 +39%, NET 매출 +39%"
+      }
+    }
+  ]
+}
