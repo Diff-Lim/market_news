@@ -454,5 +454,158 @@
         "mass_production": "외부 고객 인도 빨라야 2027년 말(필자 전망)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-14T07:14+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-11",
+        "title": "특수관계인으로부터기타유가증권매수",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "034220",
+        "name": "LG디스플레이",
+        "date": "2026-12-11",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800438",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:058610": {
+        "symbol": "058610.KQ",
+        "close": 109200.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:389500": {
+        "symbol": "389500.KS",
+        "close": 49950.0,
+        "change_pct": 0.91,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:348340": {
+        "symbol": "348340.KS",
+        "close": 19680.0,
+        "change_pct": 2.93,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 551000.0,
+        "change_pct": 0.18,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 289500.0,
+        "change_pct": 2.66,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:437730": {
+        "symbol": "437730.KS",
+        "close": 81400.0,
+        "change_pct": -2.28,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 175900.0,
+        "change_pct": -5.89,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 145700.0,
+        "change_pct": -6.0,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 374000.0,
+        "change_pct": -2.09,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 271500.0,
+        "change_pct": -2.34,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 63.1,
+        "change_pct": 0.4,
+        "currency": "HKD",
+        "date": "12/11"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 349.17,
+        "change_pct": 0.37,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:XPEV": {
+        "symbol": "XPEV",
+        "close": 8.91,
+        "change_pct": 4.33,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:034220": {
+        "symbol": "034220.KS",
+        "close": 6900.0,
+        "change_pct": -2.68,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:TER": {
+        "symbol": "TER",
+        "close": 225.77,
+        "change_pct": 6.78,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 58500.0,
+        "change_pct": -1.02,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 127.53,
+        "change_pct": 1.56,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 10.42,
+        "change_pct": 14.13,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
