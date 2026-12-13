@@ -324,5 +324,116 @@
         "metric": "PANW 매출 +39%, NET 매출 +39%"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-14T07:06+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "017810",
+        "name": "풀무원",
+        "date": "2026-12-11",
+        "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800813",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "017810",
+        "name": "풀무원",
+        "date": "2026-12-11",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800808",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:036800": {
+        "symbol": "036800.KQ",
+        "close": 7600.0,
+        "change_pct": -0.39,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 63300.0,
+        "change_pct": -6.08,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:042000": {
+        "symbol": "042000.KS",
+        "close": 22800.0,
+        "change_pct": 1.33,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:017810": {
+        "symbol": "017810.KS",
+        "close": 7820.0,
+        "change_pct": -1.88,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:282330": {
+        "symbol": "282330.KS",
+        "close": 137200.0,
+        "change_pct": 2.31,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 330000.0,
+        "change_pct": -2.94,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 215000.0,
+        "change_pct": 0.7,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 439.82,
+        "change_pct": 0.16,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 231.4,
+        "change_pct": -1.35,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 173.11,
+        "change_pct": 1.0,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 257.98,
+        "change_pct": -1.66,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 309.43,
+        "change_pct": -6.48,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
