@@ -3,7 +3,20 @@
   "industry": "bio",
   "title": "바이오·헬스 투자 브리핑",
   "emoji": "🧬",
-  "sources": ["Reuters(Business Recorder)", "Yahoo Finance", "GlobeNewswire", "Stockhouse", "PR Newswire", "STAT News", "머니투데이", "서울경제", "디지털데일리", "아이뉴스24", "이투데이", "서플"],
+  "sources": [
+    "Reuters(Business Recorder)",
+    "Yahoo Finance",
+    "GlobeNewswire",
+    "Stockhouse",
+    "PR Newswire",
+    "STAT News",
+    "머니투데이",
+    "서울경제",
+    "디지털데일리",
+    "아이뉴스24",
+    "이투데이",
+    "서플"
+  ],
   "briefing": [
     "FT \"AZ, 리듬 약 100억달러 인수 임박\" → RYTM 프리미엄 기대, 희귀비만 M&A 재점화",
     "ASH CLL 장기 데이터 경쟁: AZ 칼퀀스 vs 베원 브루킨사·소노토클락스 → AZN·ONC",
@@ -14,13 +27,61 @@
   "market_snapshot": [],
   "watchlist_notes": [],
   "events": [
-    {"date": "2026-12-14", "event": "신풍제약 9개 품목 3개월 판매정지 시작(~2027-03-13, 리베이트 행정처분)", "tickers": [], "source_url": "https://www.medifonews.com/news/article.html?no=219826"},
-    {"date": "2026-12-15", "event": "ASH 2026 레이트브레이커 발표(로슈 CELESTIMO, 노보 에타보피바트, 디스크 비토페르틴 APOLLO, 화이자 엘라나타맙)", "tickers": ["ROG.SW", "NVO", "IRON", "PFE"], "source_url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"},
-    {"date": "2026-12-17", "event": "파론 파마슈티컬스 ASH 발표 웹캐스트(09:00 EST, 벡스마릴리맙 MDS/AML)", "tickers": ["FARON.HE"], "source_url": "https://finance.yahoo.com/healthcare/articles/faron-host-webcast-discuss-ash-123500303.html"},
-    {"date": "2026-12-22", "event": "FDA 결정일: 미네랄리스 로룬드로스타트(고혈압)", "tickers": ["MLYS"], "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"},
-    {"date": "2026-12-23", "event": "FDA 결정일: 길리어드(카이트) 아니토셀(재발·불응성 다발골수종)", "tickers": ["GILD"], "source_url": "https://www.financialcontent.com/article/bizwire-2026-12-12-anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"},
-    {"date": "2026-12-27", "event": "FDA 결정일: 프락시스 렐루트리진(SCN2A/SCN8A 발달성 뇌전증)", "tickers": ["PRAX"], "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"},
-    {"date": "2026-12-30", "event": "동구바이오제약 명예회장 152만주(약 50억원) 시간외 매도 예정(지분 6.44%→0.95%)", "tickers": [], "source_url": "https://www.medipharmhealth.co.kr/news/article.html?no=121983"}
+    {
+      "date": "2026-12-14",
+      "event": "신풍제약 9개 품목 3개월 판매정지 시작(~2027-03-13, 리베이트 행정처분)",
+      "tickers": [],
+      "source_url": "https://www.medifonews.com/news/article.html?no=219826"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "ASH 2026 레이트브레이커 발표(로슈 CELESTIMO, 노보 에타보피바트, 디스크 비토페르틴 APOLLO, 화이자 엘라나타맙)",
+      "tickers": [
+        "ROG.SW",
+        "NVO",
+        "IRON",
+        "PFE"
+      ],
+      "source_url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "파론 파마슈티컬스 ASH 발표 웹캐스트(09:00 EST, 벡스마릴리맙 MDS/AML)",
+      "tickers": [
+        "FARON.HE"
+      ],
+      "source_url": "https://finance.yahoo.com/healthcare/articles/faron-host-webcast-discuss-ash-123500303.html"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "FDA 결정일: 미네랄리스 로룬드로스타트(고혈압)",
+      "tickers": [
+        "MLYS"
+      ],
+      "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "FDA 결정일: 길리어드(카이트) 아니토셀(재발·불응성 다발골수종)",
+      "tickers": [
+        "GILD"
+      ],
+      "source_url": "https://www.financialcontent.com/article/bizwire-2026-12-12-anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "FDA 결정일: 프락시스 렐루트리진(SCN2A/SCN8A 발달성 뇌전증)",
+      "tickers": [
+        "PRAX"
+      ],
+      "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "동구바이오제약 명예회장 152만주(약 50억원) 시간외 매도 예정(지분 6.44%→0.95%)",
+      "tickers": [],
+      "source_url": "https://www.medipharmhealth.co.kr/news/article.html?no=121983"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -37,11 +98,27 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "Rhythm Pharmaceuticals", "market": "US", "code": "RYTM", "effect": "positive"},
-        {"name": "AstraZeneca", "market": "US", "code": "AZN", "effect": "mixed"}
+        {
+          "name": "Rhythm Pharmaceuticals",
+          "market": "US",
+          "code": "RYTM",
+          "effect": "positive"
+        },
+        {
+          "name": "AstraZeneca",
+          "market": "US",
+          "code": "AZN",
+          "effect": "mixed"
+        }
       ],
       "insight": "보도 단계로 미확정이지만 종가가 이미 기존 제안가 위라 시장은 상향 조건을 반영 중. 성사 시 비만 인접 희귀질환 M&A 프리미엄 기준점이 됨.",
-      "signals": {"stage": "시판", "event": "인수 협상 보도(미확정)", "indication": "희귀 유전성·시상하부 비만(MC4R 작용제)", "deal": "약 100억달러(FT), 기존 제안 주당 124달러 현금+CVR; 선급금/총액 구분 미공개", "next_catalyst": "이르면 다음 주 발표(FT)"}
+      "signals": {
+        "stage": "시판",
+        "event": "인수 협상 보도(미확정)",
+        "indication": "희귀 유전성·시상하부 비만(MC4R 작용제)",
+        "deal": "약 100억달러(FT), 기존 제안 주당 124달러 현금+CVR; 선급금/총액 구분 미공개",
+        "next_catalyst": "이르면 다음 주 발표(FT)"
+      }
     },
     {
       "category": "clinical",
@@ -55,11 +132,26 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "Novartis", "market": "US", "code": "NVS", "effect": "positive"},
-        {"name": "Incyte", "market": "US", "code": "INCY", "effect": "mixed"}
+        {
+          "name": "Novartis",
+          "market": "US",
+          "code": "NVS",
+          "effect": "positive"
+        },
+        {
+          "name": "Incyte",
+          "market": "US",
+          "code": "INCY",
+          "effect": "mixed"
+        }
       ],
       "insight": "비장 축소 이점이 3년간 유지돼 EMA 심사에 근거를 보탬. 생존 연관성은 사후분석이라 해석에 한계. 병용이 표준이 되면 룩소리티닙(인사이트) 사용은 유지된다는 점에서 혼재.",
-      "signals": {"stage": "3상(EMA 허가신청)", "event": "ASH 144주 장기 추적 데이터", "indication": "1차 골수섬유증(BET 억제제)", "next_catalyst": "EMA 허가 결정"}
+      "signals": {
+        "stage": "3상(EMA 허가신청)",
+        "event": "ASH 144주 장기 추적 데이터",
+        "indication": "1차 골수섬유증(BET 억제제)",
+        "next_catalyst": "EMA 허가 결정"
+      }
     },
     {
       "category": "clinical",
@@ -73,11 +165,26 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "AstraZeneca", "market": "US", "code": "AZN", "effect": "positive"},
-        {"name": "BeOne Medicines", "market": "US", "code": "ONC", "effect": "mixed"}
+        {
+          "name": "AstraZeneca",
+          "market": "US",
+          "code": "AZN",
+          "effect": "positive"
+        },
+        {
+          "name": "BeOne Medicines",
+          "market": "US",
+          "code": "ONC",
+          "effect": "mixed"
+        }
       ],
       "insight": "고정기간 병용(AMPLIFY) 생존 데이터가 쌓이며 1차 CLL BTK 억제제 점유율 경쟁에서 칼퀀스 근거가 강화됨. 같은 날 베원 데이터와 직접 경쟁 구도.",
-      "signals": {"stage": "3상(시판 약물)", "event": "ASH 장기 추적 결과", "indication": "1차 만성림프구성백혈병(BTK 억제제)", "next_catalyst": "MAJIC 1차 평가변수(PFS) 발표"}
+      "signals": {
+        "stage": "3상(시판 약물)",
+        "event": "ASH 장기 추적 결과",
+        "indication": "1차 만성림프구성백혈병(BTK 억제제)",
+        "next_catalyst": "MAJIC 1차 평가변수(PFS) 발표"
+      }
     },
     {
       "category": "clinical",
@@ -91,11 +198,26 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "BeOne Medicines", "market": "US", "code": "ONC", "effect": "positive"},
-        {"name": "AstraZeneca", "market": "US", "code": "AZN", "effect": "mixed"}
+        {
+          "name": "BeOne Medicines",
+          "market": "US",
+          "code": "ONC",
+          "effect": "positive"
+        },
+        {
+          "name": "AstraZeneca",
+          "market": "US",
+          "code": "AZN",
+          "effect": "mixed"
+        }
       ],
       "insight": "브루킨사 중심 고정기간 병용과 차세대 BTK 분해제까지 라인업을 넓혀 CLL 리더십 방어. 비교 통계가 없어 경쟁약 대비 우위는 단정 어려움.",
-      "signals": {"stage": "3상 추적·1상", "event": "ASH 발표", "indication": "CLL(BTK 억제제·BCL2 억제제·BTK 분해제)", "next_catalyst": "소노토클락스 허가 절차"}
+      "signals": {
+        "stage": "3상 추적·1상",
+        "event": "ASH 발표",
+        "indication": "CLL(BTK 억제제·BCL2 억제제·BTK 분해제)",
+        "next_catalyst": "소노토클락스 허가 절차"
+      }
     },
     {
       "category": "clinical",
@@ -108,9 +230,20 @@
       "importance": 1,
       "impact": "positive",
       "horizon": "mid",
-      "tickers": [{"name": "Johnson & Johnson", "market": "US", "code": "JNJ", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "positive"
+        }
+      ],
       "insight": "FcRn 차단제 적응증 확장 근거. 국내 FcRn 계열 개발사(한올바이오파마 등)에도 계열 효능 확인 측면의 참고 데이터.",
-      "signals": {"stage": "2/3상 연장(승인 적응증)", "event": "ASH 장기 데이터", "indication": "온난 자가면역 용혈성빈혈(FcRn 항체)"}
+      "signals": {
+        "stage": "2/3상 연장(승인 적응증)",
+        "event": "ASH 장기 데이터",
+        "indication": "온난 자가면역 용혈성빈혈(FcRn 항체)"
+      }
     },
     {
       "category": "approval",
@@ -125,7 +258,12 @@
       "horizon": "mid",
       "tickers": [],
       "insight": "CRL 이후 재신청 건으로 PDUFA 일정이 확정된 점이 핵심. 세포치료(동종 T세포) 허가 사례로 관련 섹터 심리에 영향.",
-      "signals": {"stage": "허가신청(BLA)", "event": "ASH 업데이트, PDUFA 확인", "indication": "EBV+ PTLD(동종 T세포치료)", "next_catalyst": "2027-03-31 PDUFA"}
+      "signals": {
+        "stage": "허가신청(BLA)",
+        "event": "ASH 업데이트, PDUFA 확인",
+        "indication": "EBV+ PTLD(동종 T세포치료)",
+        "next_catalyst": "2027-03-31 PDUFA"
+      }
     },
     {
       "category": "clinical",
@@ -138,9 +276,20 @@
       "importance": 1,
       "impact": "neutral",
       "horizon": "mid",
-      "tickers": [{"name": "Geron", "market": "US", "code": "GERN", "effect": "neutral"}],
+      "tickers": [
+        {
+          "name": "Geron",
+          "market": "US",
+          "code": "GERN",
+          "effect": "neutral"
+        }
+      ],
       "insight": "점진적 업데이트로 주가 촉매는 제한적. 골수섬유증 병용 확장 여부가 중장기 관전 포인트.",
-      "signals": {"stage": "시판(MDS)·1b상(MF)", "event": "ASH 포스터 6건", "indication": "MDS·골수섬유증(텔로머라제 억제제)"}
+      "signals": {
+        "stage": "시판(MDS)·1b상(MF)",
+        "event": "ASH 포스터 6건",
+        "indication": "MDS·골수섬유증(텔로머라제 억제제)"
+      }
     },
     {
       "category": "tech",
@@ -155,7 +304,11 @@
       "horizon": "long",
       "tickers": [],
       "insight": "학술 연구 단계로 상장사 직접 영향은 없으나, 마이크로바이옴 치료제 테마의 임상 근거로 참고.",
-      "signals": {"stage": "학술 임상(위약대조)", "event": "ASH 발표", "indication": "이식편대숙주병(마이크로바이옴)"}
+      "signals": {
+        "stage": "학술 임상(위약대조)",
+        "event": "ASH 발표",
+        "indication": "이식편대숙주병(마이크로바이옴)"
+      }
     },
     {
       "category": "clinical",
@@ -169,11 +322,27 @@
       "impact": "negative",
       "horizon": "long",
       "tickers": [
-        {"name": "코오롱티슈진", "market": "KR", "code": "950160", "effect": "negative"},
-        {"name": "코오롱", "market": "KR", "code": "002020", "effect": "negative"}
+        {
+          "name": "코오롱티슈진",
+          "market": "KR",
+          "code": "950160",
+          "effect": "negative"
+        },
+        {
+          "name": "코오롱",
+          "market": "KR",
+          "code": "002020",
+          "effect": "negative"
+        }
       ],
       "insight": "추가 임상으로 허가 시점이 늦어지고 모회사 자금 부담이 커지는 구조. 바이오마커 선별 전략의 규제 수용 여부가 다음 변수.",
-      "signals": {"stage": "3상", "event": "두 번째 미국 3상 유의성 미확보, 추가 임상 계획", "indication": "무릎 골관절염(세포유전자치료)", "deal": "㈜코오롱 교환사채 1000억원", "next_catalyst": "추가 임상 설계·FDA 협의"}
+      "signals": {
+        "stage": "3상",
+        "event": "두 번째 미국 3상 유의성 미확보, 추가 임상 계획",
+        "indication": "무릎 골관절염(세포유전자치료)",
+        "deal": "㈜코오롱 교환사채 1000억원",
+        "next_catalyst": "추가 임상 설계·FDA 협의"
+      }
     },
     {
       "category": "approval",
@@ -186,9 +355,21 @@
       "importance": 2,
       "impact": "positive",
       "horizon": "mid",
-      "tickers": [{"name": "현대약품", "market": "KR", "code": "004310", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "현대약품",
+          "market": "KR",
+          "code": "004310",
+          "effect": "positive"
+        }
+      ],
       "insight": "허가 이벤트는 주가에 선반영됐고, 이제 실제 처방 개시(1분기)와 매출 기여 규모가 주가 지속성을 가를 변수.",
-      "signals": {"stage": "허가", "event": "식약처 허가(12/9)", "indication": "경구 임신중절·피임", "next_catalyst": "2027년 1분기 처방 개시, LINO-1713 허가"}
+      "signals": {
+        "stage": "허가",
+        "event": "식약처 허가(12/9)",
+        "indication": "경구 임신중절·피임",
+        "next_catalyst": "2027년 1분기 처방 개시, LINO-1713 허가"
+      }
     },
     {
       "category": "market",
@@ -203,7 +384,9 @@
       "horizon": "mid",
       "tickers": [],
       "insight": "실적이 나는 중견 제약사도 공모가 수요를 못 받는 상황. 비상장 바이오 자금조달 경색은 기존 상장사의 유상증자·CB 의존도를 높이는 요인.",
-      "signals": {"event": "IPO 철회·연기 잇따름"}
+      "signals": {
+        "event": "IPO 철회·연기 잇따름"
+      }
     },
     {
       "category": "earnings",
@@ -217,12 +400,32 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "대웅제약", "market": "KR", "code": "069620", "effect": "positive"},
-        {"name": "녹십자", "market": "KR", "code": "006280", "effect": "positive"},
-        {"name": "HK이노엔", "market": "KR", "code": "195940", "effect": "positive"}
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "positive"
+        },
+        {
+          "name": "녹십자",
+          "market": "KR",
+          "code": "006280",
+          "effect": "positive"
+        },
+        {
+          "name": "HK이노엔",
+          "market": "KR",
+          "code": "195940",
+          "effect": "positive"
+        }
       ],
       "insight": "전통 제약사 실적 모멘텀이 내수에서 미국 수출로 이동. 알리글로 목표 달성률과 케이캡 FDA 결정이 2027년 상반기 핵심 점검 포인트.",
-      "signals": {"stage": "시판·허가신청", "event": "수출 실적·전망", "indication": "보툴리눔톡신·면역글로불린·P-CAB", "next_catalyst": "케이캡 FDA 결정(2027년 1분기 예상)"}
+      "signals": {
+        "stage": "시판·허가신청",
+        "event": "수출 실적·전망",
+        "indication": "보툴리눔톡신·면역글로불린·P-CAB",
+        "next_catalyst": "케이캡 FDA 결정(2027년 1분기 예상)"
+      }
     },
     {
       "category": "others",
@@ -236,13 +439,35 @@
       "impact": "neutral",
       "horizon": "long",
       "tickers": [
-        {"name": "한미약품", "market": "KR", "code": "128940", "effect": "neutral"},
-        {"name": "유한양행", "market": "KR", "code": "000100", "effect": "neutral"},
-        {"name": "리가켐바이오", "market": "KR", "code": "141080", "effect": "neutral"},
-        {"name": "HK이노엔", "market": "KR", "code": "195940", "effect": "neutral"}
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "neutral"
+        },
+        {
+          "name": "유한양행",
+          "market": "KR",
+          "code": "000100",
+          "effect": "neutral"
+        },
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "neutral"
+        },
+        {
+          "name": "HK이노엔",
+          "market": "KR",
+          "code": "195940",
+          "effect": "neutral"
+        }
       ],
       "insight": "R&D 출신 CEO 전환은 파이프라인·기술이전 성과 중심 평가로의 이동 신호. 한미약품은 올해 두 번째 대표 교체라 지배구조 변수 점검 필요.",
-      "signals": {"event": "CEO 교체"}
+      "signals": {
+        "event": "CEO 교체"
+      }
     },
     {
       "category": "clinical",
@@ -257,7 +482,12 @@
       "horizon": "long",
       "tickers": [],
       "insight": "비상장사지만 내년 IPO 추진 중인 K-바이오 혈액암 파이프라인. 단일군 2상 결과라 대조군 대비 우위는 판단 불가.",
-      "signals": {"stage": "2상", "event": "ASH 발표", "indication": "재발·불응성 DLBCL(BTK 억제제)", "next_catalyst": "허가 신청·IPO"}
+      "signals": {
+        "stage": "2상",
+        "event": "ASH 발표",
+        "indication": "재발·불응성 DLBCL(BTK 억제제)",
+        "next_catalyst": "허가 신청·IPO"
+      }
     },
     {
       "category": "tech",
@@ -270,9 +500,182 @@
       "importance": 1,
       "impact": "positive",
       "horizon": "long",
-      "tickers": [{"name": "Twist Bioscience", "market": "US", "code": "TWST", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "Twist Bioscience",
+          "market": "US",
+          "code": "TWST",
+          "effect": "positive"
+        }
+      ],
       "insight": "AI 신약개발 확산의 수혜가 실험 검증용 소재·장비(합성 DNA·단백질) 공급사로 번지는 흐름. 국내 소부장은 계약 규모가 아직 공개되지 않음.",
-      "signals": {"indication": "AI 신약개발 소재·장비"}
+      "signals": {
+        "indication": "AI 신약개발 소재·장비"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-14T06:45+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "002020",
+        "name": "코오롱",
+        "date": "2026-12-11",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800803",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "069620",
+        "name": "대웅제약",
+        "date": "2026-12-11",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800827",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "141080",
+        "name": "리가켐바이오",
+        "date": "2026-12-11",
+        "title": "대표이사변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900854",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "141080",
+        "name": "리가켐바이오",
+        "date": "2026-12-11",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900482",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:RYTM": {
+        "symbol": "RYTM",
+        "close": 125.67,
+        "change_pct": 1.91,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:AZN": {
+        "symbol": "AZN",
+        "close": 184.69,
+        "change_pct": 0.42,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:NVS": {
+        "symbol": "NVS",
+        "close": 151.71,
+        "change_pct": -0.25,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:INCY": {
+        "symbol": "INCY",
+        "close": 116.58,
+        "change_pct": 0.11,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:ONC": {
+        "symbol": "ONC",
+        "close": 445.8,
+        "change_pct": 1.37,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 258.48,
+        "change_pct": 0.5,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "US:GERN": {
+        "symbol": "GERN",
+        "close": 0.97,
+        "change_pct": -2.02,
+        "currency": "USD",
+        "date": "12/11"
+      },
+      "KR:950160": {
+        "symbol": "950160.KQ",
+        "close": 11330.0,
+        "change_pct": -14.56,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:002020": {
+        "symbol": "002020.KS",
+        "close": 21400.0,
+        "change_pct": -7.16,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:004310": {
+        "symbol": "004310.KS",
+        "close": 8220.0,
+        "change_pct": 0.49,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:069620": {
+        "symbol": "069620.KS",
+        "close": 94000.0,
+        "change_pct": -4.47,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:006280": {
+        "symbol": "006280.KS",
+        "close": 121000.0,
+        "change_pct": -3.2,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:195940": {
+        "symbol": "195940.KS",
+        "close": 40250.0,
+        "change_pct": -0.62,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 453500.0,
+        "change_pct": -4.22,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:000100": {
+        "symbol": "000100.KS",
+        "close": 76300.0,
+        "change_pct": -3.66,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 60600.0,
+        "change_pct": -5.9,
+        "currency": "KRW",
+        "date": "12/11"
+      },
+      "US:TWST": {
+        "symbol": "TWST",
+        "close": 98.44,
+        "change_pct": -2.2,
+        "currency": "USD",
+        "date": "12/11"
+      }
+    },
+    "quotes_as_of": "12/11",
+    "notes": []
+  }
 }
