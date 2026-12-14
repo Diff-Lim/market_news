@@ -702,5 +702,158 @@
         "event_type": "시장/수급"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-15T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "007070",
+        "name": "GS리테일",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800110",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NET",
+        "name": "Cloudflare",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 474500.0,
+        "change_pct": 4.63,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 57500.0,
+        "change_pct": 0.88,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 266500.0,
+        "change_pct": 23.95,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:356680": {
+        "symbol": "356680.KS",
+        "close": 31600.0,
+        "change_pct": 9.34,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 74200.0,
+        "change_pct": 8.96,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:064400": {
+        "symbol": "064400.KS",
+        "close": 92600.0,
+        "change_pct": 1.65,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 346000.0,
+        "change_pct": 4.85,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:007070": {
+        "symbol": "007070.KS",
+        "close": 22300.0,
+        "change_pct": 2.76,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 72800.0,
+        "change_pct": 1.39,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 61000.0,
+        "change_pct": -3.63,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 428.19,
+        "change_pct": -2.66,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 430.13,
+        "change_pct": -2.2,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 227.34,
+        "change_pct": -1.75,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 168.37,
+        "change_pct": -2.74,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:RDNT": {
+        "symbol": "RDNT",
+        "close": 67.54,
+        "change_pct": -3.39,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 311.54,
+        "change_pct": 0.68,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 253.71,
+        "change_pct": -1.66,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:RPD": {
+        "symbol": "RPD",
+        "close": 18.62,
+        "change_pct": 8.26,
+        "currency": "USD",
+        "date": "12/14"
+      }
+    },
+    "quotes_as_of": "12/14",
+    "notes": []
+  }
 }
