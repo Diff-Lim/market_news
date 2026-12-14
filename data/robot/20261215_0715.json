@@ -1,0 +1,542 @@
+{
+  "published_at": "2026-12-15T07:15",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "24/7 Wall St.",
+    "Business Standard",
+    "CBC뉴스",
+    "GlobeNewswire",
+    "Humanoids Daily",
+    "IT Business Today",
+    "MTN 머니투데이방송",
+    "MarketBeat",
+    "Seoul Economic Daily",
+    "라이센스뉴스",
+    "로봇신문",
+    "아시아경제",
+    "잡포스트",
+    "파이낸셜뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "CES 앞 휴머노이드 ETF 한 달 +30% → 레인보우·삼현·에스피지에 쏠림, 변동성 주의",
+    "로봇 손이 원가 20~30% 차지 전망 → 관절 모터·감속기 부품주 관심",
+    "LG전자 피지컬 AI 안전인증 최초 획득 → CES 앞 LG 로봇 상용화 신뢰도↑",
+    "테슬라 5거래일 15% 하락 → 옵티머스 공급망 로봇주 심리 부담",
+    "클로봇 DLS 인수 효과, 3분기 매출 +102% → 2027년 흑자전환이 관건"
+  ],
+  "market_snapshot": [
+    {
+      "label": "TIGER 코리아휴머노이드로봇산업 1개월(11/13~12/14)",
+      "value": "+33.69%",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612141558553314"
+    },
+    {
+      "label": "TSLA 종가(12/11)",
+      "value": "$349.17 (+0.37%)",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/14/tesla-stock-is-below-350-as-elon-musk-makes-a-big-new-robotaxi-claim-about-ai4-cars/"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-16",
+      "event": "애질리티 로보틱스 사업 업데이트 컨퍼런스콜 (미 동부 16:30, 한국 12/17 06:30)",
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "neutral"
+        }
+      ],
+      "source_url": "https://www.quiverquant.com/news/Agility+Robotics+Announces+Dec.+16+Conference+Call+to+Provide+Business+Update"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "중국 고성능 보행로봇·관절모듈 수출허가제 시행",
+      "tickers": [
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        },
+        {
+          "name": "삼현",
+          "market": "KR",
+          "code": "437730",
+          "effect": "positive"
+        }
+      ],
+      "source_url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110068"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "CES 기대감에 로봇 ETF 날았다…한 달 새 30% 안팎 급등",
+      "url": "https://www.fnnews.com/news/202612141558553314",
+      "summary": "11/13~12/14 TIGER 코리아휴머노이드로봇산업 +33.69%, HANARO +31.47%, ACE +29.95%로 3종 평균 +31.70%(코스닥 +5.40%, 코스피 -3.96%). 개인 순매수 169.9억원 중 86.4%가 TIGER. 같은 기간 레인보우로보틱스 +64.11%, 삼현 +88.67%, 에스피지 +64.84%. CES 2027 로봇 참가사 674곳 중 112곳이 휴머노이드 밸류체인.",
+      "source": "파이낸셜뉴스",
+      "time": "12/14 16:01",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "삼현",
+          "market": "KR",
+          "code": "437730",
+          "effect": "positive"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CES(1/6~)를 앞둔 기대 선반영으로 ETF 상위 3종목 비중이 30~39%에 몰려 있어, 행사 전후 변동성이 이들 종목에 집중될 수 있음.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "테슬라 내년 4분기 양산 전망, 보스턴다이내믹스 2028년 양산 목표(기사 인용)"
+      }
+    },
+    {
+      "category": "components",
+      "title": "걷고 뛰는 건 기본…이젠 로봇 손이 승부처",
+      "url": "https://www.hankyung.com/article/2026121478411",
+      "summary": "테슬라 옵티머스 개선형 손은 자유도 22개(손목·팔뚝 포함 25개), 보스턴다이내믹스 신형 아틀라스 손은 13개. 삼성전자는 CES 2027에서 첫 휴머노이드를 공개하며 폴더블 힌지 기술을 활용해 손가락 관절마다 모터를 넣을 예정. 트렌드포스는 2030년 로봇 손 시장을 60억달러로 전망, 손이 휴머노이드 하드웨어 원가의 20~30%를 차지할 수 있다고 봄.",
+      "source": "한국경제",
+      "time": "12/14 15:51",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "손이 하드웨어 원가의 20~30%라면 관절당 모터·감속기·센서 수요가 크게 늘어, 손 부품 밸류체인이 다음 경쟁 축이 될 수 있음.",
+      "signals": {
+        "segment": "휴머노이드·부품",
+        "component": "로봇 손(관절 모터, 자유도 13~25)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "LG전자, 로봇 기업 최초 '피지컬 AI 안전' 인증…로봇 상용화 기반 확보",
+      "url": "https://view.asiae.co.kr/article/2026121407475128079",
+      "summary": "LG전자가 산업용 로봇의 VLA(시각-언어-행동) 기술과 개발·운영 프로세스로 UL솔루션즈의 피지컬 AI 안전 인증 'UL 3115'를 국내외 로봇 기업 최초로 받음. 미국 테네시 세탁기 공장의 LG 클로이드 실증 데이터를 활용했고, 향후 가정·상업용 로봇으로 확대 가능하다고 밝힘.",
+      "source": "아시아경제",
+      "time": "12/14 10:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        }
+      ],
+      "insight": "안전 인증은 공장 현장 도입의 선결 조건이라, CES 공개를 앞둔 LG 로봇이 '시연'에서 '현장 투입'으로 넘어갈 근거가 하나 생김.",
+      "signals": {
+        "segment": "산업/휴머노이드",
+        "component": "VLA 로봇 AI 모델",
+        "customer": "자사 테네시 세탁기 공장 실증"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "미래에셋證 \"클로봇, 종합 로봇 솔루션 기업으로 전환\"",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50098",
+      "summary": "미래에셋증권은 클로봇이 8월 말 두산로지스틱스솔루션(DLS) 인수로 물류자동화 종합기업으로 전환 중이라 분석. DLS의 1~9월 매출 1,129억원(2025년 연간 658억원 대비 71.6%↑), 클로봇 3분기 연결 매출 217억원(+102.4%), 영업손실 21억원. 서비스 계약 잔고 2,322억원, 2027년 손익분기 목표.",
+      "source": "로봇신문",
+      "time": "12/14 15:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "클로봇",
+          "market": "KR",
+          "code": "466100",
+          "effect": "positive"
+        }
+      ],
+      "insight": "인수로 외형이 단숨에 커졌고 잔고 2,322억원이 있어, 2027년 흑자전환 목표 달성 여부가 다음 관전 포인트.",
+      "signals": {
+        "segment": "물류·서비스",
+        "customer": "서비스 계약 잔고 2,322억원"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "NEURA, 4NE1 4세대 다큐멘터리서 \"2027년 로봇 수천 대\" 제시 (NEURA Documentary on 4NE1 Gen 4 Points to Several Thousand Robots in 2027)",
+      "url": "https://www.humanoidsdaily.com/news/neura-4ne1-gen4-design-documentary",
+      "summary": "독일 NEURA 로보틱스가 휴머노이드 4NE1 4세대 다큐멘터리에서 자동화 라인을 증설해 2027년 '수천 대'를 준비하겠다고 밝힘. 고객사·납기는 공개하지 않음. 4세대는 자체 AI 모델 'Neuron'으로 구동되며, 회사는 2026년 6월 테더 주도로 최대 14억달러 시리즈C를 유치함.",
+      "source": "Humanoids Daily",
+      "time": "12/14 20:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "유럽 휴머노이드도 2027년 수천 대 양산을 예고했지만 고객·납기가 없는 '발표' 단계라, 실제 수주 확인 전까지는 참고 수준.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "2027년 수천 대 목표(고객 미공개)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "SS이노베이션스, 인도 UP주에 1,000크로르 투입해 수술로봇 공장 건설 (SS Innovations to invest ₹1,000 crore in surgical robotics facility in UP)",
+      "url": "https://business-standard.com/companies/news/ss-innovations-to-invest-1-000-crore-in-surgical-robotics-facility-in-up-126121401095_1.html",
+      "summary": "SS이노베이션스가 5년간 1,000크로르루피를 두 단계(각 500크로르)로 투자해 YEIDA 지역 10에이커에 수술로봇 공장을 짓기로 함. 4~6개월 내 착공, 일자리 2,000개 이상. 2026년 1~9월 설치 77대(+22%), 수술 7,908건(+143%), 매출 3,140만달러(+12%), 순손실 1,200만달러(전년 970만달러).",
+      "source": "Business Standard",
+      "time": "12/14 22:17",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SS Innovations",
+          "market": "US",
+          "code": "SSII",
+          "effect": "mixed"
+        },
+        {
+          "name": "Intuitive Surgical",
+          "market": "US",
+          "code": "ISRG",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "저가 수술로봇이 인도에서 시술 건수를 빠르게 늘리고 있으나 손실도 커지는 중. 신흥시장에서 ISRG 경쟁 구도를 볼 때 참고할 지표.",
+      "signals": {
+        "segment": "의료/수술",
+        "mass_production": "1~9월 설치 77대, 수술 7,908건"
+      }
+    },
+    {
+      "category": "market",
+      "title": "테슬라 주가 350달러 아래…머스크, AI4 차량 로보택시 가능 주장 (Tesla Stock Is Below $350 as Elon Musk Makes a Big New Robotaxi Claim About AI4 Cars)",
+      "url": "https://247wallst.com/investing/2026/12/14/tesla-stock-is-below-350-as-elon-musk-makes-a-big-new-robotaxi-claim-about-ai4-cars/",
+      "summary": "TSLA는 12/11 349.17달러(+0.37%)로 마감, 12/4(410.65달러) 대비 5거래일 15.0% 하락, 52주 최고 종가(489.88달러)보다 28.7% 낮음. 머스크는 모든 AI4 차량이 로보택시가 될 수 있다고 게시. AI5 칩은 옵티머스와 데이터센터에 먼저 배정된다고 언급. 3분기 영업이익 7억1,800만달러(-55.79%).",
+      "source": "24/7 Wall St.",
+      "time": "12/14 21:32",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "스페이스X 합병 무산 이후 테슬라 약세가 이어지며, 옵티머스 기대가 주가를 받치기엔 아직 부족한 상황. 국내 테슬라 공급망 로봇주 심리에도 변수.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "AI5 칩(옵티머스 우선 배정)"
+      }
+    },
+    {
+      "category": "components",
+      "title": "에스피지, 로봇용 감속기 공급 주목 속 장중 10만7,600원",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245035",
+      "summary": "12/14 13:39 에스피지는 10만7,600원(-1.47%)에 거래. 장중 10만4,200~11만3,700원, 거래대금 368억5,700만원. 레인보우로보틱스향 감속기 공급과 iM증권 10일 리포트가 거론됨.",
+      "source": "잡포스트",
+      "time": "12/14 13:57",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "neutral"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "한 달 60%대 급등 뒤 장중 변동폭이 9%에 달해, 감속기 기대와 단기 차익 매물이 맞서는 구간.",
+      "signals": {
+        "segment": "부품",
+        "component": "감속기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "레인보우로보틱스·클로봇 강세에 로봇주 상승 출발...휴림로봇은 하락세",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635958",
+      "summary": "12/14 장 초반 레인보우로보틱스 58만원(+5.26%), 두산로보틱스 5만9,500원(+1.71%), 로보티즈 29만2,000원(+0.86%), 클로봇 2만6,100원(+4.19%), 씨메스로보틱스 +5.73%. 반면 하이젠알앤엠 -2.97%, 휴림로봇 -1.83%, 에스피지 -0.73%.",
+      "source": "CBC뉴스",
+      "time": "12/14 09:47",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "클로봇",
+          "market": "KR",
+          "code": "466100",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CES 기대 속 대형 완제품주는 강하고 일부 부품·테마주는 숨 고르기로, 종목 간 차별화가 나타남."
+    },
+    {
+      "category": "earnings",
+      "title": "두산로보틱스 5만7,600원으로 하락…협동로봇 업체 분기 적자 지속",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245080",
+      "summary": "12/14 14:15 두산로보틱스는 5만7,600원(-1.54%). 장중 5만7,000~6만1,800원, 거래대금 226억200만원. 3분기 연결 매출 약 162억원, 영업손실 약 134억원.",
+      "source": "잡포스트",
+      "time": "12/14 14:29",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "negative"
+        }
+      ],
+      "insight": "매출 대비 영업손실 규모가 커서, 테마 강세에도 실적 개선 확인 전까지는 상단이 막힐 수 있음.",
+      "signals": {
+        "segment": "산업/협동"
+      }
+    },
+    {
+      "category": "components",
+      "title": "아이엘, 자동차 전장·휴머노이드로봇 '투트랙 성장' 본격화",
+      "url": "https://news.mtn.co.kr/article/2026121410263732394",
+      "summary": "스몰인사이트리서치는 아이엘에 Strong Buy·목표가 1만2,000원 유지. 스텔란티스 램프를 현대모비스 통해 2027년 상반기~2032년 공급, 실리콘 렌즈 생산능력을 월 115만→300만개로 늘리려 45억3,000만원 투자. 현대차 아틀라스 부품 공급을 추진, 2027년 말 첫 물량, 2027년 로봇 매출 200억원 목표. 3분기 매출 약 334억원(분기 최대).",
+      "source": "MTN 머니투데이방송",
+      "time": "12/14 10:26",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "아이엘",
+          "market": "KR",
+          "code": "307180",
+          "effect": "positive"
+        }
+      ],
+      "insight": "아틀라스 부품 공급은 아직 '추진·목표' 단계로, 수주 공시로 확인될 때까지는 기대 영역.",
+      "signals": {
+        "segment": "부품",
+        "customer": "현대차 아틀라스(추진)",
+        "mass_production": "2027년 말 첫 물량 예상"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "현대차 로봇 '모베드', 평택항 자동차운반선 실증 통과 (Hyundai Robot MobED Clears Car Carrier Test at Pyeongtaek Port)",
+      "url": "https://en.sedaily.com/society/2026/12/14/hyundai-robot-mobed-clears-car-carrier-test-at-pyeongtaek",
+      "summary": "한국선급·현대차/기아 로보틱스랩·현대글로비스·지마린서비스가 12/14 모베드가 터미널에서 램프를 지나 자동차운반선 '글로비스 콘도르' 갑판까지 원격·자율 주행하는 시험을 진행. 7월 다른 선박 시험에 이은 것으로, 다음 단계는 차대번호 자동 검사와 고박 자재 운반.",
+      "source": "Seoul Economic Daily",
+      "time": "12/14 10:40",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "현대글로비스",
+          "market": "KR",
+          "code": "086280",
+          "effect": "positive"
+        }
+      ],
+      "insight": "그룹 물류(글로비스) 현장에 로봇을 먼저 넣는 구조라, 그룹 내 수요처 확보 사례로 볼 수 있음.",
+      "signals": {
+        "segment": "물류",
+        "customer": "현대글로비스 자동차운반선(실증)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "GS건설·㈜한진, '로봇 택배 배송' 상용화 맞손…미래 주거 물류 구축",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213027",
+      "summary": "GS건설과 한진이 12/11 아파트 단지 내 로봇 택배 배송 상용화 MOU를 맺음. 하이브리드형 휴머노이드 로봇부터 적용하며, 2027년 상반기 시범 단지를 선정할 계획.",
+      "source": "라이센스뉴스",
+      "time": "12/14 16:30",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "GS건설",
+          "market": "KR",
+          "code": "006360",
+          "effect": "neutral"
+        },
+        {
+          "name": "한진",
+          "market": "KR",
+          "code": "002320",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "MOU 단계로 실적 영향은 미미하나, 주거 단지가 휴머노이드의 새 수요처로 열리는지 지켜볼 사례.",
+      "signals": {
+        "segment": "물류·서비스",
+        "customer": "GS건설 아파트 단지(2027년 상반기 시범 선정)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "DNP·아톰, 휴머노이드 로봇 MOU…AI·부품·보안 협력 (DNP Atom Humanoid Robot MOU Targets AI, Components, and Security)",
+      "url": "https://itbusinesstoday.com/industrial-tech/manufacturing/dnp-atom-humanoid-robot-mou-targets-ai-components-and-security/",
+      "summary": "다이니폰인쇄(DNP)와 Atom이 12/14 공장·물류·소매용 일본산 휴머노이드의 개발·제조·상용화 MOU를 체결. 피지컬 AI(두뇌), 부품(몸), 보안(신뢰) 세 축으로 협력.",
+      "source": "IT Business Today",
+      "time": "12/14 19:11",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "일본도 비전통 대기업이 휴머노이드 부품·보안에 진입하는 흐름. 화낙·야스카와 등 기존 강자와 다른 경쟁 축이 생기는지 볼 만함.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "피지컬 AI·부품·보안"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "AMC 로보틱스, 2026년 4분기 전망·2027년 로봇 매출 가이던스 제시 (AMC Robotics Provides Financial Outlook for Fourth Quarter 2026 and 2027 Robotics Revenue Guidance)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420642/0/en/amc-robotics-provides-financial-outlook-for-fourth-quarter-2026-and-2027-robotics-revenue-guidance.html",
+      "summary": "AMC 로보틱스는 2026년 4분기 매출이 전년 대비 약 25% 늘고 순이익 흑자를 낼 것으로 예상(감사 전 잠정). 2027년 사족보행 'Kyro'와 로봇팔 'NovaArm'으로 로봇 매출 약 400만달러를 제시.",
+      "source": "GlobeNewswire",
+      "time": "12/14 22:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "AMC Robotics",
+          "market": "US",
+          "code": "AMCI",
+          "effect": "positive"
+        }
+      ],
+      "insight": "소형주 가이던스로 규모가 작아 업종 전반 영향은 제한적.",
+      "signals": {
+        "segment": "서비스·산업",
+        "mass_production": "2027년 로봇 매출 약 400만달러 목표"
+      }
+    },
+    {
+      "category": "market",
+      "title": "오늘 주목할 로봇주 — 12월 14일 (Promising Robotics Stocks To Watch Today - December 14th)",
+      "url": "https://www.marketbeat.com/instant-alerts/list-promising-robotics-stocks-to-watch-today-december-14th-2026-12-14/",
+      "summary": "12/14(월) 장중 TER 226.36달러(+0.59달러), AGLT 10.52달러(+0.10달러), OUST 25.97달러(-1.87달러), PRCT 29.32달러(+1.51달러)에 거래(종가 아님).",
+      "source": "MarketBeat",
+      "time": "12/15 05:12",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Teradyne",
+          "market": "US",
+          "code": "TER",
+          "effect": "neutral"
+        },
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "AGLT는 12/16 사업 업데이트 콜을 앞두고 보합권. 콜 내용이 단기 방향을 정할 전망.",
+      "signals": {
+        "segment": "산업/협동·휴머노이드"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "인천, 대한민국 피지컬 AI 산업 핵심 거점으로 도약한다",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50102",
+      "summary": "14일 '2026 인천 로봇산업 콘퍼런스'에서 인천시는 국·시비 19억원 규모 물류로봇 테스트베드를 소개. 인천로봇랜드 산업용지 26필지에 대한 첫 분양 공고가 지구 지정 17년 만인 10일 나옴.",
+      "source": "로봇신문",
+      "time": "12/15 01:45",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "지역 인프라 정책으로 개별 종목 영향은 제한적이지만, 정부·지자체의 피지컬 AI 거점 경쟁을 보여주는 흐름.",
+      "signals": {
+        "segment": "물류"
+      }
+    }
+  ]
+}
