@@ -1,0 +1,659 @@
+{
+  "published_at": "2026-12-15T06:45",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "BioPharma Dive",
+    "BioSpace(Business Wire)",
+    "Fierce Biotech",
+    "GlobeNewswire",
+    "GlobeNewswire(StockTitan)",
+    "PR Newswire",
+    "PR Newswire(AbbVie)",
+    "STAT News",
+    "뉴스핌",
+    "딜사이트",
+    "머니투데이(서플)",
+    "메디파나뉴스",
+    "바이오타임즈",
+    "신아일보",
+    "아시아경제",
+    "이데일리",
+    "톱스타뉴스",
+    "파이낸셜뉴스"
+  ],
+  "briefing": [
+    "BMS·J&J 밀벡시안 뇌졸중 3상 1차 평가변수 미충족 → BMY·JNJ 장중 8%대 하락",
+    "에이비엘바이오 ABL103 병용 ORR 75%(n=8) → 298380 +22.5%, 바이오 반등 주도",
+    "자가면역 CAR-T 환자 사망으로 Cabaletta 임상 중단 → 동종 모달리티 안전성 부담",
+    "AbbVie 린버크 화농성한선염 3상 성공, Oruka 연1회 건선 데이터 → 면역 시장 경쟁 가열",
+    "한미약품그룹 해킹 개인정보 유출 → 128940·008930 단기 심리 부담"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-15",
+      "event": "Kodiak KSI-101 PEAK 3상(MESI) 탑라인 발표(08:30 ET)",
+      "tickers": [
+        "KOD"
+      ],
+      "source_url": "https://www.prnewswire.com/news-releases/kodiak-sciences-to-present-topline-results-on-december-15-2026-from-peak-pivotal-phase-3-study-of-keyzelody-ksi-101-in-patients-with-macular-edema-secondary-to-inflammation-mesi-302966979.html"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Camurus CAM2029(옥트레오타이드 서방형) 말단비대증 FDA PDUFA",
+      "tickers": [
+        "CAMX.ST"
+      ],
+      "source_url": "https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Mineralys 로룬드로스탓 고혈압 FDA PDUFA",
+      "tickers": [
+        "MLYS"
+      ],
+      "source_url": "https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "clinical",
+      "title": "BMS·J&J 혈액응고 억제제 밀벡시안, 뇌졸중 3상서 '충격적' 실패",
+      "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
+      "summary": "FXIa 억제제 밀벡시안의 3상 LIBREXIA Stroke(1만2천명 이상, 25mg, 항혈소판제 병용)가 위약 대비 뇌졸중 재발을 유의하게 줄이지 못함(회사 표현 'did not meet its primary endpoint'). LIBREXIA ACS에 이은 두 번째 실패로, BMS·J&J 주가는 월요일 오전 8% 넘게 하락.",
+      "source": "BioPharma Dive",
+      "time": "12/15 01:34",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Bristol Myers Squibb",
+          "market": "US",
+          "code": "BMY",
+          "effect": "negative"
+        },
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "negative"
+        }
+      ],
+      "insight": "엘리퀴스 특허만료 대비 핵심 후속 후보가 연이어 실패해 BMS 성장 공백 우려가 커짐. 남은 심방세동 3상(2027년 1Q)이 사실상 마지막 시험대.",
+      "signals": {
+        "stage": "3상",
+        "event": "1차 평가변수 미충족",
+        "indication": "2차 뇌졸중 예방 / FXIa 억제제",
+        "next_catalyst": "심방세동 3상(Eliquis 대비) 데이터 2027년 1분기"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "[특징주] 에이비엘바이오, 유방암 병용임상 효과 확인으로 22.52% 급등",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36952",
+      "summary": "ABL103(B7-H4×4-1BB 이중항체)+키트루다·탁산 병용 1b/2상 초기 데이터를 SABCS 2026 포스터로 발표. 평가 가능 8명 중 6명 부분관해(ORR 75%), 7명(87.5%) 종양 감소. 주가는 22.52% 오른 5만2,500원 마감. 기사는 8명 규모 초기 데이터라고 언급.",
+      "source": "바이오타임즈",
+      "time": "12/14 18:58",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "4-1BB 이중항체 플랫폼의 병용 가능성을 보여준 첫 데이터로 주가가 급반응. 다만 표본 8명의 초기 결과라 변동성 확대에 유의.",
+      "signals": {
+        "stage": "1b/2상",
+        "event": "SABCS 2026 초기 데이터(ORR 75%, n=8)",
+        "indication": "진행성 유방암 / B7-H4×4-1BB 이중항체",
+        "next_catalyst": "ASCO GI에서 ABL503 1상 중간 결과"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "에이비엘바이오 \"내년 신약플랫폼 경쟁력 뽐낼 것…자체 임상 순항\"",
+      "url": "https://supple.kr/news/cmxmw827xbwq1vrxh524jyed3",
+      "summary": "ABL111(CLDN18.2 이중항체)은 1b상 71명에서 ORR 79%, DCR 97%로 FDA와 3상 주요 설계에 합의. ABL503은 투여간격을 6주로 조정하고 말단 흑색종으로 FDA 패스트트랙 지정. 내년 ASCO GI에서 ABL503 1상 중간 결과 발표 예정.",
+      "source": "머니투데이(서플)",
+      "time": "12/14 15:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "ABL111 3상 진입 설계 합의로 파트너 주도 후기임상 가시성이 높아짐. 2027년 학회 일정이 주가 촉매.",
+      "signals": {
+        "stage": "1b상→3상 준비",
+        "indication": "위암 등 / CLDN18.2·4-1BB 이중항체",
+        "next_catalyst": "ASCO GI ABL503 1상 중간 결과"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[주가] 12월 14일 주요 제약·바이오·기기 5% 변동 현황 - 48곳 증가",
+      "url": "https://medipana.com/news/articleView.html?idxno=424081",
+      "summary": "212개 제약·바이오·기기 종목 중 48곳이 5% 이상 상승, 2곳이 5% 이상 하락. 상승 상위는 에이비엘바이오(+22.52%), 지씨지놈(+15.97%), 지투지바이오(+14.55%), 리가켐바이오(+14.19%), 큐리오시스(+13.14%). 하락은 제이엘케이(-16.58%), 큐리언트(-10.68%).",
+      "source": "메디파나뉴스",
+      "time": "12/14 15:38",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "positive"
+        },
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "positive"
+        }
+      ],
+      "insight": "지난주 급락 뒤 반발 매수로 바이오 전반이 반등. 이벤트 보유 종목 중심으로 수급이 쏠리는지 확인 필요.",
+      "signals": {}
+    },
+    {
+      "category": "tech",
+      "title": "리가켐바이오, 새 ADC 플랫폼 적용한 백혈병 치료제 전임상 성과 공개",
+      "url": "https://view.asiae.co.kr/article/2026121408594053460",
+      "summary": "ASH 2026에서 CD33 표적 ADC 'LCB122A' 전임상 결과 발표. 항체 1개에 약물 1개를 붙이는 Closed DAR1 방식 첫 적용. 동물실험에서 1회 투여로 종양 성장을 억제하고 일부 모델에서 마일로탁보다 효과가 강했으며 간세포 독성은 비교 약물보다 낮았음. 재발성·불응성 AML 글로벌 1상 추진 계획.",
+      "source": "아시아경제",
+      "time": "12/14 08:59",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "positive"
+        }
+      ],
+      "insight": "신규 DAR1 플랫폼의 첫 데이터로 기술이전 가능 자산 폭이 넓어짐. 전임상 단계라 가치 반영은 IND·1상 진입 이후.",
+      "signals": {
+        "stage": "전임상",
+        "event": "ASH 2026 발표",
+        "indication": "AML / CD33 ADC(Closed DAR1)",
+        "next_catalyst": "글로벌 1상 진입(시점 미정)"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "앱타바이오, 급성신장손상·당뇨병성신증 패키지 기술이전 검토",
+      "url": "https://en.edaily.co.kr/news/eda202612145229/",
+      "summary": "CI-AKI 2상(212명)에서 12주 eGFR 변화가 위약 대비 5.6%p 개선(기저 eGFR 60 미만 8.9%p). 당뇨병성신증 유럽 2a상(140명)은 전체로 통계적 유의성 미확보, UACR 31% 감소. 2b상은 186명으로 확대해 내년 하반기 탑라인 예정. AKI 신약 글로벌 기술이전을 단독·패키지로 추진.",
+      "source": "이데일리",
+      "time": "12/14 11:14",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "앱타바이오",
+          "market": "KR",
+          "code": "293780",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "기술이전 추진은 기대 요인이나 당뇨병성신증 2a상이 유의성을 확보하지 못해 딜 조건에 영향 가능. 계약 공시 전까지는 기대 단계.",
+      "signals": {
+        "stage": "2상/2b상",
+        "event": "당뇨병성신증 2a상 통계적 유의성 미확보",
+        "indication": "급성신장손상·당뇨병성신증",
+        "next_catalyst": "2b상 탑라인 2027년 하반기"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "한미약품그룹 해킹으로 고객 개인정보 유출",
+      "url": "https://fnnews.com/news/202612142006294614",
+      "summary": "한미약품·한미사이언스·온라인팜이 외부 사이버 공격으로 개인정보가 유출된 사실을 12/11 확인했다고 14일 밝힘. 주민등록번호, 건강·의료정보, 계좌 등이 유출됐을 가능성.",
+      "source": "파이낸셜뉴스",
+      "time": "12/14 20:10",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "negative"
+        },
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "의료정보 포함 유출은 과징금·소송 등 비용 리스크. 실적 영향보다는 단기 투자심리와 거버넌스 이슈에 가까움.",
+      "signals": {}
+    },
+    {
+      "category": "deal",
+      "title": "셀트리온, 충남 예산 공장 용지공급계약…그룹 5,000억 투자 MOU",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300563",
+      "summary": "셀트리온이 12/14 예산군과 바이오의약품 공장 용지공급계약을 체결. 같은 날 그룹이 충남도·예산군과 내포 클러스터 5,000억원 투자 MOU를 맺었고 기존 3,000억원이 포함됨. 세부 금액·기간은 바뀔 수 있으며 재공시 예정일은 2027년 6월 11일.",
+      "source": "톱스타뉴스",
+      "time": "12/14 14:29",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "국내 생산능력 확충 계획이 구체화. 투자 집행 규모·시점이 확정되는 재공시 전까지 실적 영향은 제한적.",
+      "signals": {}
+    },
+    {
+      "category": "tech",
+      "title": "차바이오텍, 각막미란 치료제 임상 진입 추진",
+      "url": "https://www.newspim.com/news/view/20261214000162",
+      "summary": "국가신약개발사업 비임상 과제 주관기관으로 선정. 대상은 재발성 각막미란 치료제 후보 CHAB-301로, 지원 기간은 2026년 12월~2028년 9월이며 국내 1상 IND 승인이 목표.",
+      "source": "뉴스핌",
+      "time": "12/14 08:52",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "차바이오텍",
+          "market": "KR",
+          "code": "085660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "정부 과제로 비임상 비용 부담을 덜지만 초기 단계라 단기 주가 영향은 제한적.",
+      "signals": {
+        "stage": "비임상",
+        "indication": "재발성 각막미란",
+        "next_catalyst": "국내 1상 IND(2028년 9월까지 목표)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "[공시모음] 젬백스, 60억 제3자배정 유상증자 결정 外",
+      "url": "https://dealsite.co.kr/articles/174641",
+      "summary": "젬백스가 약 60억원 규모 제3자배정 유상증자(705,881주, 주당 8,500원)를 결정. 퓨쳐켐은 3회차 CB를 풋옵션 행사로 조기취득(권면 약 11.4억원). 세운메디칼은 고 이길환 전 회장 지분 32.92% 상속으로 최대주주 변경.",
+      "source": "딜사이트",
+      "time": "12/14 17:34",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "젬백스",
+          "market": "KR",
+          "code": "082270",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "소규모 제3자배정 유증으로 희석은 제한적이나 자금조달 지속은 확인 포인트.",
+      "signals": {}
+    },
+    {
+      "category": "others",
+      "title": "[바이오 브리핑] 유한양행, JW신약, 종근당",
+      "url": "https://shinailbo.co.kr/news/articleView.html?idxno=5095034",
+      "summary": "유한양행은 렉라자 로열티 수익이 본격화됐다고 밝히고 보유 자사주 전량을 소각했다고 전함. 소각 시점·수량은 기사에 없음.",
+      "source": "신아일보",
+      "time": "12/14 16:57",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유한양행",
+          "market": "KR",
+          "code": "000100",
+          "effect": "positive"
+        }
+      ],
+      "insight": "렉라자 로열티 유입과 자사주 소각으로 주주환원 기조가 이어짐. 소각 규모는 공시로 확인 필요.",
+      "signals": {
+        "indication": "폐암 / 렉라자(레이저티닙)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "자가면역 CAR-T 환자 사망으로 프로그램 중단, Cabaletta 주가 급락",
+      "url": "https://www.fiercebiotech.com/biotech/cabalettas-stock-sinks-autoimmune-car-t-program-paused-after-patient-death",
+      "summary": "Reset-Myositis 등록용 코호트 환자가 주입 9일 뒤 ICANS로 사망. 회사는 rese-cel 전 임상의 등록·투여를 자발적으로 중단하고 가이던스를 철회. 주가는 장전 58% 하락.",
+      "source": "Fierce Biotech",
+      "time": "12/14 23:10",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Cabaletta Bio",
+          "market": "US",
+          "code": "CABA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "자가면역 CAR-T 첫 사망 사례로 같은 모달리티 개발사 전반의 안전성 디스카운트 요인이 될 수 있음.",
+      "signals": {
+        "stage": "등록용 임상",
+        "event": "환자 사망(ICANS)·임상 자발적 중단",
+        "indication": "근염 / 자가면역 CAR-T",
+        "next_catalyst": "원인 조사 결과"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "AbbVie 린버크, 중등도~중증 화농성한선염 3상 16주차 성공",
+      "url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
+      "summary": "Step-Up HS(1,300명 이상)에서 'met its primary endpoint of HiSCR 50 at Week 16'. HiSCR50 48.9% 대 위약 27.7%(p<0.001), HiSCR75 32.8% 대 16.5%. 순위화된 2차 평가변수 모두 충족, 새로운 안전성 신호 없음.",
+      "source": "PR Newswire(AbbVie)",
+      "time": "12/14 22:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "positive"
+        }
+      ],
+      "insight": "휴미라 이후 성장축인 린버크의 적응증 확장 근거가 추가됨. 2027년 추가 데이터 후 허가 신청 예정.",
+      "signals": {
+        "stage": "3상",
+        "event": "1차 평가변수 충족",
+        "indication": "화농성한선염 / JAK 억제제",
+        "next_catalyst": "2027년 허가 신청"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "Oruka 건선 신약, 연 1회 투여 가능성으로 '홈런'",
+      "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+      "summary": "IL-23 항체 ORKA-001 2a상 EVERLAST-A 52주 결과, 초기 2회 투여로 완전 관해에 도달한 28명 중 25명(89%)이 1년 뒤에도 유지, 전원 PASI 90 도달. 주가 약 17% 상승해 시가총액 70억달러 돌파.",
+      "source": "BioPharma Dive",
+      "time": "12/15 05:05",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Oruka Therapeutics",
+          "market": "US",
+          "code": "ORKA",
+          "effect": "positive"
+        },
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "negative"
+        }
+      ],
+      "insight": "연 1회 투여가 현실화되면 스카이리치 등 기존 IL-23 시장의 투여 편의성 경쟁 구도가 바뀔 수 있음. 아직 2a상 소규모 데이터.",
+      "signals": {
+        "stage": "2a상",
+        "event": "52주 장기 데이터",
+        "indication": "판상 건선 / 장기지속형 IL-23 항체",
+        "next_catalyst": "3상 착수 2027년 1분기"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "Incyte, 1차 골수섬유증에서 INCA033989의 견고한 임상·분자 활성 데이터 발표",
+      "url": "https://www.biospace.com/press-releases/incyte-announces-new-data-demonstrating-robust-and-sustained-clinical-and-molecular-activity-of-inca033989-in-patients-with-myelofibrosis-in-the-first-line-setting",
+      "summary": "CALR 변이 항체 INCA033989 단독요법 1상(ASH)에서 24주차 비장 부피 35% 이상 감소가 JAK 미치료군 54%(13/24), JAK 부적격군 50%. 변이 CALR 대립유전자 빈도는 94% 환자에서 감소.",
+      "source": "BioSpace(Business Wire)",
+      "time": "12/14 12:29",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Incyte",
+          "market": "US",
+          "code": "INCY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "자카피 특허만료를 앞둔 Incyte의 핵심 후속 자산으로 질환 변형 가능성을 보여줌. 2상·3상 진입이 다음 확인 포인트.",
+      "signals": {
+        "stage": "1상",
+        "event": "ASH 2026 데이터",
+        "indication": "CALR 변이 골수섬유증 / 단클론항체",
+        "next_catalyst": "2상 EXCALIBUR-MF2 착수, 1차 치료 3상 2027년"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "FT 이어 WSJ도 \"아스트라제네카, 리듬 105억달러 이상 인수 근접\" 보도",
+      "url": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/",
+      "summary": "WSJ가 아스트라제네카의 리듬 파마슈티컬스 인수 규모를 105억달러 이상으로 보도. 12/14 낮 기준 양사 모두 확인하지 않음. 10월 제안은 주당 124달러(마일스톤 포함 최대 134달러)였음.",
+      "source": "STAT News",
+      "time": "12/14 23:28",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Rhythm Pharmaceuticals",
+          "market": "US",
+          "code": "RYTM",
+          "effect": "positive"
+        },
+        {
+          "name": "AstraZeneca",
+          "market": "US",
+          "code": "AZN",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "희귀 비만 질환 자산을 둘러싼 대형 M&A 기대가 이어짐. 공식 발표 전까지는 보도 단계로 조건 변동 가능.",
+      "signals": {
+        "event": "인수 협상 근접 보도(미확정)",
+        "indication": "희귀 유전성 비만 / MC4R",
+        "deal": "105억달러 이상(보도, 미확인)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "Capricor, FDA CRL 이후 CEO 교체·인력 45% 감축",
+      "url": "https://www.stocktitan.net/news/CAPR/capricor-therapeutics-announces-leadership-6kmxwcg20re8.html",
+      "summary": "듀센근이영양증 세포치료제 deramiocel의 CRL 이후 Linda Marbán CEO가 사임하고 Kristi Elliott COO 겸 CSO가 임시 CEO를 맡음. 인력 약 45%를 줄여 연간 1,350만~1,450만달러 절감 예정.",
+      "source": "GlobeNewswire(StockTitan)",
+      "time": "12/14 23:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Capricor Therapeutics",
+          "market": "US",
+          "code": "CAPR",
+          "effect": "negative"
+        }
+      ],
+      "insight": "CRL 이후 구조조정으로 허가 재도전 일정이 길어질 가능성. FDA Type A 미팅 결과가 관건.",
+      "signals": {
+        "stage": "허가신청(CRL)",
+        "event": "경영진 교체·구조조정",
+        "indication": "듀센근이영양증 / 세포치료",
+        "next_catalyst": "FDA Type A 미팅"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "EyePoint, DME 대상 DURAVYU 3상 DSMC 긍정 권고",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420558/0/en/eyepoint-announces-positive-dsmc-recommendation-for-pivotal-phase-3-trials-of-duravyu-in-diabetic-macular-edema-dme.html",
+      "summary": "당뇨병성 황반부종 3상 COMO·CAPRI(총 551명, 애플리버셉트 대조)를 프로토콜 변경 없이 계속하라는 DSMC 권고. 습성 AMD 프로그램은 종료하고 LUCIA 등 추가 분석.",
+      "source": "GlobeNewswire",
+      "time": "12/14 21:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "EyePoint Pharmaceuticals",
+          "market": "US",
+          "code": "EYPT",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "DME 시험 지속은 긍정적이나 습성 AMD 프로그램 종료로 시장 기회가 축소됨.",
+      "signals": {
+        "stage": "3상",
+        "event": "DSMC 계속 권고 / 습성 AMD 종료",
+        "indication": "DME / TKI 서방형 안내 삽입제",
+        "next_catalyst": "DME 탑라인 2027년 4분기 초"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "Abivax, 사업 현황과 2026년 3분기 실적 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421178/0/en/abivax-presents-business-updates-and-q3-2026-financial-results.html",
+      "summary": "궤양성대장염 치료제 오베파지모드 NDA를 2026년 말까지 제출 계획. 9월 말 현금성 자산 10.377억유로로 2029년 4분기까지 운영 가능. 9개월 순손실 2.362억유로.",
+      "source": "GlobeNewswire",
+      "time": "12/15 06:05",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Abivax",
+          "market": "US",
+          "code": "ABVX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "연내 NDA 제출 계획 재확인과 넉넉한 현금으로 허가 전 자금 리스크가 낮음.",
+      "signals": {
+        "stage": "허가신청 준비",
+        "indication": "궤양성대장염 / 경구 miR-124 증강제",
+        "next_catalyst": "NDA 제출(연말), 크론병 2b상 2027년 중반"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "Slate, Fulcrum 합병과 2.45억달러 사모조달 완료",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421183/0/en/slate-medicines-announces-closing-of-merger-with-fulcrum-therapeutics-and-previously-announced-concurrent-245-million-private-placement-financing.html",
+      "summary": "Slate Medicines가 Fulcrum Therapeutics와 합병을 완료하고 Frazier 주도 2.45억달러 사모조달을 마무리. 12/15부터 나스닥에서 SLTE로 거래. 주력은 항-PACAP/VIP 항체 SLTE-1009.",
+      "source": "GlobeNewswire",
+      "time": "12/15 06:05",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Slate Medicines",
+          "market": "US",
+          "code": "SLTE",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "역합병을 통한 상장 사례. 신규 티커 거래 첫날 수급 변동에 유의.",
+      "signals": {
+        "indication": "편두통 등 / 항-PACAP/VIP 항체",
+        "next_catalyst": "SLTE-1009 1상 데이터 2027년 중반"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "Nuvectis, ASH에서 PNH 대상 ciprocopan 3상 48주 데이터 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420713/0/en/nuvectis-pharma-highlights-48-week-phase-3-data-for-ciprocopan-nxp100-in-patients-with-pnh-presented-at-the-ash-annual-meeting.html",
+      "summary": "중국 3상(Study 301)에서 연속 투여군 헤모글로빈이 7.6에서 13.5g/dL로 상승, 75.7%가 수혈 없이 12g/dL 이상 도달(에쿨리주맙 전환군 77.8%). Haisco에서 도입한 물질로, 회사는 FDA가 미국 허가 신청 경로를 제시했다고 밝힘.",
+      "source": "GlobeNewswire",
+      "time": "12/14 22:35",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Nuvectis Pharma",
+          "market": "US",
+          "code": "NVCT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 도입 경구 보체 억제제로 PNH 시장 경쟁이 늘어날 수 있음. 미국 허가 경로의 구체 내용은 추가 확인 필요.",
+      "signals": {
+        "stage": "3상(중국)",
+        "event": "ASH 48주 데이터",
+        "indication": "PNH / 경구 보체 억제제"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "Kodiak, 12/15 염증성 황반부종(MESI) 3상 PEAK 탑라인 발표 예정",
+      "url": "https://www.prnewswire.com/news-releases/kodiak-sciences-to-present-topline-results-on-december-15-2026-from-peak-pivotal-phase-3-study-of-keyzelody-ksi-101-in-patients-with-macular-edema-secondary-to-inflammation-mesi-302966979.html",
+      "summary": "Kodiak Sciences가 KSI-101의 MESI 대상 허가용 3상 PEAK 탑라인을 12/15 08:30 ET에 웹캐스트로 공개한다고 예고. PEAK·PINNACLE 통합 허가용 분석은 2027년 2분기 예정.",
+      "source": "PR Newswire",
+      "time": "12/15 06:10",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Kodiak Sciences",
+          "market": "US",
+          "code": "KOD",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "오늘 밤(KST 22:30) 결과에 따라 주가 변동이 클 수 있는 이벤트.",
+      "signals": {
+        "stage": "3상",
+        "event": "탑라인 발표 예고",
+        "indication": "염증성 황반부종 / 이중특이 단백",
+        "next_catalyst": "12/15 08:30 ET 탑라인"
+      }
+    }
+  ]
+}
