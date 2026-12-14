@@ -655,5 +655,267 @@
         "next_catalyst": "12/15 08:30 ET 탑라인"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-15T06:46+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-14",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800501",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-14",
+        "title": "투자판단관련주요경영사항              (CTP6 SC(허쥬마 피하주사 제형) 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP) 판매 승인 권고 획득)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "085660",
+        "name": "차바이오텍",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900785",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "082270",
+        "name": "젬백스",
+        "date": "2026-12-14",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000318",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "JNJ",
+        "name": "Johnson & Johnson",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CABA",
+        "name": "Cabaletta Bio",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526495254/d179503d8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ORKA",
+        "name": "Oruka Therapeutics",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K) — CURRENT REPORT",
+        "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026129117/ea0315351-8k_oruka.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CAPR",
+        "name": "Capricor Therapeutics",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136787/capr-20261211x8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CAPR",
+        "name": "Capricor Therapeutics",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1133869/000110465926136785/capr-20261209x8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "EYPT",
+        "name": "EyePoint Pharmaceuticals",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526495226/eypt-20261214.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ABVX",
+        "name": "Abivax",
+        "date": "2026-12-14",
+        "title": "해외기업 수시보고(6-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/abvx-20260930.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:BMY": {
+        "symbol": "BMY",
+        "close": 54.87,
+        "change_pct": -8.4,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 259.54,
+        "change_pct": 0.41,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "KR:298380": {
+        "symbol": "298380.KS",
+        "close": 52500.0,
+        "change_pct": 22.52,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 69200.0,
+        "change_pct": 14.19,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:293780": {
+        "symbol": "293780.KS",
+        "close": 4280.0,
+        "change_pct": 1.42,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 474500.0,
+        "change_pct": 4.63,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 57500.0,
+        "change_pct": 0.88,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 226500.0,
+        "change_pct": 4.14,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:085660": {
+        "symbol": "085660.KQ",
+        "close": 7880.0,
+        "change_pct": 7.36,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:082270": {
+        "symbol": "082270.KQ",
+        "close": 9190.0,
+        "change_pct": -0.54,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:000100": {
+        "symbol": "000100.KS",
+        "close": 80700.0,
+        "change_pct": 5.77,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "US:CABA": {
+        "symbol": "CABA",
+        "close": 0.27,
+        "change_pct": -70.79,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 286.58,
+        "change_pct": -1.44,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:ORKA": {
+        "symbol": "ORKA",
+        "close": 109.37,
+        "change_pct": 16.26,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:INCY": {
+        "symbol": "INCY",
+        "close": 123.46,
+        "change_pct": 5.9,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:RYTM": {
+        "symbol": "RYTM",
+        "close": 127.75,
+        "change_pct": 1.66,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:AZN": {
+        "symbol": "AZN",
+        "close": 180.5,
+        "change_pct": -2.27,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:CAPR": {
+        "symbol": "CAPR",
+        "close": 1.95,
+        "change_pct": 2.09,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:EYPT": {
+        "symbol": "EYPT",
+        "close": 0.21,
+        "change_pct": 1.52,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:ABVX": {
+        "symbol": "ABVX",
+        "close": 71.27,
+        "change_pct": -1.01,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:NVCT": {
+        "symbol": "NVCT",
+        "close": 19.64,
+        "change_pct": -1.01,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:KOD": {
+        "symbol": "KOD",
+        "close": 119.04,
+        "change_pct": 0.33,
+        "currency": "USD",
+        "date": "12/14"
+      }
+    },
+    "quotes_as_of": "12/14",
+    "notes": []
+  }
 }
