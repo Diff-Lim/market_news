@@ -903,5 +903,174 @@
         "trade": "우회수출 대응, 판매→임대 전환"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-15T06:35+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "420770",
+        "name": "기가비스",
+        "date": "2026-12-14",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900166",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "420770",
+        "name": "기가비스",
+        "date": "2026-12-14",
+        "title": "주권매매거래정지              (단일판매공급계약)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900176",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ORCL",
+        "name": "Oracle",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 98.6,
+        "change_pct": 1.46,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 123.62,
+        "change_pct": -3.07,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 408.5,
+        "change_pct": -2.8,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 739.65,
+        "change_pct": -2.26,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 348.12,
+        "change_pct": -0.76,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 175500.0,
+        "change_pct": -0.23,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1191000.0,
+        "change_pct": 2.23,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:042700": {
+        "symbol": "042700.KS",
+        "close": 164900.0,
+        "change_pct": 3.78,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:036930": {
+        "symbol": "036930.KQ",
+        "close": 142000.0,
+        "change_pct": 3.57,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:058470": {
+        "symbol": "058470.KQ",
+        "close": 52000.0,
+        "change_pct": 3.38,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:039030": {
+        "symbol": "039030.KQ",
+        "close": 285500.0,
+        "change_pct": 2.15,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:009150": {
+        "symbol": "009150.KS",
+        "close": 914000.0,
+        "change_pct": 2.12,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2050.0,
+        "change_pct": 1.99,
+        "currency": "TWD",
+        "date": "12/14"
+      },
+      "KR:420770": {
+        "symbol": "420770.KS",
+        "close": 76500.0,
+        "change_pct": 6.69,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 51.86,
+        "change_pct": -5.11,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:QCOM": {
+        "symbol": "QCOM",
+        "close": 148.35,
+        "change_pct": -4.69,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "GLOBAL:3711.TW": {
+        "symbol": "3711.TW",
+        "close": 504.0,
+        "change_pct": 2.86,
+        "currency": "TWD",
+        "date": "12/14"
+      },
+      "GLOBAL:2408.TW": {
+        "symbol": "2408.TW",
+        "close": 286.5,
+        "change_pct": -5.45,
+        "currency": "TWD",
+        "date": "12/14"
+      },
+      "GLOBAL:285A.T": {
+        "symbol": "285A.T",
+        "close": 8820.0,
+        "change_pct": 0.8,
+        "currency": "JPY",
+        "date": "12/14"
+      }
+    },
+    "quotes_as_of": "12/14",
+    "notes": []
+  }
 }
