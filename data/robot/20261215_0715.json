@@ -538,5 +538,165 @@
         "segment": "물류"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-15T07:19+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "437730",
+        "name": "삼현",
+        "date": "2026-12-14",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000383",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AMCI",
+        "name": "AMC Robotics",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226056593/form8-k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 564000.0,
+        "change_pct": 2.36,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:437730": {
+        "symbol": "437730.KS",
+        "close": 82000.0,
+        "change_pct": 0.74,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:058610": {
+        "symbol": "058610.KQ",
+        "close": 108300.0,
+        "change_pct": -0.82,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 175500.0,
+        "change_pct": -0.23,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 362.57,
+        "change_pct": 3.84,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 151600.0,
+        "change_pct": 4.05,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:466100": {
+        "symbol": "466100.KQ",
+        "close": 25650.0,
+        "change_pct": 2.4,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "US:SSII": {
+        "symbol": "SSII",
+        "close": 1.35,
+        "change_pct": 12.5,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:ISRG": {
+        "symbol": "ISRG",
+        "close": 410.35,
+        "change_pct": 1.91,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 57200.0,
+        "change_pct": -2.22,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:307180": {
+        "symbol": "307180.KS",
+        "close": 4015.0,
+        "change_pct": 9.4,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 271000.0,
+        "change_pct": -0.18,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:086280": {
+        "symbol": "086280.KS",
+        "close": 214500.0,
+        "change_pct": 0.7,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:006360": {
+        "symbol": "006360.KS",
+        "close": 30600.0,
+        "change_pct": 0.99,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "KR:002320": {
+        "symbol": "002320.KS",
+        "close": 20550.0,
+        "change_pct": 1.23,
+        "currency": "KRW",
+        "date": "12/14"
+      },
+      "US:AMCI": {
+        "symbol": "AMCI",
+        "close": 0.98,
+        "change_pct": -10.46,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:TER": {
+        "symbol": "TER",
+        "close": 220.03,
+        "change_pct": -2.54,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 10.77,
+        "change_pct": 3.36,
+        "currency": "USD",
+        "date": "12/14"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 123.62,
+        "change_pct": -3.07,
+        "currency": "USD",
+        "date": "12/14"
+      }
+    },
+    "quotes_as_of": "12/14",
+    "notes": []
+  }
 }
