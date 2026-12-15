@@ -851,5 +851,155 @@
         "capacity": "2028년 HBM5 20스택 인터포저"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-16T06:35+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-15",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "265520",
+        "name": "AP시스템",
+        "date": "2026-12-15",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000383",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "265520",
+        "name": "AP시스템",
+        "date": "2026-12-15",
+        "title": "주요사항보고서(타법인주식및출자증권양수결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000255",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 119.22,
+        "change_pct": -3.56,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2050.0,
+        "change_pct": 1.99,
+        "currency": "TWD",
+        "date": "12/15"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 175500.0,
+        "change_pct": -0.23,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1191000.0,
+        "change_pct": 2.23,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 743.26,
+        "change_pct": 0.49,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1197.4,
+        "change_pct": -1.42,
+        "currency": "EUR",
+        "date": "12/15"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 171.27,
+        "change_pct": -1.85,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "US:KLAC": {
+        "symbol": "KLAC",
+        "close": 132.71,
+        "change_pct": -1.91,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 290.13,
+        "change_pct": -2.4,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 7821.0,
+        "change_pct": 1.68,
+        "currency": "JPY",
+        "date": "12/15"
+      },
+      "KR:265520": {
+        "symbol": "265520.KS",
+        "close": 15260.0,
+        "change_pct": 2.14,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:281820": {
+        "symbol": "281820.KS",
+        "close": 99200.0,
+        "change_pct": 3.66,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 349.95,
+        "change_pct": 0.53,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "GLOBAL:6857.T": {
+        "symbol": "6857.T",
+        "close": 26585.0,
+        "change_pct": 4.25,
+        "currency": "JPY",
+        "date": "12/15"
+      },
+      "GLOBAL:ASM.AS": {
+        "symbol": "ASM.AS",
+        "close": 604.4,
+        "change_pct": -2.33,
+        "currency": "EUR",
+        "date": "12/15"
+      }
+    },
+    "quotes_as_of": "12/15",
+    "notes": []
+  }
 }
