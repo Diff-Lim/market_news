@@ -557,5 +557,219 @@
         "mass_production": "2025년 8천~1.6만대, 중국 80%+"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-16T07:16+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "448900",
+        "name": "한국피아이엠",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900678",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-15",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066570",
+        "name": "LG전자",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800119",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011070",
+        "name": "LG이노텍",
+        "date": "2026-12-15",
+        "title": "유형자산취득결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801538",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011070",
+        "name": "LG이노텍",
+        "date": "2026-12-15",
+        "title": "신규시설투자등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801504",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-15",
+        "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010140",
+        "name": "삼성중공업",
+        "date": "2026-12-15",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800135",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:448900": {
+        "symbol": "448900.KS",
+        "close": 85500.0,
+        "change_pct": 3.26,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "US:NNBR": {
+        "symbol": "NNBR",
+        "close": 3.21,
+        "change_pct": -6.96,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 72.15,
+        "change_pct": 8.33,
+        "currency": "HKD",
+        "date": "12/15"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 10.72,
+        "change_pct": -0.46,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "US:GXO": {
+        "symbol": "GXO",
+        "close": 54.3,
+        "change_pct": -1.99,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 171700.0,
+        "change_pct": -2.17,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 609000.0,
+        "change_pct": 7.98,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 151400.0,
+        "change_pct": -0.13,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:011070": {
+        "symbol": "011070.KS",
+        "close": 315500.0,
+        "change_pct": -1.87,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:005850": {
+        "symbol": "005850.KS",
+        "close": 48350.0,
+        "change_pct": -7.9,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 269000.0,
+        "change_pct": -0.74,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:010140": {
+        "symbol": "010140.KS",
+        "close": 15540.0,
+        "change_pct": -0.51,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 72800.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:368600": {
+        "symbol": "368600.KS",
+        "close": 3895.0,
+        "change_pct": 2.64,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:299170": {
+        "symbol": "299170.KS",
+        "close": 1265.0,
+        "change_pct": 0.72,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "US:ISRG": {
+        "symbol": "ISRG",
+        "close": 401.79,
+        "change_pct": -2.09,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "US:MDT": {
+        "symbol": "MDT",
+        "close": 94.28,
+        "change_pct": 0.99,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "GLOBAL:688836.SS": {
+        "symbol": "688836.SS",
+        "close": 732.94,
+        "change_pct": 0.91,
+        "currency": "CNY",
+        "date": "12/15"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 119.22,
+        "change_pct": -3.56,
+        "currency": "USD",
+        "date": "12/15"
+      }
+    },
+    "quotes_as_of": "12/15",
+    "notes": []
+  }
 }
