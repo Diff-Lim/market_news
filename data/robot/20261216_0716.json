@@ -1,0 +1,561 @@
+{
+  "published_at": "2026-12-16T07:16",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "BigGo Finance",
+    "EIN Presswire",
+    "Gasgoo",
+    "GlobeNewswire",
+    "Longbridge",
+    "The Inference",
+    "The Robot Report",
+    "뉴스1",
+    "뉴스핌",
+    "로봇신문",
+    "전자신문"
+  ],
+  "briefing": [
+    "한국피아이엠, 북미 휴머노이드 관절소재 양산 발주 → 1월 납품, 부품주 실수주 확인",
+    "NN Inc 휴머노이드 부품 램프업 → 미국도 시연 넘어 부품 양산 발주 단계",
+    "유비테크 차이나텔레콤 매장 로봇 출시, 주가 +8.3% → 中 휴머노이드 판로 기대",
+    "CES 앞 삼성·LG 휴머노이드·에스엘 로봇 공개 예고 → 레인보우·부품주 단기 변동성",
+    "12/29 중국 보행로봇 수출통제 시행 → 유니트리 등 中 해외매출 부담, 국산화 테마 지속"
+  ],
+  "market_snapshot": [
+    {
+      "label": "유비테크(9880.HK) 종가(12/15)",
+      "value": "HK$72.15 (+8.3%)",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/308767509"
+    },
+    {
+      "label": "유니트리(688836.SS) 종가(12/15)",
+      "value": "¥732.94 (+0.91%)",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/4f1608e6-9748-4ef7-be3a-d4a3a97f3e2c"
+    },
+    {
+      "label": "코스닥 등락(12/15)",
+      "value": "+0.86%",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/finance/market-exr/6387732"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-17",
+      "event": "로보컵 아시아태평양 창사 인비테이셔널(12/17~20), 중롄중커 Z01 휴머노이드 표준 플랫폼",
+      "tickers": [
+        {
+          "name": "중롄중커",
+          "market": "GLOBAL",
+          "code": "1157.HK",
+          "effect": "neutral"
+        }
+      ],
+      "source_url": "https://prnewswire.com/news-releases/zoomlions-z01-humanoid-robots-and-robotops-platform-to-power-robocup-asia-pacific-changsha-invitational-2026-302968025.html"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "유비테크 임시주주총회(여신한도·정관 변경 안건)",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "neutral"
+        }
+      ],
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/ubtech-robotics-wins-hang-seng-tech-seat-as-walker-s3-debut-fuels-13-prozent-rally/70572546"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "중국 보행로봇·관련 기술 수출통제(상무부·해관총서 공고 63호) 시행",
+      "tickers": [
+        {
+          "name": "유니트리",
+          "market": "GLOBAL",
+          "code": "688836.SS",
+          "effect": "negative"
+        },
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "negative"
+        }
+      ],
+      "source_url": "https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "deal",
+      "title": "한국피아이엠, 美 휴머노이드 로봇사 초정밀 소재 2종 양산 수주",
+      "url": "https://www.newspim.com/news/view/20261215000240",
+      "summary": "북미 휴머노이드 선도업체(비공개)로부터 첫 양산 발주 수주. MIM 공법 티타늄·스테인리스 소재 2종으로 어깨·팔, 골반·다리 관절용. 2027년 1월 납품 시작, 1H27 물량이며 2분기 물량은 1분기의 약 1.6배. 수주액·수량은 미공개. 로봇 손·초소형 감속기·액추에이터도 공동개발 중. 12/11 공급사 선정 소식에 장중 20%대 급등.",
+      "source": "뉴스핌",
+      "time": "12/15 09:44",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "positive"
+        }
+      ],
+      "insight": "시연·MOU가 아닌 실제 양산 발주(1월 납품)로 확인된 국내 휴머노이드 부품 수주. 금액 미공개라 실적 기여 규모는 1분기 공시로 확인 필요.",
+      "signals": {
+        "segment": "부품",
+        "component": "관절용 MIM 금속소재",
+        "customer": "북미 휴머노이드 선도업체(비공개)",
+        "mass_production": "2027년 1월 납품, 2Q 물량 1Q의 1.6배"
+      }
+    },
+    {
+      "category": "components",
+      "title": "NN Inc, 휴머노이드 AI 로봇 제조사 신규 수주 및 양산 램프업 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422155/0/en/nn-inc-announces-new-business-wins-and-ramp-up-for-humanoid-ai-robotics-manufacturer.html",
+      "summary": "정밀부품사 NN이 이름 미공개 휴머노이드 제조사로부터 신규 프로그램을 수주. 2026년 4분기부터 2027년까지 생산 램프업. 회사는 약 5,000만달러 규모 신시장으로 키우겠다는 목표이며, 2026년 수주한 250여 개 프로그램 중 가장 빠른 램프업 중 하나라고 설명.",
+      "source": "GlobeNewswire",
+      "time": "12/16 06:15",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NN Inc",
+          "market": "US",
+          "code": "NNBR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국에서도 휴머노이드 정밀부품 양산 발주가 나오기 시작. 고객사 미공개지만 북미 휴머노이드 양산이 부품 공급망 매출로 이어지는 신호.",
+      "signals": {
+        "segment": "부품",
+        "customer": "휴머노이드 제조사(비공개)",
+        "mass_production": "4Q26부터 2027년 램프업, 목표 시장 약 5,000만달러"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "유비테크, 차이나텔레콤과 휴머노이드 점원 '샤오유' 출시…주가 8% 상승",
+      "url": "https://longbridge.com/en/news/308767509",
+      "summary": "유비테크가 U1 Pro 기반 매장 안내 로봇 '샤오유'를 톈이텔레콤과 출시, 차이나텔레콤 수만 개 매장 배치 계획. 3년 목표는 가정용 컴패니언 단말 100만대+, 휴머노이드·바퀴형 휴머노이드 10만대+. 주가는 HK$72.15(+8.3%)로 4거래일 연속 상승, 거래대금 약 HK$11억.",
+      "source": "Longbridge",
+      "time": "12/15 16:20",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "통신사 매장망이라는 대형 판로 확보 계획이지만 '수만 매장·10만대'는 목표치. 실제 발주·매출 인식 시점 확인이 관건.",
+      "signals": {
+        "segment": "서비스",
+        "customer": "차이나텔레콤 매장(계획)",
+        "mass_production": "3년 목표 휴머노이드 10만대+"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "애질리티 로보틱스, CES 2027서 차세대 휴머노이드 '디지트 5' 공개",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html",
+      "summary": "2027년 1월 6일 LVCC 북관에서 디지트 5 공개. 다년 디지트 5 주문 3억달러+(계약 마일스톤 조건부) 재확인. 2027년 상반기 얼리액세스, 연말 정식 출시 예정. 고객사로 GXO, 셰플러, 토요타 캐나다 공장, AGCO 등 명시.",
+      "source": "GlobeNewswire",
+      "time": "12/15 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "positive"
+        },
+        {
+          "name": "GXO Logistics",
+          "market": "US",
+          "code": "GXO",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "수주 잔고 3억달러는 마일스톤 조건부라 매출 확정은 아님. CES 공개가 상장 후 첫 주가 이벤트로 작용할 가능성.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "GXO·셰플러·토요타·AGCO, 주문 3억달러+",
+        "mass_production": "1H27 얼리액세스, 2027년 말 정식 출시"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "정교한 손에 판단력 더한다…삼성 휴머노이드 제어 기술 공개",
+      "url": "https://www.newspim.com/news/view/20261215000469",
+      "summary": "미 특허청이 12/10 삼성전자의 '물체 크기에 따라 밀기·잡기·당기기를 선택하는 로봇' 특허를 공개. 몸체 깊이 카메라와 손 카메라로 크기 측정. 삼성 첫 휴머노이드는 CES 2027 공개 예정. LG전자는 이족보행 '클로이'를, LG이노텍은 TDK와 로봇 손 촉각모듈을 공동개발 중.",
+      "source": "뉴스핌",
+      "time": "12/15 11:13",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "LG이노텍",
+          "market": "KR",
+          "code": "011070",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CES 앞 삼성·LG 휴머노이드 공개 기대가 계열 로봇주(레인보우)와 손·센서 부품주 테마를 지탱. 특허는 기술 방향성일 뿐 실적과는 거리.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "손 카메라·촉각모듈·조작 제어 AI"
+      }
+    },
+    {
+      "category": "market",
+      "title": "에스엘, 'CES 참전, 준비된 로봇 밸류체인' 목표가 66,000원 - 삼성증권",
+      "url": "https://www.newspim.com/news/view/20261215000137",
+      "summary": "삼성증권이 에스엘 투자의견 매수, 목표가 66,000원(11/17 58,000원에서 13.8% 상향, 전일 종가 대비 약 25.7% 상승여력) 제시. 5년 준비 끝에 CES에서 로봇 사업을 처음 공개하며, 모베드·PnD 모듈, 배터리팩, 라이다 등 로봇 랩 역량과 미국 공장이 로봇 밸류체인 포지셔닝 근거.",
+      "source": "뉴스핌",
+      "time": "12/15 08:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에스엘",
+          "market": "KR",
+          "code": "005850",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "자동차 부품사의 로봇 밸류체인 재평가 사례. 현대차그룹 모베드 연계라 CES 공개 내용이 단기 주가 변수.",
+      "signals": {
+        "segment": "부품",
+        "component": "모베드 구동 모듈·배터리팩·라이다",
+        "customer": "현대차그룹(모베드)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "빅웨이브로보틱스, 로봇 자동화 사업 성장 본격화…2027년 매출 458억원 전망",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50109",
+      "summary": "유진투자증권 리포트 기준 매출 추정치 2025년 207억, 2026년 334억, 2027년 458억원(영업이익 44억, 이익률 9.6%). 휴머노이드 매출은 2026년 5억→32억원 예상. 고객사 640곳+, 로봇 공급사 400곳+, 2025년 11월 미국 디트로이트 법인 설립.",
+      "source": "로봇신문",
+      "time": "12/15 11:13",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "상장 주관사 의무 리포트(Not Rated)라 할인해서 볼 필요. 같은 날 삼성중공업 조선소 휴머노이드 공급 보도자료도 나와 수주 공시 여부 확인 필요.",
+      "signals": {
+        "segment": "산업/협동",
+        "customer": "640여 고객사, 삼성중공업 조선소(보도자료)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "빅웨이브로보틱스, 삼성중공업 조선소에 휴머노이드 로봇 공급",
+      "url": "https://signalnewsbinghamton.com/press-releases/169820/bigwave-robotics-to-supply-humanoid-robots-for-samsung-heavy-industries-shipyard-operations/",
+      "summary": "빅웨이브로보틱스가 삼성중공업 조선소 작업용 휴머노이드와 'Hyper Foundry' 플랫폼(데이터 수집·학습·시뮬레이션·배치)을 공급한다고 보도자료로 발표. 계약 금액은 미공개. 2026년 3분기까지 누적 매출의 20%가 휴머노이드.",
+      "source": "EIN Presswire",
+      "time": "12/16 02:43",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성중공업",
+          "market": "KR",
+          "code": "010140",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "조선소는 휴머노이드 실전 투입 후보 현장. 다만 금액 미공개 보도자료라 삼성중공업 실적 영향은 미미, 실증 단계로 보는 게 타당.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "삼성중공업 조선소(금액 미공개)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "인텔리빅스, SKT와 피지컬 AI 실증 성공…산업안전 시장 공략",
+      "url": "https://www.etnews.com/20261215000207",
+      "summary": "인텔리빅스와 SKT가 SK인천석유화학에서 4족보행 순찰로봇 ARGOS, 이동형 CCTV, 산업특화 비전언어모델을 결합한 피지컬 AI 안전관제 실증을 마침. 과기정통부·NIA 과제. 다음 목표는 발전소·조선소·대형공장·물류센터. 수치는 미공개.",
+      "source": "전자신문",
+      "time": "12/15 12:37",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "정부 과제 실증 단계로 매출 연결은 아직. 산업안전 규제 강화와 맞물린 순찰로봇 수요의 초기 레퍼런스.",
+      "signals": {
+        "segment": "서비스",
+        "component": "4족보행 로봇·산업특화 VLM",
+        "customer": "SK인천석유화학(실증)"
+      }
+    },
+    {
+      "category": "components",
+      "title": "아이씨에이치, 휴머노이드 겨냥 전고체 배터리용 탄성소재 양산 준비",
+      "url": "https://www.newspim.com/news/view/20261215000193",
+      "summary": "아이씨에이치가 전고체 배터리 셀 사이에 들어가는 탄성 기능성 소재 양산을 준비. 2020년부터 글로벌 배터리사(비공개)와 공동개발했으며 첫 적용처로 휴머노이드가 거론됨. 해당 배터리사는 대형 휴머노이드 개발사와 협력 중으로 알려짐. 수치 미공개.",
+      "source": "뉴스핌",
+      "time": "12/15 09:09",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "아이씨에이치",
+          "market": "KR",
+          "code": "368600",
+          "effect": "positive"
+        }
+      ],
+      "insight": "휴머노이드 배터리 밸류체인 기대 기사로 고객·물량·시점이 모두 미확인. 테마성 변동에 유의.",
+      "signals": {
+        "segment": "부품",
+        "component": "전고체 배터리 탄성소재"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "더블유에스아이 \"이지메디봇, 산부인과 수술로봇 '유봇' 시제품 시연\"",
+      "url": "https://www.newspim.com/news/view/20261215000149",
+      "summary": "자회사 이지메디봇이 12/12 산부인과 복강경 수술 자동화 보조로봇 '유봇' 시제품을 서울대병원 의료진 참석 하에 시연. 약 6년 개발했으며 다음 단계는 식약처 허가용 시험.",
+      "source": "뉴스핌",
+      "time": "12/15 08:54",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "더블유에스아이",
+          "market": "KR",
+          "code": "299170",
+          "effect": "positive"
+        }
+      ],
+      "insight": "허가 전 시제품 단계라 매출 기여는 수년 뒤. 식약처 허가 시험 진입 여부가 다음 확인 포인트.",
+      "signals": {
+        "segment": "의료/수술"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "앨러게니 헬스 네트워크, 8개 병원에 다빈치 5 24대 도입…8,000만달러 투자",
+      "url": "https://theinference.org/article/allegheny-health-network-puts-80-million-into-24-da-vinci-5-robots-across-eight-pennsylvania-hospitals",
+      "summary": "미 펜실베이니아 AHN이 8,000만달러로 다빈치 5 24대를 구매해 8개 병원 28대 체제로 확대(병원 발표는 12/11). 인튜이티브 3분기 매출 30.5억달러(+21.7%). 4.5억달러 병원 집단소송 합의는 법원 승인 대기, 메드트로닉 휴고·J&J 오타바가 신규 경쟁자.",
+      "source": "The Inference",
+      "time": "12/16 01:28",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Intuitive Surgical",
+          "market": "US",
+          "code": "ISRG",
+          "effect": "positive"
+        },
+        {
+          "name": "Medtronic",
+          "market": "US",
+          "code": "MDT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "다빈치 5 교체·증설 수요가 이어지는 사례. 1월 가이던스가 다음 주가 촉매이며 경쟁 기종 확산 속도가 리스크.",
+      "signals": {
+        "segment": "의료/수술",
+        "customer": "AHN 24대, 8,000만달러",
+        "mass_production": "대당 약 330만달러(8,000만/24)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "보스턴다이내믹스 '스팟', 보스턴서 연말 택배 배송 시범 운행",
+      "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+      "summary": "배송업체 베호와 보스턴 주택가에서 시범 운행. 스팟이 밴에 탑승해 운전자가 먼저 매핑한 경로로 1~2개 소포를 문 앞까지 배송 후 복귀. 적재 프로토타입 최대 15kg, IP54. 2027년 운전자 교육 시작, 이후 확대 예정.",
+      "source": "The Robot Report",
+      "time": "12/16 06:08",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "현대차 자회사 보스턴다이내믹스의 라스트마일 상용화 탐색. 아직 시범 단계로 기업가치 재평가 재료는 제한적.",
+      "signals": {
+        "segment": "물류",
+        "customer": "베호(시범)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "유니트리, 유휴 IPO 자금 최대 35억위안 원금보장 상품 운용",
+      "url": "https://finance.biggo.com/news/4f1608e6-9748-4ef7-be3a-d4a3a97f3e2c",
+      "summary": "유니트리 이사회가 유휴 IPO 자금 최대 35억위안을 12개월 이하 원금보장 상품에 운용하고, 자체자금 집행분 1.96억위안을 IPO 자금으로 대체하기로 승인. IPO 총 61억위안 조달. 12/15 종가 732.94위안(+0.91%), 시총 약 2,964억위안.",
+      "source": "BigGo Finance",
+      "time": "12/15 23:25",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "유니트리",
+          "market": "GLOBAL",
+          "code": "688836.SS",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "자금 운용 공시로 펀더멘털 변화는 없음. 12/29 중국 보행로봇 수출통제 시행이 해외매출 비중 큰 유니트리의 더 큰 변수.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "다이먼 로보틱스, 6개월 새 세 번째 투자 유치…수억 위안 규모",
+      "url": "https://autonews.gasgoo.com/articles/news/daimon-robotics-secures-hundreds-of-millions-of-yuan-in-strategic-funding-2132724289459380225",
+      "summary": "선전의 촉각센싱·피지컬 AI 기업 다이먼 로보틱스가 수억 위안 전략 투자 유치. 6개월간 3개 라운드 누적 약 10억위안(8월 라운드 앤트그룹 주도). 산업계 투자자 10곳 참여.",
+      "source": "Gasgoo",
+      "time": "12/15 15:27",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "중국 로봇 손·촉각센서 분야로 자금이 몰리며 원가 경쟁이 빨라질 수 있음. 국내 손·센서 부품주에는 경쟁 압력 요인.",
+      "signals": {
+        "segment": "부품",
+        "component": "촉각센서"
+      }
+    },
+    {
+      "category": "market",
+      "title": "코스피 5000선 턱걸이…AI규제 우려에 외인 2.8조 매도",
+      "url": "https://www.news1.kr/finance/market-exr/6387732",
+      "summary": "12/15 외국인이 2.8조원을 순매도하며 코스피가 5000선에 턱걸이. 코스닥은 0.86% 상승하며 로봇주 강세가 지수를 지탱.",
+      "source": "뉴스1",
+      "time": "12/15 16:37",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "대형주 약세 속 로봇 테마로 개인 수급이 쏠리는 흐름 지속. 신용융자 증가와 겹쳐 CES 전후 변동성 확대 가능.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "한국로봇산업진흥원, '2027년 로봇활용 제조혁신 지원사업 설명회' 개최",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50105",
+      "summary": "중기부 2027년 로봇활용 제조혁신 지원사업 예산 500억원(확대), 191개사 선정, 기업당 국비 최대 2.5억원. 12/14~18 대구·안산·부산·대전·광주 설명회, 1/21 17시 신청 마감.",
+      "source": "로봇신문",
+      "time": "12/15 10:26",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "중소 제조업 로봇 도입 보조금으로 협동로봇·SI 업체 수요를 받쳐주는 정책. 내년 상반기 수주로 이어질 수 있음.",
+      "signals": {
+        "segment": "산업/협동",
+        "customer": "중소 제조사 191곳, 예산 500억원"
+      }
+    },
+    {
+      "category": "market",
+      "title": "상업용 휴머노이드 로봇 시장, 2030년 70억 달러 돌파 전망…연평균 51% 성장",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50113",
+      "summary": "리서치앤마켓 보고서 요약. 2025년 시장 약 9억달러(8천~1.6만대), 2030년 기본 시나리오 약 70억달러(CAGR 51%), 보수 35억·낙관 150억달러. 2025년 설치의 80%+가 중국. 2025년 투자액 40~50억달러로 매출의 4~5배. '상용 배치' 단계는 물류뿐.",
+      "source": "로봇신문",
+      "time": "12/15 13:01",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "투자가 매출의 4~5배로 기대가 실적을 크게 앞서는 구간. 물류 외에는 상용화 전이라 밸류에이션 부담 점검 필요.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "2025년 8천~1.6만대, 중국 80%+"
+      }
+    }
+  ]
+}
