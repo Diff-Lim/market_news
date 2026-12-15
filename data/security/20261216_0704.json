@@ -1,0 +1,849 @@
+{
+  "published_at": "2026-12-16T07:04",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "Benzinga",
+    "BleepingComputer",
+    "Reuters(Investing.com)",
+    "SecurityWeek",
+    "SecurityWeek(AP)",
+    "Unusual Whales",
+    "Yahoo Finance",
+    "국민일보",
+    "뉴스핌",
+    "데이터넷",
+    "데일리시큐",
+    "보안뉴스",
+    "시사위크",
+    "잡포스트",
+    "한국경제TV"
+  ],
+  "briefing": [
+    "클라우드플레어 86억 달러 AI 계약·가이던스 상향 → NET 10.3% 급등",
+    "SPY 1.3% 하락 속 보안주만 강세 → RBRK·OKTA·PANW 동반 상승",
+    "국가 사이버 위기경보 '주의' 상향 → 국내 보안주 우호, 단 한 달 96% 급등 과열 경고",
+    "울워스 해킹 손실 1.8억 호주달러 공시 → 피해 기업 실적 악재 정량화",
+    "한미약품·더존비즈온 침해 확산, 과징금 연 5,489억 → 피해주 악재·보안 수요 확대"
+  ],
+  "market_snapshot": [
+    {
+      "label": "클라우드플레어(NET) 12/15 종가",
+      "value": "$343.54 (+10.3%)",
+      "source": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+    },
+    {
+      "label": "SPY 12/15 종가",
+      "value": "$688.57 (-1.3%)",
+      "source": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+    },
+    {
+      "label": "안랩 12/15 종가",
+      "value": "275,000원 (+3.19%)",
+      "source": "시사위크",
+      "url": "https://www.sisaweek.com/news/articleView.html?idxno=239548"
+    },
+    {
+      "label": "코스닥 보안주 1개월 평균 상승률",
+      "value": "+95.6% (11/13~12/14)",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261214001375"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-17",
+      "event": "전자금융거래법 시행령 개정안 시행(대형 전자금융업자 FDS 공시 의무화)",
+      "tickers": [],
+      "source_url": "https://www.dailysecu.com/news/articleView.html?idxno=210260"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "크라우드스트라이크·지스케일러 CEO 합병 관련 고객 브리핑",
+      "tickers": [
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD"
+        },
+        {
+          "name": "Zscaler",
+          "market": "US",
+          "code": "ZS"
+        }
+      ],
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001713683/000110465926136484/tm2630454d23_425.htm"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "블랙베리(BB) FY27 3분기 실적 발표(미 동부 17:30)",
+      "tickers": [
+        {
+          "name": "BlackBerry",
+          "market": "US",
+          "code": "BB"
+        }
+      ],
+      "source_url": "https://investingnews.com/blackberry-to-announce-fiscal-third-quarter-2027-results-on-december-17-2026/"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "랜섬웨어 '메타인크립터' 국내 5개사 협상 시한",
+      "tickers": [
+        {
+          "name": "한싹",
+          "market": "KR",
+          "code": "430690"
+        }
+      ],
+      "source_url": "https://www.thelec.kr/news/articleView.html?idxno=66883"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "NHN클라우드 판교 리전 SSL VPN 장비 교체(00~02시)",
+      "tickers": [
+        {
+          "name": "NHN",
+          "market": "KR",
+          "code": "181710"
+        }
+      ],
+      "source_url": "https://www.dailysecu.com/news/articleView.html?idxno=210256"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "정무위 소위 금융사 해킹 과징금 법안 논의 가능",
+      "tickers": [],
+      "source_url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150118"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "deal",
+      "title": "클라우드플레어, 86억 달러 규모 AI 계약 체결…매출 전망 상향",
+      "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044",
+      "summary": "클라우드플레어가 미국 AI 기업과 7년간 86억 달러 이상 계약(CPU 인프라 79억 달러+클라우드 서비스 7.5억 달러 이상). 4분기 매출 가이던스를 8.75~8.76억 달러, 연간 29.93~29.94억 달러로 상향. 장비에 약 23억 달러 현금 투입 예정.",
+      "source": "Reuters(Investing.com)",
+      "time": "12/15 07:31",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        }
+      ],
+      "insight": "보안·엣지 기업이 AI 인프라 매출원을 확보한 사례로, 가이던스 상향이 동반돼 실적 가시성이 높아짐. 다만 23억 달러 설비투자로 현금흐름 부담은 점검 필요.",
+      "signals": {
+        "event_type": "M&A/계약",
+        "affected": "수혜: 클라우드플레어",
+        "demand_driver": "AI 인프라",
+        "metric": "4Q 매출 가이던스 8.75~8.76억 달러로 상향"
+      }
+    },
+    {
+      "category": "market",
+      "title": "루브릭 주가는 왜 화요일에 급등하나",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64180534/why-is-rubrik-stock-surging-tuesday",
+      "summary": "12/15 장중 루브릭 +9.18%, 클라우드플레어 +11.55%, 옥타 +5.71%, 팔로알토 +3.01%, 사이버보안 ETF(BUG) +3.55%. 네슬레·라이언에어·NASA 등 2주간 이어진 침해 보도와 클라우드플레어 AI 계약이 배경으로 거론됨.",
+      "source": "Benzinga",
+      "time": "12/16 04:04",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Rubrik",
+          "market": "US",
+          "code": "RBRK",
+          "effect": "positive"
+        },
+        {
+          "name": "Okta",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "positive"
+        },
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        }
+      ],
+      "insight": "SPY가 1% 넘게 하락한 날 보안주만 오르며 '침해 빈발→보안 수요' 테마가 수급을 끌고 있음. 펀더멘털 뉴스 없는 상승은 변동성도 큼.",
+      "signals": {
+        "event_type": "시장/수급",
+        "affected": "수혜: RBRK·NET·OKTA·PANW",
+        "demand_driver": "연이은 대형 침해사고"
+      }
+    },
+    {
+      "category": "market",
+      "title": "뉴욕증시 마감: SPY 1.3% 하락, 전 섹터 약세 속 클라우드플레어 10.3% 상승",
+      "url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15",
+      "summary": "12/15 SPY -1.3%, QQQ -0.8%로 전 섹터 ETF 하락. 클라우드플레어는 10.3% 오른 343.54달러, 옥타 +5.2%, 루브릭 +7.3%로 마감.",
+      "source": "Unusual Whales",
+      "time": "12/16 06:23",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Cloudflare",
+          "market": "US",
+          "code": "NET",
+          "effect": "positive"
+        },
+        {
+          "name": "Okta",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "positive"
+        },
+        {
+          "name": "Rubrik",
+          "market": "US",
+          "code": "RBRK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "시장 전반 약세 속 보안주 상대강도가 확인된 종가 기준 자료. 단기 과열 여부는 다음 거래일 지속성으로 판단 필요.",
+      "signals": {
+        "event_type": "시장/수급"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "사이버공격으로 호주 울워스 매장 진열대 비고 온라인 주문 중단",
+      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "summary": "12/4·12/8 공격으로 호주 고객 약 1,400만 명 기록 노출, 온라인 주문 재개 시점 미정. 울워스는 ASX에 1.8억 호주달러 타격과 추가 손실을 공시. 납품사 인햄스는 FY27 이익 전망을 철회하고 최대 2,000만 호주달러 영향 예상.",
+      "source": "SecurityWeek(AP)",
+      "time": "12/15 22:24",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Woolworths Group",
+          "market": "GLOBAL",
+          "code": "WOW.AX",
+          "effect": "negative"
+        },
+        {
+          "name": "Inghams Group",
+          "market": "GLOBAL",
+          "code": "ING.AX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "침해가 매출 중단·공급망 실적 전망 철회로 번진 사례로, 피해 기업 손실이 정량 공시됨. 유통 업종 보안 투자 확대 근거가 됨.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 울워스·인햄스"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "트렌드마이크로, NemesIIS 공격 후 데이터 유출 공개",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "summary": "트렌드마이크로는 그룹 내 5만여 자산이 NemesIIS(CVE-2026-142748, CVSS 9.8) 노출 가능성이 있었고, 일본 서버에서 파트너 포털 정보(이름·이메일·계정·비밀번호)가 탈취됐다고 밝힘. 헌트리스는 3,066개 조직 3,395대 서버 피해 집계.",
+      "source": "BleepingComputer",
+      "time": "12/16 01:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Trend Micro",
+          "market": "GLOBAL",
+          "code": "4704.T",
+          "effect": "negative"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "보안 벤더 자체가 뚫린 사례로 신뢰도 이슈. IIS 취약점 대량 악용은 패치·EDR 수요를 자극.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 트렌드마이크로"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "엔진 제조사 겨냥 공급망 공격, 수백 개 조직 피해",
+      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "summary": "해커가 도이츠 진단 SW(SerDia) 업데이트 서버를 장악해 계정 탈취 스크립트를 배포. 마이크로소프트는 수백 개 기업 1,000대 이상 피해로 추정하고, 에이전트형 공격 프레임워크(AOF)로 자동화됐을 가능성을 제기.",
+      "source": "SecurityWeek",
+      "time": "12/15 21:54",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "DEUTZ",
+          "market": "GLOBAL",
+          "code": "DEZ.DE",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 에이전트 기반 자동화 공격이 공급망·OT로 확산되는 흐름. 공급망 보안·EDR 수요 동인.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 도이츠 및 고객사",
+        "demand_driver": "AI 자동화 공격·공급망 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "스페인 결제망 레드시스 해킹, 카드 50만 장 노출",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "summary": "스페인 결제 게이트웨이 레드시스가 11/30 탐지한 침해로 최대 약 50만 장(취급 카드의 0.34%)의 번호·유효기간·CVV가 노출됐을 수 있다고 밝힘. 가맹점 160만 곳, 연 215억 건 처리. 부정사용은 아직 없음.",
+      "source": "BleepingComputer",
+      "time": "12/16 05:53",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "결제 인프라 침해는 PCI·사기탐지(FDS) 수요를 자극하는 사례. 직접 영향 상장사는 불명확.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "결제 보안·FDS"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "피싱 키트, 자동화 공격으로 마이크로소프트 365 계정 2,800개 탈취",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "summary": "헌트리스는 'Hostile Harbor' 키트가 265개 조직 M365 계정 2,800여 개를 최단 18초 만에 장악했고, 약 80%가 완전 자동이었다고 밝힘. 공격자 TOTP 기기를 등록해 비밀번호 재설정 후에도 지속.",
+      "source": "BleepingComputer",
+      "time": "12/16 01:18",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "MFA 우회형 계정 탈취 확산은 ID 보안(ITDR) 수요 동인. 옥타·사이버아크 등 ID 보안주 테마와 연결.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "demand_driver": "ID 보안"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "도펠, 1.5억 달러 시리즈D로 기업가치 12.5억 달러",
+      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "summary": "AI 사회공학 방어 기업 도펠이 9Yards Capital 주도로 1.5억 달러를 조달, 기업가치는 2025년 11월 6억 달러대에서 약 2배인 12.5억 달러. 누적 2.74억 달러, 고객 300곳 이상.",
+      "source": "SecurityWeek",
+      "time": "12/16 02:26",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "AI 기반 사칭·딥페이크 방어 분야로 사모 자금이 몰리며 밸류에이션이 상승 중. 상장 보안사의 M&A 타깃 풀 확대 신호.",
+      "signals": {
+        "event_type": "M&A",
+        "demand_driver": "AI 보안"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "오라스케이프, 시리즈B 5,500만 달러 유치",
+      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "summary": "2024년 설립된 AI 보안 스타트업 오라스케이프가 5,500만 달러를 조달(누적 1억 달러 이상)하고, 사용자·AI 에이전트의 AI 사용 정책을 강제하는 'Zero Bypass AI Security Platform'을 출시.",
+      "source": "SecurityWeek",
+      "time": "12/16 01:32",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "에이전트·섀도AI 보안 시장에 신생 경쟁자가 늘어나는 흐름. 상장 플랫폼사의 AI 보안 제품과 경쟁 구도 형성.",
+      "signals": {
+        "event_type": "신제품",
+        "demand_driver": "AI·에이전트 보안"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "EU, 슈퍼마켓 냉장설비 공격한 이란 해커 제재",
+      "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "summary": "EU 이사회가 IRGC 산하 조직과 3명에 자산동결·여행금지 제재. 10월 공격으로 유럽 슈퍼마켓 700곳 이상 냉장설비가 교란되고 최소 15건 화재 발생.",
+      "source": "SecurityWeek",
+      "time": "12/15 22:19",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "국가배후 OT 공격이 실물 피해로 이어지며 유럽 OT/ICS 보안 규제·투자 확대 압력.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "OT 보안"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "액센츄어, 캐나다 ID 보안 컨설팅사 인디고 인수",
+      "url": "https://finance.yahoo.com/technology/ai/articles/accenture-acquires-indigo-consulting-expand-161500337.html",
+      "summary": "액센츄어가 몬트리올 IAM 전문업체 인디고 컨설팅을 인수(조건 비공개). 2015년 이후 28번째 사이버보안 인수·지분 투자.",
+      "source": "Yahoo Finance",
+      "time": "12/16 01:15",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Accenture",
+          "market": "US",
+          "code": "ACN",
+          "effect": "positive"
+        }
+      ],
+      "insight": "IT 서비스 대형사의 ID 보안 역량 확보 경쟁이 이어지는 흐름의 참고 사례.",
+      "signals": {
+        "event_type": "M&A",
+        "demand_driver": "ID 보안"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "글로벌 AI 악용 해킹 공격에 사이버 위기경보 '관심' → '주의'",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148000",
+      "summary": "국가사이버안보센터가 12/15~1/14 국가 사이버 위기경보를 '관심'에서 '주의'로 상향. AI 악용 해킹 증가와 국내 기관·기업 침해 잇따름을 이유로 들었고, 공공기관은 비상대응·취약점 점검·패치 의무.",
+      "source": "보안뉴스",
+      "time": "12/15 09:24",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "positive"
+        }
+      ],
+      "insight": "공공 비상 점검이 진행되며 국내 보안주 테마에 단기 우호적. 다만 이미 한 달간 급등해 기대가 선반영됐을 수 있음.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "수혜: 국내 보안주 전반",
+        "demand_driver": "공공 비상대응"
+      }
+    },
+    {
+      "category": "market",
+      "title": "한 달 새 평균 96% 뛴 코스닥 보안株…증권가가 우려하는 이유",
+      "url": "https://www.newspim.com/news/view/20261214001375",
+      "summary": "11/13~12/14 코스닥 보안주 평균 95.6% 상승(코스닥 +4.93%). 엑스게이트 +131.2%, 지니언스 +116.3%, 라온시큐어 +89.1%, 드림시큐리티 +73.9%. 신한투자증권은 흑자 보안주 PER 중간값 17.6배 대비 엑스게이트 159.3배, 안랩 54.5배, 지니언스 51.1배로 집계.",
+      "source": "뉴스핌",
+      "time": "12/15 10:10",
+      "region": "KR",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엑스게이트",
+          "market": "KR",
+          "code": "356680",
+          "effect": "negative"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "mixed"
+        },
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "mixed"
+        },
+        {
+          "name": "드림시큐리티",
+          "market": "KR",
+          "code": "203650",
+          "effect": "negative"
+        }
+      ],
+      "insight": "주가가 실적보다 앞서간다는 증권가 경고. PQC 기대감 중심의 상승이라 밸류에이션 부담과 변동성을 함께 봐야 함.",
+      "signals": {
+        "event_type": "시장/수급",
+        "metric": "PER 엑스게이트 159.3배·안랩 54.5배"
+      }
+    },
+    {
+      "category": "market",
+      "title": "사이버 위협 확대에 뜨는 보안주… 안랩, 거침없는 상승세",
+      "url": "https://www.sisaweek.com/news/articleView.html?idxno=239548",
+      "summary": "안랩이 12/15 3.19% 오른 27만5,000원에 마감, 장중 28만 원으로 52주 신고가. 3분기 매출 795억 원(+23.1%), 영업이익 109억 원(+38.7%). 한국투자증권은 2027년 영업이익 588억 원(+38.2%) 전망.",
+      "source": "시사위크",
+      "time": "12/15 17:51",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "오전 약세를 딛고 신고가로 마감해 대장주 수급이 견조. 실적 성장도 동반돼 다른 테마주와 차별화.",
+      "signals": {
+        "event_type": "시장/수급",
+        "metric": "3Q 영업이익 +38.7%"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엑스게이트 9.97% 밀린 2만8450원…오후 인기 종목 중 낙폭 최대",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245366",
+      "summary": "12/15 13:57 기준 엑스게이트가 9.97% 내린 2만8,450원, 거래대금 570억 원. 같은 날 지니언스(-7.55%)·드림시큐리티(-9.93%)도 장중 급락.",
+      "source": "잡포스트",
+      "time": "12/15 14:13",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엑스게이트",
+          "market": "KR",
+          "code": "356680",
+          "effect": "negative"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "negative"
+        },
+        {
+          "name": "드림시큐리티",
+          "market": "KR",
+          "code": "203650",
+          "effect": "negative"
+        }
+      ],
+      "insight": "급등 테마주에서 차익실현이 시작된 신호. 안랩 강세와 엇갈려 종목별 차별화 진행.",
+      "signals": {
+        "event_type": "시장/수급"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "'스캠' 추정 랜섬웨어, 국내 5곳 기업 공격 주장... 한싹·KCC 인포 등",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148018",
+      "summary": "랜섬웨어 그룹 '메타인크립터'가 12/14 다크웹에 한싹·KCC정보통신 등 국내 5개사를 게시하고 6일 협상 시한을 제시. 샘플 파일은 없어 허위 주장 가능성. 한싹은 자체 점검·KISA 확인에서 침해 흔적이 없었고 포렌식 진행 중.",
+      "source": "보안뉴스",
+      "time": "12/15 14:55",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한싹",
+          "market": "KR",
+          "code": "430690",
+          "effect": "negative"
+        }
+      ],
+      "insight": "보안 기업이 표적으로 거론돼 단기 신뢰도 이슈. 실제 침해 여부(협상 시한 12/21)를 확인해야 함.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해 주장: 한싹 등(미확인)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
+      "summary": "인천국제공항보안이 12/10 랜섬웨어 피해. 감염 서버는 더존비즈온 클라우드센터가 운영하는 ERP 응용 서버로, 주민번호·급여·건강정보 등이 위험. 앞선 더존 관련 사고(백업 서비스)와 다른 경로.",
+      "source": "데일리시큐",
+      "time": "12/15 22:39",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "더존비즈온",
+          "market": "KR",
+          "code": "012510",
+          "effect": "negative"
+        }
+      ],
+      "insight": "더존비즈온 클라우드에서 별개 경로 사고가 추가돼 고객 이탈·제재 리스크가 커짐.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 더존비즈온"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "한미약품그룹, 해킹으로 고객·주주 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148014",
+      "summary": "한미약품·한미사이언스·온라인팜 시스템에 12/10 침입, 12/11 유출 확인 후 12/14 공지. 주민등록번호·계좌번호·보유주식 수·건강정보 등이 유출 가능 항목이며 규모는 미확정.",
+      "source": "보안뉴스",
+      "time": "12/15 10:55",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "negative"
+        },
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "주민번호·건강정보가 포함돼 개인정보위 과징금 리스크가 큼. 규모 확정 시 추가 악재 가능.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 한미약품·한미사이언스"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210256",
+      "summary": "광주 리전 해킹(GPU 드라이버 취약점) 이후 NHN클라우드가 12/22 판교 리전 공공 클라우드 SSL VPN 장비를 교체하고, 전 리전 NKS 클러스터 인증서도 교체.",
+      "source": "데일리시큐",
+      "time": "12/15 14:10",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NHN",
+          "market": "KR",
+          "code": "181710",
+          "effect": "negative"
+        }
+      ],
+      "insight": "사고 후속 조치로 비용 증가와 공공 클라우드 신뢰도 회복이 관건.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: NHN"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "1200억원 '보안특파모' 연계사업 들여다보니... 국내 보안 기업 도약 기회 열릴까",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148021",
+      "summary": "과기정통부·KISA가 2027년 보안특화 AI 모델 연계사업 1,200억 원을 소개. 데이터 구축 450억(보안기업 3곳 이상 컨소시엄), 중소기업 AI-SECaaS 500억, 고도화·실증 200억, 평가 50억. 별도 R&D 550억.",
+      "source": "보안뉴스",
+      "time": "12/15 17:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "공공 예산이 국내 보안 기업 매출로 이어지는 구체적 통로. 컨소시엄 참여 기업 발표를 확인할 필요.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "공공 AI 보안 예산 1,200억 원"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "금감원, 금융권 취약점 전문 분석 '디지털금융보안국' 신설 추진",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148012",
+      "summary": "금감원이 디지털금융보안국 신설을 검토. 금융보안원은 내년 상반기까지 약 30명 증원, 고위험 소형 금융사 20곳에 이달 관제 체계 구축. 산업은행은 고객 216명 정보 유출 후 긴급 예산 편성.",
+      "source": "보안뉴스",
+      "time": "12/15 10:29",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "금융권 감독 강화로 관제·모의해킹 등 보안 서비스 지출 확대가 예상됨.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "금융권 감독 강화"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "해킹 유출 개인정보 5000만건 육박⋯ 올해 과징금 4배 뛴 '5489억'",
+      "url": "https://www.kmib.co.kr/article/20261215501408",
+      "summary": "개인정보위 1~11월 해킹 관련 과징금은 5,489억 원(전년 1,439억 원), 처분 89건, 유출 4,895만 건. 쿠팡 약 4,235억, KT 539억, GS리테일 128억 원 등.",
+      "source": "국민일보",
+      "time": "12/15 19:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Coupang",
+          "market": "US",
+          "code": "CPNG",
+          "effect": "negative"
+        },
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "negative"
+        },
+        {
+          "name": "GS리테일",
+          "market": "KR",
+          "code": "007070",
+          "effect": "negative"
+        }
+      ],
+      "insight": "과징금이 1년 새 4배로 커지며 보안 투자를 미룰 때의 비용이 커짐. 보안 기업엔 구조적 수요 근거.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "피해: 쿠팡·KT·GS리테일",
+        "demand_driver": "개인정보 과징금 강화"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "해킹 과징금 상한 안 낮춘다…최대 100배 차등부과 추진",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150118",
+      "summary": "금융당국은 금융사 해킹 과징금 상한(매출 3%)을 유지하고 기준금액을 상한의 1~100%로 차등하는 방안 추진. 매출 10조 원 기업이면 30억~3,000억 원. 12/22 정무위 소위 논의 가능성, 연내 통과는 불투명.",
+      "source": "한국경제TV",
+      "time": "12/15 17:47",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "금융사 보안 사고 비용 상한이 유지돼 금융권 보안 투자 유인이 강화될 전망.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "금융 과징금 상한 유지"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "금융당국, 대형 전자금융업자 내부통제·FDS 운영 현황 공시 의무화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210260",
+      "summary": "전자금융거래법 시행령 개정안이 12/15 국무회의 통과, 12/17 시행. 대형 전자금융업자의 내부통제·FDS 운영 공시 의무화, PG 정산자금 외부관리 비율 60%→2028년 100%.",
+      "source": "데일리시큐",
+      "time": "12/15 14:39",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "핀테크·PG사의 FDS 고도화 수요 요인.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "FDS 공시 의무화"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "지란지교시큐리티, 20억 원 규모 자사주 소각 추진…주주환원 확대",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210261",
+      "summary": "지란지교시큐리티가 20억 원 규모 자사주 소각과 영업이익 약 20% 수준 결산배당을 추진. 3분기 누적 별도 매출 188억 원(+13%), 영업이익 19억 원으로 흑자 전환.",
+      "source": "데일리시큐",
+      "time": "12/15 14:58",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "지란지교시큐리티",
+          "market": "KR",
+          "code": "208350",
+          "effect": "positive"
+        }
+      ],
+      "insight": "흑자 전환과 함께 주주환원 확대가 이어지는 점은 긍정적이나 규모는 크지 않음.",
+      "signals": {
+        "event_type": "M&A",
+        "affected": "지란지교시큐리티",
+        "metric": "3Q 누적 영업이익 19억 원(흑자전환)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "SGA솔루션즈, 금융 망분리 완화·N2SF 보안체계 고도화 수혜 기대",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301238",
+      "summary": "지엘리서치 보고서는 SGA솔루션즈가 금융 망분리 완화와 N2SF 확산 수혜를 볼 것으로 분석. 3분기 누적 연결 매출 1,074억 원, 영업이익 18.7억 원, 보안·솔루션 부문 384억 원(+52%).",
+      "source": "데이터넷",
+      "time": "12/15 09:15",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SGA솔루션즈",
+          "market": "KR",
+          "code": "184230",
+          "effect": "positive"
+        }
+      ],
+      "insight": "N2SF·망분리 완화라는 정책 수요가 매출로 확인되는 단계. 영업이익률은 아직 낮음.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "N2SF·망분리 완화",
+        "metric": "보안 부문 매출 +52%"
+      }
+    }
+  ]
+}
