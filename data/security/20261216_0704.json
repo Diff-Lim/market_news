@@ -845,5 +845,283 @@
         "metric": "보안 부문 매출 +52%"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-16T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "053800",
+        "name": "안랩",
+        "date": "2026-12-15",
+        "title": "기타경영사항(자율공시)              (정관변경에 따른 배당기준일 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900543",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "053800",
+        "name": "안랩",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900527",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "203650",
+        "name": "드림시큐리티",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900760",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "203650",
+        "name": "드림시큐리티",
+        "date": "2026-12-14",
+        "title": "대표이사변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900731",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "203650",
+        "name": "드림시큐리티",
+        "date": "2026-12-14",
+        "title": "임시주주총회결과",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900701",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "430690",
+        "name": "한싹",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900576",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-15",
+        "title": "주요사항보고서(자기주식취득결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "007070",
+        "name": "GS리테일",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800110",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "208350",
+        "name": "지란지교시큐리티",
+        "date": "2026-12-15",
+        "title": "수시공시의무관련사항(공정공시)              (2026년 사업연도 결산배당 및 자기주식 소각 계획)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900683",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "208350",
+        "name": "지란지교시큐리티",
+        "date": "2026-12-15",
+        "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900700",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "208350",
+        "name": "지란지교시큐리티",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900663",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NET",
+        "name": "Cloudflare",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NET": {
+        "symbol": "NET",
+        "close": 343.54,
+        "change_pct": 10.27,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "US:RBRK": {
+        "symbol": "RBRK",
+        "close": 106.78,
+        "change_pct": 7.26,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 206.54,
+        "change_pct": 5.2,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 439.64,
+        "change_pct": 2.21,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "GLOBAL:WOW.AX": {
+        "symbol": "WOW.AX",
+        "close": 37.58,
+        "change_pct": 0.0,
+        "currency": "AUD",
+        "date": "12/15"
+      },
+      "GLOBAL:ING.AX": {
+        "symbol": "ING.AX",
+        "close": 1.9,
+        "change_pct": 0.0,
+        "currency": "AUD",
+        "date": "12/15"
+      },
+      "GLOBAL:4704.T": {
+        "symbol": "4704.T",
+        "close": 7701.0,
+        "change_pct": -0.81,
+        "currency": "JPY",
+        "date": "12/15"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 422.28,
+        "change_pct": -1.38,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "GLOBAL:DEZ.DE": {
+        "symbol": "DEZ.DE",
+        "close": 8.56,
+        "change_pct": -0.12,
+        "currency": "EUR",
+        "date": "12/15"
+      },
+      "US:ACN": {
+        "symbol": "ACN",
+        "close": 227.78,
+        "change_pct": -2.63,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 275000.0,
+        "change_pct": 3.19,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 72800.0,
+        "change_pct": -1.89,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:356680": {
+        "symbol": "356680.KS",
+        "close": 29800.0,
+        "change_pct": -5.7,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:203650": {
+        "symbol": "203650.KS",
+        "close": 3325.0,
+        "change_pct": -8.28,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:430690": {
+        "symbol": "430690.KS",
+        "close": 5150.0,
+        "change_pct": -6.19,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 451500.0,
+        "change_pct": -4.85,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 57400.0,
+        "change_pct": -0.17,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 64100.0,
+        "change_pct": 5.08,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "US:CPNG": {
+        "symbol": "CPNG",
+        "close": 17.39,
+        "change_pct": -0.46,
+        "currency": "USD",
+        "date": "12/15"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 47100.0,
+        "change_pct": 2.61,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:007070": {
+        "symbol": "007070.KS",
+        "close": 21200.0,
+        "change_pct": -4.93,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:208350": {
+        "symbol": "208350.KS",
+        "close": 3340.0,
+        "change_pct": -0.3,
+        "currency": "KRW",
+        "date": "12/15"
+      },
+      "KR:184230": {
+        "symbol": "184230.KS",
+        "close": 3125.0,
+        "change_pct": -6.16,
+        "currency": "KRW",
+        "date": "12/15"
+      }
+    },
+    "quotes_as_of": "12/15",
+    "notes": []
+  }
 }
