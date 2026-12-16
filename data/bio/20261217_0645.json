@@ -1,0 +1,820 @@
+{
+  "published_at": "2026-12-17T06:45",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "BioPharma Dive",
+    "Fierce Biotech",
+    "GlobeNewswire",
+    "Investing.com",
+    "STAT News",
+    "Yahoo Finance",
+    "더바이오",
+    "메디코파마뉴스",
+    "잡포스트",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "FDA, Praxis 렐루트리진 조기 CRL → PRAX 급락, 단일 2상 기반 허가 리스크 부각",
+    "제논 우울증 3상·알커미스 과다수면 2상 성공 → XENE·ALKS 20%대 급등",
+    "릴리 경구 GLP-1 EU 승인 → 노보와 유럽 경구 비만약 경쟁 본격화",
+    "화이자 2027 EPS 가이던스 컨센서스 하회 → 목표가 하향, 빅파마 특허절벽 부담",
+    "국내 바이오株 차익 실현(코스닥 제약 -2.7%) 속 한미·리가켐 파트너 ASH 데이터는 긍정적"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 바이오텍지수(NBI, 12/15 종가)",
+      "value": "7,302.47 (-1.24%)",
+      "source": "MarketScreener",
+      "url": "https://www.marketscreener.com/quote/index/NASDAQ-BIOTECHNOLOGY-89355/"
+    },
+    {
+      "label": "코스닥 제약지수(12/16)",
+      "value": "7,399.47 (-2.7%)",
+      "source": "메디코파마뉴스",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70979"
+    },
+    {
+      "label": "코스피 의약품지수(12/16)",
+      "value": "15,990.60 (-1.6%)",
+      "source": "메디코파마뉴스",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70979"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-18",
+      "event": "Camurus CAM2029(옥트레오타이드 서방형) 말단비대증 PDUFA(재제출)",
+      "tickers": [],
+      "source_url": "https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Hansa 이미페다제 BLA PDUFA(신장이식 탈감작)",
+      "tickers": [],
+      "source_url": "https://news.cision.com/hansa-biopharma-ab/r/pdufa-action-date-for-hansa-biopharma-s-imlifidase-bla-set-for-december-19--2026,c4317024"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Mineralys 로룬드로스타트 PDUFA(조절되지 않는·저항성 고혈압)",
+      "tickers": [
+        {
+          "name": "Mineralys Therapeutics",
+          "market": "US",
+          "code": "MLYS"
+        }
+      ],
+      "source_url": "https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "길리어드 anito-cel PDUFA(재발·불응성 다발골수종 CAR-T)",
+      "tickers": [
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD"
+        }
+      ],
+      "source_url": "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Viatris MR-107A-02(속효성 멜록시캄) 급성 통증 PDUFA",
+      "tickers": [
+        {
+          "name": "Viatris",
+          "market": "US",
+          "code": "VTRS"
+        }
+      ],
+      "source_url": "https://investor.viatris.com/news-releases/news-release-details/us-fda-accepts-viatris-new-drug-application-fast-acting"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Cogent 베주클라스티닙 비진행성 전신비만세포증 PDUFA(REMS 요구로 연장 가능성 언급)",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT"
+        }
+      ],
+      "source_url": "https://www.hcplive.com/view/bezuclastinib-pdufa-date-extended-fda-requires-rems-nonadvsm"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "011000",
+      "name": "진원생명과학",
+      "date": "2026-12-16",
+      "title": "기타시장안내(상장공시위원회 개최 결과 및 상장폐지 결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801966"
+    },
+    {
+      "market": "KR",
+      "code": "372320",
+      "name": "큐로셀",
+      "date": "2026-12-16",
+      "title": "투자판단관련주요경영사항(임상시험계획변경승인)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901950"
+    },
+    {
+      "market": "KR",
+      "code": "207940",
+      "name": "삼성바이오로직스",
+      "date": "2026-12-16",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801930"
+    },
+    {
+      "market": "KR",
+      "code": "348080",
+      "name": "큐라티스",
+      "date": "2026-12-16",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900620"
+    },
+    {
+      "market": "KR",
+      "code": "196300",
+      "name": "HLB펩",
+      "date": "2026-12-16",
+      "title": "주요사항보고서(유상증자결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000393"
+    },
+    {
+      "market": "KR",
+      "code": "140410",
+      "name": "메지온",
+      "date": "2026-12-16",
+      "title": "주요사항보고서(자기전환사채매도결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000426"
+    }
+  ],
+  "articles": [
+    {
+      "category": "approval",
+      "title": "Praxis \"깊이 실망\"…FDA, 시험 설계 문제로 뇌전증 신약 렐루트리진 거절(CRL)",
+      "url": "https://www.fiercebiotech.com/biotech/praxis-deeply-disappointed-fda-rejects-epilepsy-drug-over-trial-design",
+      "summary": "FDA가 SCN2A/SCN8A 발달성 뇌전증성뇌병증 치료제 렐루트리진에 CRL. 2상 EMBOLD가 설계·분석상 '적절하고 잘 통제된 시험'이 될 수 없다고 판단. 안전성·제조 이슈는 없었음. 재신청은 3상 EMERALD(2027년 1분기 탑라인)에 달림. 주가는 프리마켓 약 15% 하락.",
+      "source": "Fierce Biotech",
+      "time": "12/16 17:50",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Praxis Precision Medicines",
+          "market": "US",
+          "code": "PRAX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "PDUFA(12/27) 12일 전 조기 CRL로 승인 일정이 최소 수 분기 지연. 단일 2상 기반 희귀질환 허가 전략의 규제 리스크를 다시 보여줌.",
+      "signals": {
+        "stage": "허가신청(NDA)",
+        "event": "FDA CRL",
+        "indication": "SCN2A/SCN8A 발달성 뇌전증",
+        "next_catalyst": "EMERALD 3상 탑라인 2027년 1Q, 울릭사칼타마이드 PDUFA 2027-01-29"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "제논, 우울증 3상서 깜짝 성공으로 반등",
+      "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+      "summary": "아제투칼너 3상 X-NOVA2(357명, 6주)에서 1차 평가변수 충족: 위약 대비 HAM-D 3.94점 개선(p=0.00000052). 무쾌감증도 위약 대비 3.28점 '통계적으로 유의하게' 개선. 이상반응 중단율은 약 20%로 위약(1.7%)보다 높았음. 주가 약 25~30% 상승.",
+      "source": "BioPharma Dive",
+      "time": "12/17 01:50",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Xenon Pharmaceuticals",
+          "market": "US",
+          "code": "XENE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "뇌전증에 이어 우울증으로 적응증 확장 근거 확보. 다만 높은 이상반응 중단율은 허가·상업화 단계의 핵심 쟁점.",
+      "signals": {
+        "stage": "3상",
+        "event": "탑라인, 1차 평가변수 충족",
+        "indication": "주요우울장애(Kv7 개방제)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "알커미스, 수면질환 신약 신규 데이터에 급등",
+      "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+      "summary": "오렉신2 작용제 알릭소렉스톤 2상 Vibrance-3(특발성 과다수면, 141명)에서 엡워스 졸림척도가 위약 대비 5.3점 더 개선. 회사는 '명목상 통계적으로 유의'하다고 표현했고 p값은 다중비교 보정 전. 주가 23% 이상 상승.",
+      "source": "BioPharma Dive",
+      "time": "12/17 02:14",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Alkermes",
+          "market": "US",
+          "code": "ALKS",
+          "effect": "positive"
+        }
+      ],
+      "insight": "기면증에 이어 특발성 과다수면까지 오렉신 작용제 적용 가능성 확인. 오렉신 계열 경쟁(다케다 등) 구도에서 알커미스 입지 강화.",
+      "signals": {
+        "stage": "2상",
+        "event": "데이터 발표(명목상 유의, 다중비교 미보정)",
+        "indication": "특발성 과다수면 / 오렉신2 작용제"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "하모니 바이오사이언스, 뇌전증 기업 뉴렐리스 최대 11.35억달러에 인수",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html",
+      "summary": "하모니가 비상장 뉴렐리스를 선급 현금 5.85억달러+판매 마일스톤 최대 5.5억달러(총 최대 11.35억달러)에 인수. 발작 비강 스프레이 VALTOCO 확보(2025년 순매출 3.11억달러, 2026년 3분기 누적 2.72억달러). 2027년 1분기 종결 예정, 보유 현금으로 조달.",
+      "source": "GlobeNewswire",
+      "time": "12/16 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Harmony Biosciences",
+          "market": "US",
+          "code": "HRMY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "이미 매출이 나는 제품을 사들여 즉시 실적 기여. 기면증 단일 제품 의존도를 낮추는 포트폴리오 다변화.",
+      "signals": {
+        "event": "M&A 발표",
+        "indication": "급성 반복 발작(디아제팜 비강 스프레이)",
+        "deal": "선급 5.85억달러 / 총 최대 11.35억달러",
+        "next_catalyst": "2027년 1Q 거래 종결"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "일라이 릴리, 먹는 비만약 '파운데이오' EU 승인에도 주가 1.5% 하락",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-fall-1-181931169.html",
+      "summary": "유럽연합 집행위원회가 오포글리프론(파운데이오)을 비만·제2형 당뇨병 치료제로 승인. 릴리는 두 적응증 모두 EU 승인을 받은 첫 저분자 GLP-1이라고 밝힘. 유럽 출시는 2026년 말~2027년 초 본인부담 시장부터. 주가는 장초반 1.5% 하락한 1,327.21달러.",
+      "source": "Yahoo Finance",
+      "time": "12/17 03:19",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        },
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "negative"
+        }
+      ],
+      "insight": "경구 GLP-1 유럽 시장에서 7월 승인된 노보 위고비 정제와 본격 경쟁 시작. 예상된 승인이라 주가 반응은 제한적.",
+      "signals": {
+        "stage": "시판",
+        "event": "EU 승인",
+        "indication": "비만·제2형 당뇨 / 경구 GLP-1",
+        "next_catalyst": "유럽 출시 2026년 말~2027년 초"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "모건스탠리, 2027 가이던스 반영해 화이자 목표가 24달러로 하향",
+      "url": "https://www.investing.com/news/analyst-ratings/pfizer-stock-price-target-cut-to-24-by-morgan-stanley-on-2027-guidance-93CH-5089455",
+      "summary": "모건스탠리가 화이자 목표가를 26→24달러로 낮추고 비중유지 유지. 화이자 2027 가이던스는 매출 580~610억달러(컨센서스 607.9억), 조정 EPS 2.70~2.90달러(컨센서스 2.96). 구겐하임은 매수·목표가 33달러 유지, HSBC는 매수로 상향.",
+      "source": "Investing.com",
+      "time": "12/16 19:48",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Pfizer",
+          "market": "US",
+          "code": "PFE",
+          "effect": "negative"
+        }
+      ],
+      "insight": "EPS 가이던스가 컨센서스를 밑돌아 특허 만료 공백 우려 재확인. 증권사 간 시각은 엇갈림(목표가 24~33달러)."
+    },
+    {
+      "category": "clinical",
+      "title": "레졸루트, 종양성 고인슐린혈증 3상 upLIFT 1차 유효성 평가변수 긍정적 결과",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423123/0/en/rezolute-announces-positive-results-for-the-fully-analyzed-primary-efficacy-endpoint-from-its-completed-phase-3-uplift-study-of-ersodetug-in-tumor-hyperinsulinism.html",
+      "summary": "에르소데툭 3상 upLIFT에서 16명 중 14명이 반응 기준 충족(88% [95% CI 62-98%]; p<0.0001), 14명 모두 정맥 포도당 완전 중단. 종양 진행 사망 2명은 무반응으로 처리. 2027년 2분기 pre-BLA 미팅, 하반기 BLA 제출 계획.",
+      "source": "GlobeNewswire",
+      "time": "12/17 06:05",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Rezolute",
+          "market": "US",
+          "code": "RZLT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "장 마감 후 발표라 17일 미국장 반응 주목. 소규모 희귀질환 시험이라 허가 신청 일정이 다음 변곡점.",
+      "signals": {
+        "stage": "3상",
+        "event": "1차 평가변수 결과(p<0.0001)",
+        "indication": "종양성 고인슐린혈증 / 인슐린수용체 항체",
+        "next_catalyst": "pre-BLA 2027년 2Q, BLA 2027년 하반기"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "바이엘, 中 리보와 심장 표적 siRNA 10억달러 규모 계약",
+      "url": "https://www.fiercebiotech.com/biotech/bayer-pens-1b-deal-chinas-ribo-gene-silencing-heart-meds",
+      "summary": "바이엘이 리보(Ribo)의 심장 전달 siRNA 2개 프로그램을 도입(6개 추가 옵션). 선급금 및 단기 지급 3,400만유로, 마일스톤·로열티 포함 최대 10억유로. 리보의 첫 간 외(extrahepatic) 계약이며 며칠 전 Sobi와 44억달러 계약에 이은 것.",
+      "source": "Fierce Biotech",
+      "time": "12/16 19:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Bayer",
+          "market": "GLOBAL",
+          "code": "BAYN.DE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "선급금 비중은 총액의 3%대로 작음. 빅파마의 중국 바이오 자산 도입과 siRNA의 간 외 장기 확장 흐름을 보여주는 사례.",
+      "signals": {
+        "stage": "전임상",
+        "event": "기술도입 계약",
+        "indication": "심혈관 / siRNA",
+        "deal": "선급·단기 3,400만유로 / 총 최대 10억유로"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "GSK, 스텔스 스타트업 인수로 COPD 신약 확보",
+      "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+      "summary": "GSK가 클레멘트 테라퓨틱스를 최대 14억달러에 인수(선급금 비공개, 나머지 마일스톤). TSLP×IL-33 이중항체 CMT-133(1상, COPD·천식, 저빈도 피하주사) 확보.",
+      "source": "BioPharma Dive",
+      "time": "12/17 06:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "GSK",
+          "market": "GLOBAL",
+          "code": "GSK.L",
+          "effect": "positive"
+        }
+      ],
+      "insight": "호흡기 프랜차이즈 강화를 위한 초기 이중항체 볼트온. 단기 실적 영향은 제한적.",
+      "signals": {
+        "stage": "1상",
+        "event": "M&A",
+        "indication": "COPD·천식 / TSLP×IL-33 이중항체",
+        "deal": "총 최대 14억달러(선급 비공개)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "아디셋, 인력 감축하고 자가면역 세포치료 포기",
+      "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+      "summary": "아디셋이 인력 약 43%를 줄이고 자가면역 세포치료 프로그램을 중단, in vivo CAR-T로 전환. 현금 소진 시점은 '2028년 하반기'로 연장.",
+      "source": "BioPharma Dive",
+      "time": "12/17 01:27",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Adicet Bio",
+          "market": "US",
+          "code": "ACET",
+          "effect": "negative"
+        }
+      ],
+      "insight": "자가면역 분야 체외(ex vivo) 세포치료 경쟁에서 이탈하는 사례가 이어짐. in vivo CAR-T로 업계 무게중심 이동.",
+      "signals": {
+        "indication": "자가면역 / 감마델타 CAR-T → in vivo CAR-T"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "아이포인트, 당뇨병성 황반부종 핵심 프로그램 집중 위해 추가 구조조정",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422453/0/en/eyepoint-implements-additional-restructuring-to-sharpen-focus-on-pivotal-program-in-diabetic-macular-edema-dme.html",
+      "summary": "아이포인트가 잔여 인력의 약 59%를 감축, 2026년 10월 이후 누적 약 80% 감축. 연간 약 4,500만달러 절감. DURAVYU(보롤라닙 삽입제) DME 3상 COMO·CAPRI에 집중.",
+      "source": "GlobeNewswire",
+      "time": "12/16 21:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "EyePoint Pharmaceuticals",
+          "market": "US",
+          "code": "EYPT",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "비용 절감으로 현금 여력은 늘지만 사업이 DME 3상 단일 이벤트에 집중돼 결과 의존도가 커짐.",
+      "signals": {
+        "stage": "3상",
+        "indication": "당뇨병성 황반부종 / TKI 서방형 삽입제"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 의원들, 임상시험·FDA 승인 대상 예측시장 베팅 금지 법안 발의",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/",
+      "summary": "칼시·폴리마켓 등 예측시장이 임상시험 결과·FDA 승인에 대한 베팅을 제공하지 못하게 하는 법안 발의(오카시오-코르테스 의원 공동발의). 올해 관련 베팅 종류는 3배, 거래액은 2배 이상 늘었음.",
+      "source": "STAT News",
+      "time": "12/17 02:07",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "바이오 이벤트 정보의 비공식 거래 통로에 대한 규제 논의. 상장 바이오주 직접 영향은 제한적."
+    },
+    {
+      "category": "policy",
+      "title": "민주당, 美 의약품 국내 생산 강화 법안 재발의",
+      "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharmaceutical-production/",
+      "summary": "민주당 의원 3명이 워런 상원의원이 추진했던 법안 2건을 재발의. 원료의약품(API)·출발물질의 중국 의존과 제네릭의 인도 의존을 줄이고 품귀 완화·가격 인하를 목표로 함.",
+      "source": "STAT News",
+      "time": "12/16 23:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "생물보안법·관세와 같은 공급망 리쇼어링 흐름의 연장선. 미국 내 생산 거점을 가진 CDMO에 장기적 우호 요인."
+    },
+    {
+      "category": "clinical",
+      "title": "한미약품 백혈병 신약, 임상서 환자 82% 치료 반응",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81743",
+      "summary": "투스페티닙+베네토클락스+아자시티딘 병용 1/2상 TUSCANY(집중치료 부적합 신규 AML, 34명)에서 ORR 82.4%, CRc 79.4%, CR 58.8%. FLT3 변이 10명 전원 CRc, 25명 중 21명 MRD 음성. 치료 관련 사망 없음. ASH(12/12)에서 발표.",
+      "source": "히트뉴스",
+      "time": "12/16 11:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "1차 AML 3제 병용으로 개발 방향 구체화. 아직 초기 소규모 데이터라 다음 단계 설계·파트너링이 관건.",
+      "signals": {
+        "stage": "1/2상",
+        "event": "ASH 상세 데이터",
+        "indication": "급성골수성백혈병(AML) / 다중 키나아제 억제제"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[단독] 판도 뒤집은 램시마... 국내서 오리지널약 레미케이드 첫 추월",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81761",
+      "summary": "IQVIA 기준 2026년 3분기 램시마 국내 매출 약 123억원으로 레미케이드(116억원)를 2012년 출시 이후 처음 앞섬. 1분기 격차 15억원, 2분기 약 1,000만원에서 역전. 유럽 점유율 70%(IV+SC), 일본은 7월 48%.",
+      "source": "히트뉴스",
+      "time": "12/17 06:10",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        },
+        {
+          "name": "셀트리온제약",
+          "market": "KR",
+          "code": "068760",
+          "effect": "positive"
+        }
+      ],
+      "insight": "오리지널 대비 처방 우위 확보로 바이오시밀러 침투 확대 흐름 확인. 국내 비중은 작아 실적 영향보다 레퍼런스 의미가 큼.",
+      "signals": {
+        "stage": "시판",
+        "indication": "자가면역 / 인플릭시맙 바이오시밀러"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "'자큐보' 중국 품목허가 2주 만에 적응증 추가 신청",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81742",
+      "summary": "파트너 리브존이 중국에서 자큐보의 헬리코박터 파일로리 제균 적응증 추가를 신청, NMPA가 12/16 접수. 11/27 미란성 식도염 첫 허가 후 13일 만. 중국 3상(40여 기관) 제균율 90.7%.",
+      "source": "히트뉴스",
+      "time": "12/16 09:49",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "온코닉테라퓨틱스",
+          "market": "KR",
+          "code": "476060",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 적응증 확대는 로열티 수익원 확장으로 이어짐. P-CAB 중국 시장 경쟁 속 제균 적응증 확보 여부가 다음 변수.",
+      "signals": {
+        "stage": "허가신청",
+        "event": "中 NMPA 적응증 추가 접수",
+        "indication": "H. pylori 제균 / P-CAB",
+        "next_catalyst": "中 적응증 추가 허가"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "[ASH] 리가켐바이오 파트너 익수다, CD19 ADC 'IKS03' 1상서 ORR 57%",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31491",
+      "summary": "재발·불응성 B세포 비호지킨림프종(중앙값 4차 치료 이상) 1상에서 평가 가능 21명 중 12명 반응(ORR 57%), CMR 38%. 리히터 전환 제외 시 ORR 75%, CAR-T 경험자 5명 중 3명 반응. MTD 미도달, 반응 지속 최장 15.4개월.",
+      "source": "더바이오",
+      "time": "12/16 17:16",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "positive"
+        }
+      ],
+      "insight": "리가켐 링커 기반 ADC의 임상 데이터 축적. 다만 같은 날 주가는 대표 교체·업종 약세 속 8% 하락.",
+      "signals": {
+        "stage": "1상",
+        "event": "ASH 발표",
+        "indication": "B세포 림프종 / CD19 ADC"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "[ASH] GC셀 CD5 CAR-NK 'GCC2005', 1a상 전체 결과 ORR 53%",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31490",
+      "summary": "재발·불응성 CD5+ T/NK세포 악성종양 1a상(18명)에서 평가 가능 17명 중 9명 반응(ORR 53%), 5명(29%) 완전관해(일부 15개월 이상 지속). DLT·ICANS·GVHD 없고 CRS는 1~2등급. 1b상 진행 예정.",
+      "source": "더바이오",
+      "time": "12/16 17:15",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "지씨셀",
+          "market": "KR",
+          "code": "144510",
+          "effect": "positive"
+        }
+      ],
+      "insight": "동종 CAR-NK의 안전성 강점 확인. 상업적 가치 판단에는 1b상 규모 데이터와 반응 지속성이 필요.",
+      "signals": {
+        "stage": "1a상",
+        "event": "ASH 발표",
+        "indication": "T세포 림프종 / CAR-NK",
+        "next_catalyst": "1b상 진입"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "노안 치료 점안제, 국내 첫 선 보인다",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81745",
+      "summary": "식약처가 노안 치료 필로카르핀 1.2% 점안제를 허가. 제테마 '노아넨'·대웅제약 '니어에이드'가 12/15, 태준제약 '뷰사이트'가 12/4 승인. 내년 상반기 비급여로 출시 예정.",
+      "source": "히트뉴스",
+      "time": "12/16 11:20",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "제테마",
+          "market": "KR",
+          "code": "216080",
+          "effect": "positive"
+        },
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내에 없던 노안 점안제 시장이 열림. 비급여 신시장이라 초기 마케팅 경쟁이 실적 반영 속도를 좌우.",
+      "signals": {
+        "stage": "시판 허가",
+        "event": "식약처 허가",
+        "indication": "노안 / 필로카르핀 점안제",
+        "next_catalyst": "2027년 상반기 출시"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "[HIT알공] HLB펩, HLB 계열사 6곳 대상 120억 유상증자",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81777",
+      "summary": "HLB펩이 HLB제넥스 등 계열사 6곳 대상 3,888,528주(주당 3,086원, 약 120억원) 제3자배정 유상증자, 24일 납입. 3회차 CB 60억원은 약 62.07억원에 조기 취득. 셀리드는 소송으로 신주 110만여주 추가상장 유예, 메지온은 4회 CB 42억원(전환가 39,284원) 재매각.",
+      "source": "히트뉴스",
+      "time": "12/16 18:15",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "HLB펩",
+          "market": "KR",
+          "code": "196300",
+          "effect": "mixed"
+        },
+        {
+          "name": "메지온",
+          "market": "KR",
+          "code": "140410",
+          "effect": "negative"
+        }
+      ],
+      "insight": "계열사 배정 증자로 CB 상환 재원 마련. 메지온 CB 재매각은 향후 전환 물량(오버행) 요인."
+    },
+    {
+      "category": "capital",
+      "title": "종근당 오너 3세 이주원 상무, 33억원 규모 주식 매각 추진…\"증여세 납부\"",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31488",
+      "summary": "이주원 상무가 2027-01-15~02-12 시간외 대량매매로 51,500주(주당 약 64,900원, 약 33.4억원) 매각 예정. 지분율 5.32%→4.94%. 증여세 납부 목적.",
+      "source": "더바이오",
+      "time": "12/16 17:20",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "종근당",
+          "market": "KR",
+          "code": "185750",
+          "effect": "negative"
+        }
+      ],
+      "insight": "규모는 작지만 매각 기간 중 단기 수급 부담 요인."
+    },
+    {
+      "category": "market",
+      "title": "[바이오 마감 브리핑] 신약개발주 약세…리가켐바이오·펩트론 8% 안팎 하락",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70979",
+      "summary": "16일 코스피 0.6% 상승에도 코스피 의약품지수 1.6%, 코스닥 제약지수 2.7%, KRX헬스케어 2.2% 하락. 리가켐바이오 -8.0%, 펩트론 -7.7%, HLB테라퓨틱스 10대1 감자 공시로 -11.0%. 앱클론은 ADC HLX49 중국 1상 승인에 +4.9%.",
+      "source": "메디코파마뉴스",
+      "time": "12/16 17:06",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "negative"
+        },
+        {
+          "name": "펩트론",
+          "market": "KR",
+          "code": "087010",
+          "effect": "negative"
+        },
+        {
+          "name": "앱클론",
+          "market": "KR",
+          "code": "174900",
+          "effect": "positive"
+        }
+      ],
+      "insight": "지수 상승에도 신약개발주 차익 실현이 이어지는 업종 차별화 장세. 연말 수급 변동성에 유의."
+    },
+    {
+      "category": "market",
+      "title": "[주식] 코스닥 하락에 바이오株 약세...케어젠 10% 급락",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81771",
+      "summary": "16일 코스닥 732.52(-1.08%). 케어젠 -10.06%, 펩트론 -8.19%, 현대약품 -5.49%, 에이비엘바이오 -4.82% 하락. 앱클론 +4.64%, 제테마 +2.77% 상승.",
+      "source": "히트뉴스",
+      "time": "12/16 17:59",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "케어젠",
+          "market": "KR",
+          "code": "214370",
+          "effect": "negative"
+        },
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "negative"
+        }
+      ],
+      "insight": "케어젠은 직전 유럽 승인 호재 후 급락 전환. 재료 소멸형 매도 패턴 확인."
+    },
+    {
+      "category": "risk",
+      "title": "대표이사 바뀐 리가켐바이오, 장중 8.01% 내려 6만6600원",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245704",
+      "summary": "리가켐바이오 박세진 대표 사임, 권용수 대표 선임(12/11자). 회사는 3월 창업자 김용주 회장을 대표로 선임할 계획. 기사는 주가 하락 원인을 대표 교체로 특정하지 않음.",
+      "source": "잡포스트",
+      "time": "12/16 14:33",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "경영진 교체기에 파트너 임상 호재(IKS03)에도 주가는 약세. 3월 대표 재선임 전후 경영 방향 확인 필요."
+    },
+    {
+      "category": "policy",
+      "title": "복지부, CSO 시장 '옥석 가리기'… 법인화·합병 가능성도",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81765",
+      "summary": "현재 신고제 아래 CSO 약 2만곳. 복지부는 등록제 수준으로 강화해 내부통제 책임자 지정, 재위탁 시 제약사 사전동의, 계약정보 시스템 구축 등을 추진. 약사법 개정안으로 내년 1분기 논의 예정.",
+      "source": "히트뉴스",
+      "time": "12/17 06:06",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "CSO 의존도가 높은 중소 제약사 판관비 구조에 영향. 영업 투명성 강화는 대형사에 상대적 우위."
+    },
+    {
+      "category": "policy",
+      "title": "바이오산업 칸막이 허문다…데이터 통합에 제조규제 완화",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81755",
+      "summary": "국가바이오혁신위원회 2차 전체회의에서 4개 안건 의결. 2030년까지 AI 기반 국가 바이오 데이터 플랫폼 구축, 인체·동물용 의약품 공동시설 GMP 자료 재활용 등 규제 개선 16건, 거점 클러스터 최대 5곳 지정.",
+      "source": "히트뉴스",
+      "time": "12/16 15:16",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "제조 규제 완화는 국내 CDMO·바이오 생산기업의 비용·속도에 우호적. 실적 반영은 장기 과제."
+    },
+    {
+      "category": "policy",
+      "title": "\"품목 양도양수하면 약가 낮춘다? 남용 유형만 가려 규율해야\"",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81758",
+      "summary": "2026 약가제도 개편으로 상속·합병 외 품목 양도 시 상한가를 기존·신규 기준 중 낮은 쪽으로 재설정(2027-08-01 시행). 제약바이오협회 정책보고서는 남용 유형만 규율하고 기준일을 바꾸자고 제안.",
+      "source": "히트뉴스",
+      "time": "12/16 16:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "품목 인수로 포트폴리오를 키우는 중견 제약사 전략에 약가 인하 리스크. 시행 전 제도 보완 여부가 변수."
+    }
+  ]
+}
