@@ -940,5 +940,148 @@
         "segment": "반도체 전반"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-17T06:35+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-15",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "240810",
+        "name": "원익IPS",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900114",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "042700",
+        "name": "한미반도체",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800156",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:MU": {
+        "symbol": "MU",
+        "close": 801.79,
+        "change_pct": 7.87,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 454.45,
+        "change_pct": 9.3,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1155000.0,
+        "change_pct": -3.02,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 171700.0,
+        "change_pct": -2.17,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 184.87,
+        "change_pct": 7.94,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 304.9,
+        "change_pct": 5.09,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1226.0,
+        "change_pct": 2.39,
+        "currency": "EUR",
+        "date": "12/16"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2000.0,
+        "change_pct": -2.44,
+        "currency": "TWD",
+        "date": "12/16"
+      },
+      "KR:240810": {
+        "symbol": "240810.KS",
+        "close": 68800.0,
+        "change_pct": 1.78,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:036930": {
+        "symbol": "036930.KQ",
+        "close": 145800.0,
+        "change_pct": 2.68,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 123.28,
+        "change_pct": 3.41,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "KR:042700": {
+        "symbol": "042700.KS",
+        "close": 162900.0,
+        "change_pct": -1.21,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:222800": {
+        "symbol": "222800.KQ",
+        "close": 97300.0,
+        "change_pct": -0.51,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "US:INTC": {
+        "symbol": "INTC",
+        "close": 53.65,
+        "change_pct": 4.54,
+        "currency": "USD",
+        "date": "12/16"
+      }
+    },
+    "quotes_as_of": "12/16",
+    "notes": []
+  }
 }
