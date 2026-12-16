@@ -1,0 +1,789 @@
+{
+  "published_at": "2026-12-17T06:25",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "24/7 Wall St.",
+    "AI타임스",
+    "Chip Dispatch",
+    "Forbes",
+    "Political Wire",
+    "Seeking Alpha",
+    "Source NM",
+    "Tom's Hardware",
+    "Yahoo Finance(GuruFocus)",
+    "글로벌이코노믹",
+    "뉴스1",
+    "뉴스핌",
+    "비즈니스포스트",
+    "서울신문",
+    "이데일리",
+    "지디넷코리아",
+    "한국경제"
+  ],
+  "briefing": [
+    "트럼프 '대중 칩 수출 확대' 발언(中 발표) → SOX +5.99%, 엔비디아 +3.4%",
+    "SK하이닉스 ADR +9.3%·마이크론 +7.9% → 국내 HBM주 강세 출발 기대",
+    "네이버 12조 GPU 본계약·18.7조 보증 → 성장 기대 vs 재무부담, 주가 -5.3%",
+    "4개 주 AI 개발사 소송·젠슨 황 리스크 → 앤트로픽·구글·엔비디아 규제 변수",
+    "오늘 밤 러트닉 수출통제 청문회, 내일 새벽 마이크론 실적 → HBM 수요 분수령"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 종합",
+      "value": "23,448.50 (+1.48%)",
+      "source": "서울신문",
+      "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
+    },
+    {
+      "label": "필라델피아 반도체지수",
+      "value": "9,369.93 (+5.99%)",
+      "source": "서울신문",
+      "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
+    },
+    {
+      "label": "엔비디아",
+      "value": "$123.28 (+3.41%)",
+      "source": "서울신문",
+      "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
+    },
+    {
+      "label": "코스피",
+      "value": "5,039.69 (+0.59%)",
+      "source": "아시아경제",
+      "url": "https://view.asiae.co.kr/article/2026121615350967543"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "中 '칩 수출 확대' 발언·NDAA 수출통제 동결로 +3.4% 반등. CEO 사생활 리스크는 부담.",
+      "article_urls": [
+        "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/",
+        "https://seoul.co.kr/news/economy/2026/12/17/20261217500004",
+        "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "12/16 +1.82% 마감, 밤사이 ADR +9.27%. 마이크론 실적이 단기 변수.",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026121640796",
+        "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "note": "12/16 +1.34%로 시총 1000조 회복. HBM ASP 1Q27 +66% 전망 vs 4Q 영업익 컨센서스 하회 추정.",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026121640796",
+        "https://www.g-enews.com/article/Economy/2026/12/202612161453443280139bf6e4b2_1"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "범용 메모리 고점론 속 HBM 장기계약가 2027년 초 약 +100% 전망(모건스탠리).",
+      "article_urls": [
+        "https://hankyung.com/article/202612174948i",
+        "https://www.g-enews.com/article/Economy/2026/12/202612161453443280139bf6e4b2_1"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-17",
+      "event": "美 상원 은행위 '수출통제 감독' 청문회(러트닉 상무장관, 23:00 KST)",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "source_url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "마이크론 FY1Q27 실적 발표(컨퍼런스콜 12/18 06:30 KST)",
+      "tickers": [
+        "MU",
+        "000660",
+        "005930"
+      ],
+      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "나스닥100 정기변경 적용: 앤트로픽 편입, 코어위브 제외",
+      "tickers": [
+        "ANT",
+        "CRWV"
+      ],
+      "source_url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "035420",
+      "name": "NAVER",
+      "date": "2026-12-16",
+      "title": "[기재정정]타인에대한채무보증결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801844"
+    },
+    {
+      "market": "KR",
+      "code": "035420",
+      "name": "NAVER",
+      "date": "2026-12-16",
+      "title": "[기재정정]장래사업ㆍ경영계획(공정공시)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801757"
+    }
+  ],
+  "articles": [
+    {
+      "category": "deal",
+      "title": "네이버, 12조 AI 인프라 사업 첫발…GPU 공급 본계약 체결",
+      "url": "https://www.newspim.com/news/view/20261216001150",
+      "summary": "네이버클라우드가 브룩필드 투자 법인 그린인프라와 GPUaaS 공급·GPU 위탁운영 본계약을 맺음. 사업 규모 약 12조원, 네이버는 최대 18.74조원(자기자본의 64.73%) 지급보증. GPU는 6년 분할 상환, 세종 55MW(내년 상반기)→200MW(2028) 단계 구축.",
+      "source": "뉴스핌",
+      "time": "12/16 17:59",
+      "region": "KR",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "mixed"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 최대 규모 GPU 인프라 확정으로 클라우드 성장 동력은 커졌지만, 자기자본의 65% 규모 보증은 재무 부담 우려를 키워 단기 주가엔 부담.",
+      "signals": {
+        "value_chain": "데이터센터/전력 · 클라우드",
+        "capex": "약 12조원, 200MW(2028)",
+        "monetization": "GPUaaS·위탁운영, 美 추론기업 2조 공급계약(블로터)",
+        "competition": "국내 GPU 클라우드 주도권 강화"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[오늘의 주목주] 'AI 투자 우려' 네이버 주가 5%대 내려",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454645",
+      "summary": "네이버가 12/16 14만7700원(-5.26%)으로 마감, 전날(-2.32%)에 이어 하락. AI 투자 지속 가능성에 대한 의문과 외국인 매도가 원인으로 거론됨. 같은 날 카카오도 장중 -6%대까지 하락(서울신문).",
+      "source": "비즈니스포스트",
+      "time": "12/16 16:55",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "negative"
+        },
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "negative"
+        }
+      ],
+      "insight": "'버드'·'모두의 AI' 기대가 선반영된 뒤 대규모 투자 부담이 부각되며 국내 플랫폼 AI주 수급이 약해진 모습.",
+      "signals": {
+        "competition": "국내 플랫폼 AI주 동반 약세"
+      }
+    },
+    {
+      "category": "model",
+      "title": "네이버 AI 에이전트 '버드' 오늘 10시 출시…쇼핑·예약까지",
+      "url": "https://www.news1.kr/it-science/internet-platform/6388261",
+      "summary": "네이버가 12/16 오전 10시 AI 에이전트 '버드'를 출시. 검색·쇼핑·지도와 연동해 예약부터 구매까지 처리하며, 결제·예약 확정은 사용자가 최종 승인.",
+      "source": "뉴스1",
+      "time": "12/16 09:13",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "메타 '뮤즈'·오픈AI와의 국내 에이전트 경쟁 본격화. 커머스 거래액 전환 여부가 수익화 관건.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "네이버 vs 메타·오픈AI·카카오"
+      }
+    },
+    {
+      "category": "model",
+      "title": "카카오, 사업자용 AI 에이전트 플랫폼 '카나나 비즈니스 커넥트' 출시",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218508",
+      "summary": "카카오가 사업자가 한 번 연동으로 여러 카카오 AI 에이전트를 쓰는 플랫폼을 출시. 첫 에이전트는 '카나나 상담매니저', 14개 업종 파트너가 연동 준비 중이며 결제는 카카오페이가 맡음.",
+      "source": "AI타임스",
+      "time": "12/16 14:46",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "positive"
+        },
+        {
+          "name": "카카오페이",
+          "market": "KR",
+          "code": "377300",
+          "effect": "positive"
+        }
+      ],
+      "insight": "B2B 에이전트로 톡채널 사업자 과금 기반을 넓히는 시도. 결제 연동이 카카오페이 거래액으로 이어질지 주목.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "monetization": "사업자 대상 에이전트·결제 연동"
+      }
+    },
+    {
+      "category": "market",
+      "title": "치열해진 AI 비서 경쟁…인프라·결제주 웃고, 플랫폼·여행주 흔들렸다",
+      "url": "https://www.hankyung.com/article/202612163990i",
+      "summary": "메타 '뮤즈' 국내 출시 이후 AI 에이전트 경쟁이 결제주 강세로 이어짐. 한국거래소 기준 1주간 NHN KCP +27.9%, KG이니시스 +8.4%, 카카오페이 +3.8%. 검색·쇼핑·여행 플랫폼은 주도권 상실 우려.",
+      "source": "한국경제",
+      "time": "12/16 16:37",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NHN KCP",
+          "market": "KR",
+          "code": "060250",
+          "effect": "positive"
+        },
+        {
+          "name": "KG이니시스",
+          "market": "KR",
+          "code": "035600",
+          "effect": "positive"
+        },
+        {
+          "name": "카카오페이",
+          "market": "KR",
+          "code": "377300",
+          "effect": "positive"
+        },
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "negative"
+        }
+      ],
+      "insight": "에이전트 커머스의 수혜가 플랫폼보다 결제 인프라로 먼저 가고 있음을 보여주는 수급 신호.",
+      "signals": {
+        "competition": "결제 인프라 수혜, 플랫폼·여행 피해 우려"
+      }
+    },
+    {
+      "category": "market",
+      "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
+      "url": "https://www.hankyung.com/article/2026121640796",
+      "summary": "미 물가 쇼크로 2.53% 하락 출발한 코스피가 0.59% 오른 5039선에 마감. 기관이 AI반도체주를 순매수했고 외국인은 9410억원 순매도. 삼성전자 +1.34%, SK하이닉스 +1.82%, 한미반도체 +5.16%, 삼성전기 +4.07%.",
+      "source": "한국경제",
+      "time": "12/16 15:38",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "한미반도체",
+          "market": "KR",
+          "code": "042700",
+          "effect": "positive"
+        }
+      ],
+      "insight": "엔비디아 급락에도 국내 AI반도체는 저가매수로 방어. 외국인 연속 순매도는 여전히 부담.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "마이크론 실적 앞두고 메모리 고점론 또 고개…낸드 꺾이고 D램 둔화",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612161453443280139bf6e4b2_1",
+      "summary": "트렌드포스는 내년 1분기 낸드 계약가를 보합~최대 5% 하락으로 전망. 11월 MLC 낸드는 23개월 만에 8% 하락. 반면 HBM 비중은 3사 D램 웨이퍼 투입의 23%(2026)→약 30%(2027)로 확대, 삼성 HBM ASP는 1분기 +66% 전망.",
+      "source": "글로벌이코노믹",
+      "time": "12/16 15:15",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "범용 메모리 둔화와 AI향 HBM 강세가 엇갈림. 마이크론 실적(12/18 KST)이 HBM 수요 지속성을 가늠할 분기점.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "monetization": "삼성 HBM ASP 1Q27 +66% 전망"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안",
+      "url": "https://hankyung.com/article/202612174948i",
+      "summary": "모건스탠리는 PC·스마트폰 수요 약세로 메모리 다운사이클 가능성을 경고하면서도, HBM 장기계약 가격은 2027년 초 재계약 때 약 100% 오를 것으로 봄. 마이크론 목표가는 1200달러→1080달러로 하향. 번스타인 등은 엔비디아 선호 유지.",
+      "source": "한국경제",
+      "time": "12/17 00:45",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "AI 가속기 수요 신뢰는 유지되나 메모리는 HBM 외 영역의 둔화가 리스크. HBM 비중 높은 업체가 상대적으로 유리.",
+      "signals": {
+        "value_chain": "GPU/가속기 · HBM/메모리",
+        "monetization": "HBM 장기계약가 2027년 초 약 +100% 전망(MS)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "리벨리온·퓨리오사AI 실전 검증 통과…TTA, 국산 AI 반도체 인증제 시작",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04004886645679176",
+      "summary": "TTA가 국산 AI 반도체 성능 인증 'K-Perf'를 시작. 리벨리온·퓨리오사AI 서버칩이 필수 12개 시나리오를 통과했고, 딥엑스·모빌린트 엣지칩은 약 5W로 엔비디아 젯슨(약 21W) 대비 저전력. 향후 공공조달·수출 연계 계획.",
+      "source": "이데일리",
+      "time": "12/16 16:13",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "공공 조달 연계 시 국산 NPU 채택이 늘 수 있는 제도 기반. 리벨리온 등 비상장사 상장·투자 이슈와 연결해 볼 만함.",
+      "signals": {
+        "value_chain": "GPU/가속기(NPU)",
+        "competition": "국산 NPU vs 외산 GPU(공공시장)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "솔트룩스, KT '모두의 AI' 공공 에이전트 개발·운영 맡는다",
+      "url": "https://zdnet.co.kr/view/?no=20261216101447",
+      "summary": "솔트룩스가 KT 컨소시엄의 '모두의 AI' 서비스(이음큐브)용 공공 AI 에이전트를 개발·운영. 민원 상담, 혜택 알리미, 나라장터 입찰 검색 등을 RAG·MCP 기반으로 제공. 계약 금액은 비공개.",
+      "source": "지디넷코리아",
+      "time": "12/16 10:19",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "솔트룩스",
+          "market": "KR",
+          "code": "304100",
+          "effect": "positive"
+        },
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "정부 '모두의 AI' 사업이 중소 AI 소프트웨어 업체 수주로 이어지는 사례. 금액 비공개라 실적 기여는 확인 필요.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "monetization": "공공 에이전트 개발·운영(금액 비공개)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "AI 위험에 머리 맞대는 미·중…트럼프, 규제 가능성 시사",
+      "url": "https://zdnet.co.kr/view/?no=20261216084656",
+      "summary": "블룸버그에 따르면 트럼프 대통령이 G20에서 시진핑 주석과 AI 안전장치를 논의하겠다고 밝힘. 기존 자유 개발 기조에서의 변화로 해석되나 일정·구체 규제는 제시되지 않음.",
+      "source": "지디넷코리아",
+      "time": "12/16 10:56",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "미·중 AI 규제 공조는 아직 원론 수준. 실제 규제 착수 시 프런티어 모델 기업 비용 부담 요인."
+    },
+    {
+      "category": "policy",
+      "title": "중국 \"트럼프, 시진핑에 '칩 수출 확대 의향' 밝혀\"",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/",
+      "summary": "중국 측 만찬 발표문에 따르면 트럼프 대통령이 '미국은 중국에 더 많은 칩을 수출할 의향이 있다'고 말함. 대상 제품·규정 변경은 언급되지 않았고 백악관 확인은 없음. 이후 엔비디아 등 반도체주가 반등.",
+      "source": "Forbes",
+      "time": "12/16 20:15",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 출하 중단·수출통제 강화 우려로 급락했던 엔비디아에 반대 방향 재료. 다만 중국 측 일방 발표라 미 정부 확인 전까지 변동성 큼.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "중국 매출 재개 기대(엔비디아 가이던스엔 미반영)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "美 증시, 기술주·반도체 강세에 일제히 상승 마감…필라델피아반도체 5.99%↑",
+      "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004",
+      "summary": "12/16 나스닥 23,448.50(+1.48%), S&P500 6,974.08(+1.17%), 필라델피아반도체지수 9,369.93(+5.99%). 엔비디아 123.28달러(+3.41%), 마이크론 +7.87%, SK하이닉스 ADR +9.27%.",
+      "source": "서울신문",
+      "time": "12/17 06:09",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "SOX 6% 급반등과 하이닉스 ADR +9%는 오늘 국내 AI반도체주 강세 출발 가능성을 시사. 마이크론 실적 전 기대감 선반영 여부 유의.",
+      "signals": {
+        "value_chain": "GPU/가속기 · HBM/메모리"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "美 4개 주, 주요 AI 개발사 상대로 '고위험 모델' 개발 중단 소송",
+      "url": "https://sourcenm.com/2026/12/16/new-mexico-leads-lawsuit-against-major-ai-companies-for-developing-high-risk-models/",
+      "summary": "뉴멕시코·로드아일랜드·켄터키·뉴햄프셔주가 오픈AI·앤트로픽·구글 등을 상대로 연방법원에 소송. 독립 검증 전까지 첨단 모델 학습·출시를 멈추는 가처분과 회사 부담 감시인 등을 요구. 앤트로픽은 주장에 반박.",
+      "source": "Source NM",
+      "time": "12/17 04:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "negative"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "negative"
+        },
+        {
+          "name": "Alibaba",
+          "market": "US",
+          "code": "BABA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "가처분이 인용될 가능성은 불확실하나, 프런티어 모델 개발에 소송·규제 비용이 더해지는 구조적 리스크.",
+      "signals": {
+        "competition": "프런티어 모델 개발사 전반 규제 리스크"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "美 국방부, AI 컴퓨팅에 500억달러 추가 요청(WP)",
+      "url": "https://politicalwire.com/2026/12/15/pentagon-requests-50-billion-for-computing-power/",
+      "summary": "워싱턴포스트 보도에 따르면 트럼프 행정부가 기밀망 AI 도입을 위해 국방부 AI 예산 약 500억달러 추가를 추진하며, 대부분 컴퓨팅 확보에 쓰일 예정. 의회 승인은 아직.",
+      "source": "Political Wire",
+      "time": "12/16 10:58",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "positive"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "정부발 AI 인프라 수요가 빅테크 CAPEX 둔화 우려를 일부 상쇄할 수 있는 신규 수요처. 의회 통과가 관건.",
+      "signals": {
+        "value_chain": "데이터센터/전력 · 클라우드",
+        "capex": "국방부 약 500억달러 추가 요청"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "ST마이크로, 아마존과 AI 데이터센터용 레이저 칩 대형 계약…코히런트·루멘텀에 도전",
+      "url": "https://finance.yahoo.com/technology/articles/stmicro-takes-coherent-lumentum-amazon-171424615.html",
+      "summary": "ST마이크로가 아마존과 AI 데이터센터 광통신용 레이저 칩 공급 계약. 아마존에 약 5.55억달러 규모 1.5% 추가 지분 워런트를 부여(최대 4.3%). 투르 공장에 2.5억달러 이상 투자, 주가 프리마켓 약 8% 상승.",
+      "source": "Yahoo Finance(GuruFocus)",
+      "time": "12/17 02:14",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "STMicroelectronics",
+          "market": "US",
+          "code": "STM",
+          "effect": "positive"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "positive"
+        },
+        {
+          "name": "Coherent",
+          "market": "US",
+          "code": "COHR",
+          "effect": "negative"
+        },
+        {
+          "name": "Lumentum",
+          "market": "US",
+          "code": "LITE",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 데이터센터 광연결 수요가 새 공급자를 끌어들이는 중. 아마존의 공급망 다변화는 기존 광부품 업체의 가격 협상력에 부담.",
+      "signals": {
+        "value_chain": "서버/네트워크(광통신)",
+        "competition": "ST 진입, 코히런트·루멘텀 경쟁 심화"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "앤트로픽 주가 4% 상승…파이퍼샌들러 '비중확대' 목표가 170달러로 커버리지 개시",
+      "url": "https://247wallst.com/investing/2026/12/16/anthropic-is-going-to-lead-the-way-says-citis-heath-terry-the-stock-just-climbed-4-as-piper-sandler-joins-the-bulls-with-a-170-target-2/",
+      "summary": "앤트로픽이 장중 약 134달러로 4% 상승(공모가 83달러). 파이퍼샌들러는 목표가 170달러로 신규 커버리지, 씨티는 185달러·JP모건 175달러. 씨티는 컴퓨팅이 2026년 말 약 4GW→2027년 말 11GW 이상으로 늘 것으로 봄.",
+      "source": "24/7 Wall St.",
+      "time": "12/17 05:52",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "positive"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "보호예수 해제 후에도 IB 커버리지가 이어지며 수급 지지. 씨티의 컴퓨팅 확대 전망은 GPU·TPU·전력 수요의 선행지표.",
+      "signals": {
+        "value_chain": "모델",
+        "capex": "컴퓨팅 4GW→11GW+(2027, 씨티 전망)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "베어드, 네비우스 '중립' 하향…네오클라우드는 코어위브·디지털오션 선호",
+      "url": "https://seekingalpha.com/news/4683426-nebius-downgraded-at-baird-as-firm-likes-digital-ocean-coreweave",
+      "summary": "베어드가 네비우스를 '비중확대'에서 '중립'으로 하향. 데이터센터 실행 리스크 증가와 수십억달러 자금조달 경험 부족을 이유로 들었고, 네오클라우드 중 디지털오션·코어위브를 선호.",
+      "source": "Seeking Alpha",
+      "time": "12/17 01:06",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Nebius",
+          "market": "US",
+          "code": "NBIS",
+          "effect": "negative"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "positive"
+        },
+        {
+          "name": "DigitalOcean",
+          "market": "US",
+          "code": "DOCN",
+          "effect": "positive"
+        }
+      ],
+      "insight": "네오클라우드 투자 포인트가 성장률에서 자금조달·실행력으로 이동 중임을 보여줌.",
+      "signals": {
+        "value_chain": "클라우드(네오클라우드)",
+        "competition": "자금조달 역량 따라 차별화"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "젠슨 황, 하원 정보위 비공개 청문회서 추가 사생활 문제 시인",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
+      "summary": "NYT 보도를 인용해, 젠슨 황 CEO가 비공개 하원 청문회에서 외국 국적자와의 추가 관계를 밝힌 것으로 전해짐. 정부 업무 관련 보안 인가는 취소됐고 칩 밀수 조사도 진행 중.",
+      "source": "Tom's Hardware",
+      "time": "12/16 21:47",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "실적과 별개로 CEO 거버넌스·핵심인물 리스크가 엔비디아 밸류에이션 할인 요인으로 작용.",
+      "signals": {
+        "competition": "엔비디아 정책·거버넌스 리스크"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 하원 국방수권법 표결 무산…대중 칩 수출통제 법안 3건 동결",
+      "url": "https://chipdispatch.com/articles/house-stalls-defense-bill-freezing-new-chip-export-controls",
+      "summary": "12/15 하원 국방수권법(NDAA) 절차 표결이 212대216으로 부결되며 여기에 붙은 AI OVERWATCH·MATCH·칩보안법이 멈춤. 연말 휴회 전 합의가 없으면 규제는 2027년으로 넘어감.",
+      "source": "Chip Dispatch",
+      "time": "12/16 08:35",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "positive"
+        }
+      ],
+      "insight": "추가 수출통제 입법이 연기될 가능성이 커져 엔비디아·AMD의 단기 규제 부담 완화. 재표결 여부 확인 필요.",
+      "signals": {
+        "value_chain": "GPU/가속기"
+      }
+    }
+  ]
+}
