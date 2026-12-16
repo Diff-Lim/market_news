@@ -785,5 +785,389 @@
         "value_chain": "GPU/가속기"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-17T06:28+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-16",
+        "title": "[기재정정]타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801844",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-16",
+        "title": "[기재정정]장래사업ㆍ경영계획(공정공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801757",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-15",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000380",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-15",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000377",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-15",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000372",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800180",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "377300",
+        "name": "카카오페이",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801639",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "377300",
+        "name": "카카오페이",
+        "date": "2026-12-16",
+        "title": "[기재정정]임원ㆍ주요주주특정증권등거래계획보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000002",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "377300",
+        "name": "카카오페이",
+        "date": "2026-12-15",
+        "title": "임원ㆍ주요주주특정증권등거래계획보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000365",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "060250",
+        "name": "NHN KCP",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900805",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035600",
+        "name": "KG이니시스",
+        "date": "2026-12-15",
+        "title": "현금ㆍ현물배당결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901616",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035600",
+        "name": "KG이니시스",
+        "date": "2026-12-15",
+        "title": "주식소각결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901486",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035600",
+        "name": "KG이니시스",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901475",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-15",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801205",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "042700",
+        "name": "한미반도체",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800156",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "304100",
+        "name": "솔트룩스",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900279",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-16",
+        "title": "특수관계인에대한출자",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000295",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-16",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801212",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "030200",
+        "name": "케이티",
+        "date": "2026-12-15",
+        "title": "주요사항보고서(자기주식취득결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000497",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "STM",
+        "name": "STMicroelectronics",
+        "date": "2026-12-16",
+        "title": "해외기업 수시보고(6-K) — REPORT OF FOREIGN PRIVATE ISSUER",
+        "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_6k-2.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "STM",
+        "name": "STMicroelectronics",
+        "date": "2026-12-16",
+        "title": "해외기업 수시보고(6-K) — REPORT OF FOREIGN PRIVATE ISSUER",
+        "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001103/ss7174417_6k-1.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CRWV",
+        "name": "CoreWeave",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 155900.0,
+        "change_pct": -2.32,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 123.28,
+        "change_pct": 3.41,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 31300.0,
+        "change_pct": -1.73,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:377300": {
+        "symbol": "377300.KS",
+        "close": 39050.0,
+        "change_pct": 3.17,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:060250": {
+        "symbol": "060250.KQ",
+        "close": 16480.0,
+        "change_pct": 7.08,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:035600": {
+        "symbol": "035600.KQ",
+        "close": 9860.0,
+        "change_pct": 2.6,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 171700.0,
+        "change_pct": -2.17,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1155000.0,
+        "change_pct": -3.02,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:042700": {
+        "symbol": "042700.KS",
+        "close": 162900.0,
+        "change_pct": -1.21,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 801.79,
+        "change_pct": 7.87,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "KR:304100": {
+        "symbol": "304100.KS",
+        "close": 18460.0,
+        "change_pct": 2.78,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 47100.0,
+        "change_pct": 2.61,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 454.45,
+        "change_pct": 9.3,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:ANT": {
+        "symbol": "ANT",
+        "close": 131.4,
+        "change_pct": 1.69,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 266.0,
+        "change_pct": 1.31,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:BABA": {
+        "symbol": "BABA",
+        "close": 82.92,
+        "change_pct": 0.02,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 250.29,
+        "change_pct": -0.23,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 422.29,
+        "change_pct": 0.0,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:STM": {
+        "symbol": "STM",
+        "close": 43.84,
+        "change_pct": 9.71,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:COHR": {
+        "symbol": "COHR",
+        "close": 258.98,
+        "change_pct": 3.1,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:LITE": {
+        "symbol": "LITE",
+        "close": 630.44,
+        "change_pct": 7.72,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:NBIS": {
+        "symbol": "NBIS",
+        "close": 93.4,
+        "change_pct": 9.15,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:CRWV": {
+        "symbol": "CRWV",
+        "close": 47.16,
+        "change_pct": 14.35,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:DOCN": {
+        "symbol": "DOCN",
+        "close": 78.06,
+        "change_pct": 5.3,
+        "currency": "USD",
+        "date": "12/16"
+      }
+    },
+    "quotes_as_of": "12/16",
+    "notes": []
+  }
 }
