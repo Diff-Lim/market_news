@@ -326,5 +326,197 @@
         "affected": "PANW·CRWD"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-17T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "263860",
+        "name": "지니언스",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900574",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "053800",
+        "name": "안랩",
+        "date": "2026-12-15",
+        "title": "기타경영사항(자율공시)              (정관변경에 따른 배당기준일 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900543",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "053800",
+        "name": "안랩",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900527",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "203650",
+        "name": "드림시큐리티",
+        "date": "2026-12-14",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900760",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "203650",
+        "name": "드림시큐리티",
+        "date": "2026-12-14",
+        "title": "대표이사변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900731",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "203650",
+        "name": "드림시큐리티",
+        "date": "2026-12-14",
+        "title": "임시주주총회결과",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900701",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MET",
+        "name": "MetLife",
+        "date": "2026-12-15",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ALL",
+        "name": "Allstate",
+        "date": "2026-12-15",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "PFG",
+        "name": "Principal Financial",
+        "date": "2026-12-15",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926137427/tm2631884d1_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ORCL",
+        "name": "Oracle",
+        "date": "2026-12-15",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ORCL",
+        "name": "Oracle",
+        "date": "2026-12-14",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 60500.0,
+        "change_pct": -16.9,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 245000.0,
+        "change_pct": -10.91,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "KR:203650": {
+        "symbol": "203650.KS",
+        "close": 2980.0,
+        "change_pct": -10.38,
+        "currency": "KRW",
+        "date": "12/16"
+      },
+      "US:MET": {
+        "symbol": "MET",
+        "close": 85.99,
+        "change_pct": 0.83,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:ALL": {
+        "symbol": "ALL",
+        "close": 244.88,
+        "change_pct": -0.73,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:PFG": {
+        "symbol": "PFG",
+        "close": 92.41,
+        "change_pct": -0.87,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "GLOBAL:SAP.DE": {
+        "symbol": "SAP.DE",
+        "close": 179.08,
+        "change_pct": -2.45,
+        "currency": "EUR",
+        "date": "12/16"
+      },
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 112.42,
+        "change_pct": 3.79,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 174.13,
+        "change_pct": 1.47,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 455.27,
+        "change_pct": 3.56,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 235.13,
+        "change_pct": 1.46,
+        "currency": "USD",
+        "date": "12/16"
+      },
+      "US:S": {
+        "symbol": "S",
+        "close": 31.85,
+        "change_pct": 0.06,
+        "currency": "USD",
+        "date": "12/16"
+      }
+    },
+    "quotes_as_of": "12/16",
+    "notes": []
+  }
 }
