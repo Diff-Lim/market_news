@@ -1,0 +1,330 @@
+{
+  "published_at": "2026-12-17T07:03",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "Dealroom",
+    "MarketBeat",
+    "SecurityWeek",
+    "보안뉴스",
+    "서울경제",
+    "잡포스트"
+  ],
+  "briefing": [
+    "국내 보안 테마 51종목 평균 6%↓ → 지니언스·안랩 두 자릿수 하락, 옥석 가리기",
+    "美 보험사 연쇄 침해 공시 → MET·ALL·PFG 운영·소송 리스크",
+    "SAP·오라클·포티넷 치명 취약점 악용 → 벤더 신뢰도 부담, 패치 수요↑",
+    "더존비즈온 클라우드 피해 기관 추가 → 더존비즈온 악재 지속",
+    "사이에라 기업가치 200억달러 → 데이터 보안 밸류에이션 강세"
+  ],
+  "market_snapshot": [
+    {
+      "label": "국내 정보보안 테마(51종목) 12/16 평균",
+      "value": "-6%대",
+      "source": "서울경제(한국거래소)",
+      "url": "https://www.sedaily.com/article/20127494"
+    },
+    {
+      "label": "코스닥 12/16 종가",
+      "value": "732.52 (-1.08%)",
+      "source": "서울경제",
+      "url": "https://www.sedaily.com/article/20127494"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "잘 나가던 '증시 피난처' 보안주 삐끗… '옥석 가리기' 시작하나 [코주부]",
+      "url": "https://www.sedaily.com/article/20127494",
+      "summary": "16일 국내 정보보안 테마 51개 종목이 평균 6% 넘게 하락(직전 한 달 56.83% 상승). 지니언스 -16.90%(6만500원), 안랩 -10.91%(24만5000원), 엔키화이트햇 -12.33%로 14개 종목이 10% 이상 급락. 같은 날 삼성전자·SK하이닉스 등 대형주는 반등.",
+      "source": "서울경제",
+      "time": "12/17 06:00",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "negative"
+        },
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "negative"
+        }
+      ],
+      "insight": "한 달 새 급등한 보안 테마에서 대형주로 수급이 이동. 실적 뒷받침 여부에 따라 종목별 차별화가 커질 가능성.",
+      "signals": {
+        "event_type": "수급/테마 조정",
+        "affected": "국내 보안 테마주 전반(지니언스·안랩·엔키화이트햇)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "드림시큐리티 3,070원으로 7.67% 하락…장중 저점과 10원 차",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245691",
+      "summary": "드림시큐리티가 16일 14시24분 기준 3,070원(-7.67%)에 거래. 거래량 397만주, 거래대금 128억원. 3분기 보고서 기준 연결 매출 약 1,032억원, 영업이익 약 98억원.",
+      "source": "잡포스트",
+      "time": "12/16 14:29",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "드림시큐리티",
+          "market": "KR",
+          "code": "203650",
+          "effect": "negative"
+        }
+      ],
+      "insight": "인증·암호 중소형주도 테마 조정에 동반 하락. 거래대금이 커 변동성 확대 국면.",
+      "signals": {
+        "affected": "드림시큐리티"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "美 보험사 잇단 사이버공격…메트라이프·애시니·올스테이트 사고 공개",
+      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "summary": "메트라이프는 11월 18일 탐지한 사고로 미국 단체보험 포털 데이터가 노출됐다고 공시(규모 미공개). 아폴로 소유 애시니(Athene)는 12월 9일 침입을 탐지, 올스테이트는 AI 기반 공격으로 11월 23일부터 전국 장애가 발생해 고객 서비스·신규 판매가 차질. 프린시펄파이낸셜도 8-K로 12월 2일부터 시스템 중단을 공시.",
+      "source": "SecurityWeek",
+      "time": "12/16 20:31",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "MetLife",
+          "market": "US",
+          "code": "MET",
+          "effect": "negative"
+        },
+        {
+          "name": "Allstate",
+          "market": "US",
+          "code": "ALL",
+          "effect": "negative"
+        },
+        {
+          "name": "Principal Financial",
+          "market": "US",
+          "code": "PFG",
+          "effect": "negative"
+        }
+      ],
+      "insight": "상장 보험사 연쇄 침해로 SEC 사고 공시가 늘어나는 흐름. 피해사는 운영 차질·소송 리스크, 금융권 보안 수요는 확대 요인.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: MET·ALL·PFG / 수혜: 금융권 보안 솔루션",
+        "demand_driver": "SEC 사이버 사고 공시 규정"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "최고 심각도 SAP NetWeaver 취약점, 실제 공격에 악용",
+      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "summary": "오냅시스는 NetWeaver AS ABAP의 SAML 2.0 SSO 인증 누락 취약점(CVE-2026-120017)이 실제 악용되고 있다고 보고. 위조 SAML 응답으로 자격증명 없이 SAP* 등 계정 사칭 가능. 11월 패치 후 약 한 달 만에 악용이 관측됐으나 성공한 로그온은 확인되지 않음.",
+      "source": "SecurityWeek",
+      "time": "12/16 20:18",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SAP",
+          "market": "GLOBAL",
+          "code": "SAP.DE",
+          "effect": "negative"
+        }
+      ],
+      "insight": "ERP 핵심 시스템 취약점은 기업 고객의 패치·모니터링 수요를 키움. SAP 신뢰도 이슈로 이어질지는 피해 공개 여부에 달림.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "SAP 고객사"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "오라클, 12월 CPU로 797개 취약점 패치…24년 잠복 'Oracle24Shell' 포함",
+      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "summary": "오라클이 12월 정기 패치로 23개 제품의 797개 CVE에 대해 305개 패치를 배포. 160개 이상이 인증 없이 원격 악용 가능. 티오리 진트팀이 찾은 DB 원격코드실행 취약점(CVE-2026-127507, CVSS 9.8)은 9.2.0.1(2002년)부터 영향. 패치 후 GitHub에 미검증 익스플로잇이 등장.",
+      "source": "SecurityWeek",
+      "time": "12/16 22:05",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Oracle",
+          "market": "US",
+          "code": "ORCL",
+          "effect": "negative"
+        }
+      ],
+      "insight": "전 세계 오라클 DB 고객의 긴급 패치 부담. 국내 보안기업(티오리)의 발견 사례로 취약점 분석 역량 부각.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "오라클 DB 사용 기업"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "최근 패치된 FortiWeb 취약점, 공격 대상으로",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "summary": "포티넷 FortiWeb WAF의 인증 없는 경로 탐색 취약점(CVE-2026-142383, CVSS 9.8)이 실제 악용. 12월 9일 패치 후 약 4일 만에 PoC 공개, 허니팟 배치 2시간 내 첫 공격. 공격자는 관리자 계정을 심고 자격증명·TLS 개인키가 담긴 설정을 빼냄.",
+      "source": "SecurityWeek",
+      "time": "12/16 23:22",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Fortinet",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "포티넷 장비 취약점 악용이 반복되며 벤더 신뢰도 이슈가 재부각. 경쟁 WAF·네트워크 보안 교체 수요 논의 가능.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "포티넷(신뢰도 부담)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "사이에라, 10억 달러 투자 유치로 기업가치 200억 달러",
+      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "summary": "데이터 보안 기업 사이에라(비상장)가 시리즈H로 10억 달러를 유치, 기업가치 200억 달러. 올해만 24억 달러, 누적 37억 달러 이상 조달. 직전 라운드 기업가치는 120억 달러 이상. 자금은 제품·해외 확장·인수에 사용.",
+      "source": "SecurityWeek",
+      "time": "12/16 22:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "데이터 보안(DSPM) 분야에 대형 자금이 몰리며 비상장 밸류에이션 상승. 상장 보안주의 높은 멀티플을 뒷받침하는 사모 시장 신호.",
+      "signals": {
+        "event_type": "투자/자금조달",
+        "demand_driver": "AI 데이터 보안"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "코그니션, 보안 감사업체 젤릭 인수…두 달 새 두 번째 보안 M&A",
+      "url": "https://dealroom.co/news/182586-cognition-buys-security-firm-zellic-in-second-cyber-deal-in-two-months/",
+      "summary": "AI 코딩 에이전트 '데빈' 개발사 코그니션이 보안 감사업체 젤릭을 인수(조건 비공개). 젤릭이 분사한 자율 앱보안 에이전트 V12도 함께 편입. 코리더 시큐리티에 이은 두 달 내 두 번째 보안 인수.",
+      "source": "Dealroom",
+      "time": "12/17 03:18",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "AI 코딩 기업이 앱 보안 기능을 내재화하는 흐름. 기존 앱보안 벤더에는 경쟁 확대 요인.",
+      "signals": {
+        "event_type": "M&A",
+        "demand_driver": "AI 에이전트 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148035",
+      "summary": "인천공항 자회사 인천국제공항보안의 ERP 애플리케이션 서버(더존비즈온 D-클라우드 센터 호스팅)가 12월 10일 랜섬웨어에 감염. 개인정보 DB 서버는 감염되지 않았으나 논리적으로 연결돼 주민번호·급여 등 유출 가능성. KISA 등에 신고.",
+      "source": "보안뉴스",
+      "time": "12/16 10:48",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "더존비즈온",
+          "market": "KR",
+          "code": "012510",
+          "effect": "negative"
+        }
+      ],
+      "insight": "더존비즈온 클라우드 관련 피해 기관이 계속 늘어나는 중. 고객 이탈·제재 리스크가 이어질 수 있는 사안.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 더존비즈온 클라우드 고객사"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "악질 랜섬웨어 '아키라', 유로폴 국제 공조에도 '정보 협박' 계속됐다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148046",
+      "summary": "유로폴 주도 13개국 공조로 아키라 서버·도메인 300개 이상이 무력화되고 300만 유로 이상이 압수됐지만, 아키라는 유출 사이트를 재가동해 15~16일에도 피해자를 게시. 지금까지 1만2천여 조직을 공격해 약 3억5500만 유로를 갈취한 것으로 추정.",
+      "source": "보안뉴스",
+      "time": "12/16 15:43",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "단속 뒤에도 랜섬웨어 활동이 이어져 백업·복구, 위협 탐지 수요가 꺾이기 어려움.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "랜섬웨어 대응"
+      }
+    },
+    {
+      "category": "market",
+      "title": "사이버보안 관심주 – 12월 16일",
+      "url": "https://www.marketbeat.com/instant-alerts/list-cybersecurity-stocks-to-keep-an-eye-on-december-16th-2026-12-16/",
+      "summary": "16일 장중 팔로알토네트웍스 453.32달러(+13.68달러), 크라우드스트라이크 235.22달러(+3.47달러), 포티넷 172.94달러(+1.34달러), 센티넬원 31.93달러(+0.10달러)로 주요 보안주가 소폭 상승.",
+      "source": "MarketBeat",
+      "time": "12/17 02:13",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        },
+        {
+          "name": "Fortinet",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "neutral"
+        },
+        {
+          "name": "SentinelOne",
+          "market": "US",
+          "code": "S",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "국내 보안 테마가 급락한 날 미국 대형 보안주는 강보합. 국내는 테마 수급, 미국은 실적 기반이라는 차이가 드러남.",
+      "signals": {
+        "affected": "PANW·CRWD"
+      }
+    }
+  ]
+}
