@@ -654,5 +654,411 @@
       ],
       "insight": "소형 바이오텍 공모는 단기 희석 부담 요인."
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-18T06:47+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "195940",
+        "name": "HK이노엔",
+        "date": "2026-12-17",
+        "title": "투자판단관련주요경영사항              (케이캡(tegoprazan) 유럽 기술수출 계약 체결)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "195940",
+        "name": "HK이노엔",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900808",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "195940",
+        "name": "HK이노엔",
+        "date": "2026-12-15",
+        "title": "투자판단관련주요경영사항              (케이캡(tegoprazan) 일본 공동개발 및 기술수출 계약 체결)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900089",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "220100",
+        "name": "퓨쳐켐",
+        "date": "2026-12-17",
+        "title": "투자판단관련주요경영사항(임상시험결과)              (전이성 거세저항성 전립선암 환자에 대한 [177Lu]루도타다이펩의 안전성 및 유효성 평가; 제2a상 임상시험 결과보고서 수령)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900271",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "456160",
+        "name": "지투지바이오",
+        "date": "2026-12-17",
+        "title": "투자판단관련주요경영사항              (장기지속형 치매치료제(donepezil)GB5001의 유럽 라이선스 계약체결)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900259",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "170900",
+        "name": "동아에스티",
+        "date": "2026-12-17",
+        "title": "공정거래자율준수프로그램운영현황(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800598",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "170900",
+        "name": "동아에스티",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800600",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "170900",
+        "name": "동아에스티",
+        "date": "2026-12-15",
+        "title": "기업설명회(IR)개최(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800444",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "128940",
+        "name": "한미약품",
+        "date": "2026-12-17",
+        "title": "대표이사(대표집행임원)변경(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800351",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "128940",
+        "name": "한미약품",
+        "date": "2026-12-16",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801629",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "128940",
+        "name": "한미약품",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801600",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "347850",
+        "name": "디앤디파마텍",
+        "date": "2026-12-16",
+        "title": "기업설명회(IR)개최",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900187",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "347850",
+        "name": "디앤디파마텍",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "328130",
+        "name": "루닛",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900705",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000585",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800801",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000567",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000564",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800702",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "309710",
+        "name": "아이티켐",
+        "date": "2026-12-17",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900659",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "309710",
+        "name": "아이티켐",
+        "date": "2026-12-17",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900655",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "309710",
+        "name": "아이티켐",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900942",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MTVA",
+        "name": "MetaVia",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1638287/000110465926138492/mtva-20261217x8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MTVA",
+        "name": "MetaVia",
+        "date": "2026-12-16",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1638287/000110465926137643/mtva-20261216x8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVS",
+        "name": "Novartis",
+        "date": "2026-12-15",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "XENE",
+        "name": "Xenon Pharmaceuticals",
+        "date": "2026-12-16",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590d8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "PRLD",
+        "name": "Prelude Therapeutics",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526501323/d209967d8k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:MRNA": {
+        "symbol": "MRNA",
+        "close": 242.05,
+        "change_pct": 9.61,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 137.89,
+        "change_pct": 2.7,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "KR:195940": {
+        "symbol": "195940.KS",
+        "close": 42050.0,
+        "change_pct": -0.83,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:220100": {
+        "symbol": "220100.KS",
+        "close": 6020.0,
+        "change_pct": -15.21,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:456160": {
+        "symbol": "456160.KQ",
+        "close": 52700.0,
+        "change_pct": -1.31,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:170900": {
+        "symbol": "170900.KS",
+        "close": 35450.0,
+        "change_pct": 0.14,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "US:MTVA": {
+        "symbol": "MTVA",
+        "close": 0.71,
+        "change_pct": 8.85,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 462500.0,
+        "change_pct": 2.78,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:222110": {
+        "symbol": "222110.KS",
+        "close": 4590.0,
+        "change_pct": -2.34,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:200670": {
+        "symbol": "200670.KQ",
+        "close": 22700.0,
+        "change_pct": -1.09,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:115180": {
+        "symbol": "115180.KS",
+        "close": 21050.0,
+        "change_pct": 13.72,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:347850": {
+        "symbol": "347850.KS",
+        "close": 37350.0,
+        "change_pct": 10.18,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:328130": {
+        "symbol": "328130.KS",
+        "close": 18950.0,
+        "change_pct": 7.85,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 62600.0,
+        "change_pct": 7.56,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:309710": {
+        "symbol": "309710.KQ",
+        "close": 21000.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 213500.0,
+        "change_pct": 0.47,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "GLOBAL:OSE.PA": {
+        "symbol": "OSE.PA",
+        "close": 1.45,
+        "change_pct": 10.77,
+        "currency": "EUR",
+        "date": "12/17"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 252.92,
+        "change_pct": -0.23,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:SNY": {
+        "symbol": "SNY",
+        "close": 51.72,
+        "change_pct": -0.23,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:NVS": {
+        "symbol": "NVS",
+        "close": 149.7,
+        "change_pct": 0.89,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:XENE": {
+        "symbol": "XENE",
+        "close": 56.17,
+        "change_pct": 6.26,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:PRLD": {
+        "symbol": "PRLD",
+        "close": 4.18,
+        "change_pct": 1.7,
+        "currency": "USD",
+        "date": "12/17"
+      }
+    },
+    "quotes_as_of": "12/17",
+    "notes": []
+  }
 }
