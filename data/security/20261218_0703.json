@@ -630,5 +630,446 @@
         "affected": "피해: 울워스"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-18T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "053800",
+        "name": "안랩",
+        "date": "2026-12-15",
+        "title": "기타경영사항(자율공시)              (정관변경에 따른 배당기준일 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900543",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "053800",
+        "name": "안랩",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900527",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "042510",
+        "name": "라온시큐어",
+        "date": "2026-12-16",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000359",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "042510",
+        "name": "라온시큐어",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901252",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "263860",
+        "name": "지니언스",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900574",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "356680",
+        "name": "엑스게이트",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901059",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "316140",
+        "name": "우리금융지주",
+        "date": "2026-12-15",
+        "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801321",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "316140",
+        "name": "우리금융지주",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801298",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "105560",
+        "name": "KB금융",
+        "date": "2026-12-16",
+        "title": "신탁계약해지결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000385",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "105560",
+        "name": "KB금융",
+        "date": "2026-12-16",
+        "title": "[기재정정]주식소각결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801575",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "105560",
+        "name": "KB금융",
+        "date": "2026-12-16",
+        "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000274",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086790",
+        "name": "하나금융지주",
+        "date": "2026-12-16",
+        "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800400",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086790",
+        "name": "하나금융지주",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800390",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "064400",
+        "name": "LG씨엔에스",
+        "date": "2026-12-16",
+        "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800436",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "064400",
+        "name": "LG씨엔에스",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800360",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "373220",
+        "name": "LG에너지솔루션",
+        "date": "2026-12-17",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800476",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "373220",
+        "name": "LG에너지솔루션",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800232",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066570",
+        "name": "LG전자",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800119",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "051910",
+        "name": "LG화학",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800746",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "060250",
+        "name": "NHN KCP",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900805",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "023530",
+        "name": "롯데쇼핑",
+        "date": "2026-12-16",
+        "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801436",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "023530",
+        "name": "롯데쇼핑",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801378",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "023530",
+        "name": "롯데쇼핑",
+        "date": "2026-12-15",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000019",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CSCO",
+        "name": "Cisco",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ACN",
+        "name": "Accenture",
+        "date": "2026-12-17",
+        "title": "주총 위임장(DEF 14A) — DEFINITIVE PROXY STATEMENT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817926000464/acn-20261215.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ACN",
+        "name": "Accenture",
+        "date": "2026-12-17",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ACN",
+        "name": "Accenture",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/acn-20261217.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 308000.0,
+        "change_pct": 25.71,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:042510": {
+        "symbol": "042510.KQ",
+        "close": 27300.0,
+        "change_pct": 13.04,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:136540": {
+        "symbol": "136540.KQ",
+        "close": 23700.0,
+        "change_pct": 26.6,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 64700.0,
+        "change_pct": 6.94,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:356680": {
+        "symbol": "356680.KS",
+        "close": 28950.0,
+        "change_pct": 5.27,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:316140": {
+        "symbol": "316140.KS",
+        "close": 28850.0,
+        "change_pct": -0.17,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:105560": {
+        "symbol": "105560.KS",
+        "close": 137300.0,
+        "change_pct": 1.18,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:055550": {
+        "symbol": "055550.KS",
+        "close": 82000.0,
+        "change_pct": 1.23,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:086790": {
+        "symbol": "086790.KS",
+        "close": 106900.0,
+        "change_pct": 0.56,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:064400": {
+        "symbol": "064400.KS",
+        "close": 98500.0,
+        "change_pct": 6.72,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 358500.0,
+        "change_pct": -0.28,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 161500.0,
+        "change_pct": 7.81,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:051910": {
+        "symbol": "051910.KS",
+        "close": 265500.0,
+        "change_pct": -0.75,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:203650": {
+        "symbol": "203650.KS",
+        "close": 3290.0,
+        "change_pct": 10.4,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:060250": {
+        "symbol": "060250.KQ",
+        "close": 14720.0,
+        "change_pct": -8.29,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:036800": {
+        "symbol": "036800.KQ",
+        "close": 7790.0,
+        "change_pct": -1.14,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:023530": {
+        "symbol": "023530.KS",
+        "close": 71200.0,
+        "change_pct": 0.28,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "US:CSCO": {
+        "symbol": "CSCO",
+        "close": 125.22,
+        "change_pct": 4.22,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 465.99,
+        "change_pct": 2.35,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 268.91,
+        "change_pct": 2.58,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 439.2,
+        "change_pct": 4.0,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:ABT": {
+        "symbol": "ABT",
+        "close": 103.69,
+        "change_pct": -1.05,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:BKNG": {
+        "symbol": "BKNG",
+        "close": 148.21,
+        "change_pct": 1.45,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 279.92,
+        "change_pct": 5.23,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:ACN": {
+        "symbol": "ACN",
+        "close": 213.98,
+        "change_pct": -3.13,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 366.05,
+        "change_pct": 5.03,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "GLOBAL:WOW.AX": {
+        "symbol": "WOW.AX",
+        "close": 35.76,
+        "change_pct": 0.0,
+        "currency": "AUD",
+        "date": "12/17"
+      }
+    },
+    "quotes_as_of": "12/17",
+    "notes": []
+  }
 }
