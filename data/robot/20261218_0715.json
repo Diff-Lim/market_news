@@ -718,5 +718,292 @@
         "mass_production": "누적 8,000대+ 판매"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-18T07:16+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "122350",
+        "name": "삼기",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901126",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059270",
+        "name": "해성에어로보틱스",
+        "date": "2026-12-17",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900278",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066570",
+        "name": "LG전자",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800119",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-15",
+        "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "277810",
+        "name": "레인보우로보틱스",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901102",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-15",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "454910",
+        "name": "두산로보틱스",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800432",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "108490",
+        "name": "로보티즈",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900194",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "058610",
+        "name": "에스피지",
+        "date": "2026-12-15",
+        "title": "현금ㆍ현물배당결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900146",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "058610",
+        "name": "에스피지",
+        "date": "2026-12-15",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900140",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AGLT",
+        "name": "Agility Robotics",
+        "date": "2026-12-16",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/agil20261216_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "SSII",
+        "name": "SS Innovations",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K) — CURRENT REPORT",
+        "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026130302/ea0315806-8k_ssinnovations.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:122350": {
+        "symbol": "122350.KQ",
+        "close": 2165.0,
+        "change_pct": 29.87,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:033240": {
+        "symbol": "033240.KS",
+        "close": 21500.0,
+        "change_pct": 29.83,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:059270": {
+        "symbol": "059270.KS",
+        "close": 5170.0,
+        "change_pct": 0.19,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 161500.0,
+        "change_pct": 7.81,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 265000.0,
+        "change_pct": -0.38,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 390000.0,
+        "change_pct": 2.09,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 552000.0,
+        "change_pct": -1.43,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 179000.0,
+        "change_pct": 2.87,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 56400.0,
+        "change_pct": 2.92,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 272500.0,
+        "change_pct": 0.37,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:058610": {
+        "symbol": "058610.KQ",
+        "close": 109900.0,
+        "change_pct": 0.18,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "KR:437730": {
+        "symbol": "437730.KS",
+        "close": 81700.0,
+        "change_pct": 1.36,
+        "currency": "KRW",
+        "date": "12/17"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 12.73,
+        "change_pct": 23.83,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:TER": {
+        "symbol": "TER",
+        "close": 255.2,
+        "change_pct": 7.37,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "GLOBAL:6857.T": {
+        "symbol": "6857.T",
+        "close": 27905.0,
+        "change_pct": 8.24,
+        "currency": "JPY",
+        "date": "12/17"
+      },
+      "US:SYM": {
+        "symbol": "SYM",
+        "close": 32.72,
+        "change_pct": 4.17,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 137.77,
+        "change_pct": 11.75,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 75.5,
+        "change_pct": 6.64,
+        "currency": "HKD",
+        "date": "12/17"
+      },
+      "GLOBAL:2498.HK": {
+        "symbol": "2498.HK",
+        "close": 13.61,
+        "change_pct": 0.59,
+        "currency": "HKD",
+        "date": "12/17"
+      },
+      "GLOBAL:9927.HK": {
+        "symbol": "9927.HK",
+        "close": 27.5,
+        "change_pct": -2.2,
+        "currency": "HKD",
+        "date": "12/17"
+      },
+      "US:SSII": {
+        "symbol": "SSII",
+        "close": 1.38,
+        "change_pct": 10.4,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:ISRG": {
+        "symbol": "ISRG",
+        "close": 410.22,
+        "change_pct": 0.75,
+        "currency": "USD",
+        "date": "12/17"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 376.03,
+        "change_pct": 3.43,
+        "currency": "USD",
+        "date": "12/17"
+      }
+    },
+    "quotes_as_of": "12/17",
+    "notes": []
+  }
 }
