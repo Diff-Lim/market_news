@@ -1,0 +1,658 @@
+{
+  "published_at": "2026-12-18T06:46",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "BioPharma Dive",
+    "BioPharmaWatch",
+    "Fierce Biotech",
+    "GlobeNewswire",
+    "GuruFocus",
+    "Sanofi",
+    "더바이오",
+    "메디코파마뉴스",
+    "바이오스펙테이터",
+    "스페셜타임스",
+    "한국경제",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "모더나·머크 mRNA 암백신 방광암 2상 중간분석 통과 → MRNA 장중 최대 +28%, MRK 상승(데이터 미공개)",
+    "HK이노엔 케이캡 유럽 47개국 L/O 최대 7631억원 → 마일스톤 구조, 유럽 허가가 관건",
+    "퓨쳐켐 FC705 2a상 중대이상반응 40% 부각 → 주가 -15.2%, 안전성 재평가",
+    "지투지바이오 월1회 치매 주사제 유럽 L/O 1326억원 → 선급금 미공개",
+    "이번 주말·다음 주 FDA 결정 몰림: 로슈·Camurus(12/18), Hansa(12/19), MLYS(12/22), GILD(12/23)"
+  ],
+  "market_snapshot": [
+    {
+      "label": "KRX 헬스케어지수(12/17)",
+      "value": "3,486.79 (+0.5%)",
+      "source": "메디코파마뉴스",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71001"
+    },
+    {
+      "label": "코스피 제약지수(12/17)",
+      "value": "16,071.76 (+0.5%)",
+      "source": "메디코파마뉴스",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71001"
+    },
+    {
+      "label": "코스닥 제약지수(12/17)",
+      "value": "7,357.40 (-0.6%)",
+      "source": "메디코파마뉴스",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71001"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-18",
+      "event": "로슈 지레데스트란트+에베롤리무스 ESR1 변이 유방암 FDA 결정 예정일",
+      "tickers": [
+        {
+          "name": "Roche",
+          "market": "GLOBAL",
+          "code": "ROG.SW"
+        }
+      ],
+      "source_url": "https://www.roche.com/media/releases/med-cor-2026-10-01"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Camurus CAM2029(옥트레오타이드 서방형) 말단비대증 PDUFA(재제출)",
+      "tickers": [],
+      "source_url": "https://www.camurus.com/media/press-releases/2026/camurus-nda-resubmission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/"
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Hansa 이미페다제 BLA PDUFA(신장이식 탈감작)",
+      "tickers": [],
+      "source_url": "https://www.americanpharmaceuticalreview.com/1315-News/624470-Hansa-Biopharma-Receives-December-2026-PDUFA-Date-for-Imlifidase-BLA-in-Kidney-Transplantation/"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Mineralys 로룬드로스타트 고혈압 PDUFA",
+      "tickers": [
+        {
+          "name": "Mineralys Therapeutics",
+          "market": "US",
+          "code": "MLYS"
+        }
+      ],
+      "source_url": "https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "길리어드 anito-cel 다발골수종 CAR-T PDUFA",
+      "tickers": [
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD"
+        }
+      ],
+      "source_url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Viatris MR-107A-02(속효성 멜록시캄) 급성 통증 PDUFA",
+      "tickers": [
+        {
+          "name": "Viatris",
+          "market": "US",
+          "code": "VTRS"
+        }
+      ],
+      "source_url": "https://investor.viatris.com/news-releases/news-release-details/us-fda-accepts-viatris-new-drug-application-fast-acting"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "195940",
+      "name": "HK이노엔",
+      "date": "2026-12-17",
+      "title": "투자판단관련주요경영사항(케이캡(tegoprazan) 유럽 기술수출 계약 체결)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
+    },
+    {
+      "market": "KR",
+      "code": "456160",
+      "name": "지투지바이오",
+      "date": "2026-12-17",
+      "title": "투자판단관련주요경영사항(장기지속형 치매치료제(donepezil) GB5001의 유럽 라이선스 계약체결)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900259"
+    }
+  ],
+  "articles": [
+    {
+      "category": "clinical",
+      "title": "모더나·머크 mRNA 암백신, 방광암에서 '초기 활성 신호' 확인",
+      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+      "summary": "고위험 근육침윤성 방광암 2상 INTerpath-005(210명, 인티스메란+키트루다 vs 키트루다)의 사전 계획 중간분석이 프로그램 확대 기준을 충족. 공식 통계 검정 없는 행정적 중간분석으로 데이터는 미공개. 모더나 주가는 장중 최대 약 28% 급등.",
+      "source": "BioPharma Dive",
+      "time": "12/18 02:13",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Moderna",
+          "market": "US",
+          "code": "MRNA",
+          "effect": "positive"
+        },
+        {
+          "name": "Merck",
+          "market": "US",
+          "code": "MRK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "수치 없는 중간분석에 시가총액이 크게 움직여 기대가 선반영됨. 최종 DFS 데이터·신장암 결과 전까지 변동성 확대 가능.",
+      "signals": {
+        "stage": "2상",
+        "event": "중간분석 확대 기준 충족(공식 통계 검정 없음, 데이터 미공개)",
+        "indication": "근육침윤성 방광암 / mRNA 개인맞춤 암백신",
+        "next_catalyst": "최종 DFS 분석, 신장암 2상 결과"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "HK이노엔 '케이캡', 유럽 47개국 기술수출…7631억원 규모 역대 최대 계약",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31516",
+      "summary": "HK이노엔이 P-CAB 케이캡(테고프라잔)을 이탈리아 메나리니에 유럽 47개국 대상으로 기술수출. 총 계약규모 약 7631억원(5억3000만유로)으로 케이캡 역대 최대. 공시상 계약금은 마일스톤 전액 구조이며 별도 로열티. 케이캡 진출국은 107개국으로 확대.",
+      "source": "더바이오",
+      "time": "12/17 09:49",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "HK이노엔",
+          "market": "KR",
+          "code": "195940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "선급금이 따로 없는 마일스톤·로열티 구조라 단기 현금보다 유럽 허가·출시 진척이 가치 반영의 관건.",
+      "signals": {
+        "stage": "시판(국내)/유럽 허가 전",
+        "indication": "위식도역류질환 / P-CAB",
+        "deal": "총 최대 5억2950만유로(마일스톤 전액)+로열티, 선급금 별도 없음",
+        "next_catalyst": "유럽 허가 신청"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "[주식] 퓨쳐켐 전립선암 신약, 안전성 우려에 주가 15% 급락",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81825",
+      "summary": "퓨쳐켐이 방사성의약품 FC705 미국 2a상 결과보고서(CSR) 수령을 알린 뒤 안전성 우려가 부각되며 12월 17일 주가가 15.21% 하락. 같은 날 코스피는 2.26%, 코스닥은 1.49% 상승.",
+      "source": "히트뉴스",
+      "time": "12/17 17:39",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "퓨쳐켐",
+          "market": "KR",
+          "code": "220100",
+          "effect": "negative"
+        }
+      ],
+      "insight": "유효성 지표보다 중대이상반응 비율에 시장이 반응. 기술이전 협상과 국내 3상 중간결과에서 안전성 해석이 재평가 변수.",
+      "signals": {
+        "stage": "2a상(미국)",
+        "event": "CSR 수령, 안전성 우려로 주가 급락",
+        "indication": "mCRPC / Lu-177 PSMA RPT",
+        "next_catalyst": "국내 3상 중간결과(내년)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "퓨쳐켐, RPT 후보 'FC705' 美 2a상 CSR 수령…PSMA PET 기반 ORR 63.6%",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31534",
+      "summary": "mCRPC 대상 FC705 2a상에서 PSMA PET 기준 ORR 63.6%(7/11), RECIST 기준 ORR 38.9%(7/18), 질병통제율 83.3%, PSA50 58.8%. 20명 중 중대이상반응 8명(40%), 영구 중단 2명(10%). 소규모 단일군 시험.",
+      "source": "더바이오",
+      "time": "12/17 14:48",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "퓨쳐켐",
+          "market": "KR",
+          "code": "220100",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "소규모 단일군이라 유효성 수치의 비교 해석에 한계가 있고, 40% 중대이상반응이 주가 급락의 근거로 작용.",
+      "signals": {
+        "stage": "2a상",
+        "event": "CSR 수령(ORR 63.6% PSMA PET, 중대이상반응 40%)",
+        "indication": "전립선암 / 방사성의약품(RPT)",
+        "next_catalyst": "글로벌 기술이전 협상, 조건부허가 신청 준비"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "지투지, 지엘파마에 '월1회 도네페질' 9200만€ L/O",
+      "url": "https://www.biospectator.com/news/view/30759",
+      "summary": "지투지바이오가 월 1회 장기지속형 도네페질 주사제 GB-5001의 유럽 권리를 오스트리아 G.L.파마에 이전. 총 최대 9200만유로(약 1326억원)로 선급금 미공개. 출시 후 이익을 40:60으로 배분하고 지투지가 독점 공급. 국내 1상 완료.",
+      "source": "바이오스펙테이터",
+      "time": "12/17 16:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160",
+          "effect": "positive"
+        }
+      ],
+      "insight": "선급금 비공개라 단기 실적 기여는 불확실하나, 이익 배분·독점 공급 구조로 상업화 시 제조 매출이 함께 발생.",
+      "signals": {
+        "stage": "1상 완료",
+        "indication": "알츠하이머 치매 / 장기지속형 주사(마이크로스피어)",
+        "deal": "총 최대 9200만유로, 선급금 미공개",
+        "next_catalyst": "허가용 임상 착수"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "동아 메타비아, 'GLP-1/GCG' 1상 \"간지방 추가분석\" 발표",
+      "url": "https://www.biospectator.com/news/view/30754",
+      "summary": "메타비아가 DA-1726 1상 파트3B(16주) 추가분석에서 109일차 간지방 Z-score가 위약 대비 '통계적으로 유의미하게 더 낮게'(-1.29, p<0.001) 나타났다고 발표. 체중 감소와 독립적인 간지방 감소를 시사한다고 설명. 2027년 1월 MASH-TAG에서 구두 발표 예정.",
+      "source": "바이오스펙테이터",
+      "time": "12/17 13:57",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "동아에스티",
+          "market": "KR",
+          "code": "170900",
+          "effect": "positive"
+        },
+        {
+          "name": "MetaVia",
+          "market": "US",
+          "code": "MTVA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "소규모(약물군 15명) 1상 추가분석이지만 비만 외 MASH·알코올성 간질환으로 적응증 확장 근거를 보강.",
+      "signals": {
+        "stage": "1상",
+        "event": "간지방 Z-score 위약 대비 유의(p<0.001)",
+        "indication": "비만·MASH / GLP-1·글루카곤 이중작용제",
+        "next_catalyst": "MASH-TAG 2027(1/7~9) 구두발표, 하반기 2상"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "한미약품 '에페' 64주 임상, 감량 체중 중 72%가 '지방'",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81794",
+      "summary": "비당뇨 비만 성인 448명 국내 3상에서 에페글레나타이드 투여군 체중이 40주 -9.8%, 64주 -10.6% 감소. 5%·10% 이상 감량 비율 77.7%·54.5%, 감량 체중의 약 72%가 지방. 위장관 부작용 중단율 1.3~1.7%. ObesityWeek 2026 포스터.",
+      "source": "히트뉴스",
+      "time": "12/17 11:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "장기 유지 데이터와 낮은 중단율은 국내 출시 경쟁력 근거. 다만 감량폭은 글로벌 주요 GLP-1 대비 낮은 수준이라 국내 시장 중심 평가.",
+      "signals": {
+        "stage": "3상(국내)",
+        "event": "64주 장기 데이터 발표",
+        "indication": "비만 / GLP-1(에페글레나타이드)"
+      }
+    },
+    {
+      "category": "others",
+      "title": "한미약품, 'R&D 전문가' 최인영 신임 대표 선임…혁신 신약 개발 가속화(종합)",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31542",
+      "summary": "한미약품이 R&D센터장 출신 최인영 부사장을 단독 대표로 선임. 황상연 대표가 12월 7일 사의를 표명한 지 10일 만. 최 대표는 롤론티스 FDA 승인과 일라이 릴리와의 소네페글루타이드 계약을 주도.",
+      "source": "더바이오",
+      "time": "12/17 15:05",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "경영 공백이 짧게 정리돼 불확실성은 축소. R&D 출신 대표 체제로 파이프라인 사업개발 방향이 관전 포인트."
+    },
+    {
+      "category": "approval",
+      "title": "휴온스랩, '히알루로니다제' 국내 시판허가..\"내년 출시\"",
+      "url": "https://www.biospectator.com/news/view/30761",
+      "summary": "휴온스랩의 단독 재조합 인간 히알루로니다제 '하이디자임(HLB3-002)'이 식약처 품목허가를 획득. 243명 임상 기반, 신청 12개월 만. 내년 상반기 출시 목표로 팬젠이 원료, 휴메딕스가 완제를 생산.",
+      "source": "바이오스펙테이터",
+      "time": "12/17 14:51",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "팬젠",
+          "market": "KR",
+          "code": "222110",
+          "effect": "positive"
+        },
+        {
+          "name": "휴메딕스",
+          "market": "KR",
+          "code": "200670",
+          "effect": "positive"
+        }
+      ],
+      "insight": "휴온스그룹 계열 생산 협력사에 원료·완제 위탁 매출이 생길 수 있는 구조. 출시 시점·판매량이 실적 반영의 변수.",
+      "signals": {
+        "stage": "시판허가",
+        "event": "식약처 품목허가",
+        "indication": "재조합 인간 히알루로니다제",
+        "next_catalyst": "내년 상반기 출시"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[바이오 마감 브리핑]신약개발주 중심 선별 반등…큐리언트 13.7%↑·퓨쳐켐 15.2%↓",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71001",
+      "summary": "12월 17일 KRX 헬스케어지수 0.5% 오른 3486.79, 코스피 제약 +0.5%, 코스닥 제약 -0.6%. 큐리언트 13.7%(트로델비 병용 2상 첫 투약), 디앤디파마텍 10.2%(IBK투자증권 매수·목표가 5만1000원 커버리지 개시), 루닛 7.9%(FDA 510(k) 재신청) 상승.",
+      "source": "메디코파마뉴스",
+      "time": "12/17 16:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "큐리언트",
+          "market": "KR",
+          "code": "115180",
+          "effect": "positive"
+        },
+        {
+          "name": "디앤디파마텍",
+          "market": "KR",
+          "code": "347850",
+          "effect": "positive"
+        },
+        {
+          "name": "루닛",
+          "market": "KR",
+          "code": "328130",
+          "effect": "positive"
+        },
+        {
+          "name": "퓨쳐켐",
+          "market": "KR",
+          "code": "220100",
+          "effect": "negative"
+        }
+      ],
+      "insight": "지수 급등(코스피 +2.3%) 대비 제약·바이오는 개별 이벤트 중심의 선별 반등에 그쳐 수급 쏠림은 제한적."
+    },
+    {
+      "category": "capital",
+      "title": "지주사 주가 강세…크라운해태홀딩스우 상한가·한미사이언스 7%대 상승",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499545",
+      "summary": "한미사이언스가 12월 17일 7.56% 오른 6만2600원에 마감. 자본시장 개혁 위원회 출범에 따른 주주환원 확대 기대와 상속·증여세법 개정안 통과가 지주사 강세 배경으로 거론됨.",
+      "source": "스페셜타임스",
+      "time": "12/17 16:11",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "바이오 펀더멘털보다 지주사 정책 테마에 따른 움직임. 같은 날 최대주주 측 지분율 62.89%로 상승 공시도 있음."
+    },
+    {
+      "category": "capital",
+      "title": "[HIT알공] 셀레믹스, 불성실공시법인 지정 예고",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81827",
+      "summary": "셀레믹스가 주식 담보계약 4건 지연공시로 불성실공시법인 지정 예고(1/13까지 결정). 폴라리스AI파마 75억원 제3자배정 유상증자, 정우제약 최대주주 변경, 한미사이언스 최대주주 측 지분 60.00%→62.89%, 젠큐릭스 cMET 진단키트 식약처 허가.",
+      "source": "히트뉴스",
+      "time": "12/17 18:09",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "불성실공시 지정 시 벌점·거래정지 가능성이 있어 해당 종목 단기 리스크. 소형주 증자·지배구조 변경 공시도 함께 점검 필요."
+    },
+    {
+      "category": "deal",
+      "title": "아이티켐, SK바이오텍과 약 80억원 규모 의약품중간체 위탁생산 계약",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31555",
+      "summary": "아이티켐이 SK바이오텍과 79억6398만원 규모 의약품 중간체 위탁생산 계약 체결(2024년 연결매출 대비 12.81%). 계약기간 2026년 12월 17일~2027년 12월 31일. 2025년 재무제표에 감사의견 '의견거절'이 있어 2024년 기준으로 산정.",
+      "source": "더바이오",
+      "time": "12/17 17:58",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "아이티켐",
+          "market": "KR",
+          "code": "309710",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "매출 대비 의미 있는 수주지만 감사의견 거절 상태라 상장 유지 관련 리스크가 함께 존재.",
+      "signals": {
+        "deal": "79억6398만원(2024 매출 대비 12.81%)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "셀트리온, 브라질서 '아이덴젤트' 출시 ... 안과질환으로 사업 포트폴리오 확대",
+      "url": "https://www.hankyung.com/article/202612175475i",
+      "summary": "셀트리온이 아플리버셉트 바이오시밀러 '아이덴젤트'(2mg 바이알)를 브라질에서 오리지널 전 적응증으로 출시. 브라질 민간시장에서 램시마 약 60%, 트룩시마 약 40% 점유율 확보.",
+      "source": "한국경제",
+      "time": "12/17 09:33",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "기존 제품의 현지 점유율을 바탕으로 안과 바이오시밀러 판매 지역을 넓히는 단계. 실적 기여는 점진적.",
+      "signals": {
+        "stage": "시판",
+        "indication": "안과질환 / 아플리버셉트 바이오시밀러"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "베링거인겔하임, 이미 MASH 실패한 OSE 파트너 항암제에서 완전 철수",
+      "url": "https://www.fiercebiotech.com/biotech/boehringer-walks-away-ose-partnered-cancer-drug-had-already-failed-mash",
+      "summary": "베링거인겔하임이 OSE와 협력한 SIRPα 항체 BI 770371의 두경부암 프로그램을 종료(사유 미공개). MASH 프로그램은 3월 2상 실패로 이미 중단. OSE의 6월 말 현금은 1110만유로로 2027년 3월 중순까지 버틸 수 있는 수준.",
+      "source": "Fierce Biotech",
+      "time": "12/17 18:25",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "OSE Immunotherapeutics",
+          "market": "GLOBAL",
+          "code": "OSE.PA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "파트너 반납(권리 철회)은 대표적 악재. 현금 여력이 짧아 자금조달 압박이 커질 수 있음.",
+      "signals": {
+        "event": "파트너 프로그램 종료(권리 반납)",
+        "indication": "두경부암 / SIRPα 항체",
+        "next_catalyst": "Tedopi 3상 무익성 분석(2027년 3월 중순)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "J&J 투자받은 에어필드, 2억8500만달러로 출범…중국산 폐질환 신약 확보",
+      "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/",
+      "summary": "RA캐피털·포비온 주도, J&J 벤처 등이 참여한 2억8500만달러 시리즈A로 에어필드 바이오 출범. 중국 뉴소아라에서 도입한 TSLP/IL-33 이중항체 AB-6725(COPD·천식)가 주력. 계약 조건은 미공개.",
+      "source": "BioPharma Dive",
+      "time": "12/18 01:04",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "GSK-클레먼트 인수와 같은 TSLP×IL-33 표적에 자금이 몰리며, 중국발 이중항체 도입 흐름이 이어짐.",
+      "signals": {
+        "stage": "전임상/초기",
+        "indication": "COPD·천식 / TSLP×IL-33 이중항체"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "사노피·체플라팜, 성숙의약품 전략적 파트너십 본계약 체결",
+      "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-12-17-17-00-00-3423931",
+      "summary": "사노피가 성숙의약품 20종과 생산시설 3곳을 총 30억유로(재고 포함)에 체플라팜으로 이전하는 본계약 체결. 사노피는 체플라팜 지분 26.4%를 받고 나머지는 5년에 걸쳐 수령. 2027년 1분기 이관 시작, 3분기 완료 예정. 9월 발표 건의 서명.",
+      "source": "Sanofi",
+      "time": "12/18 01:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Sanofi",
+          "market": "US",
+          "code": "SNY",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "저성장 제품을 떼어내 혁신신약 중심으로 재편하는 빅파마 포트폴리오 정리 흐름의 연장.",
+      "signals": {
+        "deal": "총 30억유로(지분 26.4%+5년 분할), 선급금 별도 명시 없음"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "노바티스, 코센틱스 12세 이상 청소년 화농성한선염 EU 승인",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423239/0/en/novartis-receives-european-commission-approval-for-cosentyx-in-adolescents-aged-12-with-hidradenitis-suppurativa-hs.html",
+      "summary": "유럽 집행위원회가 노바티스 코센틱스를 12세 이상 청소년 화농성한선염에 승인. 유럽에서 청소년 HS에 승인된 첫 IL-17 억제제이며 코센틱스의 10번째 EU 적응증.",
+      "source": "GlobeNewswire",
+      "time": "12/17 15:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Novartis",
+          "market": "US",
+          "code": "NVS",
+          "effect": "positive"
+        }
+      ],
+      "insight": "대형 품목의 소폭 적응증 확대로 매출 영향은 제한적.",
+      "signals": {
+        "stage": "시판",
+        "event": "EC 승인",
+        "indication": "화농성한선염(청소년) / IL-17A"
+      }
+    },
+    {
+      "category": "market",
+      "title": "도이체방크, 제논 '매수'로 상향…목표가 72달러",
+      "url": "https://www.gurufocus.com/news/9262025/xene-upgraded-by-deutsche-bank-to-buy-price-target-raised-to-72",
+      "summary": "도이체방크가 제논 파마슈티컬스 투자의견을 보유에서 매수로 올리고 목표가를 46달러에서 72달러로 상향. 당시 주가 약 54.26달러.",
+      "source": "GuruFocus",
+      "time": "12/18 01:03",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Xenon Pharmaceuticals",
+          "market": "US",
+          "code": "XENE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "직전 우울증 3상 성공 이후 증권가 눈높이 상향이 이어지는 흐름(목표가는 도이체방크 제시치)."
+    },
+    {
+      "category": "capital",
+      "title": "프렐류드 테라퓨틱스, 3500만달러 유상증자 추진",
+      "url": "https://www.biopharmawatch.com/news/PRLD/prelude-therapeutics-proposed-public-stock-offering",
+      "summary": "프렐류드 테라퓨틱스가 보통주 또는 사전펀딩 워런트로 3500만달러 공모 추진, 525만달러 초과배정 옵션 포함. 골드만삭스 단독 주관.",
+      "source": "BioPharmaWatch",
+      "time": "12/18 06:16",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Prelude Therapeutics",
+          "market": "US",
+          "code": "PRLD",
+          "effect": "negative"
+        }
+      ],
+      "insight": "소형 바이오텍 공모는 단기 희석 부담 요인."
+    }
+  ]
+}
