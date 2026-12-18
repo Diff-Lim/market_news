@@ -1,0 +1,799 @@
+{
+  "published_at": "2026-12-19T06:49",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "Arrowhead Pharmaceuticals",
+    "Benzinga",
+    "Fierce Biotech",
+    "Fierce Pharma",
+    "RTTNews",
+    "Reuters",
+    "STAT News",
+    "TipRanks",
+    "Yahoo Finance",
+    "더바이오",
+    "바이오스펙테이터",
+    "서울경제",
+    "팜이데일리",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "노보 '글렘웨이' FDA 승인·월 299달러 → NVO·LLY 모두 하락, 비만약 가격전 본격화",
+    "JPM(1/11~14) 앞 비만 L/O 기대감 → 지투지바이오 +15%·펩트론 +12%, 계약 여부가 관건",
+    "美 바이오시밀러 상호교환성 법안 상·하원 통과 → 셀트리온 등 구조적 호재, 최종 서명 남음",
+    "질랜드 GIP 1상 중단·나노바이오틱스 3상 지연 → 차세대 비만·파트너 의존주 리스크",
+    "다음 주 FDA 결정 몰림: Hansa(12/19), MLYS(12/22), GILD(12/23), VTRS(12/27)"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스닥(12/18)",
+      "value": "746.92 (+0.47%)",
+      "source": "히트뉴스",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81864"
+    },
+    {
+      "label": "코스피(12/18)",
+      "value": "5,150.48 (-0.06%)",
+      "source": "히트뉴스",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81864"
+    },
+    {
+      "label": "나스닥(12/18)",
+      "value": "24,888.18 (+1.92%)",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-19",
+      "event": "Hansa 이미페다제 BLA PDUFA(신장이식 탈감작)",
+      "tickers": [],
+      "source_url": "https://www.marketscreener.com/news/fda-sets-pdufa-date-for-hansa-biopharma-s-imlifidase-to-december-19-ce7e5fdade89fe2d"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "Mineralys 로룬드로스타트 고혈압 PDUFA",
+      "tickers": [
+        {
+          "name": "Mineralys Therapeutics",
+          "market": "US",
+          "code": "MLYS"
+        }
+      ],
+      "source_url": "https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "지투지바이오의 메타바이오메드 공개매수 마감",
+      "tickers": [
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160"
+        },
+        {
+          "name": "메타바이오메드",
+          "market": "KR",
+          "code": "059210"
+        }
+      ],
+      "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01899126645679832"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "길리어드 anito-cel 다발골수종 CAR-T PDUFA",
+      "tickers": [
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD"
+        }
+      ],
+      "source_url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Viatris MR-107A-02(속효성 멜록시캄) 급성 통증 PDUFA",
+      "tickers": [
+        {
+          "name": "Viatris",
+          "market": "US",
+          "code": "VTRS"
+        }
+      ],
+      "source_url": "https://investor.viatris.com/news-releases/news-release-details/us-fda-accepts-viatris-new-drug-application-fast-acting"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Cogent 베주클라스티닙 비진행성 전신 비만세포증 PDUFA(연장 가능성 언급)",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT"
+        }
+      ],
+      "source_url": "https://www.pdufa.bio/calendar"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "003520",
+      "name": "영진약품",
+      "date": "2026-12-18",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000380"
+    },
+    {
+      "market": "KR",
+      "code": "007570",
+      "name": "일양약품",
+      "date": "2026-12-18",
+      "title": "투자판단관련주요경영사항",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800946"
+    }
+  ],
+  "articles": [
+    {
+      "category": "approval",
+      "title": "노보, 체중감량 신약 '글렘웨이(카그리세마)' FDA 승인…아밀린 병용 첫 허가",
+      "url": "https://www.fiercepharma.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity",
+      "summary": "FDA가 12/17(현지) 세마글루타이드 2.4mg+카그릴린타이드 2.4mg 주1회 복합제 '글렘웨이'를 비만 성인에 승인. GLP-1/아밀린 병용 첫 허가. 68주 REDEFINE 1에서 체중 22.7% 감소(위약 2.3%). 자가부담가는 첫 처방 149달러, 이후 월 299달러.",
+      "source": "Fierce Pharma",
+      "time": "12/18 07:30",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "mixed"
+        },
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "negative"
+        }
+      ],
+      "insight": "젭바운드 대비 33% 낮은 가격으로 점유율 경쟁이 가격전으로 번질 수 있음. 다만 젭바운드와의 직접비교 비열등성 미달이 효능 열위로 지적됨.",
+      "signals": {
+        "stage": "시판(허가)",
+        "event": "FDA 승인",
+        "indication": "비만 / GLP-1+아밀린 병용",
+        "next_catalyst": "12월 말 원격진료 판매, 2027년 1월 초 소매 출시"
+      }
+    },
+    {
+      "category": "market",
+      "title": "일라이 릴리 주가 2.26% 하락…노보 '글렘웨이' 승인으로 새 비만 전선",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-fall-2-180724940.html",
+      "summary": "12/18 장중 LLY는 1,295.07달러(-2.26%)로 하락. 같은 날 NVO도 시간외 상승분을 반납하고 장중 약 4% 하락. 시장은 글렘웨이 승인을 이미 예상된 이벤트로 받아들였다는 분석.",
+      "source": "Yahoo Finance",
+      "time": "12/19 03:07",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "negative"
+        },
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "negative"
+        }
+      ],
+      "insight": "승인 호재가 '셀 온 뉴스'로 끝나 두 회사 모두 하락. 비만약 시장에서는 이제 가격과 점유율이 주가를 좌우하는 국면.",
+      "signals": {
+        "event": "경쟁 제품 승인에 따른 주가 반응",
+        "indication": "비만"
+      }
+    },
+    {
+      "category": "market",
+      "title": "비만치료제 기술이전 기대감에 바이오株 들썩…지투지바이오 15%·펩트론 12%↑",
+      "url": "https://m.sedaily.com/article/20128592",
+      "summary": "12/18 지투지바이오(+14.99%), 펩트론(+11.61%), 디앤디파마텍(+6.16%) 등 비만 플랫폼주가 강세. 1월 11~14일 JPM 헬스케어 컨퍼런스 전후 기술이전 기대가 배경. 펩트론은 월1회 세마글루타이드 PT403 1상 승인을 받음.",
+      "source": "서울경제",
+      "time": "12/18 17:38",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160",
+          "effect": "positive"
+        },
+        {
+          "name": "펩트론",
+          "market": "KR",
+          "code": "087010",
+          "effect": "positive"
+        },
+        {
+          "name": "디앤디파마텍",
+          "market": "KR",
+          "code": "347850",
+          "effect": "positive"
+        }
+      ],
+      "insight": "JPM 앞 기대감 랠리여서 실제 계약 체결 여부와 조건(선급금)에 따라 변동성이 클 수 있음. 기사도 계약 조건과 시기의 불확실성을 지적.",
+      "signals": {
+        "indication": "비만 / 장기지속형 주사제",
+        "next_catalyst": "JPM 헬스케어 컨퍼런스(1/11~14)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[주식] ADC 테마 올라탄 에이프릴바이오 14% 급등",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81864",
+      "summary": "12/18 코스닥 746.92(+0.47%) 마감. 에이프릴바이오 +14.41%(ADC 테마), 에이비엘바이오 +8.68%, 펩트론 +11.61% 상승. 메타바이오메드 -4.55%, 일양약품 -2.80% 등은 하락.",
+      "source": "히트뉴스",
+      "time": "12/18 17:39",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에이프릴바이오",
+          "market": "KR",
+          "code": "397030",
+          "effect": "positive"
+        },
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "positive"
+        },
+        {
+          "name": "일양약품",
+          "market": "KR",
+          "code": "007570",
+          "effect": "negative"
+        }
+      ],
+      "insight": "에이프릴바이오의 급등은 구체적 계약·데이터 없이 테마 수급으로 오른 것이어서 지속성은 따져봐야 함.",
+      "signals": {
+        "indication": "ADC"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 바이오시밀러 임상 완화 추진…셀트리온·삼성에피스 앞 '지름길' 열렸다",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31556",
+      "summary": "미 상원이 FDA 승인 바이오시밀러를 별도 심사 없이 상호교환 가능으로 보는 법안을 만장일치로 통과. 하원도 유사 조항의 H.R.2290을 358:6으로 통과. 상원 동의와 대통령 서명이 남음. 비교 효능시험에는 약 2400만달러, 1~3년이 듦.",
+      "source": "더바이오",
+      "time": "12/18 07:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "시행되면 바이오시밀러 개발비와 기간이 줄고, 미국 약국 단계 대체조제가 쉬워짐. 2030년까지 18종을 목표로 하는 셀트리온에 구조적 호재.",
+      "signals": {
+        "event": "상·하원 각각 통과, 최종 입법 절차 남음",
+        "indication": "바이오시밀러 상호교환성",
+        "next_catalyst": "상원 동의 및 대통령 서명"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "큐리언트, '삼중저해제' cGvHD 1b상 \"고용량ORR 100%\"",
+      "url": "https://m.biospectator.com/view/news_view.php?varAtcId=30764",
+      "summary": "ASH 2026에서 아드릭세티닙(Q702) 만성 이식편대숙주병 1b상 용량증량 중간결과 발표. 평가 가능한 16명의 ORR 56.3%, 90mg 투여군 4명은 모두 반응(ORR 100%). 90mg까지 용량제한독성(DLT) 없음. 120mg 증량 후 RP2D를 결정.",
+      "source": "바이오스펙테이터",
+      "time": "12/18 09:24",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "큐리언트",
+          "market": "KR",
+          "code": "115180",
+          "effect": "positive"
+        }
+      ],
+      "insight": "고용량 반응은 4명 기준의 초기 데이터라 표본이 작음. 120mg 코호트와 RP2D 결정이 다음 가치 판단 포인트.",
+      "signals": {
+        "stage": "1b상",
+        "event": "ASH 학회 중간결과",
+        "indication": "만성 이식편대숙주병 / Axl·Mer·CSF1R 저해제",
+        "next_catalyst": "120mg 코호트 및 RP2D 결정"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "HLB 엘레바, 담관암 신약 '리픽투' 美 출시",
+      "url": "https://m.biospectator.com/view/news_view.php?varAtcId=30765",
+      "summary": "HLB 미국 자회사 엘레바가 FGFR2 저해제 리라푸그라티닙(리픽투)을 12/16(현지) 미국에 출시. FGFR2 융합·재배열 담관암 2차 이상 치료제로, 9월 FDA 승인 후 약 3개월 만. 전문약국 네트워크로 유통하며 가격은 공개하지 않음.",
+      "source": "바이오스펙테이터",
+      "time": "12/18 12:38",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "HLB",
+          "market": "KR",
+          "code": "028300",
+          "effect": "positive"
+        }
+      ],
+      "insight": "허가 이후 상업화 단계에 들어섬. 2027년 분기 매출 실적이 회사 가치 검증의 기준이 됨.",
+      "signals": {
+        "stage": "시판",
+        "event": "미국 출시",
+        "indication": "FGFR2 담관암 / 표적항암제"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "에임드바이오, 항암신약 후보물질 'AMB303' 美 임상1상 IND 승인",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31579",
+      "summary": "FDA가 AMB303 진행성·전이성 고형암 및 림프종 대상 첫 인체 1상 IND를 승인. 2개국 5개 기관에서 약 146명을 대상으로 용량증량·확장시험을 진행하며 2029년 12월 완료가 목표. 회사가 12/18 공시.",
+      "source": "더바이오",
+      "time": "12/18 11:37",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "첫 인체시험 진입 단계라 단기 실적 영향은 제한적. 파이프라인 가치는 1상 초기 안전성 데이터로 판단됨.",
+      "signals": {
+        "stage": "1상 IND 승인",
+        "event": "FDA IND 승인",
+        "indication": "고형암·림프종"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "[HIT알공] 진원생명과학, 상폐 결정 효력정지 가처분 신청",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81867",
+      "summary": "진원생명과학이 거래소 상장폐지 결정에 대한 효력정지 가처분을 신청. 같은 날 일양약품은 일라프라졸 10mg이 란소프라졸 대비 NSAID 궤양 예방 3상에서 비열등성을 확인했다고 공시. 영진약품은 150억원 CB를 발행(KT&G 95억원 인수).",
+      "source": "히트뉴스",
+      "time": "12/18 18:18",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "진원생명과학",
+          "market": "KR",
+          "code": "011000",
+          "effect": "negative"
+        },
+        {
+          "name": "일양약품",
+          "market": "KR",
+          "code": "007570",
+          "effect": "positive"
+        },
+        {
+          "name": "영진약품",
+          "market": "KR",
+          "code": "003520",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "영진약품 CB 전환 시 지분 12.83%가 희석될 수 있음. 일양약품은 적응증 확대 신청으로 이어질지 봐야 함.",
+      "signals": {
+        "stage": "일양약품 3상",
+        "event": "비열등성 확인(일양), CB 발행(영진), 상폐 가처분(진원)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "지투지 공개매수에 메타바이오 소액주주 결집…\"적정주가 8800원\"",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01899126645679832",
+      "summary": "지투지바이오가 메타바이오메드 주식을 주당 4500원에 최소 706만여주(약 26%) 공개매수 중이며 12/22에 마감. 소액주주연대는 적정가를 8800원으로 제시했고, 메타바이오메드 이사회는 12/7 공개매수 반대를 결의.",
+      "source": "팜이데일리",
+      "time": "12/18 08:06",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160",
+          "effect": "neutral"
+        },
+        {
+          "name": "메타바이오메드",
+          "market": "KR",
+          "code": "059210",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "적대적 성격의 공개매수로 12/22 마감까지 응모율이 관건. 이날 메타바이오메드 주가는 -4.55% 하락.",
+      "signals": {
+        "deal": "주당 4500원, 최소 약 26% 취득 목표",
+        "next_catalyst": "12/22 공개매수 마감"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "현대바이오 '페니트리움' 치료목적 사용승인 신청…최대 24명 대상",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02942166645679832",
+      "summary": "현대바이오사이언스가 12/17 식약처에 페니트리움(CP-PCA07)+엔잘루타마이드의 치료목적 사용(EAP)을 신청. 거세저항성 전립선암 환자 2~24명이 최대 24개월 무상 투여받음. 1상은 아직 최저용량 코호트이며, 회사는 EAP가 효능 확인 시험이 아니라고 밝힘.",
+      "source": "팜이데일리",
+      "time": "12/18 13:19",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "현대바이오사이언스",
+          "market": "KR",
+          "code": "048410",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "EAP 신청은 효능을 검증하는 단계가 아님. 1상 용량증량 진척이 실제 촉매.",
+      "signals": {
+        "stage": "1상(최저용량 코호트)",
+        "event": "치료목적 사용승인 신청",
+        "indication": "거세저항성 전립선암"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "바이오솔루션, 국내서 반려됐던 '카티로이드' 임상 美서 도전",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03955686645679832",
+      "summary": "바이오솔루션이 동종 연골세포치료제 카티로이드의 무릎 연골결손 1/2상(45명) IND를 FDA에 신청. 국내에서는 2024년 IND를 자진 철회했고, 2025년 재신청이 자료 부족으로 반려됨. 호주에서는 2026년 1월 IND를 승인받음.",
+      "source": "팜이데일리",
+      "time": "12/18 17:58",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "바이오솔루션",
+          "market": "KR",
+          "code": "086820",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "신청 단계일 뿐 승인 전이며, 국내 반려 이력이 있어 FDA 판단이 첫 관문.",
+      "signals": {
+        "stage": "1/2상 IND 신청",
+        "indication": "무릎 연골결손 / 동종 세포치료",
+        "next_catalyst": "FDA IND 승인 여부"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "젠큐릭스, 'MET 엑손스키핑' 폐암진단 \"식약처 승인\"",
+      "url": "https://m.biospectator.com/view/news_view.php?varAtcId=30771",
+      "summary": "식약처가 12/17 비소세포폐암 조직 RNA에서 MET 엑손14 결손을 검출하는 ddPCR 진단키트의 제조허가를 내줌. 회사는 병원 도입과 글로벌 제약사 동반진단 협력을 추진. 같은 날 거래소로부터 7개월 개선기간을 받음.",
+      "source": "바이오스펙테이터",
+      "time": "12/18 17:08",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "젠큐릭스",
+          "market": "KR",
+          "code": "229000",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "제품 허가는 긍정적이지만 상장 유지 관련 개선기간(2027년 7월까지)이 주가에 더 큰 변수.",
+      "signals": {
+        "stage": "허가",
+        "event": "식약처 제조허가",
+        "indication": "비소세포폐암 동반진단 / ddPCR"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "프로젠·바이넥스, GLP-1·GLP-2 이중작용제 생산 협력 MOU",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81849",
+      "summary": "프로젠이 CDMO 바이넥스와 GLP-1/GLP-2 이중작용제 PG-102 생산 협력 MOU를 체결해 바이넥스 오송공장으로 생산을 확대. 500L 규모에서 생산성 7g/L 이상, 제조원가 40% 이상 절감했다고 밝힘. 금액이 있는 계약은 아님.",
+      "source": "히트뉴스",
+      "time": "12/18 16:18",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "바이넥스",
+          "market": "KR",
+          "code": "053030",
+          "effect": "positive"
+        }
+      ],
+      "insight": "MOU 단계여서 매출 영향은 아직 없음. 비만 펩타이드 CDMO 수요가 국내 중견 CDMO로 번지는지 볼 신호.",
+      "signals": {
+        "indication": "비만 / GLP-1·GLP-2 이중작용제 CDMO",
+        "deal": "MOU(금액 없음)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "애로우헤드, 플로자시란 sNDA FDA 우선심사 지정…PDUFA 2027년 5월 2일",
+      "url": "https://ir.arrowheadpharma.com/news-releases/news-release-details/arrowhead-pharmaceuticals-announces-us-fda-acceptance-plozasiran",
+      "summary": "FDA가 중증 고중성지방혈증 대상 레뎀플로(플로자시란) 적응증 확대 신청을 우선심사로 접수. STAR 파일럿에 선정돼 심사기간이 6개월. 3상 SHASTA-3·4에서 위약 대비 중성지방 감소와 급성 췌장염 감소를 보였음.",
+      "source": "Arrowhead Pharmaceuticals",
+      "time": "12/18 22:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Arrowhead Pharmaceuticals",
+          "market": "US",
+          "code": "ARWR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "희귀질환(FCS)에서 대형 적응증인 중증 고중성지방혈증으로 시장이 커지는 것이 핵심. RNAi 치료제의 대중 질환 확장 사례.",
+      "signals": {
+        "stage": "허가신청(sNDA)",
+        "event": "우선심사 접수",
+        "indication": "중증 고중성지방혈증 / siRNA",
+        "next_catalyst": "PDUFA 2027-05-02"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "FDA, 임상시험 규정 대개편안 제안…신속 IND 파일럿 참여기관 발표",
+      "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
+      "summary": "FDA가 1987년 이후 최대 규모인 임상시험 규정 개정안을 제안. 위험 기반 품질관리 의무화, 새로운 임상 설계 감독 명확화, 디지털 도구의 데이터 무결성 기준 갱신, 서류 부담 축소가 골자. 초기 개발기간을 6~12개월 단축하려는 신속 IND 파일럿 참여 9개 쌍도 선정.",
+      "source": "STAT News",
+      "time": "12/19 02:21",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "최종 규정까지는 시간이 걸리지만, 임상 기간과 비용을 줄이는 방향이라 바이오텍 전반과 CRO 업황에 구조적으로 긍정적.",
+      "signals": {
+        "event": "규정 개정안 제안"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "나노바이오틱스 주가 급락…J&J 3상 일정 2028년 4분기로 연장",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nanobiotix-stock-drops-phase-3-145031847.html",
+      "summary": "J&J가 판권을 가진 JNJ-1900(NBTXR3) 두경부암 3상 NANORAY-312의 1차 완료 시점이 2027년 상반기에서 2028년 4분기로 늦춰짐. 제프리스는 이벤트 발생 지연을 원인으로 봄. 주가는 장전 35.1% 하락.",
+      "source": "Yahoo Finance",
+      "time": "12/18 23:50",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Nanobiotix",
+          "market": "US",
+          "code": "NBTX",
+          "effect": "negative"
+        },
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "데이터 확인 시점이 1년 이상 밀려 자금 소요와 희석 우려가 커짐. 파트너 의존 바이오텍의 일정 리스크 사례.",
+      "signals": {
+        "stage": "3상",
+        "event": "임상 완료 시점 연장",
+        "indication": "두경부암 / 방사선 증강 나노입자",
+        "next_catalyst": "2028년 4분기 1차 완료"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "질랜드파마, 동물 데이터 문제로 GIP 비만약 1상 일시 중단",
+      "url": "https://www.fiercebiotech.com/biotech/zealand-halts-early-stage-gip-obesity-trial",
+      "summary": "질랜드파마가 새로운 비임상(동물) 데이터를 이유로 장기지속형 GIP 작용제 ZP6590 1상을 일시 중단. 7월 시작한 시험이며 다른 펩타이드와의 복합제형을 염두에 둔 후보물질.",
+      "source": "Fierce Biotech",
+      "time": "12/18 18:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Zealand Pharma",
+          "market": "GLOBAL",
+          "code": "ZEAL.CO",
+          "effect": "negative"
+        }
+      ],
+      "insight": "비만 차세대 기전(GIP 단독 작용제)의 안전성 변수가 드러남. 같은 기전을 개발하는 경쟁사 주가에도 부담이 될 수 있음.",
+      "signals": {
+        "stage": "1상",
+        "event": "임상 일시 중단(비임상 데이터)",
+        "indication": "비만 / GIP 작용제"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 의회 바이오 위원회, 엔비디아 사태 계기로 중국 바이오 리스크 재경고",
+      "url": "https://www.fiercebiotech.com/biotech/move-swiftly-nsceb-warns-congress-us-biotech-competition-china",
+      "summary": "NSCEB는 올해 바이오 기술이전 거래 금액의 3분의 2 이상이 중국산 자산이 될 것으로 봄. 2025년 약 절반, 5년 전 5% 미만에서 급증. 의회는 위원회 권고 49개 중 44개를 처리했고 위원회는 연말에 종료.",
+      "source": "Fierce Biotech",
+      "time": "12/18 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "중국 견제 기조가 이어지면 빅파마의 중국 자산 도입에 부담이 커짐. 한국 바이오의 기술이전·CDMO 대체 수요에 기회가 될 수 있는 흐름.",
+      "signals": {
+        "event": "의회 위원회 경고"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "독일, 제약사 의무 할인 상쇄 위해 연 7억유로 지원 추진",
+      "url": "https://finance.yahoo.com/healthcare/articles/germany-plans-750-million-annual-075541011.html",
+      "summary": "독일 정부 내각 초안이 특허 의약품 의무할인 면제를 넓혀 연방 예산으로 연 약 7억유로를 지원하는 방안을 담음. 독일 내 R&D·생산 유인이 목적. 릴리·화이자는 앞서 독일 투자 축소를 경고한 바 있음.",
+      "source": "Reuters",
+      "time": "12/18 16:55",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "미국 MFN 약가 압박 속에서 유럽 국가들이 약가 보상으로 투자를 붙잡는 흐름. 글로벌 제약사의 유럽 수익성에 소폭 긍정적.",
+      "signals": {
+        "event": "약가 지원 정책 초안"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "엘레돈, 1억1000만달러 유상증자 발표에 주가 급락",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64294898/eledon-pharmaceuticals-stock-plunges-after-public-offering-announcement",
+      "summary": "엘레돈이 주당 1.25달러, 총 약 1억1000만달러 규모 공모(워런트 포함)를 결정. 워런트가 모두 행사되면 약 2억7500만달러가 추가됨. 자금은 테고프루바트 신장이식 3상에 쓰임. 주가는 26.5% 하락한 1.22달러로 52주 최저.",
+      "source": "Benzinga",
+      "time": "12/19 00:27",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Eledon Pharmaceuticals",
+          "market": "US",
+          "code": "ELDN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "3상 자금은 확보했지만 할인 발행과 워런트로 희석 부담이 큼.",
+      "signals": {
+        "stage": "3상",
+        "indication": "신장이식 / 항CD40L 항체",
+        "deal": "공모 약 1.1억달러(+워런트 최대 2.75억달러)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "모건스탠리, 테나야 투자의견 '중립'으로 하향…유전자치료 자체 개발 중단",
+      "url": "https://tipranks.com/news/the-fly/morgan-stanley-downgrades-tenaya-therapeutics-to-equal-weight-on-pipeline-pivot-thefly-news",
+      "summary": "테나야가 유전자치료제 TN-201·TN-401은 파트너를 찾고 HDAC6 저해제 TN-301에 집중하기로 함. 모건스탠리는 투자의견을 비중확대에서 중립으로, 목표가를 2달러에서 1달러로 낮추며 짧은 현금 여력을 이유로 듦.",
+      "source": "TipRanks",
+      "time": "12/18 20:20",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Tenaya Therapeutics",
+          "market": "US",
+          "code": "TNYA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "유전자치료 바이오텍의 자금난과 구조조정 흐름이 이어짐.",
+      "signals": {
+        "indication": "심근병증 / 유전자치료→저분자 전환",
+        "next_catalyst": "TN-301 2상 POC 2027년 하반기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "금요일 바이오 급등주: JUNS +211.78%, SER +22.86%",
+      "url": "https://www.rttnews.com/3724484/friday-s-biotech-stock-movers-juns-211-78-ser-22-86-adgm-21-67-hkpd-17-89-cvkd-14-56.aspx",
+      "summary": "주피터 뉴로사이언스는 바이브스 테라퓨틱스 인수와 8000만달러 사모 조달로 211.78% 급등. 세리나는 파킨슨병 SER-252 1b상 초기 데이터(12명 중 8명 OFF→ON)로 22.86% 상승했으나 탑라인 일정은 2027년 4분기로 늦춰짐.",
+      "source": "RTTNews",
+      "time": "12/19 04:28",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Jupiter Neurosciences",
+          "market": "US",
+          "code": "JUNS",
+          "effect": "positive"
+        },
+        {
+          "name": "Serina Therapeutics",
+          "market": "US",
+          "code": "SER",
+          "effect": "positive"
+        }
+      ],
+      "insight": "소형주 중심의 이벤트성 급등이라 지속성은 낮음. 역합병형 인수+PIPE 구조는 기존 주주 지분이 크게 희석됨(약 2.69%).",
+      "signals": {
+        "stage": "SER-252 1b상",
+        "indication": "파킨슨병, 자가면역"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "\"신약개발, 시간과의 싸움 끝낸다\"… 빅파마, AI로 1~2년 단축",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81858",
+      "summary": "BMS가 샌디에이고에 5억3000만달러 규모 AI R&D 허브를 짓고, 머크는 아이소모픽랩스와 계약. 노바티스는 표적~후보물질 기간을 약 3년에서 18~24개월로 줄였고, 사노피는 천식약 용량선정 시험을 생략해 1년 이상 단축.",
+      "source": "히트뉴스",
+      "time": "12/19 06:03",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Bristol-Myers Squibb",
+          "market": "US",
+          "code": "BMY",
+          "effect": "neutral"
+        },
+        {
+          "name": "Merck & Co",
+          "market": "US",
+          "code": "MRK",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "AI가 R&D 생산성(기간·비용)을 높이는 단계로 들어섬. 신약 개발기간 단축은 특허 만료 대응력과 직결됨.",
+      "signals": {
+        "indication": "AI 신약개발"
+      }
+    }
+  ]
+}
