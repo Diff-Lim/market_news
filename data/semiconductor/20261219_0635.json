@@ -864,5 +864,238 @@
       ],
       "insight": "단기 급등 후 차익실현 구간. AI 인프라 투자 기대가 AI 연산칩 주가를 지지하고 있음."
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-19T06:40+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-17",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000584",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-17",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000579",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-17",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000575",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-17",
+        "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-18",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "217190",
+        "name": "제너셈",
+        "date": "2026-12-17",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900732",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "217190",
+        "name": "제너셈",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901565",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "353200",
+        "name": "대덕전자",
+        "date": "2026-12-18",
+        "title": "신규시설투자등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800679",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "353200",
+        "name": "대덕전자",
+        "date": "2026-12-16",
+        "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801553",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005290",
+        "name": "동진쎄미켐",
+        "date": "2026-12-18",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900668",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005290",
+        "name": "동진쎄미켐",
+        "date": "2026-12-16",
+        "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900805",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005290",
+        "name": "동진쎄미켐",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900798",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MU",
+        "name": "Micron",
+        "date": "2026-12-18",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MU",
+        "name": "Micron",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:MU": {
+        "symbol": "MU",
+        "close": 806.37,
+        "change_pct": -6.22,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1224000.0,
+        "change_pct": 4.08,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 179000.0,
+        "change_pct": 2.87,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:SNDK": {
+        "symbol": "SNDK",
+        "close": 92.32,
+        "change_pct": -4.38,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:WDC": {
+        "symbol": "WDC",
+        "close": 365.1,
+        "change_pct": -3.93,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.22,
+        "change_pct": 2.5,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 512.84,
+        "change_pct": 1.12,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2090.0,
+        "change_pct": 3.47,
+        "currency": "TWD",
+        "date": "12/18"
+      },
+      "KR:217190": {
+        "symbol": "217190.KS",
+        "close": 5390.0,
+        "change_pct": 2.67,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:353200": {
+        "symbol": "353200.KS",
+        "close": 85600.0,
+        "change_pct": 2.03,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:005290": {
+        "symbol": "005290.KQ",
+        "close": 35400.0,
+        "change_pct": 1.87,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "GLOBAL:285A.T": {
+        "symbol": "285A.T",
+        "close": 9690.0,
+        "change_pct": 10.72,
+        "currency": "JPY",
+        "date": "12/18"
+      },
+      "GLOBAL:6857.T": {
+        "symbol": "6857.T",
+        "close": 27905.0,
+        "change_pct": 8.24,
+        "currency": "JPY",
+        "date": "12/18"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 8593.0,
+        "change_pct": 5.88,
+        "currency": "JPY",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
