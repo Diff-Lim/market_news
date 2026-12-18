@@ -805,5 +805,296 @@
         "metric": "1~9월 누적 영업손실 약 19억원"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-19T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "042510",
+        "name": "라온시큐어",
+        "date": "2026-12-18",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000336",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "042510",
+        "name": "라온시큐어",
+        "date": "2026-12-16",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000359",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "042510",
+        "name": "라온시큐어",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901252",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "105560",
+        "name": "KB금융",
+        "date": "2026-12-16",
+        "title": "신탁계약해지결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000385",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "105560",
+        "name": "KB금융",
+        "date": "2026-12-16",
+        "title": "[기재정정]주식소각결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801575",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "105560",
+        "name": "KB금융",
+        "date": "2026-12-16",
+        "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000274",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086790",
+        "name": "하나금융지주",
+        "date": "2026-12-16",
+        "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800400",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086790",
+        "name": "하나금융지주",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216800390",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "316140",
+        "name": "우리금융지주",
+        "date": "2026-12-18",
+        "title": "주요사항보고서(상각형조건부자본증권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000489",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "348030",
+        "name": "모비릭스",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900292",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MU",
+        "name": "Micron",
+        "date": "2026-12-18",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MU",
+        "name": "Micron",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "OKTA",
+        "name": "Okta",
+        "date": "2026-12-18",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000089/okta-20261217.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "S",
+        "name": "SentinelOne",
+        "date": "2026-12-18",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1583708/000110465926139128/tm2632161d1_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AVGO",
+        "name": "Broadcom",
+        "date": "2026-12-16",
+        "title": "연간보고서(10-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 255.14,
+        "change_pct": 5.82,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 284.45,
+        "change_pct": 5.78,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 189.82,
+        "change_pct": 5.76,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 487.45,
+        "change_pct": 4.61,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 806.37,
+        "change_pct": -6.22,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 223.88,
+        "change_pct": 5.22,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 374.83,
+        "change_pct": 2.4,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:S": {
+        "symbol": "S",
+        "close": 34.01,
+        "change_pct": 6.08,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 452.15,
+        "change_pct": 2.95,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 282.49,
+        "change_pct": 0.92,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "GLOBAL:PKN.WA": {
+        "symbol": "PKN.WA",
+        "close": 123.64,
+        "change_pct": 1.56,
+        "currency": "PLN",
+        "date": "12/18"
+      },
+      "GLOBAL:TPE.WA": {
+        "symbol": "TPE.WA",
+        "close": 8.75,
+        "change_pct": 0.62,
+        "currency": "PLN",
+        "date": "12/18"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 391.05,
+        "change_pct": 0.51,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 325000.0,
+        "change_pct": 5.52,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:136540": {
+        "symbol": "136540.KQ",
+        "close": 25150.0,
+        "change_pct": 6.12,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:042510": {
+        "symbol": "042510.KQ",
+        "close": 27800.0,
+        "change_pct": 1.83,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:105560": {
+        "symbol": "105560.KS",
+        "close": 137500.0,
+        "change_pct": 0.15,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:055550": {
+        "symbol": "055550.KS",
+        "close": 82600.0,
+        "change_pct": 0.73,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:086790": {
+        "symbol": "086790.KS",
+        "close": 109600.0,
+        "change_pct": 2.53,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:316140": {
+        "symbol": "316140.KS",
+        "close": 28950.0,
+        "change_pct": 0.35,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:348030": {
+        "symbol": "348030.KS",
+        "close": 4060.0,
+        "change_pct": 7.27,
+        "currency": "KRW",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
