@@ -1,0 +1,631 @@
+{
+  "published_at": "2026-12-19T07:16",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "Forbes",
+    "Longbridge",
+    "PR Newswire",
+    "Robotics & Automation News",
+    "The Robot Report",
+    "Yahoo Finance (Investing.com)",
+    "Zaikei",
+    "ad-hoc-news",
+    "디지털데일리",
+    "디지털투데이",
+    "스페셜타임스",
+    "와이드경제",
+    "잡포스트",
+    "핀포인트뉴스",
+    "한국NGO신문",
+    "한국경제"
+  ],
+  "briefing": [
+    "현대모비스 +5.9%, 아틀라스 액추에이터 공급 부각 → 기아 시총 추격(긍정)",
+    "유진로봇 48억원 자동화라인 수주(매출 17%) → 실적 근거 있는 수주(긍정)",
+    "외국인 주간 로보티즈 최대 순매도, 레인보우·에스피지 매도 → 로봇 대형주 수급 부담",
+    "씨티, 美 휴머노이드 생산 2027년 주 8,000대 추정 → 부품 밸류체인 기대(장기 긍정)",
+    "아틀라스 실공장 투입은 2028년부터 → 현대차그룹 로봇 매출은 중장기 과제"
+  ],
+  "market_snapshot": [
+    {
+      "label": "현대모비스 종가(12/18)",
+      "value": "413,000원 (+5.90%)",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121894701"
+    },
+    {
+      "label": "Agility Robotics(AGLT) 12/18 장중",
+      "value": "$13.23 (+3.93%, 52주 신고가)",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/309216402"
+    },
+    {
+      "label": "닛케이평균 종가(12/18)",
+      "value": "60,482.35 (+716.39)",
+      "source": "Zaikei",
+      "url": "https://www.zaikei.co.jp/article/20261218/883193.html"
+    },
+    {
+      "label": "ETF 연초 대비 수익률",
+      "value": "BOTZ -14.5% · ROBO +2.1% · ARKQ -9.1%",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robotics-component-stocks-2027-production-201437262.html"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-29",
+      "event": "중국 보행 로봇·일체형 관절·전용 소프트웨어 수출허가제 시행",
+      "tickers": [
+        {
+          "name": "UBTech Robotics",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "negative"
+        }
+      ],
+      "source_url": "https://www.trendforce.com/research/download/RP261217WH"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막 — LG 이족 휴머노이드 클로이드, 현대모비스 액추에이터·그리퍼, 애질리티 디짓5 시제품 공개",
+      "tickers": [
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "positive"
+        }
+      ],
+      "source_url": "https://digitaltrends.com/home/lg-cloid-robot-ai-safety-certification-ces-2027"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "유비테크-스페인 나바라 정부 시범사업 3건 세부 계획 제출 기한",
+      "tickers": [
+        {
+          "name": "UBTech Robotics",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "neutral"
+        }
+      ],
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/ubtech-robotics-extends-reach-from-navarra-pilot-programs-to-telecom-storefronts/70686650"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "056080",
+      "name": "유진로봇",
+      "date": "2026-12-18",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900902"
+    }
+  ],
+  "articles": [
+    {
+      "category": "market",
+      "title": "로봇주 된 현대모비스, 기아 시총 턱밑 추격",
+      "url": "https://www.hankyung.com/article/2026121894701",
+      "source": "한국경제",
+      "time": "12/18 17:28",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "현대모비스가 12/18 413,000원(+5.90%)에 마감하며 시총 37.10조원으로 기아(37.60조원)와 격차를 5,009억원으로 좁혔다(코스피 -0.06%). 지난달부터 보스턴다이내믹스 아틀라스용 액추에이터 시제품을 공급 중이며 시험생산만으로 연 200억원 이상 로봇 매출이 예상된다. 3개월 수익률은 모비스 +8.40%, 현대차 -24.66%.",
+      "tickers": [
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "기아",
+          "market": "KR",
+          "code": "000270",
+          "effect": "neutral"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "완성차 대비 모비스만 오르는 차별화는 '휴머노이드 액추에이터 공급사' 재평가 신호. CES 2027에서 외부 고객 확보 여부가 다음 확인 포인트.",
+      "signals": {
+        "segment": "휴머노이드·부품",
+        "component": "액추에이터·핸드 그리퍼·인지 모듈",
+        "customer": "보스턴다이내믹스(아틀라스) 시제품 공급"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "[공시] 유진로봇, 48억원 규모 자동차부품 자동화 조립·검사라인 공급계약",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500114",
+      "source": "스페셜타임스",
+      "time": "12/18 19:14",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "유진로봇이 국내 자동차부품 업체와 자동화 조립·검사라인 공급계약(48억원)을 체결했다고 공시했다. 2025년 별도 매출(281.9억원)의 17.03% 규모이며 계약기간은 2026-12-18~2027-06-30, 상대방은 2027-06-30까지 비공개.",
+      "tickers": [
+        {
+          "name": "유진로봇",
+          "market": "KR",
+          "code": "056080",
+          "effect": "positive"
+        }
+      ],
+      "insight": "매출의 17%에 해당하는 실제 수주로 테마가 아닌 실적 근거. 내년 상반기 매출 인식 구간이라 1~2분기 실적에서 확인 가능.",
+      "signals": {
+        "segment": "산업/자동화",
+        "customer": "국내 자동차부품사, 48억원(매출 대비 17%)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[특징주] 자화전자, 글로벌 휴머노이드 3사 밸류체인 부각 속 2만4000원대 돌파",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306621",
+      "source": "와이드경제",
+      "time": "12/18 09:33",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "전날 상한가(21,500원)에 이어 12/18 장초반 24,250원(+12.79%)까지 올랐다. 교보증권은 북미 휴머노이드 업체에 국내 파트너를 통해 영구자석 구동부품을 샘플 공급 중이며 초기 매출 약 20억원, 2028년 100억원 이상을 예상했다. 신규 공시는 없음.",
+      "tickers": [
+        {
+          "name": "자화전자",
+          "market": "KR",
+          "code": "033240",
+          "effect": "positive"
+        }
+      ],
+      "insight": "리포트발 기대감 이틀째 급등이나 로봇 매출은 초기 20억원 수준(샘플 단계). 양산 수주 확인 전까지 변동성 큰 테마 구간.",
+      "signals": {
+        "segment": "부품",
+        "component": "영구자석 구동부품·마이크로모터",
+        "mass_production": "샘플 공급 단계, 2028년 100억원+ 전망(교보증권)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 확보",
+      "url": "https://ddaily.co.kr/page/view/2026121809250864369",
+      "source": "디지털데일리",
+      "time": "12/18 10:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "LG전자가 서울대 로보틱스연구소와 중장기 MOU를 맺고 피지컬 AI 공동연구실과 가정환경을 본뜬 '리빙랩'을 구축, 홈로봇 클로이드 실증 데이터를 확보한다. 로봇 사업은 학계·공공·제조 분야부터 공략한다. 투자 규모는 비공개.",
+      "tickers": [
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CES 2027 이족 휴머노이드 공개를 앞두고 데이터 확보 체계를 갖추는 단계. 단기 실적보다 LG 로봇 사업의 중장기 경쟁력 지표.",
+      "signals": {
+        "segment": "서비스(홈로봇)",
+        "component": "로봇 AI 학습 데이터"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "우리금융캐피탈·두산로보틱스, 기업 로봇 도입 금융 지원 협약",
+      "url": "https://www.ngonews.kr/news/articleView.html?idxno=246489",
+      "source": "한국NGO신문",
+      "time": "12/18 12:44",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "두산로보틱스가 우리금융캐피탈과 협약을 맺어 우리금융캐피탈을 우선 금융 제공사로 지정하고 전용 리스 상품을 연계 판매한다. 중소기업의 로봇 도입·스마트팩토리 구축을 지원하는 목적이며 금액은 공개되지 않았다.",
+      "tickers": [
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "positive"
+        }
+      ],
+      "insight": "초기 비용 부담을 낮춰 중소 제조업 협동로봇 수요를 넓히려는 판매 채널 확대. 매출 효과는 리스 판매 실적으로 확인 필요.",
+      "signals": {
+        "segment": "산업/협동",
+        "customer": "중소 제조기업(리스 연계)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "레인보우로보틱스, 장중 58만3000원에서 53만6000원으로…2.90% 하락",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246413",
+      "source": "잡포스트",
+      "time": "12/18 13:37",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "레인보우로보틱스는 12/18 장중 58만3000원까지 올랐다가 13:24 기준 53만6000원(-2.90%)으로 밀렸다. 3분기 매출은 약 139억원(+30.1%)이나 영업손실 약 18억원을 기록했다. 하락 사유는 언급되지 않았다.",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "negative"
+        }
+      ],
+      "insight": "장중 고점 대비 8% 넘게 밀리는 등 대표 로봇주에서 차익실현이 이어지는 흐름. 적자 상태라 밸류에이션 부담이 수급에 민감하게 반영.",
+      "signals": {
+        "segment": "휴머노이드·협동"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[주간 코스닥 외국인] 심텍·주성엔지니어링 담은 외국인…로보티즈는 왜 팔았나",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515923",
+      "source": "핀포인트뉴스",
+      "time": "12/18 20:29",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "12/14~18 주간 외국인 코스닥 순매도 1위는 로보티즈였고 휴림로봇·클로봇·삼현도 순매도 상위에 올랐다. 에이엘로봇은 순매수했다. 12/18 하루에도 레인보우로보틱스(순매도 2위)·로보티즈·에스피지를 팔았다.",
+      "tickers": [
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "negative"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "negative"
+        },
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "negative"
+        }
+      ],
+      "insight": "CES 기대 랠리 이후 외국인이 로봇 대형주를 반도체로 갈아타는 수급. 행사 전 기대감 선반영 여부를 가늠할 지표.",
+      "signals": {
+        "segment": "휴머노이드·부품"
+      }
+    },
+    {
+      "category": "components",
+      "title": "에스피지, 11만원 아래로 후퇴…정밀 로봇 감속기 사업 확대 추진",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246458",
+      "source": "잡포스트",
+      "time": "12/18 14:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "summary": "에스피지는 12/18 13:57 기준 106,550원(-3.05%)을 기록했다. 3분기 매출 약 825억원, 영업이익 약 34억원. 12월 증권사 리포트는 고객사의 공급 일정 조정으로 로봇 관련 매출 반영 시점이 늦춰졌다고 언급했다.",
+      "tickers": [
+        {
+          "name": "에스피지",
+          "market": "KR",
+          "code": "058610",
+          "effect": "negative"
+        }
+      ],
+      "insight": "감속기 국산화 기대주지만 고객사 일정 조정으로 로봇 매출 인식이 지연된 점이 부담. 양산 공급 시점 재확인이 필요.",
+      "signals": {
+        "segment": "부품",
+        "component": "정밀 감속기",
+        "mass_production": "고객사 공급 일정 조정으로 매출 시점 지연"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "현대무벡스 최대주주 현대엘리베이터, 소유 특정증권등 25만주 감소",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723858",
+      "source": "디지털투데이",
+      "time": "12/18 16:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "현대엘리베이터의 현대무벡스 특정증권등 지분이 12/10~17 48.52%에서 48.29%로 25만주 줄었다(보통주는 43.04% 유지). PRS 계약 상대방이 기초주식을 12/11~17 다섯 차례 매도했으며 매도가는 19,913원에서 약 18,809원으로 낮아졌다.",
+      "tickers": [
+        {
+          "name": "현대무벡스",
+          "market": "KR",
+          "code": "319400",
+          "effect": "negative"
+        }
+      ],
+      "insight": "PRS 기초주식 매도가 진행 중이라 단기 오버행 요인. 매도 단가가 하락 추세라 매도 종료 시점 공시를 확인할 필요.",
+      "signals": {
+        "segment": "물류"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "로보티즈, 장중 28만4000원에서 26만7500원으로…3분기 매출 늘고 영업적자",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246447",
+      "source": "잡포스트",
+      "time": "12/18 13:56",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "로보티즈는 12/18 13:42 기준 26만7500원(-1.83%), 거래대금 약 345억원. 3분기 매출 약 135억원(+45.8%), 영업손실 약 26억원. 프랑스 폴렌로보틱스와 39.8억원 규모 다이나믹셀-X 공급계약(11/20 공시)을 2027년 4월까지 납품한다.",
+      "tickers": [
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "액추에이터 매출 고성장에도 적자가 지속돼 외국인 매도 대상이 됨. 해외 공급계약 납품이 흑자전환으로 이어지는지가 관건.",
+      "signals": {
+        "segment": "부품",
+        "component": "액추에이터(다이나믹셀)",
+        "customer": "폴렌로보틱스(프랑스) 39.8억원"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "로봇 부품주와 2027년 휴머노이드 양산 확대",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robotics-component-stocks-2027-production-201437262.html",
+      "source": "Yahoo Finance (Investing.com)",
+      "time": "12/19 05:14",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "씨티 공급망 점검(12/7)에 따르면 미국 선두 휴머노이드 업체 생산량은 주 1,500대 수준에서 2027년 상반기 주 4,000대, 2027년 중 주 8,000대로 늘어난다. JP모건(11/12)은 미국 휴머노이드 생산을 2030년 30만~40만대, 2035년 약 150만대로 전망했다. NN Inc는 휴머노이드 부품 수주로 12/16 장전 약 7.5% 올랐다.",
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "positive"
+        },
+        {
+          "name": "NN Inc",
+          "market": "US",
+          "code": "NNBR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "증권사 추정상 2027년 생산이 5배 이상 늘어나는 구간으로, 감속기·액추에이터 부품사 수주 가시성이 핵심. AI 보조 작성 기사라 수치는 원 리포트 확인 필요.",
+      "signals": {
+        "segment": "휴머노이드·부품",
+        "mass_production": "주 1,500대→2027년 주 8,000대(씨티 추정)",
+        "component": "하모닉 감속기·유압부품(중국 공급사 거론)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "테라다인 로보틱스, 인도 벵갈루루에 R&D 허브 개소",
+      "url": "https://www.prnewswire.com/in/news-releases/teradyne-robotics-opens-bengaluru-rd-hub-bringing-its-robotics-and-ai-technology-closer-to-customers-and-partners-in-india-302971717.html",
+      "source": "PR Newswire",
+      "time": "12/18 21:26",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "summary": "테라다인 로보틱스(유니버설로봇·MiR)가 벵갈루루에 엔지니어 25명 이상 규모의 R&D·고객 허브를 열었다. IFR 기준 인도는 2025년 산업용 로봇 10,487대(+15%)를 설치해 세계 6위 시장이며 2020년 이후 연평균 27% 성장했다. 투자액은 비공개.",
+      "tickers": [
+        {
+          "name": "Teradyne",
+          "market": "US",
+          "code": "TER",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 외 고성장 시장인 인도 협동로봇 수요 선점 포석. 다만 TER 주가는 로봇보다 반도체 테스트 업황에 더 크게 좌우됨.",
+      "signals": {
+        "segment": "산업/협동",
+        "customer": "인도 제조업(연 1만대 시장)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "애질리티 로보틱스, 52주 신고가 경신…무슨 일이",
+      "url": "https://longbridge.com/en/news/309216402",
+      "source": "Longbridge",
+      "time": "12/19 01:44",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "애질리티 로보틱스(AGLT)가 12/18 장중 3.93% 오른 13.23달러로 기존 52주 최고가(12.82달러)를 넘어섰다. 52주 최저가는 11/25의 5.14달러, 20일 평균은 8.54달러다. 앞서 다년 디짓5 주문 3억달러 돌파 업데이트로 급등했다.",
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "한 달 새 주가가 2.5배가량 오른 상장 휴머노이드 순수주. 주문 잔고 대비 주가 선반영 정도를 CES 디짓5 공개에서 점검해야.",
+      "signals": {
+        "segment": "휴머노이드·물류",
+        "customer": "다년 디짓5 주문 3억달러+"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "보스턴다이내믹스, 아틀라스 실증 후 2배 속도 개선 목표",
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "source": "The Robot Report",
+      "time": "12/19 05:44",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "summary": "아틀라스는 현대차 조지아 공장(HMGMA) 실증에서 서열 작업 98%를 완수했지만 시간당 약 30개 부품을 처리해 공장 요구치 60개에 못 미쳤다. 보스턴다이내믹스는 속도 2배 개선을 목표로 하며, 약 400시간의 학습 데이터를 모았다. 2027년 양산 준비, 2028년부터 HMGMA 서열 작업 배치 로드맵을 제시했다.",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "mixed"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "실제 공장 투입은 2028년부터라는 일정이 확인돼 현대차그룹 로봇 매출 본격화는 중장기 과제. 모비스 액추에이터 기대와 시차가 있음.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "현대차 HMGMA(2028년 배치 목표)",
+        "mass_production": "2027년 양산 준비"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "유비테크, 나바라 시범사업에서 통신 매장까지 확장",
+      "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/ubtech-robotics-extends-reach-from-navarra-pilot-programs-to-telecom-storefronts/70686650",
+      "source": "ad-hoc-news",
+      "time": "12/18 23:53",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "summary": "유비테크가 중국 대형 AI 모델 개발사로부터 5,000만위안 이상의 산업용 휴머노이드 구매계약을 공시했고 연내 출하한다. 스페인 나바라 정부와 시범사업 3건 MOU(12/14)를 맺었으며 세부 계획은 2027-01-08까지 나온다. 카운터포인트 기준 3분기 휴머노이드 출하 16,000대 중 유비테크 점유율 19.8%(3위).",
+      "tickers": [
+        {
+          "name": "UBTech Robotics",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 휴머노이드 수주가 수천만위안 단위로 이어지는 중. 12/29 수출통제 시행 후 해외 사업(스페인 등) 차질 여부가 변수.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "중국 AI 모델 개발사 5,000만위안+",
+        "mass_production": "3분기 업계 출하 1.6만대, 점유율 19.8%"
+      }
+    },
+    {
+      "category": "market",
+      "title": "닛케이평균 대폭 속등, 미 반도체주 강세에 6만엔대 회복",
+      "url": "https://www.zaikei.co.jp/article/20261218/883193.html",
+      "source": "Zaikei",
+      "time": "12/18 16:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "닛케이평균이 12/18 716.39엔 오른 60,482.35엔에 마감했다. 화낙이 상승 종목으로 거론됐고, 장초반에는 하모닉드라이브시스템즈도 거래대금 상위 상승 종목에 올랐다. 개별 종목의 상승 사유는 제시되지 않았다.",
+      "tickers": [
+        {
+          "name": "화낙",
+          "market": "GLOBAL",
+          "code": "6954.T",
+          "effect": "positive"
+        },
+        {
+          "name": "하모닉드라이브시스템즈",
+          "market": "GLOBAL",
+          "code": "6324.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "일본 로봇·감속기주가 AI·반도체 강세에 동반 매수되는 흐름. 개별 재료보다 위험선호 변화에 연동된 움직임.",
+      "signals": {
+        "segment": "산업/부품",
+        "component": "감속기(하모닉드라이브)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "포브스 \"피지컬 AI 기업 올해 139억달러 조달…세 가지 문제\"",
+      "url": "https://forbes.com/sites/johnkoetsier/2026/12/17/physical-ai-companies-have-raised-139-billion-in-2026-but-there-are-3-problems",
+      "source": "Forbes",
+      "time": "12/18 11:53",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "summary": "2026년 피지컬 AI 기업은 235건 라운드로 약 139억달러를 조달했다. 메카(1.26억달러) 사례와 함께 공개된 사람 데이터가 500만 시간 이상이라는 주장을 소개했다. 제로샷 테스트에서 GPT-6.3 아스트라의 과제 성공률은 67.8%(이전 45.6%)였다.",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "비상장 피지컬 AI로 자금이 몰려 학습 인프라(GPU·시뮬레이션) 수요를 받쳐줌. 반면 상용화 성과 대비 과열 논쟁도 커지는 국면.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 파운데이션 모델·학습 데이터"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "월드메카닉스, 피지컬 AI 모델 해석 연구로 3,000만달러 유치",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952/",
+      "source": "Robotics & Automation News",
+      "time": "12/19 05:46",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "summary": "피지컬 AI 모델의 작동 원리(해석 가능성)를 연구하는 월드메카닉스가 프리시드로 3,000만달러를 유치했다. 앤드리슨호로위츠가 주도하고 래디컬벤처스, 도요타벤처스, 삼성넥스트가 참여했다. 기업가치는 비공개.",
+      "tickers": [],
+      "insight": "삼성·도요타 CVC가 로봇 AI 안전·해석 분야에 초기 투자. 상장사 실적 영향은 미미하나 대기업의 피지컬 AI 포트폴리오 확대 흐름.",
+      "signals": {
+        "segment": "로봇 AI",
+        "component": "피지컬 AI 모델 해석"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "딥로보틱스, 고하중 휠-레그 로봇 '링스 P50' 출시",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/deep-robotics-launches-heavy-duty-wheeled-legged-robot/108907/",
+      "source": "Robotics & Automation News",
+      "time": "12/19 02:51",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "summary": "중국 딥로보틱스가 링스 라인 최대 모델인 휠-레그 4족 로봇 P50을 공개했다. 최고 속도 10m/s 이상, 탑재 70kg, 4시간 이상 구동, 1회 충전 최대 30km(무부하 40km), IP67 방수와 90cm 도하가 가능하다. 가격은 공개되지 않았다.",
+      "tickers": [],
+      "insight": "중국 4족 로봇 성능 경쟁이 산업 점검용으로 확대. 12/29부터 이 같은 보행 로봇이 수출허가 대상이라 해외 판매 경로가 변수.",
+      "signals": {
+        "segment": "서비스/산업 점검",
+        "mass_production": "가격 미공개"
+      }
+    }
+  ]
+}
