@@ -795,5 +795,444 @@
         "indication": "AI 신약개발"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-19T06:50+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "456160",
+        "name": "지투지바이오",
+        "date": "2026-12-17",
+        "title": "투자판단관련주요경영사항              (장기지속형 치매치료제(donepezil)GB5001의 유럽 라이선스 계약체결)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900259",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "347850",
+        "name": "디앤디파마텍",
+        "date": "2026-12-16",
+        "title": "기업설명회(IR)개최",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900187",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "397030",
+        "name": "에이프릴바이오",
+        "date": "2026-12-17",
+        "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900521",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "007570",
+        "name": "일양약품",
+        "date": "2026-12-18",
+        "title": "투자판단관련주요경영사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800946",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "007570",
+        "name": "일양약품",
+        "date": "2026-12-18",
+        "title": "[기재정정]타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800705",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-18",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000320",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-18",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000316",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011000",
+        "name": "진원생명과학",
+        "date": "2026-12-18",
+        "title": "기타경영사항(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800885",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011000",
+        "name": "진원생명과학",
+        "date": "2026-12-17",
+        "title": "투자판단관련주요경영사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800003",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011000",
+        "name": "진원생명과학",
+        "date": "2026-12-16",
+        "title": "기타시장안내              (상장공시위원회 개최 결과 및 상장폐지 결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801966",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003520",
+        "name": "영진약품",
+        "date": "2026-12-18",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000380",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003520",
+        "name": "영진약품",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801043",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "048410",
+        "name": "현대바이오",
+        "date": "2026-12-17",
+        "title": "투자판단관련주요경영사항              (거세저항성 전립선암 환자 대상 CPPCA07의 소규모 치료목적 사용승인 신청)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900202",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086820",
+        "name": "바이오솔루션",
+        "date": "2026-12-18",
+        "title": "투자판단관련주요경영사항(임상시험계획승인신청)              (펠렛형 동종 연골세포치료제(카티로이드)의 미국 제1/2상 임상시험계획 승인 신청)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900938",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086820",
+        "name": "바이오솔루션",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901253",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "229000",
+        "name": "젠큐릭스",
+        "date": "2026-12-18",
+        "title": "주권매매거래정지기간변경              (개선기간 부여)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218901007",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "229000",
+        "name": "젠큐릭스",
+        "date": "2026-12-18",
+        "title": "기타시장안내              (기업심사위원회 개최 결과 및 개선기간 부여 안내)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900977",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "229000",
+        "name": "젠큐릭스",
+        "date": "2026-12-17",
+        "title": "투자판단관련주요경영사항              (Droplex cMET Exon14 Skipping Test 식약처 제조품목 허가)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900742",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "229000",
+        "name": "젠큐릭스",
+        "date": "2026-12-16",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901595",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "229000",
+        "name": "젠큐릭스",
+        "date": "2026-12-16",
+        "title": "[기재정정]주권관련사채권의취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901579",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "Novo Nordisk",
+        "date": "2026-12-18",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008170/f6k_121726.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NBTX",
+        "name": "Nanobiotix",
+        "date": "2026-12-18",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326008149/f6k_121726.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ELDN",
+        "name": "Eledon Pharmaceuticals",
+        "date": "2026-12-18",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501862/d190299d8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ELDN",
+        "name": "Eledon Pharmaceuticals",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501509/d207578d8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "TNYA",
+        "name": "Tenaya Therapeutics",
+        "date": "2026-12-17",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1858848/000119312526500388/tnya-20261216.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "SER",
+        "name": "Serina Therapeutics",
+        "date": "2026-12-18",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1708599/000170859926000075/ser-20261217.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 38.49,
+        "change_pct": -4.28,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1315.0,
+        "change_pct": -0.75,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "KR:456160": {
+        "symbol": "456160.KQ",
+        "close": 60600.0,
+        "change_pct": 14.99,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:087010": {
+        "symbol": "087010.KQ",
+        "close": 87500.0,
+        "change_pct": 11.61,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:347850": {
+        "symbol": "347850.KS",
+        "close": 39650.0,
+        "change_pct": 6.16,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:397030": {
+        "symbol": "397030.KS",
+        "close": 18820.0,
+        "change_pct": 14.41,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:298380": {
+        "symbol": "298380.KS",
+        "close": 52600.0,
+        "change_pct": 8.68,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:007570": {
+        "symbol": "007570.KS",
+        "close": 6250.0,
+        "change_pct": -2.8,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 211500.0,
+        "change_pct": -0.94,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:115180": {
+        "symbol": "115180.KS",
+        "close": 21800.0,
+        "change_pct": 3.56,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:028300": {
+        "symbol": "028300.KQ",
+        "close": 27600.0,
+        "change_pct": 3.76,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:011000": {
+        "symbol": "011000.KS",
+        "close": 2670.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:003520": {
+        "symbol": "003520.KS",
+        "close": 629.0,
+        "change_pct": 3.11,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:059210": {
+        "symbol": "059210.KQ",
+        "close": 4300.0,
+        "change_pct": -4.55,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:048410": {
+        "symbol": "048410.KQ",
+        "close": 6570.0,
+        "change_pct": 2.02,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:086820": {
+        "symbol": "086820.KS",
+        "close": 4690.0,
+        "change_pct": -0.32,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:229000": {
+        "symbol": "229000.KS",
+        "close": 1957.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:053030": {
+        "symbol": "053030.KQ",
+        "close": 8380.0,
+        "change_pct": 4.62,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:ARWR": {
+        "symbol": "ARWR",
+        "close": 44.77,
+        "change_pct": -3.62,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:NBTX": {
+        "symbol": "NBTX",
+        "close": 19.7,
+        "change_pct": -39.12,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 254.11,
+        "change_pct": 0.47,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "GLOBAL:ZEAL.CO": {
+        "symbol": "ZEAL.CO",
+        "close": 230.9,
+        "change_pct": -0.04,
+        "currency": "DKK",
+        "date": "12/18"
+      },
+      "US:ELDN": {
+        "symbol": "ELDN",
+        "close": 1.41,
+        "change_pct": -15.06,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:TNYA": {
+        "symbol": "TNYA",
+        "close": 0.23,
+        "change_pct": 1.49,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:JUNS": {
+        "symbol": "JUNS",
+        "close": 3.2,
+        "change_pct": 219.68,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:SER": {
+        "symbol": "SER",
+        "close": 1.96,
+        "change_pct": 24.84,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:BMY": {
+        "symbol": "BMY",
+        "close": 54.98,
+        "change_pct": 1.95,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 136.02,
+        "change_pct": -1.36,
+        "currency": "USD",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
