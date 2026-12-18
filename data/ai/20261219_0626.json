@@ -1,0 +1,840 @@
+{
+  "published_at": "2026-12-19T06:26",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "AI타임스",
+    "Asia Times",
+    "Benzinga",
+    "Investing.com",
+    "MLQ.ai(CNBC 인용)",
+    "Reuters(Freedom 96.9)",
+    "StockAnalysis(CNBC 인용)",
+    "TechCrunch",
+    "The Next Web",
+    "TheStreet Pro",
+    "Tom's Hardware",
+    "VentureBeat",
+    "Yahoo Finance(Stocktwits)",
+    "뉴스핌",
+    "미디어펜",
+    "제민일보",
+    "지디넷코리아",
+    "파이낸셜뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "앤트로픽 사상 최고가($146.4)·21일 나스닥100 편입 → 지수 매수 vs 보호예수 물량",
+    "엔비디아 中 출하 중단·화웨이 점유율 확대 → NVDA 중국 매출 회복 기대 후퇴",
+    "마이크론 시간외 급락 후 -6%대, 中 메모리 장기계약 축소 보도 → 국내 메모리주 부담",
+    "DC 조달금리↑·연준 '추가 인상' 시사 → 코어위브·오라클 등 차입형 AI 인프라 압박",
+    "모두의 AI 일 200만명·AI기본법 책임 분산안 → 카카오·통신사 정부 GPU 지원 경쟁"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 종합(12/18 잠정)",
+      "value": "24,892.04 (+1.93%)",
+      "source": "Reuters",
+      "url": "https://www.freedom969.com/business/stocks-rise-for-third-day-but-micron-stalls-chip-rally"
+    },
+    {
+      "label": "S&P500(12/18 잠정)",
+      "value": "7,302.03 (+1.48%)",
+      "source": "Reuters",
+      "url": "https://www.freedom969.com/business/stocks-rise-for-third-day-but-micron-stalls-chip-rally"
+    },
+    {
+      "label": "앤트로픽(ANT) 12/18 종가",
+      "value": "$146.40 (+6.47%)",
+      "source": "제민일보",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=853075"
+    },
+    {
+      "label": "코스피(12/18)",
+      "value": "5,150.48 (-0.06%)",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612181559232585"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "中 고객에 규정 준수 칩 출하 중단·H200 중단, 네오클라우드 하위고객 검증 의무화, 칩 임대 모델 추진. 매출채권 810억달러 급증. 18일 장초반 하락 만회해 상승 마감.",
+      "article_urls": [
+        "https://asiatimes.com/2026/12/us-curbs-on-nvidia-sales-belie-trumps-china-chip-promise/",
+        "https://mlq.ai/news/nvidia-orders-ai-cloud-providers-to-vet-downstream-customers-under-new-export-rules/",
+        "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-puts-finishing-touches-042254523.html",
+        "https://pro.thestreet.com/stock-market-today/2026-12-18"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "18일 +0.08% 보합. 20조 자사주 매입 종료로 수급 공백, 美 상장주 -4.1%. 中 하이퍼스케일러 장기계약 축소 요구 보도.",
+      "article_urls": [
+        "https://www.fnnews.com/news/202612181559232585",
+        "https://www.fnnews.com/news/202612181744386007",
+        "https://www.mediapen.com/news/view/1145905",
+        "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions"
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "note": "18일 178,100원(-0.50%). 외국인 순매도 지속, 中 메모리 장기계약 축소 요구 대상에 포함.",
+      "article_urls": [
+        "https://www.fnnews.com/news/202612181559232585",
+        "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "마이크론 '피크 아웃' 우려로 모건스탠리·JP모건 목표가 하향(비중확대 유지).",
+      "article_urls": [
+        "https://www.mediapen.com/news/view/1145905"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-21",
+      "event": "나스닥100 정기변경 적용: 앤트로픽 편입, 코어위브 제외",
+      "tickers": [
+        "ANT",
+        "CRWV"
+      ],
+      "source_url": "https://www.stocktitan.net/news/NDAQ/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-tcw8m6ru504j.html"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "美 의회, 대중 칩 수출통제 연장 법안 표결 가능성(Schwab)",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "000660",
+        "005930"
+      ],
+      "source_url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "美 11월 PCE 물가·3분기 GDP 확정치 발표",
+      "tickers": [],
+      "source_url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "美 증시 조기 폐장(13시 ET), 25일 휴장",
+      "tickers": [],
+      "source_url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "capital",
+      "title": "앤트로픽 주가 사상 최고치…나스닥100 편입 앞두고 시총 1조9천억 달러",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=853075",
+      "summary": "앤트로픽(ANT)이 18일(현지시간) 146.40달러(+6.47%)로 사상 최고치 마감(공모가 83달러). 21일 개장 전 나스닥100에 패스트엔트리로 편입되며, JP모건은 지수 비중 2.4%, ETF 매수 최대 187억달러로 추정. 15일부터 시작된 보호예수 해제(최대 3.03억주)와 4개 주 법무장관 소송은 리스크.",
+      "source": "제민일보",
+      "time": "12/19 04:54",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "positive"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "negative"
+        }
+      ],
+      "insight": "21일 지수 편입 매수 수요가 단기 수급을 지지하나, 보호예수 해제 물량이 겹쳐 편입 이후 변동성 확대 가능.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "앤트로픽 편입·코어위브 제외로 지수 내 AI 비중 재편"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "앤트로픽은 AI 개발 속도 조절을 원한다. 월가는 가속에 베팅 중",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "JP모건·웰스파고가 앤트로픽 커버리지를 '비중확대'로 개시(목표가 175달러·150달러). 2031년 연매출 1조달러 돌파 가능성, 2031년 연 4,000억달러 컴퓨트 지출, 2029년 FCF 흑자를 전망. 앤트로픽은 차기 프런티어 모델 사전학습을 최소 6주 늦췄고, 4개 주 소송·캘리포니아 SB 27(컴퓨트 상한) 등 규제 리스크가 있음.",
+      "source": "TechCrunch",
+      "time": "12/19 05:48",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "월가가 앤트로픽의 대규모 컴퓨트 지출(연 4,000억달러 전망)을 전제로 밸류에이션을 정당화 → GPU 수요 장기 근거. 다만 자율적 개발 지연·주 규제는 성장 속도 변수.",
+      "signals": {
+        "value_chain": "모델",
+        "capex": "2031년 연 4,000억달러 컴퓨트 지출 전망(웰스파고)",
+        "monetization": "2031년 연매출 1조달러 가능성(JP모건·웰스파고)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "엔비디아, 중국 고객에 규정 준수 칩 출하 중단 통보…H200도 멈춰",
+      "url": "https://asiatimes.com/2026/12/us-curbs-on-nvidia-sales-belie-trumps-china-chip-promise/",
+      "summary": "엔비디아가 미국 규정상 허용되는 L20·RTX Pro 5000·RTX Pro 6000D의 중국 출하를 중단하고 12월 RTX Pro 5500 인도를 취소했다고 중국 고객에 통보. 바이트댄스·알리바바·텐센트가 주문한 RTX Pro 5500은 350억달러 이상 규모. H200 대중 출하도 중단됐으며, 국방수권법 양원안에 대중 칩 수출 관련 법안 4건이 포함됨.",
+      "source": "Asia Times",
+      "time": "12/18 06:23",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Tencent",
+          "market": "GLOBAL",
+          "code": "0700.HK",
+          "effect": "negative"
+        },
+        {
+          "name": "Alibaba",
+          "market": "US",
+          "code": "BABA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "트럼프의 '대중 칩 수출 확대' 기대와 달리 실제 출하는 줄어드는 방향. 엔비디아 중국 매출 회복 시나리오는 당분간 보수적으로 볼 필요.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "중국 빅테크의 화웨이 등 자국산 전환 압력 확대"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "엔비디아, AI 클라우드 업체에 '고객의 고객'까지 검증 의무화",
+      "url": "https://mlq.ai/news/nvidia-orders-ai-cloud-providers-to-vet-downstream-customers-under-new-export-rules/",
+      "summary": "CNBC 보도에 따르면 엔비디아가 네오클라우드에 직접 고객 너머의 하위 고객까지 지속 검증하고, 요청 시 검증 기록을 제출하며, 수출통제 위반 의심 사례를 신고하도록 요구. 11월 19일 상무부의 중국 원격접속 제한 규칙에 따른 조치로, 네오클라우드 업계는 칩 출하 지연을 예상.",
+      "source": "MLQ.ai(CNBC 인용)",
+      "time": "12/19 03:32",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "negative"
+        },
+        {
+          "name": "Nebius",
+          "market": "US",
+          "code": "NBIS",
+          "effect": "negative"
+        }
+      ],
+      "insight": "컴플라이언스 비용과 출하 지연은 네오클라우드의 매출 인식 시점을 늦출 수 있음. 엔비디아는 규제 리스크를 줄이는 대신 단기 출하가 이연될 수 있음.",
+      "signals": {
+        "value_chain": "클라우드",
+        "competition": "네오클라우드 부담↑, 규제 대응력 큰 하이퍼스케일러 상대 우위"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "엔비디아, 칩 임대 계획 막바지…러트닉 증언·마이크론 실적 후 주가 하락",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-puts-finishing-touches-042254523.html",
+      "summary": "블룸버그에 따르면 엔비디아가 해외 데이터센터 서버 소유권을 유지하고 클라우드 업체와 매출을 나누는 임대 모델을 마무리 중. 베라 루빈 200 칩에 다년 약정을 요구하며, 시간당 첫 5달러가량은 엔비디아가, 약 8달러까지는 업체가 갖고 초과분은 배분. 상무부는 칩 위치 검증·원격 정지 기능 의무화 규칙을 마련 중.",
+      "source": "Yahoo Finance(Stocktwits)",
+      "time": "12/18 13:22",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "negative"
+        }
+      ],
+      "insight": "엔비디아가 칩 판매에서 '컴퓨트 임대 수익'으로 사업모델을 넓히는 신호. 반복 매출 확보엔 긍정적이나 클라우드 업체 마진은 잠식될 수 있음.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "monetization": "시간당 약 5달러 우선 배분 매출공유 구조",
+        "competition": "엔비디아의 클라우드 영역 진입 → 네오클라우드 마진 압박"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아 12% 급등했지만…화웨이, 中 AI칩 200만개 출하 목표",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64288399/nvidia-huawei-china-ai-chips",
+      "summary": "로이터 보도 인용: 화웨이가 2027년 AI 칩 출하를 200만개 이상으로 두 배 넘게 늘릴 계획. IDC 기준 중국 AI 가속기 출하 점유율은 엔비디아가 2025년 55%에서 2026년 상반기 34%로 하락, 화웨이는 28%. 텐센트는 내년 엔비디아 칩 예산 42억달러 이상 중 최대 절반을 국산으로 돌릴 수 있음.",
+      "source": "Benzinga",
+      "time": "12/18 23:17",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Tencent",
+          "market": "GLOBAL",
+          "code": "0700.HK",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "중국 시장 점유율이 구조적으로 잠식되는 중. 엔비디아 실적 전망은 중국 데이터센터 매출을 제외한 기준으로 보는 게 합리적.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "중국 점유율 엔비디아 55%→34%, 화웨이 28%(IDC)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "NYT \"엔비디아 이사회, 젠슨 황 복귀 불가피했다고 의회에 해명\"",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-board-says-it-had-to-bring-jensen-huang-back-nyt-reports-5095407",
+      "summary": "엔비디아 이사회가 코리 부커 상원의원에게 보낸 서한에서 뚜렷한 후계자가 없어 황 CEO를 복귀시켰다고 설명. 황은 11월 11일 사임했고, 11월 17일 이사회 의장은 복귀 계획이 없다고 밝혔었음. 부커 의원은 답변이 불충분하다며 추가 서한을 보냄.",
+      "source": "Investing.com",
+      "time": "12/19 02:01",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "지배구조·후계 리스크가 의회 조사로 이어지는 중. 실적과 별개로 밸류에이션 할인 요인이 남아 있음.",
+      "signals": {
+        "value_chain": "GPU/가속기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아 미수금 810억달러로 급증…고객 결제 유예 조건 분석",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-18",
+      "summary": "아마존은 최대 1년, 메타는 90일의 결제 기간을 받았고, 오라클에는 고정금리 5.5%의 157억달러 금융이 제공된 것으로 보도됨. 엔비디아 매출채권은 385억달러에서 810억달러로, 매출채권회전일수는 63일로 늘었고 영업현금흐름은 순이익의 67% 수준. 공급 약정은 3,900억달러.",
+      "source": "TheStreet Pro",
+      "time": "12/19 00:33",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Oracle",
+          "market": "US",
+          "code": "ORCL",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "매출 성장의 일부가 고객 금융(벤더 파이낸싱)에 기대고 있다는 신호. 현금 전환율 추이가 'AI 버블' 논쟁의 핵심 지표가 될 수 있음.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "monetization": "매출채권 810억달러, DSO 63일"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "AI 데이터센터에 돈줄 죄는 월가… 치솟는 조달 비용에 투자 제동",
+      "url": "https://www.newspim.com/news/view/20261218001168",
+      "summary": "모건스탠리는 2026~28년 하이퍼스케일러 CAPEX를 약 3조8천억달러로 보고, 절반 이상을 신용시장에서 조달할 것으로 예상. A등급 데이터센터 ABS 스프레드는 1분기 195bp에서 257bp로 확대. 코어위브 43억달러 대출은 SOFR+3%, 오라클은 고객 선지급·벤더 금융으로 약 1,100억달러 CAPEX를 이연할 수 있다고 밝힘.",
+      "source": "뉴스핌",
+      "time": "12/18 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "negative"
+        },
+        {
+          "name": "Oracle",
+          "market": "US",
+          "code": "ORCL",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "자금조달 비용 상승은 부채 의존도가 높은 네오클라우드·오라클부터 투자 속도를 늦출 수 있어 GPU·서버 수요의 하방 리스크.",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "2026~28년 하이퍼스케일러 약 3.8조달러(모건스탠리)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "연준 윌리엄스 \"AI 투자, 수년간 물가 끌어올려…금리 다소 더 높여야\"",
+      "url": "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/",
+      "summary": "윌리엄스 뉴욕연은 총재가 AI 투자를 '더 지속적인 수요 충격'으로 규정하고 향후 2년간 물가를 끌어올릴 것이라며 금리를 다소 더 높여야 한다고 발언. 연준은 12월 9일 금리를 4.00~4.25%로 0.25%p 올렸고 CPI는 전년 대비 3.7%. CME 페드워치는 1월 회의 추가 인상 확률을 85%로 반영.",
+      "source": "StockAnalysis(CNBC 인용)",
+      "time": "12/19 00:49",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "AI CAPEX가 오히려 금리 인상 근거가 되는 국면. 고밸류 AI주와 차입 의존 데이터센터 투자에 할인율 부담.",
+      "signals": {
+        "capex": "AI 투자가 인플레 요인으로 지목"
+      }
+    },
+    {
+      "category": "model",
+      "title": "구글, 더 빠르고 강력한 저가 모델 '제미나이 헬륨' 출시…100만 토큰당 1.5/7.5달러",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "summary": "구글이 '제미나이 4 하이드로젠'을 대체하는 실행용 모델 '제미나이 헬륨'을 출시. 가격은 입력 1.5달러·출력 7.5달러(100만 토큰), 컨텍스트 약 100만 토큰, 초당 251토큰. Artificial Analysis 지수 55점(하이드로젠 50점), 출력 토큰 40% 이상 절감. 작업당 비용은 3.80달러로 오픈AI GPT-6.2 Sol(1.14달러)보다 높음.",
+      "source": "VentureBeat",
+      "time": "12/19 04:19",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "저가 모델 성능 경쟁이 이어지며 API 단가 하락 압력이 지속. 구글은 성능 개선, 다만 작업당 비용은 오픈AI 대비 열위.",
+      "signals": {
+        "value_chain": "모델",
+        "monetization": "입력 1.5/출력 7.5달러(100만 토큰)",
+        "competition": "구글 vs 오픈AI 저가 모델 가격 경쟁"
+      }
+    },
+    {
+      "category": "model",
+      "title": "오픈AI, 챗GPT에 실시간 영상 대화 추가(GPT-Live-1.2)",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "오픈AI가 카메라·화면공유 영상을 이해하는 전이중 모델 GPT-Live-1.2와 GPT-Live-1.2-Quip을 출시. Plus·Pro·Business·Enterprise는 GPT-Live-1.2, 무료·Go 이용자는 Quip이 기본 음성 모드가 되며 15개 신규 음성과 API도 제공. 구글 '제미나이 라이브'와 직접 경쟁.",
+      "source": "TechCrunch",
+      "time": "12/19 01:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "negative"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "멀티모달 실시간 에이전트 경쟁이 유료 구독 유지율의 핵심. 추론 연산량이 큰 영상 기능 확산은 추론용 GPU 수요에도 우호적.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "오픈AI vs 구글 제미나이 라이브"
+      }
+    },
+    {
+      "category": "model",
+      "title": "메타, 2027년 기업용 '뮤즈' 출시 계획(The Information)",
+      "url": "https://thenextweb.com/news/muse-for-enterprise-meta-2027-muse-realtime-voice-api",
+      "summary": "크리스 콕스 CPO 내부 메모에 따르면 메타가 AI 에이전트 '뮤즈'의 기업용 버전을 2027년 상반기 출시해 신규 매출원으로 삼을 계획. 음성 API '뮤즈 리얼타임 보이스'는 분당 0.02달러로 개발자에 공개. 영국 경쟁당국은 조사 기간 중 경쟁 AI 비서의 왓츠앱 작동을 허용하라고 명령.",
+      "source": "The Next Web",
+      "time": "12/18 22:13",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Meta",
+          "market": "US",
+          "code": "META",
+          "effect": "positive"
+        }
+      ],
+      "insight": "메타가 광고 외 B2B AI 매출을 처음 구체화. 대규모 AI CAPEX 회수 경로가 늘어나는 신호.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "monetization": "기업용 뮤즈 2027년 상반기, 음성 API 분당 0.02달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "중국 AI 하이퍼스케일러, 장기계약 메모리 구매 축소 추진…수출규제로 D램·낸드 수요 위축",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions",
+      "summary": "The Information 보도 인용: 알리바바·바이트댄스·텐센트가 삼성전자·SK하이닉스·CXMT·YMTC와 맺은 장기계약의 D램·낸드 물량 축소와 가격 인하를 원하고 있음. 11월 19일 미국 수출규제로 TSMC·삼성 파운드리가 중국 고객의 일부 첨단공정 작업을 중단한 것이 배경. SK하이닉스 장기계약은 2027~28년 생산능력의 절반 이상. 7개사 모두 확인하지 않음.",
+      "source": "Tom's Hardware",
+      "time": "12/18 21:30",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 서버를 못 짓는 중국 수요가 메모리 장기계약 재협상으로 번질 수 있음. 비중은 크지 않아도 '메모리 고점론'을 자극하는 재료.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "competition": "중국 수요 위축 시 국내 메모리 2사 영향"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[美증시 특징주] 반도체, 마이크론 쇼크에 혼조…AI반도체주는 강세",
+      "url": "https://www.mediapen.com/news/view/1145905",
+      "summary": "18일(현지시간) 오후 마이크론은 -6.60%(802.90달러), 필라델피아반도체지수는 보합권. 엔비디아 1%대·AMD 1.20%·ASML 2.80% 상승, SK하이닉스 미국 상장주는 -4.10%. 모건스탠리는 마이크론 목표가를 1,080→1,000달러, JP모건은 1,540→1,075달러로 내렸으나 둘 다 비중확대 유지.",
+      "source": "미디어펜",
+      "time": "12/19 05:04",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "역대 최대 실적에도 '피크 아웃' 우려로 메모리주는 차익실현, GPU주는 상대 강세. 월요일 국내 메모리주에 부담 요인.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "competition": "메모리 약세 vs AI 가속기 강세 차별화"
+      }
+    },
+    {
+      "category": "market",
+      "title": "Reuters \"증시 3일째 상승, 마이크론이 반도체 랠리 제동\"",
+      "url": "https://www.freedom969.com/business/stocks-rise-for-third-day-but-micron-stalls-chip-rally",
+      "summary": "쿼드러플 위칭일인 18일 S&P500은 1.48% 오른 7,302.03, 나스닥은 1.93% 오른 24,892.04(잠정)로 마감. 필라델피아반도체지수는 이틀간 15.2% 급등 뒤 소폭 하락했고, 엔비디아는 장 초반 하락을 만회해 상승 마감. 마이크론은 수출규제·중국 약세·데이터센터 규제를 언급하며 급락.",
+      "source": "Reuters(Freedom 96.9)",
+      "time": "12/19 06:13",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "지수는 견조하나 반도체 내부는 메모리 차익실현으로 숨 고르기. AI 랠리가 소프트웨어·빅테크로 확산되는지 확인 필요.",
+      "signals": {
+        "value_chain": "GPU/가속기"
+      }
+    },
+    {
+      "category": "market",
+      "title": "코스피, 외국인 팔자세에 결국 하락마감 [fn마감시황]",
+      "url": "https://www.fnnews.com/news/202612181559232585",
+      "summary": "18일 코스피는 0.06% 내린 5,150.48, 코스닥은 0.47% 오른 746.92에 마감. 외국인 6,043억원 순매도, 기관 5,718억원 순매수. 마이크론 실적과 엔비디아 청문회 이후 반도체가 숨 고르기에 들어가며 삼성전자 -0.50%, SK하이닉스 +0.08%, 수급은 비반도체로 순환.",
+      "source": "파이낸셜뉴스",
+      "time": "12/18 16:01",
+      "region": "KR",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "미국 반도체 급등에도 국내 반도체는 장중 상승분을 반납. 외국인 연속 순매도가 국내 AI 반도체주 상단을 누르는 구도.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "20조원 쏟아부어 버텼는데 이제 끝났다…하이닉스 개미들 어쩌나 [머니 시그널]",
+      "url": "https://www.fnnews.com/news/202612181744386007",
+      "summary": "SK하이닉스가 16일 2차 자사주 매입을 완료(20조77억원, 1,631만1,851주, 평균 약 122만7천원). 자사주를 포함한 '기타법인' 순매수는 하루 8천억~9,500억원에서 17일 약 300억원으로 급감. 주주환원 목표 달성엔 10조원 이상 추가 매입이 필요하다는 분석이 있고, 신한투자증권은 2027년 초 실적발표 때 발표 가능성을 제시.",
+      "source": "파이낸셜뉴스",
+      "time": "12/18 19:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "주가를 받치던 자사주 매수 수급이 사라진 공백기. 내년 초 추가 환원 발표 여부가 다음 수급 변수.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…내년 3월 첫 삽",
+      "url": "https://www.hankyung.com/article/202612188342g",
+      "summary": "새만금 AI 데이터센터 사업비가 5.8조원에서 10조원으로 늘어남(현대차그룹 4.9조원, 국민성장펀드 등 외부 5.1조원). 2027년 3월 착공, 2029년 전면 가동 목표. 'HMG AI 데이터센터'와 GPU를 운영하는 'HMG AI 팩토리' 2개 SPC가 맡으며, 새만금 총투자는 13조원을 넘음.",
+      "source": "한국경제",
+      "time": "12/18 10:50",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "국내 비(非)통신·비플랫폼 대기업의 대형 AI 데이터센터 투자. 국내 GPU·전력기기·건설 밸류체인 수요 확대 요인.",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "새만금 AI 데이터센터 10조원(2027.3 착공)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218621",
+      "summary": "15일 출시된 국민 AI 서비스 '모두의 AI'가 첫 사흘 하루 평균 이용자 203.3만명, 활성 이용자 63.1만명, 앱 다운로드 120.1만건을 기록. 카카오 '톡톡박사'는 별도 앱 없이 누적 가입자 123.5만명. 내년 예산 2,500억원 중 1,700억원은 GPU 임차비로 사업자별 이용량·성과에 따라 차등 지원.",
+      "source": "AI타임스",
+      "time": "12/18 15:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "positive"
+        },
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "positive"
+        },
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "positive"
+        }
+      ],
+      "insight": "정부 GPU 임차 예산이 성과 연동으로 배분돼 초기 이용자 확보가 곧 매출(지원금) 경쟁. 카카오톡 기반 유입력이 강점으로 확인.",
+      "signals": {
+        "value_chain": "모델",
+        "monetization": "내년 GPU 임차비 1,700억원 성과 연동 배분",
+        "competition": "카카오 톡톡박사 가입 123.5만명으로 선두권"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "정부, AI 기본법 현장 목소리 반영…기업별 책임 다시 나눈다",
+      "url": "https://zdnet.co.kr/view/?no=20261218152813",
+      "summary": "과기정통부가 18일 공청회에서 AI 기본법 개선 연구반 합의안을 공개. 사업자를 모델 개발자·시스템 개발자·제품·서비스 제공자로 나누고, 병원·은행·채용 등 고영향 AI를 쓰는 '운용자' 개념을 신설. 프런티어 AI 개발자는 중대 안전사고를 신고해야 하며, 승인된 자율 안전규정 준수 시 의무 이행으로 추정. 2027년 상반기 개정안 제출 계획.",
+      "source": "지디넷코리아",
+      "time": "12/18 15:42",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "mixed"
+        },
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "모델 개발사에 몰렸던 책임이 이용 기관으로 분산돼 국내 AI 개발사의 규제 부담은 다소 완화 방향. 확정 전이라 불확실성은 남음.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "책임 분산으로 국내 모델 개발사 부담 완화 가능"
+      }
+    },
+    {
+      "category": "model",
+      "title": "\"오늘 춥네, 패딩 좀 골라줘\"…지마켓·무신사 품은 오픈AI '닷츠' 써보니",
+      "url": "https://zdnet.co.kr/view/?no=20261218142952",
+      "summary": "오픈AI가 성수동에 국내 첫 챗GPT 팝업을 열었고(20일까지), 개인 에이전트 '닷츠'는 3일부터 국내 Plus 구독자에게 확대. 지마켓·무신사·올리브영·컬리·요기요·NOL·교보문고·하나투어 등 8개 국내 플랫폼과 연동. 오픈AI는 현재 판매 수수료를 받지 않으며 B2B로 확대할 계획.",
+      "source": "지디넷코리아",
+      "time": "12/18 15:27",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "negative"
+        },
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "negative"
+        }
+      ],
+      "insight": "외산 에이전트가 국내 커머스 파트너를 빠르게 확보 중. 네이버 '버드'·카카오 '하츠'와 쇼핑 주도권 경쟁이 본격화.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "오픈AI 닷츠 vs 네이버 버드·카카오 하츠"
+      }
+    },
+    {
+      "category": "model",
+      "title": "공장 살피고 안부 묻고…일상 파고든 국산 AI 에이전트",
+      "url": "https://zdnet.co.kr/view/?no=20261218162929",
+      "summary": "'에이전틱 AI 커넥트 2026'에서 카카오가 AI 에이전트 마켓플레이스 '비마이에이전트'를 소개. 4일 베타 오픈 후 연말까지 AI 자산 300개가 목표이며, 공모전에 약 500팀이 참가. 챗GPT·클로드 등 외부 서비스 연동도 계획.",
+      "source": "지디넷코리아",
+      "time": "12/18 16:55",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "positive"
+        }
+      ],
+      "insight": "카카오가 자체 비서(하츠)와 함께 외부 에이전트 유통 플랫폼을 키우는 전략. 생태계 규모가 수수료 수익화의 전제.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "카카오 에이전트 마켓플레이스 vs 오픈AI 생태계"
+      }
+    }
+  ]
+}
