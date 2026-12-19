@@ -3,7 +3,17 @@
   "industry": "robot",
   "title": "로봇 투자 브리핑",
   "emoji": "🦾",
-  "sources": ["헤럴드경제", "서울경제", "CBC뉴스", "아이뉴스24", "Yahoo Finance", "SCMP", "The Nation", "Motley Fool", "TechFlow"],
+  "sources": [
+    "헤럴드경제",
+    "서울경제",
+    "CBC뉴스",
+    "아이뉴스24",
+    "Yahoo Finance",
+    "SCMP",
+    "The Nation",
+    "Motley Fool",
+    "TechFlow"
+  ],
   "briefing": [
     "주말 뉴스 공백: 신규 수주·공시 없음, 금요일 로봇주 약세 후 새 주 방향 탐색",
     "자동차 부품사 CES서 로봇 부품 데뷔 → 현대모비스·HL만도 액추에이터 기대(중장기 +)",
@@ -12,17 +22,76 @@
     "12/29 중국 보행로봇·관절 수출통제 시행, 1/6 CES 개막이 다음 이벤트"
   ],
   "market_snapshot": [
-    {"label": "나스닥 종합 (12/18)", "value": "24,888.18 (+1.92%)", "source": "TechFlow", "url": "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6"},
-    {"label": "필라델피아 반도체지수 (12/18)", "value": "10,194.41 (+0.14%)", "source": "TechFlow", "url": "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6"},
-    {"label": "레인보우로보틱스 (12/18 종가)", "value": "527,000원 (-4.53%)", "source": "CBC뉴스", "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637729"}
+    {
+      "label": "나스닥 종합 (12/18)",
+      "value": "24,888.18 (+1.92%)",
+      "source": "TechFlow",
+      "url": "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6"
+    },
+    {
+      "label": "필라델피아 반도체지수 (12/18)",
+      "value": "10,194.41 (+0.14%)",
+      "source": "TechFlow",
+      "url": "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6"
+    },
+    {
+      "label": "레인보우로보틱스 (12/18 종가)",
+      "value": "527,000원 (-4.53%)",
+      "source": "CBC뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637729"
+    }
   ],
   "watchlist_notes": [
-    {"name": "NVIDIA", "note": "12/18 종가 141.22달러(+2.50%). 로봇 관련 신규 발표는 없었고, CES 2027에서 휴머노이드·피지컬 AI 세션을 연다고 공지함", "article_urls": ["https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6"]}
+    {
+      "name": "NVIDIA",
+      "note": "12/18 종가 141.22달러(+2.50%). 로봇 관련 신규 발표는 없었고, CES 2027에서 휴머노이드·피지컬 AI 세션을 연다고 공지함",
+      "article_urls": [
+        "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6"
+      ]
+    }
   ],
   "events": [
-    {"date": "2026-12-29", "event": "중국 보행·휠레그 로봇, 고토크 관절모듈 수출통제 시행(수출 허가제)", "tickers": [{"name": "유비테크", "market": "GLOBAL", "code": "9880.HK"}], "source_url": "https://www.insideglobaltech.com/2026/12/16/china-announces-new-export-controls-on-certain-legged-robots-components-software-and-technology/"},
-    {"date": "2027-01-05", "event": "엔비디아 CES 세션 '휴머노이드 로봇: 연출이 아닌 산업화'", "tickers": [{"name": "NVIDIA", "market": "US", "code": "NVDA"}], "source_url": "https://www.nvidia.com/en-au/events/ces/"},
-    {"date": "2027-01-06", "event": "CES 2027 개막(라스베이거스, ~1/9) — 삼성 첫 휴머노이드·현대모비스 로봇 부품 공개 예정", "tickers": [{"name": "삼성전자", "market": "KR", "code": "005930"}, {"name": "현대모비스", "market": "KR", "code": "012330"}], "source_url": "https://www.ces.tech/"}
+    {
+      "date": "2026-12-29",
+      "event": "중국 보행·휠레그 로봇, 고토크 관절모듈 수출통제 시행(수출 허가제)",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK"
+        }
+      ],
+      "source_url": "https://www.insideglobaltech.com/2026/12/16/china-announces-new-export-controls-on-certain-legged-robots-components-software-and-technology/"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "엔비디아 CES 세션 '휴머노이드 로봇: 연출이 아닌 산업화'",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA"
+        }
+      ],
+      "source_url": "https://www.nvidia.com/en-au/events/ces/"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(라스베이거스, ~1/9) — 삼성 첫 휴머노이드·현대모비스 로봇 부품 공개 예정",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330"
+        }
+      ],
+      "source_url": "https://www.ces.tech/"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -39,11 +108,25 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
-        {"name": "HL만도", "market": "KR", "code": "204320", "effect": "positive"}
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "HL만도",
+          "market": "KR",
+          "code": "204320",
+          "effect": "positive"
+        }
       ],
       "insight": "원가 비중 최대인 액추에이터를 전장 부품사가 잡는 구도. 단 2031년 2조원은 가정 기반 추정이라 실제 외부 수주 확인이 관건.",
-      "signals": {"segment": "부품", "component": "액추에이터·핸드그리퍼", "customer": "보스턴다이내믹스 아틀라스(현대모비스)"}
+      "signals": {
+        "segment": "부품",
+        "component": "액추에이터·핸드그리퍼",
+        "customer": "보스턴다이내믹스 아틀라스(현대모비스)"
+      }
     },
     {
       "category": "capital",
@@ -57,11 +140,24 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "현대차", "market": "KR", "code": "005380", "effect": "mixed"},
-        {"name": "현대오토에버", "market": "KR", "code": "307950", "effect": "positive"}
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "mixed"
+        },
+        {
+          "name": "현대오토에버",
+          "market": "KR",
+          "code": "307950",
+          "effect": "positive"
+        }
       ],
       "insight": "그룹 차원의 로봇 생산기지·AI 인프라 투자 확대로 로봇 밸류체인 수요 가시성↑. 현대차엔 대규모 투자 부담이 함께 따름.",
-      "signals": {"segment": "휴머노이드", "customer": "현대차그룹 자체 로봇 제조 클러스터"}
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "현대차그룹 자체 로봇 제조 클러스터"
+      }
     },
     {
       "category": "market",
@@ -75,14 +171,41 @@
       "impact": "negative",
       "horizon": "short",
       "tickers": [
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "negative"},
-        {"name": "한국피아이엠", "market": "KR", "code": "448900", "effect": "negative"},
-        {"name": "하이젠알앤엠", "market": "KR", "code": "160190", "effect": "negative"},
-        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "negative"},
-        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"}
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "negative"
+        },
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "negative"
+        },
+        {
+          "name": "하이젠알앤엠",
+          "market": "KR",
+          "code": "160190",
+          "effect": "negative"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "negative"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "negative"
+        }
       ],
       "insight": "CES 기대 랠리 후 차익실현 국면. CES 전 테마 재점화 여부가 단기 수급의 변수.",
-      "signals": {"segment": "휴머노이드·부품"}
+      "signals": {
+        "segment": "휴머노이드·부품"
+      }
     },
     {
       "category": "risk",
@@ -96,10 +219,18 @@
       "impact": "mixed",
       "horizon": "long",
       "tickers": [
-        {"name": "현대차", "market": "KR", "code": "005380", "effect": "mixed"}
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "mixed"
+        }
       ],
       "insight": "국내 공장 도입은 노사 합의가 변수. 현대차 로봇 수요가 해외 공장 중심으로 먼저 나타날 가능성.",
-      "signals": {"segment": "휴머노이드", "customer": "현대차 조지아 메타플랜트(2028 계획)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "현대차 조지아 메타플랜트(2028 계획)"
+      }
     },
     {
       "category": "tech",
@@ -113,10 +244,18 @@
       "impact": "mixed",
       "horizon": "short",
       "tickers": [
-        {"name": "Arm Holdings", "market": "US", "code": "ARM", "effect": "mixed"}
+        {
+          "name": "Arm Holdings",
+          "market": "US",
+          "code": "ARM",
+          "effect": "mixed"
+        }
       ],
       "insight": "피지컬 AI 테마가 실적 없이 멀티플만 끌어올린 사례. 다음 확인 지점은 2월 초 Arm 실적.",
-      "signals": {"segment": "로봇 AI", "component": "로봇 제어 표준(Device Connect)"}
+      "signals": {
+        "segment": "로봇 AI",
+        "component": "로봇 제어 표준(Device Connect)"
+      }
     },
     {
       "category": "market",
@@ -131,7 +270,10 @@
       "horizon": "long",
       "tickers": [],
       "insight": "경쟁축이 출하 대수에서 로봇 AI 성능으로 이동. 수직계열화한 미국 휴머노이드 업체에 유리한 서사.",
-      "signals": {"segment": "휴머노이드", "component": "로봇 파운데이션 모델"}
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 파운데이션 모델"
+      }
     },
     {
       "category": "market",
@@ -145,10 +287,18 @@
       "impact": "neutral",
       "horizon": "mid",
       "tickers": [
-        {"name": "유비테크", "market": "GLOBAL", "code": "9880.HK", "effect": "positive"}
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
       ],
       "insight": "중국 물량 확대는 부품 원가 하락 압력이자 수요 확대 신호. 60% 수치는 출처 불명이라 참고만.",
-      "signals": {"segment": "휴머노이드", "mass_production": "2026년 중국 10만 대 이상 예상(공업정보화부)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "2026년 중국 10만 대 이상 예상(공업정보화부)"
+      }
     },
     {
       "category": "earnings",
@@ -163,7 +313,10 @@
       "horizon": "short",
       "tickers": [],
       "insight": "피지컬 AI로 간판을 바꾼 소형주의 유동성 위험 사례. 테마 소형주는 현금·존속성부터 확인 필요.",
-      "signals": {"segment": "서비스", "mass_production": "10월 351대, 누적 1,168대"}
+      "signals": {
+        "segment": "서비스",
+        "mass_production": "10월 351대, 누적 1,168대"
+      }
     },
     {
       "category": "market",
@@ -177,11 +330,150 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "positive"},
-        {"name": "Tesla", "market": "US", "code": "TSLA", "effect": "positive"}
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "positive"
+        }
       ],
       "insight": "기술주 위험선호 회복으로 피지컬 AI 대장주(엔비디아·테슬라) 반등. 국내 로봇주 약세와는 대비.",
-      "signals": {"segment": "로봇 AI·휴머노이드"}
+      "signals": {
+        "segment": "로봇 AI·휴머노이드"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-20T07:16+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-18",
+        "title": "[기재정정]주주총회소집결의",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800355",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-18",
+        "title": "주요사항보고서(자기주식처분결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-18",
+        "title": "[기재정정]주요사항보고서(회사분할결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 412000.0,
+        "change_pct": 5.64,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:204320": {
+        "symbol": "204320.KS",
+        "close": 40800.0,
+        "change_pct": -0.85,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 272500.0,
+        "change_pct": 2.83,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:307950": {
+        "symbol": "307950.KS",
+        "close": 416500.0,
+        "change_pct": 1.09,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 527000.0,
+        "change_pct": -4.53,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:448900": {
+        "symbol": "448900.KS",
+        "close": 88900.0,
+        "change_pct": -4.1,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:160190": {
+        "symbol": "160190.KS",
+        "close": 30550.0,
+        "change_pct": -2.86,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 268000.0,
+        "change_pct": -1.65,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 56100.0,
+        "change_pct": -0.53,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:ARM": {
+        "symbol": "ARM",
+        "close": 195.25,
+        "change_pct": 1.38,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 79.0,
+        "change_pct": 4.64,
+        "currency": "HKD",
+        "date": "12/18"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.22,
+        "change_pct": 2.5,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 393.33,
+        "change_pct": 4.6,
+        "currency": "USD",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
