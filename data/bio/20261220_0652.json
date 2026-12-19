@@ -3,7 +3,15 @@
   "industry": "bio",
   "title": "바이오·헬스 투자 브리핑",
   "emoji": "🧬",
-  "sources": ["Hansa Biopharma(Inderes)", "Camurus(Inderes)", "TipRanks", "Yahoo Finance", "Reuters", "이데일리", "메디파나뉴스"],
+  "sources": [
+    "Hansa Biopharma(Inderes)",
+    "Camurus(Inderes)",
+    "TipRanks",
+    "Yahoo Finance",
+    "Reuters",
+    "이데일리",
+    "메디파나뉴스"
+  ],
   "briefing": [
     "한사 imlifidase PDUFA 직전 CRL(제3자 제조소 CGMP) → HNSA.ST 단기 악재, 임상 이슈 없음",
     "카무루스 CAM2029 CRL(유럽 위탁제조사 실사) → CAMX.ST 미국 출시 지연, 재제출 2~6개월 심사",
@@ -12,16 +20,81 @@
     "노보 추가 감원(누적 약 1.3만명) → NVO 비용 효율화 지속, 글렘웨이 출시 앞둔 구조조정"
   ],
   "market_snapshot": [
-    {"label": "S&P500 헬스케어 섹터(12/18)", "value": "+0.16%", "source": "Nasdaq", "url": "https://ndaq.com/market-close-friday-december-18-2026/"}
+    {
+      "label": "S&P500 헬스케어 섹터(12/18)",
+      "value": "+0.16%",
+      "source": "Nasdaq",
+      "url": "https://ndaq.com/market-close-friday-december-18-2026/"
+    }
   ],
   "watchlist_notes": [],
   "events": [
-    {"date": "2026-12-21", "event": "FDA 임상시험 규정 개정안 연방관보 게재, 90일 의견수렴 시작", "tickers": [], "source_url": "https://www.medipana.com/news/articleView.html?idxno=424573"},
-    {"date": "2026-12-22", "event": "미네랄리스 lorundrostat(고혈압) PDUFA", "tickers": [{"name": "Mineralys Therapeutics", "market": "US", "code": "MLYS"}], "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"},
-    {"date": "2026-12-23", "event": "길리어드 anito-cel(BCMA CAR-T, 다발골수종) PDUFA", "tickers": [{"name": "Gilead Sciences", "market": "US", "code": "GILD"}], "source_url": "https://lifesciencedaily.news/anito-cel-approval-fda-decision-gilead-car-t/"},
-    {"date": "2026-12-24", "event": "개정 의료법(비대면진료) 시행", "tickers": [{"name": "유비케어", "market": "KR", "code": "032620"}], "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01728566645680160"},
-    {"date": "2026-12-27", "event": "비아트리스 MR-107A-02(속효성 멜록시캄) PDUFA", "tickers": [{"name": "Viatris", "market": "US", "code": "VTRS"}], "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"},
-    {"date": "2026-12-28", "event": "임주현 한미사이언스 105만주 블록딜 기간 시작(~1/26)", "tickers": [{"name": "한미사이언스", "market": "KR", "code": "008930"}], "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01728566645680160"}
+    {
+      "date": "2026-12-21",
+      "event": "FDA 임상시험 규정 개정안 연방관보 게재, 90일 의견수렴 시작",
+      "tickers": [],
+      "source_url": "https://www.medipana.com/news/articleView.html?idxno=424573"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "미네랄리스 lorundrostat(고혈압) PDUFA",
+      "tickers": [
+        {
+          "name": "Mineralys Therapeutics",
+          "market": "US",
+          "code": "MLYS"
+        }
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "길리어드 anito-cel(BCMA CAR-T, 다발골수종) PDUFA",
+      "tickers": [
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD"
+        }
+      ],
+      "source_url": "https://lifesciencedaily.news/anito-cel-approval-fda-decision-gilead-car-t/"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "개정 의료법(비대면진료) 시행",
+      "tickers": [
+        {
+          "name": "유비케어",
+          "market": "KR",
+          "code": "032620"
+        }
+      ],
+      "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01728566645680160"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "비아트리스 MR-107A-02(속효성 멜록시캄) PDUFA",
+      "tickers": [
+        {
+          "name": "Viatris",
+          "market": "US",
+          "code": "VTRS"
+        }
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "임주현 한미사이언스 105만주 블록딜 기간 시작(~1/26)",
+      "tickers": [
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930"
+        }
+      ],
+      "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01728566645680160"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -37,9 +110,21 @@
       "importance": 3,
       "impact": "negative",
       "horizon": "short",
-      "tickers": [{"name": "Hansa Biopharma", "market": "GLOBAL", "code": "HNSA.ST", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "Hansa Biopharma",
+          "market": "GLOBAL",
+          "code": "HNSA.ST",
+          "effect": "negative"
+        }
+      ],
       "insight": "미국 출시 일정은 밀리지만 사유가 제조(CMC)에 한정돼 재제출 후 승인 가능성 자체는 유지. 재제출 시점이 다음 변수.",
-      "signals": {"stage": "허가신청(BLA)", "event": "FDA CRL(제조소 CGMP)", "indication": "신장이식 탈감작", "next_catalyst": "Type A 미팅 후 재제출"}
+      "signals": {
+        "stage": "허가신청(BLA)",
+        "event": "FDA CRL(제조소 CGMP)",
+        "indication": "신장이식 탈감작",
+        "next_catalyst": "Type A 미팅 후 재제출"
+      }
     },
     {
       "category": "approval",
@@ -52,9 +137,21 @@
       "importance": 3,
       "impact": "negative",
       "horizon": "short",
-      "tickers": [{"name": "Camurus", "market": "GLOBAL", "code": "CAMX.ST", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "Camurus",
+          "market": "GLOBAL",
+          "code": "CAMX.ST",
+          "effect": "negative"
+        }
+      ],
       "insight": "제조소 교체 서류가 이미 제출돼 재제출 후 2~6개월 심사가 관건. 해외 허가 이력이 있어 지연 리스크 위주로 봐야 함.",
-      "signals": {"stage": "허가신청", "event": "FDA CRL(위탁제조사 실사)", "indication": "말단비대증, 옥트레오타이드 데포", "next_catalyst": "재제출 및 신규 PDUFA"}
+      "signals": {
+        "stage": "허가신청",
+        "event": "FDA CRL(위탁제조사 실사)",
+        "indication": "말단비대증, 옥트레오타이드 데포",
+        "next_catalyst": "재제출 및 신규 PDUFA"
+      }
     },
     {
       "category": "approval",
@@ -67,9 +164,21 @@
       "importance": 1,
       "impact": "positive",
       "horizon": "mid",
-      "tickers": [{"name": "Hansa Biopharma", "market": "GLOBAL", "code": "HNSA.ST", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "Hansa Biopharma",
+          "market": "GLOBAL",
+          "code": "HNSA.ST",
+          "effect": "positive"
+        }
+      ],
       "insight": "미국 CRL과 같은 날 나온 유럽 진전으로, 마일스톤 유입이 단기 자금 부담을 일부 덜어줌.",
-      "signals": {"stage": "시판(조건부→정식 전환)", "event": "EMA 신청 검증", "deal": "마일스톤 €5M / 총 €115M", "next_catalyst": "CHMP 의견"}
+      "signals": {
+        "stage": "시판(조건부→정식 전환)",
+        "event": "EMA 신청 검증",
+        "deal": "마일스톤 €5M / 총 €115M",
+        "next_catalyst": "CHMP 의견"
+      }
     },
     {
       "category": "others",
@@ -82,9 +191,18 @@
       "importance": 2,
       "impact": "mixed",
       "horizon": "mid",
-      "tickers": [{"name": "Novo Nordisk", "market": "US", "code": "NVO", "effect": "mixed"}],
+      "tickers": [
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "mixed"
+        }
+      ],
       "insight": "글렘웨이 승인 직후에도 구조조정을 이어가는 것은 비만약 가격 경쟁 속 마진 방어 의지로 읽힘.",
-      "signals": {"indication": "비만(GLP-1)"}
+      "signals": {
+        "indication": "비만(GLP-1)"
+      }
     },
     {
       "category": "capital",
@@ -99,7 +217,10 @@
       "horizon": "mid",
       "tickers": [],
       "insight": "이중항체 비임상·초기 기업까지 IPO에 나서 미국 바이오 자금조달 창구가 열려 있다는 신호.",
-      "signals": {"stage": "1/2상", "indication": "HHT, 이중특이항체"}
+      "signals": {
+        "stage": "1/2상",
+        "indication": "HHT, 이중특이항체"
+      }
     },
     {
       "category": "risk",
@@ -112,9 +233,20 @@
       "importance": 2,
       "impact": "negative",
       "horizon": "mid",
-      "tickers": [{"name": "디앤디파마텍", "market": "KR", "code": "347850", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "디앤디파마텍",
+          "market": "KR",
+          "code": "347850",
+          "effect": "negative"
+        }
+      ],
       "insight": "경구 제형 계약 종료로 마일스톤 기대치는 줄지만, DD15 계약과 MASH 후보 DD01의 추가 L/O 여부가 밸류 회복의 변수.",
-      "signals": {"event": "기술이전 계약 해지 요구", "indication": "비만(경구 GLP-1), 삼중작용제", "deal": "해지 대상 총 5억8650만달러 / 유지 DD15 약 2,800억원"}
+      "signals": {
+        "event": "기술이전 계약 해지 요구",
+        "indication": "비만(경구 GLP-1), 삼중작용제",
+        "deal": "해지 대상 총 5억8650만달러 / 유지 DD15 약 2,800억원"
+      }
     },
     {
       "category": "licensing",
@@ -127,9 +259,21 @@
       "importance": 2,
       "impact": "negative",
       "horizon": "mid",
-      "tickers": [{"name": "리가켐바이오", "market": "KR", "code": "141080", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "negative"
+        }
+      ],
       "insight": "파트너 재무 악화로 LCB14 등 후속 개발·재매입 부담이 리가켐 재무에 전이될 수 있어 재기술이전 성사 여부가 핵심.",
-      "signals": {"stage": "1상", "indication": "HER2 ADC", "deal": "2021년 LCB14 계약 최대 10억달러(선급금+단기 마일스톤 5,000만달러)", "next_catalyst": "재기술이전 계약"}
+      "signals": {
+        "stage": "1상",
+        "indication": "HER2 ADC",
+        "deal": "2021년 LCB14 계약 최대 10억달러(선급금+단기 마일스톤 5,000만달러)",
+        "next_catalyst": "재기술이전 계약"
+      }
     },
     {
       "category": "capital",
@@ -143,13 +287,35 @@
       "impact": "mixed",
       "horizon": "short",
       "tickers": [
-        {"name": "한미사이언스", "market": "KR", "code": "008930", "effect": "mixed"},
-        {"name": "유비케어", "market": "KR", "code": "032620", "effect": "positive"},
-        {"name": "루닛", "market": "KR", "code": "328130", "effect": "positive"},
-        {"name": "폴라리스AI파마", "market": "KR", "code": "041910", "effect": "mixed"}
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930",
+          "effect": "mixed"
+        },
+        {
+          "name": "유비케어",
+          "market": "KR",
+          "code": "032620",
+          "effect": "positive"
+        },
+        {
+          "name": "루닛",
+          "market": "KR",
+          "code": "328130",
+          "effect": "positive"
+        },
+        {
+          "name": "폴라리스AI파마",
+          "market": "KR",
+          "code": "041910",
+          "effect": "mixed"
+        }
       ],
       "insight": "한미사이언스는 지배구조 이슈로 급등했으나 대규모 블록딜 물량이 대기해 단기 수급 부담. 비대면진료 시행은 디지털헬스주 이벤트.",
-      "signals": {"next_catalyst": "12/24 비대면진료 시행, 12/28 블록딜 개시"}
+      "signals": {
+        "next_catalyst": "12/24 비대면진료 시행, 12/28 블록딜 개시"
+      }
     },
     {
       "category": "others",
@@ -162,7 +328,14 @@
       "importance": 1,
       "impact": "mixed",
       "horizon": "mid",
-      "tickers": [{"name": "한미약품", "market": "KR", "code": "128940", "effect": "mixed"}],
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "mixed"
+        }
+      ],
       "insight": "R&D·사업개발 출신 대표로 L/O 기조는 이어질 전망이나, 이사회 내 이견이 지배구조 불확실성으로 남음."
     },
     {
@@ -176,9 +349,185 @@
       "importance": 1,
       "impact": "neutral",
       "horizon": "long",
-      "tickers": [{"name": "Teva", "market": "US", "code": "TEVA", "effect": "neutral"}],
+      "tickers": [
+        {
+          "name": "Teva",
+          "market": "US",
+          "code": "TEVA",
+          "effect": "neutral"
+        }
+      ],
       "insight": "빅파마의 성숙의약품 정리·신약 집중 흐름은 외부 신약 도입(L/O) 수요를 받치는 구조적 배경.",
-      "signals": {"deal": "테바 약 1억유로 / 사노피 약 30억유로"}
+      "signals": {
+        "deal": "테바 약 1억유로 / 사노피 약 30억유로"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-20T06:55+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "141080",
+        "name": "리가켐바이오",
+        "date": "2026-12-17",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000566",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000585",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800801",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000567",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000564",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-17",
+        "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800702",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "041910",
+        "name": "폴라리스AI파마",
+        "date": "2026-12-17",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000589",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "128940",
+        "name": "한미약품",
+        "date": "2026-12-17",
+        "title": "대표이사(대표집행임원)변경(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800351",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "Novo Nordisk",
+        "date": "2026-12-18",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008170/f6k_121726.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "GLOBAL:HNSA.ST": {
+        "symbol": "HNSA.ST",
+        "close": 32.86,
+        "change_pct": -1.38,
+        "currency": "SEK",
+        "date": "12/18"
+      },
+      "GLOBAL:CAMX.ST": {
+        "symbol": "CAMX.ST",
+        "close": 826.0,
+        "change_pct": 0.24,
+        "currency": "SEK",
+        "date": "12/18"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 38.49,
+        "change_pct": -4.28,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "KR:347850": {
+        "symbol": "347850.KS",
+        "close": 39650.0,
+        "change_pct": 6.16,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 67300.0,
+        "change_pct": 0.9,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 62500.0,
+        "change_pct": -0.16,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:032620": {
+        "symbol": "032620.KQ",
+        "close": 4235.0,
+        "change_pct": 4.18,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:328130": {
+        "symbol": "328130.KS",
+        "close": 19850.0,
+        "change_pct": 4.75,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:041910": {
+        "symbol": "041910.KQ",
+        "close": 4755.0,
+        "change_pct": -3.74,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 461000.0,
+        "change_pct": -0.32,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:TEVA": {
+        "symbol": "TEVA",
+        "close": 39.82,
+        "change_pct": 1.22,
+        "currency": "USD",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
