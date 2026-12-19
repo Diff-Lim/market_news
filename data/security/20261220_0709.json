@@ -3,7 +3,9 @@
   "industry": "security",
   "title": "보안 투자 브리핑",
   "emoji": "🛡️",
-  "sources": ["데일리시큐"],
+  "sources": [
+    "데일리시큐"
+  ],
   "briefing": [
     "보안기업 한컴위드 서버 침해로 개인정보 2만5,903건 유출 → 한컴위드 신뢰도·수주 악재",
     "주말(금 저녁~토) 구간이라 확인된 신규 보안 뉴스가 적은 날",
@@ -12,12 +14,33 @@
   "market_snapshot": [],
   "watchlist_notes": [],
   "events": [
-    {"date": "2026-12-22", "event": "금융위원회, 은행권 해킹 대응 점검 위해 5대 금융지주 소집", "tickers": [
-      {"name": "KB금융", "market": "KR", "code": "105560"},
-      {"name": "신한지주", "market": "KR", "code": "055550"},
-      {"name": "하나금융지주", "market": "KR", "code": "086790"},
-      {"name": "우리금융지주", "market": "KR", "code": "316140"}
-    ], "source_url": "https://www.econovill.com/news/articleView.html?idxno=761401"}
+    {
+      "date": "2026-12-22",
+      "event": "금융위원회, 은행권 해킹 대응 점검 위해 5대 금융지주 소집",
+      "tickers": [
+        {
+          "name": "KB금융",
+          "market": "KR",
+          "code": "105560"
+        },
+        {
+          "name": "신한지주",
+          "market": "KR",
+          "code": "055550"
+        },
+        {
+          "name": "하나금융지주",
+          "market": "KR",
+          "code": "086790"
+        },
+        {
+          "name": "우리금융지주",
+          "market": "KR",
+          "code": "316140"
+        }
+      ],
+      "source_url": "https://www.econovill.com/news/articleView.html?idxno=761401"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -33,9 +56,35 @@
       "importance": 2,
       "impact": "negative",
       "horizon": "short",
-      "tickers": [{"name": "한컴위드", "market": "KR", "code": "054920", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "한컴위드",
+          "market": "KR",
+          "code": "054920",
+          "effect": "negative"
+        }
+      ],
       "insight": "보안 솔루션 기업 자체가 뚫린 사례라 신뢰도 훼손과 공공·금융 수주 경쟁에서 불리할 수 있음. 개인정보위 조사·과징금 여부를 지켜볼 필요.",
-      "signals": {"event_type": "침해사고", "affected": "피해: 한컴위드(보안기업 자체 침해)", "demand_driver": "잇단 국내 유출 사고로 보안 점검 수요"}
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 한컴위드(보안기업 자체 침해)",
+        "demand_driver": "잇단 국내 유출 사고로 보안 점검 수요"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-20T07:10+09:00",
+    "filings": [],
+    "quotes": {
+      "KR:054920": {
+        "symbol": "054920.KQ",
+        "close": 7000.0,
+        "change_pct": 7.36,
+        "currency": "KRW",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
