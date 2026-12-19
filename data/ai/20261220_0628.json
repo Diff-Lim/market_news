@@ -1,0 +1,482 @@
+{
+  "published_at": "2026-12-20T06:28",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "AP",
+    "Investing.com",
+    "Reuters",
+    "TechCrunch",
+    "TheStreet",
+    "Yahoo Finance",
+    "녹색경제신문",
+    "디지털데일리",
+    "조세금융신문",
+    "파이낸셜뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "마이크론 성장 둔화 가이던스·수요 경고 → 21일 개장 때 삼성전자·SK하이닉스 부담",
+    "외국인 2주간 삼전·하닉 3.4조원 순매도 → 자사주 매입 종료 후 수급 공백 우려",
+    "나스닥 주간 +5.5%, 앤트로픽 시총 2조달러 → 21일 나스닥100 편입(코어위브 제외)",
+    "엔비디아 이사회 서한 의회 조사 확대 → 1월 3일 답변 시한까지 헤드라인 리스크",
+    "오라클 RPO 절반 가까이 오픈AI → 오픈AI 자금조달이 ORCL 최대 변수"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 종합(12/18)",
+      "value": "24,888.18 (+1.92%)",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    },
+    {
+      "label": "필라델피아 반도체지수(12/18)",
+      "value": "10,194.41 (+0.14%)",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    },
+    {
+      "label": "엔비디아(12/18)",
+      "value": "$141.22 (+2.50%)",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html"
+    },
+    {
+      "label": "앤트로픽(12/18)",
+      "value": "$155.07 (+12.78%)",
+      "source": "Swingfolio",
+      "url": "https://swingfolio.com/daily/us/2026-12-18/afternoon"
+    },
+    {
+      "label": "마이크론(12/18)",
+      "value": "$806.37 (-6.22%)",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612191726480618"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "외국인 주간 2.42조원 순매도, 목표가 23만~60만원으로 전망 극과 극",
+      "article_urls": [
+        "https://www.greened.kr/news/articleView.html?idxno=358010",
+        "https://fnnews.com/news/202612191126207944"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "마이크론 하락에 ADR -3.3%, 자사주 매입 종료 후 수급 변수",
+      "article_urls": [
+        "https://www.fnnews.com/news/202612191726480618",
+        "https://www.greened.kr/news/articleView.html?idxno=358010"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "18일 +2.50%, 이사회 서한 관련 의회 조사 확대(1/3 답변 시한)",
+      "article_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html",
+        "https://www.yahoo.com/news/politics/articles/nvidia-board-consulted-us-national-232508268.html"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "마이크론 2027년 HBM 가격·물량 확정 vs 2~3년 내 공급과잉 주장 대립",
+      "article_urls": [
+        "https://www.fnnews.com/news/202612191726480618",
+        "https://www.hankyung.com/article/2026121904797"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-21",
+      "event": "나스닥100 연례 재구성 적용(앤트로픽 편입, 코어위브 제외)",
+      "tickers": [
+        "ANT",
+        "CRWV"
+      ],
+      "source_url": "https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index"
+    },
+    {
+      "date": "2027-01-03",
+      "event": "엔비디아, 부커 상원의원 17개 질문 답변 시한",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://www.yahoo.com/news/politics/articles/nvidia-board-consulted-us-national-232508268.html"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "\"매출 366% 폭증했는데 장중 11% 폭락\"… 삼전·하이닉스 개미들에 날아온 무서운 경고",
+      "url": "https://www.fnnews.com/news/202612191726480618",
+      "source": "파이낸셜뉴스",
+      "time": "12/19 17:31",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "마이크론 FQ1 매출 636.1억달러(+366%)에도 다음 분기 가이던스 680억달러로 전분기 대비 성장률이 17.3%→6.9%로 둔화. 18일 주가 6.22% 하락(장중 -11.1%), SK하이닉스 ADR -3.3%. CEO는 수출허가·데이터센터 규제·자금조달 문제로 2027~28년 메모리 수요가 한 자릿수% 줄 수 있다고 경고(2027년 HBM 가격·물량은 확정).",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 수요 '성장 둔화' 신호가 21일 국내 개장 때 삼성전자·SK하이닉스에 반영될 수 있음. 데이터센터 자금조달이 메모리 수요 리스크로 연결된 점이 핵심.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "monetization": "마이크론 다음 분기 가이던스 680억달러(QoQ +6.9%)",
+        "competition": "메모리 3사 동반 밸류에이션 부담"
+      }
+    },
+    {
+      "category": "market",
+      "title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358010",
+      "source": "녹색경제신문",
+      "time": "12/19 10:46",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "나스닥이 한 주간 5.5% 올랐지만 외국인은 12/4~18 11거래일 연속 코스피 순매도. 12/14~18 삼성전자 2.42조원, SK하이닉스 0.98조원 순매도. 18일 코스피 5,150.48, 삼성전자 178,100원, SK하이닉스 1,225,000원. 하이닉스 자사주 매입 종료, 일본 금리인상, 국민연금 리밸런싱이 변수로 거론.",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미국 AI 랠리와 국내 AI 메모리주 수급이 엇갈리는 중. 자사주 매입이라는 하방 지지가 끝난 뒤 외국인 수급 전환 여부가 관건.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "competition": "미국 AI주 강세 vs 국내 메모리주 외국인 이탈"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"60만전자\" vs \"23만전자\"…SK하닉도 105만~380만원, 증권가 전망 '극과 극' 왜",
+      "url": "https://fnnews.com/news/202612191126207944",
+      "source": "파이낸셜뉴스",
+      "time": "12/20 05:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "삼성전자 목표가는 23만~60만원, SK하이닉스는 105만~380만원으로 증권사 전망이 크게 갈림. KB 60만원, 노무라 59만원·380만원, 맥쿼리 44만원·360만원 등 강세론과, 번스타인 23만원·160만원, JP모건 30만원·195만원, BNK 105만원(AI 데이터센터 지연 이유) 등 하향이 공존.",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "AI 데이터센터 투자 지속성에 대한 시각 차가 목표가 4배 차이로 나타남. 빅테크 CAPEX 가이던스가 방향을 가를 핵심 변수.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "capex": "하향 측은 AI 데이터센터 지연을 근거로 제시"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+]",
+      "url": "https://www.hankyung.com/article/2026121904797",
+      "source": "한국경제",
+      "time": "12/19 21:13",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "summary": "전 SK하이닉스 연구원 이주완 씨가 메모리 가격이 2027년 1분기 정점 후 1년 내 약 50%, 2년 내 약 80% 하락하고 HBM도 2~3년 내 공급과잉이 될 수 있다고 전망. 17일 종가 기준 삼성전자 179,000원, SK하이닉스 1,224,000원으로 6월 고점 대비 각각 50.6%, 58.1% 하락한 상태.",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "개인 전문가 의견으로 컨센서스는 아님. 다만 HBM 공급과잉론이 확산되면 AI 메모리주 밸류에이션 할인 요인이 될 수 있음.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "competition": "HBM 공급과잉 우려"
+      }
+    },
+    {
+      "category": "market",
+      "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209889",
+      "source": "조세금융신문",
+      "time": "12/19 10:16",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "summary": "18일 나스닥 24,888.18(+1.9%)로 주간 5.5% 상승, S&P500 주간 3.3%, 필라델피아 반도체지수 주간 11.2% 상승. 앤트로픽은 12.8% 오른 155.07달러로 시총 약 2.1조달러(세계 7위). 21일 나스닥100 편입, 코어위브 제외. 기술주 펀드에 83.9억달러 유입되며 3주 연속 유출 종료.",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "positive"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "negative"
+        }
+      ],
+      "insight": "기술주 펀드 자금이 돌아오며 AI 트레이드가 재점화. 21일 지수 편입 매수 뒤 차익실현 여부가 단기 변수.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "앤트로픽 시총이 빅테크급으로 확대"
+      }
+    },
+    {
+      "category": "market",
+      "title": "12월 18일 증시: 브로드컴, 머스크의 스페이스X 부인과 마이크론 매도세 딛고 상승",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html",
+      "source": "Yahoo Finance",
+      "time": "12/19 07:23",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "summary": "브로드컴은 장 초반 하락을 딛고 391.05달러(+0.51%)로 마감, 거래량 9,810만주로 3개월 평균의 3배 이상. 머스크의 스페이스X-브로드컴 칩 협력 보도 부인 여파. 엔비디아 141.22달러(+2.50%), 마벨 175.20달러(-0.84%). 마이크론은 사상 최대 실적에도 성장 둔화 전망에 하락.",
+      "tickers": [
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "neutral"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "Marvell",
+          "market": "US",
+          "code": "MRVL",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "쿼드러플 위칭일에 AI 연산칩(엔비디아)은 강세, 메모리는 약세로 차별화. 커스텀 ASIC 기대는 브로드컴 주가를 계속 흔드는 재료.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "GPU·ASIC 강세 vs 메모리 약세"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "엔비디아 이사회, 젠슨 황 복귀 전 미 국가안보 당국자들과 협의",
+      "url": "https://www.yahoo.com/news/politics/articles/nvidia-board-consulted-us-national-232508268.html",
+      "source": "Reuters",
+      "time": "12/19 08:27",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "summary": "엔비디아 이사회가 12월 16일자 서한에서 황 CEO 복귀 결정 전 행정부 국가안보 당국자들과 협의했다고 밝힘. 부커 상원의원은 17개 질문에 1월 3일까지 답변을 요구했고, 팀 스콧 상원 은행위원장은 CIA·법무부·재무부·국무부에 엔비디아·메가스피드 관련 기록 보존을 요청.",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "거버넌스·수출통제 조사가 의회 차원으로 확대되며 1월 초까지 헤드라인 리스크가 이어질 수 있음.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "규제 리스크가 엔비디아에 집중"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아는 왜 중요한가? AI 산업·월가·미국 경제의 기둥",
+      "url": "https://www.clickondetroit.com/news/politics/2026/12/19/why-does-nvidia-matter-its-a-pillar-of-the-ai-industry-wall-street-and-the-us-economy/",
+      "source": "AP",
+      "time": "12/19 09:29",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "summary": "AP 해설. 엔비디아 시총은 10월 고점 대비 40% 넘게 하락한 약 3.4조달러. 빅테크는 올해 데이터센터에 약 8,000억달러 투자. 에포크AI는 4~6월 출하 연산량 점유율을 엔비디아 63%, 구글 25%로 추정. JP모건자산운용은 AI 투자가 미국 GDP 성장의 약 4분의 1을 차지했다고 추산.",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "연산 점유율에서 구글(TPU)이 2위로 올라선 점은 GPU 독점 약화 신호. 빅테크 CAPEX 8,000억달러 규모가 밸류체인 수요의 기준선.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "capex": "빅테크 2026년 데이터센터 투자 약 8,000억달러",
+        "competition": "출하 연산량 엔비디아 63%·구글 25%"
+      }
+    },
+    {
+      "category": "model",
+      "title": "앤트로픽은 안전을 위해 AI 연구를 제한하는가, 경쟁자를 '무력화'하려는가?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "time": "12/20 05:05",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "summary": "앤트로픽 차기 Opus 모델은 LLM 사전학습 연구 지원을 차단(자사 내부 사용은 예외). 외부 AI 연구 역량이 Opus 5.5를 크게 넘지 않도록 하려는 취지. 팀 스위니·데이비드 색스 등은 반경쟁적이라고 비판했고, 앤트로픽은 학습·출시 전 60~90일 대기 기간을 두는 법안을 지지한다고 밝힘.",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "모델 사용 제한이 기업 고객 이탈·반독점 논란으로 번질지, 경쟁사 대비 기술 격차 유지로 작용할지가 앤트로픽 밸류에이션 변수.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "경쟁 AI 연구소의 Claude 활용 제한, 반경쟁 비판"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "크레이머의 오픈AI 경고, 오라클 투자자에게 보내는 신호",
+      "url": "https://www.thestreet.com/investing/stocks/cramers-openai-warning-sends-a-signal-to-oracle-stock-investors",
+      "source": "TheStreet",
+      "time": "12/20 05:07",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "summary": "짐 크레이머가 16일 CNBC에서 \"오픈AI는 야후일 수도\"라고 발언. 오라클 잔여이행의무(RPO) 6,380억달러 중 오픈AI 비중이 약 3,000억달러로 추정(TIKR). 오라클 17일 종가 120.01달러로 고점(250.25달러) 대비 약 52% 하락, 분기 FCF -244억달러, OCI 매출 100억달러(+146%).",
+      "tickers": [
+        {
+          "name": "Oracle",
+          "market": "US",
+          "code": "ORCL",
+          "effect": "negative"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "오라클 수주잔고의 절반 가까이가 오픈AI 한 곳에 몰려 있어, 오픈AI 자금조달 상황이 오라클 주가의 최대 변수.",
+      "signals": {
+        "value_chain": "클라우드",
+        "monetization": "오라클 RPO 6,380억달러, OCI 매출 +146%",
+        "competition": "오픈AI 의존도 리스크"
+      }
+    },
+    {
+      "category": "others",
+      "title": "[2026 포털 10대 뉴스] 검색·톡 넘어 'AI 에이전트로'…네이버·카카오 체질 재편",
+      "url": "https://kr.investing.com/news/stock-market-news/article-2214827",
+      "source": "Investing.com",
+      "time": "12/19 06:43",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "summary": "네이버는 엔비디아(약 1.34조원 지분)·브룩필드(SPV 최대 90억달러)와 AI 팩토리를 추진해 2027년 상반기 55MW, 2028년 200MW 목표. 카카오는 2027년 3월 '카카오 AI'와 '카카오 X'로 분할 예정이며, TPG가 약 1.5조원 규모 중재를 청구한 상태.",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "positive"
+        },
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "네이버는 인프라(AI 팩토리)까지 확장, 카카오는 분할·중재 이슈가 2027년 상반기 주가 변수.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "capex": "네이버 AI 팩토리 2028년 200MW 목표"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[AI 클로즈업] G20, AI 안전 규칙은 각국에… 2028년 의장국 한국의 과제는",
+      "url": "https://ddaily.co.kr/page/view/2026121912114120142",
+      "source": "디지털데일리",
+      "time": "12/19 16:53",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "summary": "G20 도럴 선언(12/15)은 AI 규제를 각국 자율에 맡김. 과기정통부 연구반은 고성능 AI 개발사에 안전·사고보고 의무, 의료·대출·채용 분야 이용사업자에 고지·사람의 감독 의무를 제안. AI 기본법은 1월 22일 시행됐고 과태료 유예 종료 시점은 미정, 2027년 상반기 공청회·법안 추진.",
+      "tickers": [],
+      "insight": "과태료 유예 종료 시점과 고성능 AI 의무 범위가 국내 AI 서비스 기업의 규제 비용을 좌우.",
+      "signals": {
+        "value_chain": "모델"
+      }
+    }
+  ]
+}
