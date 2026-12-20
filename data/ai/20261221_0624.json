@@ -1,0 +1,604 @@
+{
+  "published_at": "2026-12-21T06:24",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "24/7 Wall St.",
+    "Axios",
+    "Benzinga",
+    "Edaily",
+    "Israel Hayom",
+    "TechCrunch",
+    "이데일리",
+    "전자신문",
+    "지디넷코리아",
+    "한국경제"
+  ],
+  "briefing": [
+    "美 상원 반도체 수출통제 3법 통과·21일 하원 표결 → 엔비디아·AMD 중국 매출 제약 우려",
+    "앤트로픽 21일 나스닥100 편입, JP모건 190억달러 매수 추정 → ANT 수급 호재·코어웨이브 편출",
+    "엔비디아·머스크, 앤트로픽 연구 차단 공개 비판 → 지수 편입 직전 평판 리스크",
+    "美 싱크탱크 'HBM 승인 구매자만 판매' 제안 → 삼성전자·SK하이닉스 장기 규제 변수",
+    "외국인 코스피 11일 12조 순매도, 강도는 4일째 축소 → 하이닉스·삼성 수급 바닥 확인 구간"
+  ],
+  "market_snapshot": [
+    {
+      "label": "엔비디아(12/18)",
+      "value": "$141.22 (+2.50%)",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/20/the-5-biggest-risks-nvidia-faces-over-the-next-5-years/"
+    },
+    {
+      "label": "앤트로픽(12/18)",
+      "value": "$155.07 (+12.78%)",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/"
+    },
+    {
+      "label": "TSMC ADR(12/18)",
+      "value": "$355.06",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/20/trump-calls-tsmcs-taiwan-chips-made-in-china/"
+    },
+    {
+      "label": "코스피(12/18)",
+      "value": "5,150.48 (+1.70%)",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261220000108"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "美 싱크탱크 HBM 판매 승인제 제안, 외국인 3.98조 순매도, One UI 멀티 에이전트 허브화",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026122013181",
+        "https://www.hankyung.com/article/2026122006317",
+        "https://en.edaily.co.kr/news/eda202612205096/"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "외국인 11거래일 4.71조 순매도(매도 강도 축소 중), HBM 판매 승인제 제안",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026122006317",
+        "https://www.hankyung.com/article/2026122013181"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "상원 수출통제 법안 통과, BIS 우회수출 43곳 제재, 앤트로픽과 공개 마찰",
+      "article_urls": [
+        "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01951606645680488",
+        "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "CTS, HBM을 미 정부 승인 구매자에게만 판매하고 TC본더도 통제하자고 제안",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026122013181"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-21",
+      "event": "앤트로픽 나스닥100 편입(코어웨이브·마이크로칩 등 편출)",
+      "tickers": [
+        "ANT",
+        "CRWV",
+        "MCHP"
+      ],
+      "source_url": "https://stockcircle.com/feed/what-to-watch-in-christmas-week-anthropic-joins-the-nasdaq-100-monday-and-8bc8e683"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "美 하원, 상원 통과 반도체 수출통제 법안 표결 예정(현지 오후 4시경)",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "source_url": "https://startupfortune.com/senate-passes-ai-overwatch-chip-security-and-match-acts-before-monday-house-vote"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "BIS 거래제한 명단(47곳) 관보 게재",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01951606645680488"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "美 11월 PCE·3분기 GDP 확정치·내구재 주문",
+      "tickers": [],
+      "source_url": "https://stockcircle.com/feed/what-to-watch-in-christmas-week-anthropic-joins-the-nasdaq-100-monday-and-8bc8e683"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "삼성전자 DS부문 글로벌전략회의",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://zdnet.co.kr/view/?no=20261220122833"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "美 증시 조기 폐장(오후 1시), 25일 휴장",
+      "tickers": [],
+      "source_url": "https://stockcircle.com/feed/what-to-watch-in-christmas-week-anthropic-joins-the-nasdaq-100-monday-and-8bc8e683"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "앤트로픽 1차 보호예수 해제",
+      "tickers": [
+        "ANT"
+      ],
+      "source_url": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "CES 2027 개막(~1/9, 라스베이거스)",
+      "tickers": [
+        "NVDA",
+        "005930"
+      ],
+      "source_url": "https://www.nvidia.com/en-us/events/ces/"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "美 상원, 새 반도체 수출통제 법안 만장일치 통과",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "미 상원이 AI Overwatch Act·Chip Security Act·MATCH Act를 묶은 S.6088을 만장일치 통과. 최고 성능 AI칩과 반도체 장비의 중국·이란 등 적대국 판매를 막고 첨단칩 위치 추적을 의무화. 하원은 21일(현지) 표결 가능성.",
+      "source": "TechCrunch",
+      "time": "12/21 06:05",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        }
+      ],
+      "insight": "하원 통과 시 엔비디아·AMD의 중국 매출 여지가 법으로 봉쇄되고 칩 위치추적 비용이 생김. 21일 하원 표결이 단기 변수.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "미국 칩 업체 중국 매출 제약, 화웨이 등 중국 자국산 반사이익"
+      }
+    },
+    {
+      "category": "market",
+      "title": "JP모건 \"앤트로픽 나스닥100 편입에 190억달러 인덱스 매수 수요\"",
+      "url": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/",
+      "summary": "JP모건은 21일(월) 나스닥100 편입에 따른 ANT 매수 수요를 약 190억달러(1.53억주), 지수 비중 2.4%로 추정. ANT는 18일 155.07달러(+12.78%)로 사상 최고, 공모가 83달러 대비 86.8%↑. 45명 애널리스트 평균 목표가 148.57달러. 1/5·1/19·2/2 보호예수 해제(총 약 13억주).",
+      "source": "24/7 Wall St.",
+      "time": "12/21 00:23",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "편입일 패시브 매수는 수급 호재지만 주가가 평균 목표가를 넘었고 1월부터 대규모 보호예수가 풀려 변동성 확대 구간.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "편입으로 코어웨이브 등은 나스닥100에서 제외"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "앤트로픽의 클로드 연구 차단, 젠슨 황·머스크 반발 불러",
+      "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+      "summary": "엔비디아 공식 X 계정이 앤트로픽의 외부 LLM 사전학습 연구 지원 제한에 '연구 제한은 혼란스럽다'며 젠슨 황 오픈소스 발언 영상을 게시(8시간 130만 회 이상), 머스크도 동조. 허깅페이스 CEO 등도 비판, 개발자들은 'MIT + NO CLAUDE' 라이선스로 대응.",
+      "source": "Axios",
+      "time": "12/21 00:39",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "최대 투자자·공급사인 엔비디아와의 공개 마찰은 지수 편입 직전 앤트로픽 평판 리스크. 오픈웨이트 진영 결집 여부가 경쟁구도 변수.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "폐쇄형(앤트로픽) vs 오픈웨이트(엔비디아·미스트랄·xAI) 진영 갈등"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "트럼프, TSMC 대만산 칩을 '메이드 인 차이나'라 불러",
+      "url": "https://247wallst.com/investing/2026/12/20/trump-calls-tsmcs-taiwan-chips-made-in-china/",
+      "summary": "트럼프 대통령이 이재명 대통령과의 마러라고 회동에서 대만산 칩을 '중국산'이라고 언급. 대만 외교부는 '잘못된 서사'라고 반박했고 미 당국자는 수출정책 변화가 없다고 밝힘. TSM은 18일 355.06달러. TSMC 12월 매출 1/8, 4분기 실적 1/14 예정.",
+      "source": "24/7 Wall St.",
+      "time": "12/20 23:37",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "정책 변화는 없다는 해명에도 대만산 칩 관세·규제 확대 우려를 자극할 수 있는 발언. 1월 TSMC 실적이 AI 수요 확인 이벤트.",
+      "signals": {
+        "value_chain": "GPU/가속기 생산(파운드리)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "6000조원 증발한 美증시…AI株 저가매수 기회냐, 거품 붕괴 신호냐",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01974566645680488",
+      "summary": "S&P500 시가총액은 10/6 고점 이후 4.5조달러 이상 감소, 엔비디아는 고점 대비 40% 넘게 하락. 빅테크 4사의 올해 설비투자 계획은 7630억달러, 내년은 1조달러 이상. 지난달 상장한 앤트로픽 시총 2.1조달러, 오픈AI는 내년 상장 추진 보도.",
+      "source": "이데일리",
+      "time": "12/20 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "CAPEX는 내년에도 1조달러대로 늘지만 주가는 이미 큰 폭 조정. 투자 지속과 회수 의구심이 맞서는 국면.",
+      "signals": {
+        "capex": "빅테크 4사 올해 7630억달러 → 내년 1조달러 이상",
+        "value_chain": "클라우드·GPU 전반"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美, AI칩 빼돌린 43곳 제재…대만·일본에 한국 기업도 포함",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01951606645680488",
+      "summary": "미 상무부 BIS가 18일(현지) 12개국 47곳을 거래제한 명단에 추가, 43곳은 AI칩·서버 우회 공급 혐의. 22일 관보 게재, 이미 출하 중인 물량은 2027년 1/19까지 선적 허용. 한국 업체 마인드SJ는 중국 초지능 연구 지원 위험으로 별도 19곳 그룹에 포함.",
+      "source": "이데일리",
+      "time": "12/20 20:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "우회 수출 단속이 아시아 유통·서버 업체로 확대. 국내 상장사 직접 연루는 확인되지 않았으나 AI 서버 유통 경로 점검 강화 신호.",
+      "signals": {
+        "value_chain": "GPU/가속기 · 서버"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "'내 삼전닉스 어쩌나'…중국 잡겠다며 美서 나온 초강수",
+      "url": "https://www.hankyung.com/article/2026122013181",
+      "summary": "전 NSC 관료 사이프 칸이 이끄는 미 싱크탱크 CTS가 삼성전자·SK하이닉스·마이크론이 미 정부 승인 구매자에게만 HBM을 팔도록 하자고 제안. HBM 탑재 패키지와 TC본더도 추가 통제 후보로 거론. 정책 제안 단계로 확정된 규제는 아님.",
+      "source": "한국경제",
+      "time": "12/20 18:19",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "채택되면 HBM 판매처가 미 정부 승인에 묶여 중국향 수요가 막힘. 아직 싱크탱크 제안이라 입법·행정 반영 여부 추적 필요.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "competition": "마이크론 포함 3사 동일 적용"
+      }
+    },
+    {
+      "category": "market",
+      "title": "미련 없이 12조 던진 외국인…'고맙다 개미들, 잘 먹고 갑니다'",
+      "url": "https://www.hankyung.com/article/2026122006317",
+      "summary": "외국인은 12/4~12/18 코스피에서 11거래일 연속 약 12.1조원 순매도, 이 중 SK하이닉스(4.707조원)·삼성전자(3.983조원)가 약 72%. 일별 순매도 규모는 2.8조→8090억→4030억→2680억원으로 4일째 축소. AI 투자 수익성 의구심·메모리 사이클·엔비디아 칩 밀수 의혹이 원인으로 거론.",
+      "source": "한국경제",
+      "time": "12/20 07:39",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "AI 반도체 대형주 매도는 이어지지만 강도가 4일째 줄어 수급 바닥 신호를 확인할 구간. 증권가는 1분기 실적 부진, 2분기 회복 가능성 제시.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"무조건적 AI 투자 시대 끝…韓, 종목 선별적 접근 필요\"",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01394006645680488",
+      "summary": "맥쿼리는 7월 이후 한국 기업 이익 전망은 25% 올랐지만 주주총수익률은 38% 하락했다고 분석. 삼성전자·SK하이닉스의 2년 선행 PER은 약 2.0배로 역사적 저점(5.2배)보다 낮아, 저점에 맞추려면 EPS가 약 62% 줄어야 한다고 제시.",
+      "source": "이데일리",
+      "time": "12/20 10:54",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "밸류에이션은 이익 급감을 상당 부분 반영했다는 시각. 다만 '선별 접근' 권고처럼 AI 테마 일괄 상승은 기대하기 어렵다는 의미.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "\"우리도 한국처럼\"…해외서 호평받는 '모두의 AI'",
+      "url": "https://zdnet.co.kr/view/?no=20261220034315",
+      "summary": "과기정통부가 15일 SK텔레콤·카카오·KT 3개 컨소시엄과 출시한 국민 무료 AI '모두의 AI'에 해외 전문가 호평. 첫 사흘 하루 평균 증명서 발급 15,032건, KTX 예매 2,659건. 배경훈 부총리는 로이터에 중동 중심 수출 관심, 중앙아시아와 협의 중이라고 밝힘. 장애·오답 지적도.",
+      "source": "지디넷코리아",
+      "time": "12/20 08:32",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "positive"
+        },
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "positive"
+        },
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "positive"
+        }
+      ],
+      "insight": "소버린 AI 해외 수출이 현실화하면 참여 통신사·플랫폼의 B2G 매출원. 현재는 관심 단계로 계약 규모는 미확인.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "monetization": "정부 지원 무료 서비스, 중동·중앙아 수출 협의"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[에이전틱 AI 커넥트] 상품 검색부터 결제까지 AI가…내년 55억원 규모 커머스 실증 추진",
+      "url": "https://www.etnews.com/20261220000034",
+      "summary": "정부가 내년 AI 에이전트 실증을 여행에서 커머스·결제로 넓히고 약 55억원을 공모. 카카오 에이전트 마켓 '비마이에이전트' 에이전트를 오픈AI 코덱스·클로드 코드 등 외부 도구에서 쓰게 하고 모두의 AI와 연계. IITP는 장기추론 7개(약 90억원)·AI 안전 5개(약 73억원) 과제 착수.",
+      "source": "전자신문",
+      "time": "12/20 12:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "positive"
+        }
+      ],
+      "insight": "정부 예산 규모는 작지만 카카오 에이전트 마켓이 공공 인프라와 연결되는 점이 생태계 선점 측면에서 의미.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "카카오 에이전트 마켓 공공 연계"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "단일 표준 없는 AI 에이전트 결제…美 빅테크 '생태계 묶기' 가속",
+      "url": "https://zdnet.co.kr/view/?no=20261220090353",
+      "summary": "AI 에이전트 결제 표준이 메타·시에라 'Poppy', 구글 AP2/UCP, 오픈AI·스트라이프 ACP, 비자·마스터카드 KYA, x402로 경쟁 중. 시에라는 17일 카카오뱅크·BC카드·LG유플러스·대한항공 등 국내 약 20곳을 Poppy 디자인 파트너로 확보. 카카오뱅크는 표준 논의 참여일 뿐 금융서비스 개방은 아니라고 선 그음.",
+      "source": "지디넷코리아",
+      "time": "12/20 09:26",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "카카오뱅크",
+          "market": "KR",
+          "code": "323410",
+          "effect": "neutral"
+        },
+        {
+          "name": "LG유플러스",
+          "market": "KR",
+          "code": "032640",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "에이전트 커머스의 결제 표준 주도권 싸움 초기 단계. 국내 금융·통신사는 참여만 했을 뿐 수익화는 아직 먼 이야기.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "메타·구글·오픈AI·카드사 간 결제 표준 경쟁"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "챗GPT·제미나이와 나란히…삼성 One UI에 'Pickle' 탑재",
+      "url": "https://en.edaily.co.kr/news/eda202612205096/",
+      "summary": "15일 배포된 One UI 9.5 베타3의 에이전트 AI 앱 목록이 7개에서 20개로 늘었고 국내 스타트업 Pickle과 SKT 에이닷이 포함. 삼성은 갤럭시 S27용 에이전트 상태표시줄 알림 기능을 개발 중. Pickle 일간 이용자는 약 30만(11/17)에서 150만 이상(12/15)으로 증가.",
+      "source": "Edaily",
+      "time": "12/20 12:54",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "positive"
+        }
+      ],
+      "insight": "갤럭시가 여러 에이전트를 품는 개방형 허브 전략을 택하면서 국내 에이전트 앱에 유통 채널이 열림.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "삼성 단말이 멀티 에이전트 허브화"
+      }
+    },
+    {
+      "category": "market",
+      "title": "테슬라·브로드컴·팔란티어: 애널리스트가 꼽은 2027년 성장 테크주",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64327096/tesla-broadcom-palantir-the-2027-tech-bets-analysts-expect-to-scale",
+      "summary": "BofA는 2027년 반도체 톱픽으로 브로드컴·마벨·코히런트·마이크론·시놉시스를 제시하면서도 반도체주가 2027년 초 바닥 전 10~15% 더 하락할 수 있다고 경고. UBS는 AI 수익화 수혜로 스페이스X·팔란티어, 인프라로 아리스타·브로드컴을 꼽음. 포레스터는 2027년 세계 IT지출 6.1조달러, AI가 기업 IT지출의 20%로 전망.",
+      "source": "Benzinga",
+      "time": "12/21 00:54",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "positive"
+        },
+        {
+          "name": "Palantir",
+          "market": "US",
+          "code": "PLTR",
+          "effect": "positive"
+        },
+        {
+          "name": "Arista Networks",
+          "market": "US",
+          "code": "ANET",
+          "effect": "positive"
+        },
+        {
+          "name": "Marvell",
+          "market": "US",
+          "code": "MRVL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "증권사 관심이 GPU 단일 축에서 커스텀칩·네트워크·AI 소프트웨어 수익화로 분산되는 흐름. 단기 추가 조정 가능성도 함께 제시됨.",
+      "signals": {
+        "value_chain": "서버/네트워크 · 앱/SaaS",
+        "monetization": "AI가 2027년 기업 IT지출의 20%(포레스터)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "젠슨 황과 트럼프의 유착, 정치적 부담으로",
+      "url": "https://www.israelhayom.com/2026/12/20/jensen-huang-trump-inner-circle-liability/",
+      "summary": "워싱턴포스트 보도 인용. 루비오 국무장관이 3월 젠슨 황과 중국 정보기관 연계 의심 인물의 관계를 다룬 기밀 메모를 돌렸으나 트럼프가 무시했다는 내용. 황은 마러라고 G20 만찬에 초청됐지만 캘리포니아에 머물러 관계 냉각 신호로 해석.",
+      "source": "Israel Hayom",
+      "time": "12/20 13:42",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "CEO 관련 의혹이 상원 수출통제 법안 통과 배경과 맞물려 엔비디아의 대정부 리스크를 키우는 요인.",
+      "signals": {
+        "value_chain": "GPU/가속기"
+      }
+    }
+  ]
+}
