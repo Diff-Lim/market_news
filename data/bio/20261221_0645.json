@@ -1,0 +1,466 @@
+{
+  "published_at": "2026-12-21T06:45",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "Yahoo Finance(The Hill)",
+    "데일리안",
+    "데일리팜",
+    "데일리한국",
+    "서울경제",
+    "이데일리",
+    "한국경제",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "비대면 처방제한 고시화(12/24) → GLP-1 비만약 비대면 처방 금지, 한미 '에페' 채널 제약",
+    "2026 기술수출 22.2조·선급금 81%↑ → 알테오젠·한미약품 L/O 모멘텀 재확인",
+    "JPM(1/11~14) 앞두고 삼바·셀트리온·SK바이오팜 발표 → 연초 이벤트 수급 주목",
+    "솔브레인 나우IB 추가 출자 → 한미사이언스 3월 주총 표대결 변동성",
+    "미 상원 PBM 개혁 포함 헬스 패키지 통과 → CVS·CI·UNH 부담, 이번 주 MLYS·GILD PDUFA"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 바이오텍지수(NBI) 12/18",
+      "value": "7,491.24 (−0.37%)",
+      "source": "Nasdaq Global Indexes",
+      "url": "https://indexes.nasdaqomx.com/Index/History/NBI"
+    },
+    {
+      "label": "XBI 12/18 종가",
+      "value": "$158.43 (주간 +1.34%)",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/309250526"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-22",
+      "event": "미네랄리스 lorundrostat(고혈압) PDUFA",
+      "tickers": [
+        {
+          "name": "Mineralys Therapeutics",
+          "market": "US",
+          "code": "MLYS"
+        }
+      ],
+      "source_url": "https://www.barchart.com/story/news/649648/mineralys-therapeutics-announces-fda-acceptance-of-nda-for-lorundrostat-for-treatment-of-adults-with-hypertension-and-topline-explore-osa-trial-results"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "길리어드 anito-cel(BCMA CAR-T, 다발골수종) PDUFA",
+      "tickers": [
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD"
+        }
+      ],
+      "source_url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "비대면진료 제도화 및 처방제한 고시 시행",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940"
+        }
+      ],
+      "source_url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81875"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "비아트리스 MR-107A-02(속효성 멜록시캄) PDUFA",
+      "tickers": [
+        {
+          "name": "Viatris",
+          "market": "US",
+          "code": "VTRS"
+        }
+      ],
+      "source_url": "https://www.pdufa.bio/"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "코젠트 bezuclastinib(비진행성 전신 비만세포증) PDUFA — REMS 요청으로 연장 예상",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT"
+        }
+      ],
+      "source_url": "https://www.biospace.com/fda/cogent-braces-for-fda-delay-after-surprise-rems-request-for-rare-disease-drug"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "licensing",
+      "title": "K바이오 기술수출 22조 시대…알테오젠·한미약품 쌍끌이",
+      "url": "https://dailypharm.com/user/news/345874",
+      "summary": "2026년 국내 기술수출은 15건, 총 22조2198억원으로 전년(21건, 19조6363억원) 대비 13.2% 증가. 알테오젠 4건 6조2259억원, 한미약품 5조7213억원. 선급금 공개 8건 합계 6680억원(81.4%↑), 최대는 한미-제넨텍 2629억원.",
+      "source": "데일리팜",
+      "time": "12/21 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        },
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "positive"
+        },
+        {
+          "name": "GC녹십자",
+          "market": "KR",
+          "code": "006280",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "건수는 줄었지만 총액·선급금이 늘어 계약 질이 개선된 흐름. 다만 총액 대부분은 마일스톤이라 실제 유입은 선급금 기준으로 봐야 함.",
+      "signals": {
+        "deal": "2026년 총 22.2조원 / 공개 선급금 합계 6680억원",
+        "indication": "SC 제형 전환(알테오젠), 비만·대사(한미)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "여드름약·트라마돌 초진 금지…비대면 처방제한 확정",
+      "url": "https://dailypharm.com/user/news/345931",
+      "summary": "복지부가 20일 비대면진료 처방제한 의약품을 확정, 24일 시행. 비만치료제는 행정지도에서 고시로 격상돼 법적 구속력이 생기며 마운자로·위고비·삭센다·에페 등 GLP-1 주사제 4종은 용량과 관계없이 비대면 처방 금지. 경구 이소트레티노인·트라마돌은 초진 처방 금지 신규 추가.",
+      "source": "데일리팜",
+      "time": "12/21 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "negative"
+        }
+      ],
+      "insight": "국내 GLP-1 비만약 처방은 대면진료 경로로만 열려 비대면 플랫폼을 통한 판매 확대 여지가 제한됨. 한미 '에페' 출시 초기 처방 채널에 영향.",
+      "signals": {
+        "indication": "비만(GLP-1) 주사제",
+        "event": "비대면 처방 금지 고시화",
+        "next_catalyst": "12/24 시행"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "비대면진료 6년만에 제도화…재진 처방 제한 풀고 초진은 7일",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81875",
+      "summary": "개정 의료법에 따라 24일부터 비대면진료가 제도화. 재진 환자는 처방일수 제한이 없고 초진은 원칙적으로 7일 이내, 의사 1인당 진료 건수 상한은 폐지. 시범사업 기간 약 276만명이 730만건 이용. 6개월 계도기간 운영.",
+      "source": "히트뉴스",
+      "time": "12/20 12:13",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "재진 처방일수 제한 해제와 건수 상한 폐지는 비대면진료·약 배송 관련 사업자에 우호적. 상장사 실적 영향은 수가·플랫폼 수익모델 확인이 필요.",
+      "signals": {
+        "event": "비대면진료 법제화",
+        "next_catalyst": "12/24 시행, 6개월 계도기간"
+      }
+    },
+    {
+      "category": "market",
+      "title": "기술수출 22조 성과 이어가나…연초 JP모건 향하는 K제약사",
+      "url": "https://www.dailian.co.kr/news/view/1729278/",
+      "summary": "2027년 1월 11~14일 JPM 헬스케어 컨퍼런스에 삼성바이오로직스·셀트리온이 메인트랙 발표. 한미약품·롯데바이오로직스·SK바이오팜도 참석. SK바이오팜은 이달 도입한 뇌전증 후보 '오팔칼림'을 소개할 예정이며 FDA 부분 임상보류 해소 과제가 남아 있음.",
+      "source": "데일리안",
+      "time": "12/20 08:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "positive"
+        },
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        },
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "JPM은 연초 제약바이오 수급을 좌우하는 이벤트. SK바이오팜은 신규 파이프라인 기대와 부분 임상보류 리스크가 함께 반영될 수 있음.",
+      "signals": {
+        "event": "JPM 헬스케어 컨퍼런스 발표",
+        "next_catalyst": "2027-01-11~14 JPM"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "솔브레인, 나우IB에 출자…한미사이언스 지분 인수하나",
+      "url": "https://m.sedaily.com/article/20128904",
+      "summary": "솔브레인홀딩스가 나우IB 22호 펀드에 약 803억원 추가 출자(2분기 840억원 이어). 이 펀드는 송영숙·임주현 모녀 측 우군으로 거론. 신동국·한양정밀 37.37% vs 모녀 측 우군 약 32%, 국민연금 6.5%로 2027년 3월 주총 표대결 가능성 부각.",
+      "source": "서울경제",
+      "time": "12/20 17:23",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930",
+          "effect": "mixed"
+        },
+        {
+          "name": "솔브레인홀딩스",
+          "market": "KR",
+          "code": "036830",
+          "effect": "neutral"
+        },
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "경영권 분쟁 재점화로 한미사이언스는 지분 확보 경쟁에 따른 단기 변동성이 커질 수 있음. 3월 주총 전 지분 변동 공시가 촉매.",
+      "signals": {
+        "next_catalyst": "2027년 3월 한미사이언스 정기주총"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "펩트론, 아이티켐 수주에 11%↑…알지노믹스, 상장 1년 만에 CB 발행하나[바이오 맥짚기]",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01167686645680488",
+      "summary": "펩트론은 아이티켐의 SK바이오텍 대상 80억원 CMO 계약 공시 후 11.61% 오른 8만7500원. 알지노믹스는 CB 발행을 검토 중이며 회사는 규모·구조 미확정이라 밝힘(시장은 500억원 거론), 현금성 자산 386억원. 주가 변동은 18일 기준.",
+      "source": "이데일리",
+      "time": "12/20 08:26",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "펩트론",
+          "market": "KR",
+          "code": "087010",
+          "effect": "positive"
+        },
+        {
+          "name": "아이티켐",
+          "market": "KR",
+          "code": "309710",
+          "effect": "positive"
+        },
+        {
+          "name": "알지노믹스",
+          "market": "KR",
+          "code": "476830",
+          "effect": "negative"
+        }
+      ],
+      "insight": "펩트론은 릴리 기술평가 종료 후 본계약 미공시 상태라 기대감 위주 상승. 알지노믹스 CB 확정 시 희석 부담 점검 필요.",
+      "signals": {
+        "deal": "아이티켐-SK바이오텍 CMO 80억원"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "약값 10억 부담 확 낮춘다…'생체 내 CAR-T' 개발 열풍",
+      "url": "https://www.hankyung.com/article/2026122012581",
+      "summary": "체외 제조 없이 체내에서 CAR-T를 만드는 in vivo CAR-T 개발이 확산. 국내에선 큐로셀·HLB이노베이션(렌티바이러스), 엠브릭스·GC녹십자·앱클론·이진(mRNA/LNP)이 개발 중. 엠브릭스는 내년 1분기 후보물질 선정 계획.",
+      "source": "한국경제",
+      "time": "12/20 17:59",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "큐로셀",
+          "market": "KR",
+          "code": "372320",
+          "effect": "positive"
+        },
+        {
+          "name": "HLB이노베이션",
+          "market": "KR",
+          "code": "024850",
+          "effect": "positive"
+        },
+        {
+          "name": "GC녹십자",
+          "market": "KR",
+          "code": "006280",
+          "effect": "neutral"
+        },
+        {
+          "name": "앱클론",
+          "market": "KR",
+          "code": "174900",
+          "effect": "positive"
+        }
+      ],
+      "insight": "고가 CAR-T 제조비용을 낮출 차세대 모달리티로 테마 형성 가능. 국내 기업은 대부분 전임상 단계라 데이터 확인 전까지는 장기 관점.",
+      "signals": {
+        "stage": "전임상",
+        "indication": "in vivo CAR-T(렌티바이러스, mRNA/LNP)"
+      }
+    },
+    {
+      "category": "others",
+      "title": "'영업통' 대신 'R&D 수장'…제약사 CEO 인선 공식 바뀌었다",
+      "url": "https://www.hankooki.com/news/articleView.html?idxno=351209",
+      "summary": "한미약품은 17일 최인영 단독대표, HK이노엔은 7일 송근석 대표, 유한양행은 11월 25일 김열홍·강대식 공동 부사장 선임. 세 회사의 2026년 1~9월 연구개발비 합계 4314억원으로 10.7% 증가.",
+      "source": "데일리한국",
+      "time": "12/20 10:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "neutral"
+        },
+        {
+          "name": "HK이노엔",
+          "market": "KR",
+          "code": "195940",
+          "effect": "neutral"
+        },
+        {
+          "name": "유한양행",
+          "market": "KR",
+          "code": "000100",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "R&D 출신 CEO 전면 배치는 신약·기술이전 중심 전략 강화 신호. 단기 실적보다 파이프라인 가치 평가 비중이 커지는 흐름."
+    },
+    {
+      "category": "policy",
+      "title": "당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나",
+      "url": "https://dailypharm.com/user/news/345923",
+      "summary": "당뇨병 급여기준은 여전히 메트포르민 1차 사용이 원칙. 대한당뇨병학회는 동반질환자에 SGLT-2·GLP-1 우선 사용과 심평원 심사 단축을 요구. 개정 급여기준안은 재정영향 분석으로 약 1년째 지연, 100여개 제약사·약 2000품목 영향.",
+      "source": "데일리팜",
+      "time": "12/21 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "급여기준이 바뀌면 SGLT-2·GLP-1 계열 처방 확대 여지가 생기지만 시점이 불확실해 아직 실적 변수로 보기 어려움.",
+      "signals": {
+        "indication": "제2형 당뇨(SGLT-2, GLP-1)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "비만치료제, 더 강하게 빼거나, 가지 않은 길로[클릭, 글로벌 제약·바이오]",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02033606645680488",
+      "summary": "노보 카그리세마는 17일(미국시간) FDA 승인, REDEFINE 1에서 68주 22.7% 체중 감소. 릴리 레타트루타이드는 최고용량 18개월 25%로 젭바운드 20% 대비 우위. 아스트라제네카는 리듬을 주당 128달러+CVR 14달러, 최대 112억달러에 인수(프리미엄 48%).",
+      "source": "이데일리",
+      "time": "12/20 23:56",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        },
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "mixed"
+        },
+        {
+          "name": "AstraZeneca",
+          "market": "GLOBAL",
+          "code": "AZN",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "비만 시장이 '더 큰 감량'(레타트루타이드)과 '다른 기전'(아밀린 병용, 희귀 비만)으로 분화. 차세대 경쟁 구도에서 릴리 우위가 이어지는지가 관건.",
+      "signals": {
+        "indication": "비만(GLP-1, 아밀린 병용, MC4R)",
+        "stage": "허가(카그리세마)/3상(레타트루타이드)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 상원, 초당적 헬스케어 패키지 통과",
+      "url": "https://www.yahoo.com/news/politics/articles/senate-passes-bipartisan-health-care-081938822.html",
+      "summary": "미 상원이 20일 새벽 하원 통과안을 그대로 음성표결로 가결, 트럼프 대통령 서명만 남음. 패키지에는 PBM(약제급여관리업체) 지급 구조 개혁이 포함됨.",
+      "source": "Yahoo Finance(The Hill)",
+      "time": "12/20 17:19",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CVS Health",
+          "market": "US",
+          "code": "CVS",
+          "effect": "negative"
+        },
+        {
+          "name": "Cigna",
+          "market": "US",
+          "code": "CI",
+          "effect": "negative"
+        },
+        {
+          "name": "UnitedHealth",
+          "market": "US",
+          "code": "UNH",
+          "effect": "negative"
+        }
+      ],
+      "insight": "PBM 개혁 법제화는 PBM을 보유한 CVS·시그나·유나이티드헬스의 수익 구조에 부담 요인. 세부 조항과 시행 시점 확인이 필요.",
+      "signals": {
+        "event": "상원 통과, 대통령 서명 대기"
+      }
+    }
+  ]
+}
