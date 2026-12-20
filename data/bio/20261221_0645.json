@@ -462,5 +462,249 @@
         "event": "상원 통과, 대통령 서명 대기"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-21T06:46+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-18",
+        "title": "특수관계인과의보험거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000375",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-18",
+        "title": "특수관계인과의보험거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000373",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-18",
+        "title": "특수관계인과의보험거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000371",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-18",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000320",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-18",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000316",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "372320",
+        "name": "큐로셀",
+        "date": "2026-12-18",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000429",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "024850",
+        "name": "HLB이노베이션",
+        "date": "2026-12-18",
+        "title": "전환가액의조정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900651",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "024850",
+        "name": "HLB이노베이션",
+        "date": "2026-12-18",
+        "title": "전환가액의조정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900637",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "Novo Nordisk",
+        "date": "2026-12-18",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008170/f6k_121726.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 182400.0,
+        "change_pct": 2.59,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 461000.0,
+        "change_pct": -0.32,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:006280": {
+        "symbol": "006280.KS",
+        "close": 121500.0,
+        "change_pct": -0.41,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1377000.0,
+        "change_pct": -1.99,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 211500.0,
+        "change_pct": -0.94,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 85700.0,
+        "change_pct": 0.35,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 62500.0,
+        "change_pct": -0.16,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:036830": {
+        "symbol": "036830.KQ",
+        "close": 38100.0,
+        "change_pct": 1.87,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:087010": {
+        "symbol": "087010.KQ",
+        "close": 87500.0,
+        "change_pct": 11.61,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:309710": {
+        "symbol": "309710.KQ",
+        "close": 21000.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:476830": {
+        "symbol": "476830.KQ",
+        "close": 35850.0,
+        "change_pct": 8.47,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:372320": {
+        "symbol": "372320.KS",
+        "close": 25050.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:024850": {
+        "symbol": "024850.KQ",
+        "close": 15960.0,
+        "change_pct": -3.27,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:174900": {
+        "symbol": "174900.KS",
+        "close": 26000.0,
+        "change_pct": 5.91,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:195940": {
+        "symbol": "195940.KS",
+        "close": 42450.0,
+        "change_pct": 0.95,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:000100": {
+        "symbol": "000100.KS",
+        "close": 74800.0,
+        "change_pct": -0.13,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1315.0,
+        "change_pct": -0.75,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 38.49,
+        "change_pct": -4.28,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "GLOBAL:AZN": {
+        "symbol": "AZN",
+        "close": 173.3,
+        "change_pct": -1.37,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:CVS": {
+        "symbol": "CVS",
+        "close": 79.01,
+        "change_pct": 0.95,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:CI": {
+        "symbol": "CI",
+        "close": 254.72,
+        "change_pct": 0.38,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:UNH": {
+        "symbol": "UNH",
+        "close": 347.28,
+        "change_pct": -0.54,
+        "currency": "USD",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
