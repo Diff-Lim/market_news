@@ -496,5 +496,207 @@
         "segment": "서비스"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-21T07:14+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-18",
+        "title": "[기재정정]주주총회소집결의",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800355",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-18",
+        "title": "주요사항보고서(자기주식처분결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000058",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-18",
+        "title": "[기재정정]주요사항보고서(회사분할결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "064350",
+        "name": "현대로템",
+        "date": "2026-12-18",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800695",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "079550",
+        "name": "LIG디펜스앤에어로스페이스",
+        "date": "2026-12-18",
+        "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000356",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "079550",
+        "name": "LIG디펜스앤에어로스페이스",
+        "date": "2026-12-18",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000339",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "079550",
+        "name": "LIG디펜스앤에어로스페이스",
+        "date": "2026-12-18",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000337",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "079550",
+        "name": "LIG디펜스앤에어로스페이스",
+        "date": "2026-12-18",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000333",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "079550",
+        "name": "LIG디펜스앤에어로스페이스",
+        "date": "2026-12-18",
+        "title": "공정거래자율준수프로그램운영현황(안내공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800669",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.22,
+        "change_pct": 2.5,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1322.6,
+        "change_pct": 1.82,
+        "currency": "EUR",
+        "date": "12/18"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 393.33,
+        "change_pct": 4.6,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 272500.0,
+        "change_pct": 2.83,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 412000.0,
+        "change_pct": 5.64,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:011070": {
+        "symbol": "011070.KS",
+        "close": 322500.0,
+        "change_pct": -0.15,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 268000.0,
+        "change_pct": -1.65,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:064350": {
+        "symbol": "064350.KS",
+        "close": 67600.0,
+        "change_pct": -1.46,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 527000.0,
+        "change_pct": -4.53,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:079550": {
+        "symbol": "079550.KS",
+        "close": 390000.0,
+        "change_pct": -0.76,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 79.0,
+        "change_pct": 4.64,
+        "currency": "HKD",
+        "date": "12/18"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 13.49,
+        "change_pct": 5.97,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:SYM": {
+        "symbol": "SYM",
+        "close": 34.06,
+        "change_pct": 4.1,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "GLOBAL:6954.T": {
+        "symbol": "6954.T",
+        "close": 5777.0,
+        "change_pct": 1.14,
+        "currency": "JPY",
+        "date": "12/18"
+      },
+      "KR:388720": {
+        "symbol": "388720.KS",
+        "close": 61800.0,
+        "change_pct": 0.98,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 282.49,
+        "change_pct": 0.92,
+        "currency": "USD",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
