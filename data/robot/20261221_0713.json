@@ -1,0 +1,500 @@
+{
+  "published_at": "2026-12-21T07:13",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "Benzinga",
+    "Global Times",
+    "Robotics & Automation News",
+    "TechCrunch",
+    "로봇신문",
+    "아이뉴스24",
+    "이데일리",
+    "이투데이",
+    "지디넷코리아"
+  ],
+  "briefing": [
+    "미 상원 반도체 수출통제 통과, 오늘 하원 표결 → NVDA 규제 리스크(악재)",
+    "모건스탠리 '2027 휴머노이드 실배치 원년' → 테슬라 옵티머스 라인 준비(호재)",
+    "아틀라스 현대차 공장 실증 완료율 98% → 현대차·현대모비스 로봇 기대(호재)",
+    "LG이노텍·로보티즈 CES서 로봇 손·센서 공개 → 국내 부품주 이벤트",
+    "중국 휴머노이드 표준 100건·12/29 수출통제 → 국내 부품사 경쟁 부담(혼조)"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 종합 (12/18)",
+      "value": "24,888.18 (+1.9%)",
+      "source": "La Nación (AP)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    },
+    {
+      "label": "BOTZ 로봇·AI ETF NAV (12/18)",
+      "value": "$30.89",
+      "source": "Global X",
+      "url": "https://www.globalxetfs.com/funds/botz?id=3"
+    },
+    {
+      "label": "NVIDIA 종가 (12/18)",
+      "value": "$141.22",
+      "source": "Motley Fool",
+      "url": "https://fool.com/investing/2026/12/20/oracle-has-just-delivered-incredible-news-for-nvidia-investors-making-the-ai-stock-a-no-brainer-buy"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "미 상원이 엔비디아 파문 속 반도체 수출통제 패키지를 통과시켰고 12/21 하원 표결 예정. CES 디짓5 공개 패널에도 참여",
+      "article_urls": [
+        "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+        "https://roboticsandautomationnews.com/2026/12/20/agility-robotics-to-demonstrate-next-generation-digit-humanoid-at-ces/109122/"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-21",
+      "event": "미 하원, 반도체 수출통제 패키지 표결(3분의 2 찬성 필요)",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "source_url": "https://www.yahoo.com/news/politics/articles/senate-unanimously-passes-chip-bills-170211695.html"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "중국 보행 로봇·고토크 관절모듈·소프트웨어 수출허가제 시행",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "negative"
+        }
+      ],
+      "source_url": "https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "삼성전자 'The First Look' 행사(라스베이거스, CES 직전)",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        }
+      ],
+      "source_url": "https://ajunews.com/view/20261220141842176"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(~1/9) — 애질리티 디짓5 공개(10:30 PT), 로보티즈·LG이노텍 로봇 부품 전시",
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "positive"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        },
+        {
+          "name": "LG이노텍",
+          "market": "KR",
+          "code": "011070",
+          "effect": "positive"
+        }
+      ],
+      "source_url": "https://roboticsandautomationnews.com/2026/12/20/agility-robotics-to-demonstrate-next-generation-digit-humanoid-at-ces/109122/"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "risk",
+      "title": "미 상원, 엔비디아 파문 속 반도체 수출통제 법안 통과",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "summary": "미 상원이 12/20 AI Overwatch Act·Chip Security Act·MATCH Act 등 반도체 수출통제 패키지를 만장일치로 통과. 첨단칩 수출 결정에 의회 감독권 부여, 칩 위치추적 의무화, 동맹국의 대중 장비 판매 제한 압박 등이 골자. 하원은 12/21 3분의 2 찬성이 필요한 신속절차로 표결 예정.",
+      "source": "TechCrunch",
+      "time": "12/21 06:05",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        }
+      ],
+      "insight": "로봇 플랫폼(젯슨·GR00T)의 핵심 공급사 NVDA에 규제 리스크가 확대. 오늘 밤 하원 표결 결과가 단기 주가 변수.",
+      "signals": {
+        "segment": "부품",
+        "component": "로봇 AI 칩(엔비디아)"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "테슬라·브로드컴·팔란티어: 애널리스트가 꼽은 2027년 확장 기술 베팅",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64327096/tesla-broadcom-palantir-the-2027-tech-bets-analysts-expect-to-scale",
+      "summary": "모건스탠리는 2027년을 휴머노이드가 시연에서 실제 배치로 넘어가는 해로 봄. 테슬라는 2027년 말까지 첫 외부 산업 고객에 옵티머스를 공급할 계획이며, 연 100만대 규모로 설계된 프리몬트 옵티머스 라인의 설비 설치가 대부분 끝났다고 전함. 목표주가는 제시되지 않음.",
+      "source": "Benzinga",
+      "time": "12/21 00:54",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "옵티머스 양산 라인 준비가 구체화되며 감속기·액추에이터 등 부품 밸류체인 기대가 이어질 수 있음. 외부 고객 공급은 2027년 말 목표라 실제 출하 확인이 필요.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "프리몬트 라인 연 100만대 설계, 외부 고객 2027년 말 목표"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "보스턴다이내믹스, 아틀라스 공장 실증에서 부품 서열화 완료율 98% 보고",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/boston-dynamics-reports-98-percent-parts-sequencing-completion-rate-in-atlas-factory-trial/109098/",
+      "summary": "현대차그룹 메타플랜트 아메리카(HMGMA)에서 1주일간 진행된 개념검증에서 아틀라스가 자동차 내장 부품을 10~20개 단위로 서열화. 완료율 98%, 개입률 9.5%(약 20분에 1회)이며 개입 다수는 원격조작이 아닌 음성 교정이었다고 회사가 밝힘. 작업당 1~2분 소요.",
+      "source": "Robotics & Automation News",
+      "time": "12/21 00:09",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        }
+      ],
+      "insight": "현대차그룹 공장 투입을 위한 실증 수치가 공개된 단계. 회사 자체 수치이며 양산·배치 대수는 아직 미정이라 '실증' 단계로 구분해 볼 필요.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "현대차그룹 HMGMA(실증)"
+      }
+    },
+    {
+      "category": "components",
+      "title": "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개",
+      "url": "https://zdnet.co.kr/view/?no=20261220093941",
+      "summary": "LG이노텍이 CES 2027에서 피지컬 AI 제품 40여 종을 전시. 3MP 로봇 카메라 모듈, 휴머노이드 손바닥용 초소형 카메라, 로봇 머리용 멀티모달 비전센서(MVS), 마이크로 액추에이터·촉각 센싱을 넣은 로봇 핸드 솔루션을 처음 공개. 매출 목표는 밝히지 않음.",
+      "source": "지디넷코리아",
+      "time": "12/20 12:01",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "LG이노텍",
+          "market": "KR",
+          "code": "011070",
+          "effect": "positive"
+        }
+      ],
+      "insight": "카메라 모듈 강자가 로봇 손·비전센서로 영역을 넓히는 신호. 고객사·수주 공개 전까지는 신사업 옵션 가치 단계.",
+      "signals": {
+        "segment": "부품",
+        "component": "로봇 카메라·비전센서·로봇 핸드(마이크로 액추에이터)"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "로보티즈, CES서 K-휴머노이드 경쟁력 선보인다",
+      "url": "https://en.edaily.co.kr/news/eda202612205078",
+      "summary": "로보티즈가 CES 2027에서 자체 다이나믹셀 Q QDD 액추에이터를 쓴 23자유도 오픈소스 이족 휴머노이드 'AI 사피엔스'와 로봇 손 'HX' 5종을 전시. 주력 HX5-D20은 20자유도·손끝 촉각센서를 갖춘 5지 핸드. 회사는 지난달 로보월드에서 AI 사피엔스 양산 계획을 밝힘.",
+      "source": "이데일리",
+      "time": "12/20 10:17",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        }
+      ],
+      "insight": "액추에이터·로봇 손 부품을 완제품 휴머노이드로 묶어 연구용 시장을 노리는 전략. 외국인 매도 이후 CES 노출이 단기 모멘텀이 될지 관심.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "QDD 액추에이터, 20자유도 로봇 핸드"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "軍 '로봇개' 입찰 3파전 예고…라이온로보틱스, 현대로템·LIG에 도전장",
+      "url": "https://m.inews24.com/v/2039196",
+      "summary": "KAIST 창업기업 라이온로보틱스가 'RAIBO 3.0'으로 육군 다족보행로봇 사업 입찰 참여 예정. 현대로템(레인보우로보틱스와 RB-01K 공동개발)·LIG D&A(고스트로보틱스 지분 60% 보유)와 경쟁. 방사청 사업설명회는 12월, 경쟁입찰 공고는 2027년 1월 예정. 입찰 규모는 미공개.",
+      "source": "아이뉴스24",
+      "time": "12/20 07:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "현대로템",
+          "market": "KR",
+          "code": "064350",
+          "effect": "mixed"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "mixed"
+        },
+        {
+          "name": "LIG넥스원",
+          "market": "KR",
+          "code": "079550",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "국방이 4족 로봇의 첫 대량 수요처가 될 수 있는 이벤트. 신규 경쟁자 진입으로 기존 후보 간 수주 확률은 분산.",
+      "signals": {
+        "segment": "서비스",
+        "customer": "육군 다족보행로봇(1월 입찰 공고 예정)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "中 정부, 2년 간 휴머노이드 로봇 '국가 표준' 대대적 수립",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50192",
+      "summary": "중국 공업정보화부 등 9개 부처가 12/18 휴머노이드 표준체계 가이드라인(2026년판)을 발표. 2028년까지 핵심 표준 100건 이상 제정이 목표이며 200여 기업이 참여. 기초·뇌형 지능(VLA 포함)·사지·부품·완제품·응용·안전윤리 6개 분야.",
+      "source": "로봇신문",
+      "time": "12/20 20:43",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "12/29 수출통제와 함께 중국이 표준·공급망 주도권을 제도화하는 흐름. 관절·부품 표준을 중국이 선점하면 국내 부품사 수출 환경에 부담.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "관절·부품·VLA 표준"
+      }
+    },
+    {
+      "category": "market",
+      "title": "중국 휴머노이드 업체들, 개방형 혁신·파트너십으로 산업 현장 배치 가속",
+      "url": "https://www.globaltimes.cn/page/202612/1376596.shtml",
+      "summary": "중국 공업정보화부에 따르면 상반기 휴머노이드 모델은 400종 이상, 연간 생산은 10만 대를 넘을 전망. 베이징 휴머노이드 혁신센터(X-Humanoid)는 5년간 30억 위안을 생태계에 투입하고 바퀴형 휴머노이드 '톈이 3.0'(팔당 11kg 적재)을 공개. EngineAI는 파트너 지원에 10억 위안을 약속.",
+      "source": "Global Times",
+      "time": "12/20 23:10",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 연간 10만 대 생산 전망은 원가 경쟁 압력의 근거. 국가 매체 보도라 수치는 정부 발표 기준으로 볼 필요.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "중국 연간 10만 대 이상 전망(MIIT)"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "애질리티 로보틱스, CES에서 차세대 디짓 휴머노이드 시연",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/agility-robotics-to-demonstrate-next-generation-digit-humanoid-at-ces/109122/",
+      "summary": "애질리티가 CES 2027에서 디짓5 시제품으로 물품 처리 시연을 진행. 얼리 액세스는 2027년 상반기, 정식 출시는 2027년 말 목표. 1/6 오전 10:30(PT) LVCC 노스홀에서 공개 후 엔비디아 등이 참여하는 휴머노이드 안전 패널 개최.",
+      "source": "Robotics & Automation News",
+      "time": "12/21 01:06",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "12월 66% 오른 AGLT에 CES 공개가 이벤트로 이어짐. 정식 출시는 2027년 말이라 매출 기여는 아직 멀어 '시연' 단계.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "얼리 액세스 2027년 상반기, 정식 출시 2027년 말"
+      }
+    },
+    {
+      "category": "market",
+      "title": "로커스 로보틱스 \"2027년 창고에선 전용 로봇이 휴머노이드보다 성과 낼 것\"",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/",
+      "summary": "물류 로봇 업체 로커스는 2027년 창고 자동화에서 특화형 모바일 로봇과 협업 자동화가 휴머노이드보다 더 큰 가치를 낼 것으로 전망. 흡착 그리퍼로 창고 물품의 60~70%를 처리할 수 있다고 추정. 휴머노이드는 2027년에 대규모 도입이 아닌 '조금씩 자리 잡기' 시작할 것이라고 봄.",
+      "source": "Robotics & Automation News",
+      "time": "12/21 05:48",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Symbotic",
+          "market": "US",
+          "code": "SYM",
+          "effect": "positive"
+        }
+      ],
+      "insight": "휴머노이드 과열 속 물류 현장에선 전용 자동화가 우선이라는 반론. 물류 자동화주에는 상대적 지지 논리.",
+      "signals": {
+        "segment": "물류",
+        "component": "흡착 그리퍼"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "화낙, 대형 금속 부품 가공용 고정밀 로봇 출시",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/fanuc-introduces-high-accuracy-robots-for-machining-large-metal-components/109101/",
+      "summary": "화낙이 6축 M-810 시리즈(가반하중 270kg·도달거리 2.7m 모델과 190kg 모델)를 출시. 절대위치·경로 보정(iRCalibration Signature)과 절삭력 실시간 보상을 기본 탑재하고 IP67 등급. 자동차 주조품·항공 부품의 밀링·드릴링·디버링이 목표. 가격·출시일은 미공개.",
+      "source": "Robotics & Automation News",
+      "time": "12/21 00:15",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "화낙",
+          "market": "GLOBAL",
+          "code": "6954.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "산업용 로봇이 용접·핸들링에서 가공 공정으로 영역을 넓히는 제품. 단기 실적 영향은 제한적.",
+      "signals": {
+        "segment": "산업/협동"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "내년 휴머노이드 로봇 시장 급성장⋯산업부, 3대 강국 도약 박차",
+      "url": "https://supple.kr/news/cmxv3aduzi64asz9u4r1v7dhf",
+      "summary": "카운터포인트는 2025년 글로벌 휴머노이드 매출이 처음 5억 달러를 넘었고 내년 약 44억 달러로 9배 성장할 것으로 봄. 산업통상부는 'AI 로봇 M.AX 얼라이언스' 회의에서 학습데이터, 액추에이터·로봇 손 등 핵심부품 국산화, 현장 실증, 규제 개선을 논의. 신규 예산 수치는 없음.",
+      "source": "이투데이",
+      "time": "12/20 09:10",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "유일로보틱스",
+          "market": "KR",
+          "code": "388720",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "정책 방향은 부품 국산화·실증 지원. 구체 예산이 나오기 전까지는 테마성 재료에 가까움.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "액추에이터·로봇 손 국산화"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "구글, '제미나이 헬륨' 공개…로봇 개발 플랫폼 대폭 강화",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50203",
+      "summary": "구글이 12/18 제미나이 헬륨을 공개하고 안티그래비티 플랫폼에 계획·제어, 시뮬레이션, 하드웨어 설계, 인간-로봇 상호작용 등 로봇 개발 플러그인 4종을 추가. 실제 로봇 테스트에서 작업 시간 최대 55%, 토큰 최대 58% 절감. 아파치 2.0으로 공개 예정.",
+      "source": "로봇신문",
+      "time": "12/20 22:07",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "로봇 파운데이션 모델 경쟁이 오픈소스로 번지는 흐름. 엔비디아 GR00T와의 플랫폼 경쟁 구도에 주목.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 AI 모델(제미나이 헬륨)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "中, 로봇에도 '디지털 신분증' 부여한다",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50199",
+      "summary": "중국 시장감독총국이 로봇 고유식별 국가표준 GB/T 48541-2026 세부 내용을 공개. 제조사·제품 특성·일련번호를 담은 20자리 코드(바코드/QR)를 로봇마다 부여. 권고 표준이며 2027년 2월 1일 시행. ISO·IEC에는 유사 표준이 없다고 설명.",
+      "source": "로봇신문",
+      "time": "12/20 21:52",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "insight": "수출통제·표준과 맞물려 중국 로봇의 추적·관리 체계를 갖추는 조치. 당장 주가 영향은 제한적.",
+      "signals": {
+        "segment": "서비스"
+      }
+    }
+  ]
+}
