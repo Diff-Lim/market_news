@@ -431,5 +431,67 @@
         "price": "16Gb D램 현물 $52.50(-12.5%), 11월 계약가 $51"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-21T06:35+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-18",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MU",
+        "name": "마이크론",
+        "date": "2026-12-18",
+        "title": "분기보고서(10-Q)",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.22,
+        "change_pct": 2.5,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 178100.0,
+        "change_pct": -0.5,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1225000.0,
+        "change_pct": 0.08,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1322.6,
+        "change_pct": 1.82,
+        "currency": "EUR",
+        "date": "12/18"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 806.37,
+        "change_pct": -6.22,
+        "currency": "USD",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
