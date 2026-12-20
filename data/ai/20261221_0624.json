@@ -600,5 +600,182 @@
         "value_chain": "GPU/가속기"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-21T06:24+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-18",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "017670",
+        "name": "SK텔레콤",
+        "date": "2026-12-18",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000033",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "017670",
+        "name": "SK텔레콤",
+        "date": "2026-12-18",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000032",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "017670",
+        "name": "SK텔레콤",
+        "date": "2026-12-18",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000030",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "017670",
+        "name": "SK텔레콤",
+        "date": "2026-12-18",
+        "title": "[기재정정]특수관계인에대한증여",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000029",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "017670",
+        "name": "SK텔레콤",
+        "date": "2026-12-18",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000025",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035720",
+        "name": "카카오",
+        "date": "2026-12-18",
+        "title": "특수관계인에대한주식의처분",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000376",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.22,
+        "change_pct": 2.5,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 512.84,
+        "change_pct": 1.12,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:ANT": {
+        "symbol": "ANT",
+        "close": 155.07,
+        "change_pct": 12.78,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2125.0,
+        "change_pct": 1.67,
+        "currency": "TWD",
+        "date": "12/18"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 178100.0,
+        "change_pct": -0.5,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1225000.0,
+        "change_pct": 0.08,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 72500.0,
+        "change_pct": 0.83,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 29250.0,
+        "change_pct": 1.04,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 45850.0,
+        "change_pct": 0.33,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:323410": {
+        "symbol": "323410.KS",
+        "close": 21400.0,
+        "change_pct": 0.94,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:032640": {
+        "symbol": "032640.KS",
+        "close": 15010.0,
+        "change_pct": 1.42,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 391.05,
+        "change_pct": 0.51,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:PLTR": {
+        "symbol": "PLTR",
+        "close": 204.26,
+        "change_pct": 4.86,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:ANET": {
+        "symbol": "ANET",
+        "close": 226.2,
+        "change_pct": 2.97,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:MRVL": {
+        "symbol": "MRVL",
+        "close": 175.2,
+        "change_pct": -0.84,
+        "currency": "USD",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
