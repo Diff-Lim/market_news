@@ -400,5 +400,160 @@
         "commodity": "아랍라이트 OSP -$8(오만/두바이 대비)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-21T07:07+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000720",
+        "name": "현대건설",
+        "date": "2026-12-18",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800520",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000720",
+        "name": "현대건설",
+        "date": "2026-12-18",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000087",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "047050",
+        "name": "포스코인터내셔널",
+        "date": "2026-12-18",
+        "title": "타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800002",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:000720": {
+        "symbol": "000720.KS",
+        "close": 80900.0,
+        "change_pct": 5.48,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "GLOBAL:1963.T": {
+        "symbol": "1963.T",
+        "close": 2190.5,
+        "change_pct": 1.32,
+        "currency": "JPY",
+        "date": "12/18"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 93200.0,
+        "change_pct": 1.97,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:FRO": {
+        "symbol": "FRO",
+        "close": 47.67,
+        "change_pct": 5.72,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 154.31,
+        "change_pct": 2.78,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "KR:036460": {
+        "symbol": "036460.KS",
+        "close": 35050.0,
+        "change_pct": -3.31,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 26150.0,
+        "change_pct": -4.91,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 50400.0,
+        "change_pct": 3.28,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:047050": {
+        "symbol": "047050.KS",
+        "close": 49950.0,
+        "change_pct": 0.5,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "KR:005490": {
+        "symbol": "005490.KS",
+        "close": 274000.0,
+        "change_pct": 1.48,
+        "currency": "KRW",
+        "date": "12/18"
+      },
+      "US:TTE": {
+        "symbol": "TTE",
+        "close": 81.58,
+        "change_pct": 0.88,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 393.33,
+        "change_pct": 4.6,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:FLNC": {
+        "symbol": "FLNC",
+        "close": 6.55,
+        "change_pct": 5.22,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:NXT": {
+        "symbol": "NXT",
+        "close": 76.19,
+        "change_pct": 0.87,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:ET": {
+        "symbol": "ET",
+        "close": 19.05,
+        "change_pct": 1.98,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:ORCL": {
+        "symbol": "ORCL",
+        "close": 120.46,
+        "change_pct": 0.37,
+        "currency": "USD",
+        "date": "12/18"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 200.57,
+        "change_pct": 1.95,
+        "currency": "USD",
+        "date": "12/18"
+      }
+    },
+    "quotes_as_of": "12/18",
+    "notes": []
+  }
 }
