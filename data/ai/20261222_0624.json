@@ -1,0 +1,748 @@
+{
+  "published_at": "2026-12-22T06:24",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "24/7 Wall St.",
+    "ABC News",
+    "FinancialMarkets.com",
+    "Forbes",
+    "GuruFocus(Yahoo Finance)",
+    "Invezz",
+    "PR Newswire",
+    "Reuters(GV Wire)",
+    "Reuters(Investing.com)",
+    "뉴데일리",
+    "뉴스1",
+    "뉴스핌",
+    "비즈니스포스트",
+    "이투데이",
+    "한국경제"
+  ],
+  "briefing": [
+    "앤트로픽 나스닥100 편입 첫날 7%대 하락 → 1/5 보호예수 해제까지 수급 부담",
+    "美 하원 칩 수출통제법 표결(결과 미확인) → 장비주 4~5% 급락, 엔비디아 보합",
+    "아마존·비스트라 1GW SMR 협력 → 비스트라 6% 급등, AI 전력 장기계약 확대",
+    "삼성 HBM4E 20조원+ 증산 → 삼성 긍정, SK하이닉스 점유율 경쟁 부담",
+    "코스피 2.72% 반등, 삼성전자 +4.2% → 외국인은 12거래일째 순매도"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스피(12/21)",
+      "value": "5,290.34 (+2.72%)",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261221000944"
+    },
+    {
+      "label": "삼성전자(12/21)",
+      "value": "185,600원 (+4.21%)",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261221000944"
+    },
+    {
+      "label": "SK하이닉스(12/21)",
+      "value": "1,247,000원 (+1.80%)",
+      "source": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261221000944"
+    },
+    {
+      "label": "12월 1~20일 반도체 수출",
+      "value": "392.8억달러 (+237.3%)",
+      "source": "뉴데일리",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150059.html"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "HBM4E 20조원+ 증산 보도, 내년 HBM 출하 1위 전망. 주가 +4.21%였지만 외국인 순매도 1위",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026122136981",
+        "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150312.html",
+        "https://www.etoday.co.kr/news/view/2663583"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "주가 +1.80%. 내년 HBM 출하 점유율 2위로 밀릴 전망, 자사주 매입 종료",
+      "article_urls": [
+        "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150312.html",
+        "https://www.etoday.co.kr/news/view/2663583"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "하원 수출통제 표결 속 보합권. GPU 임대 수익배분 모델 거론",
+      "article_urls": [
+        "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+        "https://invezz.com/news/2026/12/21/whats-happening-with-nvidia-stock-on-monday/"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "삼성 HBM4E 증산, 美 법안의 HBM 장비 통제 명시",
+      "article_urls": [
+        "https://www.hankyung.com/article/2026122136981",
+        "https://www.news1.kr/world/usa-canada/6394416"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-22",
+      "event": "美 하원 수출통제현대화법 표결 결과 확인(통과 시 대통령 서명 단계)",
+      "tickers": [
+        "NVDA",
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://www.news1.kr/world/usa-canada/6394416"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "美 11월 PCE·3분기 GDP 확정치·내구재 주문",
+      "tickers": [],
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "생성형 AI 기업 제논 코스닥 상장(공모가 8000원)",
+      "tickers": [],
+      "source_url": "https://m.sedaily.com/article/20128867"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "美 증시 조기 폐장, 25일 휴장",
+      "tickers": [],
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "앤트로픽 1차 보호예수 해제(최대 3억300만 주)",
+      "tickers": [
+        "ANT"
+      ],
+      "source_url": "https://www.zerohedge.com/markets/190-billion-wiped-out-anthropic-craters-declaude-revolt-hits-wall-street"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "앤트로픽, 나스닥100 편입 첫날 7% 넘게 하락",
+      "url": "https://forbes.com/sites/maryroeloffs/2026/12/21/anthropic-slides-over-7-after-joining-nasdaq-100",
+      "summary": "앤트로픽(ANT)이 나스닥100 편입 첫날 7% 넘게 떨어져 145달러 아래로 내려가며 6거래일 연속 상승을 마감. 편입으로 약 128억달러 패시브 매수가 발생했고 코어위브를 대체. 차익실현, 웨스트버지니아 450억달러 데이터센터 일부 붕괴 보도, 차기 Opus 사용 제한 반발, 마이클 버리의 공매도 시사가 하락 요인으로 거론",
+      "source": "Forbes",
+      "time": "12/22 04:03",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "negative"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "편입 수급 이벤트가 끝나자 차익실현이 나왔음. 1월 5일부터 보호예수 물량이 순차 해제돼 단기 수급 부담이 이어질 수 있음",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "연구 사용 제한 정책이 개발자 이탈 우려로 연결"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 하원, 상원 통과 대규모 반도체 수출통제 법안 표결",
+      "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+      "summary": "상원이 일요일 만장일치로 통과시킨 AI Overwatch·Chip Security·MATCH Act 묶음 법안을 하원이 현지 21일 오후 4시경 표결. 의회에 첨단칩 수출 통제권을 주고, 칩 위치 추적을 의무화하며, 동맹국에 대중 장비 판매 제한을 압박. ASML 액침 DUV가 명시되고 일본 장비사도 영향. 중국 외교부는 '무역의 정치화' 반대",
+      "source": "Reuters(Investing.com)",
+      "time": "12/22 00:27",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "Tokyo Electron",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "표결 결과는 발행 시점에 미확인. 통과·서명되면 엔비디아의 중국 매출 회복 여지가 줄고 장비주는 대중 매출 리스크가 커짐",
+      "signals": {
+        "value_chain": "GPU/가속기 · 장비",
+        "competition": "중국 AI 칩 접근 차단 강화"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "하원, 상원 통과 칩 수출통제 패키지 표결…블랙웰은 中 수출 불가 등급",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+      "summary": "수출통제현대화법은 칩을 두 등급으로 나눔. 블랙웰 등 '제한' 칩은 중국 내 기업에 수출 허가 불가, H200 등 '대상' 칩은 의회 15일 사전 통보 후 허가 가능. 중국 기업이 클라우드로 미국 칩을 빌리는 것도 단속하고, 상무부가 해외 AI 데이터센터 칩을 추적하도록 함",
+      "source": "ABC News",
+      "time": "12/22 02:24",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "원격 클라우드 우회까지 막혀 중국향 AI 연산 수요가 미국 하이퍼스케일러를 통해서도 잡히기 어려워짐",
+      "signals": {
+        "value_chain": "GPU/가속기 · 클라우드"
+      }
+    },
+    {
+      "category": "market",
+      "title": "하원 수출통제 표결 앞두고 S&P500 하락 상위는 장비주…엔비디아는 보합",
+      "url": "https://www.financialmarkets.com/article/chip-equipment-makers-led-the-sp-500s-decliners-before-the-house-export-control",
+      "summary": "오후 초반 KLA -5.05%, 어플라이드머티어리얼즈 -4.83%, 램리서치 -4.75%, ASML ADR -2.75%, 필라델피아 반도체지수 약 -1.8%. 엔비디아는 장 초반 3.3% 올랐다가 +0.4%(141.75달러)로 축소. AMD -2.5%, 마이크론 -1.6%, 브로드컴 +1.3%",
+      "source": "FinancialMarkets.com",
+      "time": "12/22 05:19",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "KLA",
+          "market": "US",
+          "code": "KLAC",
+          "effect": "negative"
+        },
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        },
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "positive"
+        }
+      ],
+      "insight": "시장은 수출통제 피해를 GPU보다 장비 쪽에 더 크게 반영. 맞춤형 ASIC의 브로드컴은 상대적으로 강세",
+      "signals": {
+        "competition": "장비주 약세, ASIC 상대 강세"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "비스트라·아마존·X-에너지, PJM에 1GW급 SMR 개발 협력",
+      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+      "summary": "펜실베이니아 비버밸리에 Xe-100 SMR 12기, 최대 960MW 건설 추진. 아마존이 개발비를 대고 타당성 확인 후 신규 발전 전력 장기구매 계약 체결 예정. 기존 원전 약 1,900MW는 별도 20년 PPA. 금액은 비공개",
+      "source": "PR Newswire",
+      "time": "12/21 19:00",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Vistra",
+          "market": "US",
+          "code": "VST",
+          "effect": "positive"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "positive"
+        },
+        {
+          "name": "X-energy",
+          "market": "US",
+          "code": "XE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "하이퍼스케일러의 원전 전력 확보가 기존 원전 PPA에서 신규 SMR로 확대. AI 데이터센터 전력 수요가 장기 계약으로 굳어지는 신호",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "아마존 SMR 개발비 부담(금액 비공개)"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "엔비디아 1% 상승, 아마존 20년 원전 계약에 비스트라는 6% 급등",
+      "url": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/",
+      "summary": "비스트라가 오전 11시 기준 약 6.1% 올라 S&P500 상승 1위. X-에너지 +8.1%, AMD -2.6%. 기존 원자로 2기 합계는 1,872MW. AWS 3분기 매출은 39.3% 증가, 아마존 최근 12개월 잉여현금흐름은 -424억달러",
+      "source": "24/7 Wall St.",
+      "time": "12/22 02:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Vistra",
+          "market": "US",
+          "code": "VST",
+          "effect": "positive"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "전력 공급사는 즉각 수혜. 반면 아마존은 잉여현금흐름이 마이너스라 CAPEX 부담 논쟁이 함께 따라붙음",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "아마존 FCF -424억달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "빅테크 랠리가 반도체 약세 상쇄…월가 4일째 상승 시도",
+      "url": "https://gvwire.com/2026/12/21/wall-street-eyes-fourth-day-of-gains-as-megacaps-rally-offset-chip-weakness/",
+      "summary": "오전 11시36분 기준 S&P500 +0.47%, 나스닥 +0.16%. 알파벳 +3.2%, 마이크로소프트 +2.7%, 메타 +2.5%, 앤트로픽 -9.7%, 필라델피아 반도체지수 -2.4%. 마이크론은 아거스가 목표가를 1,500달러에서 1,200달러로 낮춰 -1.4%",
+      "source": "Reuters(GV Wire)",
+      "time": "12/22 02:26",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "positive"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "positive"
+        },
+        {
+          "name": "Meta",
+          "market": "US",
+          "code": "META",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        }
+      ],
+      "insight": "자금이 반도체·앤트로픽에서 플랫폼 빅테크로 이동하는 순환매 양상. 알파벳은 제미나이 신모델 기대가 이어짐",
+      "signals": {
+        "competition": "플랫폼 빅테크 강세, 앤트로픽·반도체 약세"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "월요일 엔비디아 주가에 무슨 일이…GPU 임대 수익배분 모델 거론",
+      "url": "https://invezz.com/news/2026/12/21/whats-happening-with-nvidia-stock-on-monday/",
+      "summary": "엔비디아는 5거래일간 15% 넘게 상승. 댄 아이브스는 러트닉 상무장관 증언 뒤 젠슨 황 CEO 유지 확률을 60~65%에서 90% 이상으로 상향. 블룸버그 보도로 GPU 시간당 첫 약 5달러는 엔비디아, 다음 3달러는 클라우드, 8달러 초과분은 분배하는 임대 모델이 거론. 번스타인은 NVDA 시장수익률 상회(목표 200달러), CRWV 시장수익률 하회(목표 55달러)",
+      "source": "Invezz",
+      "time": "12/22 04:11",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "negative"
+        }
+      ],
+      "insight": "엔비디아가 GPU 판매를 넘어 사용량 기반 수익을 가져가면 네오클라우드 마진은 압박받을 수 있음",
+      "signals": {
+        "value_chain": "GPU/가속기 · 클라우드",
+        "monetization": "GPU 시간당 수익배분 구조",
+        "competition": "엔비디아 수혜, 네오클라우드 피해 가능"
+      }
+    },
+    {
+      "category": "market",
+      "title": "소프트뱅크 6.9% 급등…Arm 랠리로 1,800억달러 지분가치 상승",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-stock-jumps-6-9-192632392.html",
+      "summary": "소프트뱅크그룹이 21일 도쿄에서 6.88% 오른 4,520엔에 마감(장중 약 8.8%). Arm이 지난주 24% 올라 보유 지분가치가 약 1,800억달러로 늘었고, 소프트뱅크 주가도 지난주 27.5% 상승",
+      "source": "GuruFocus(Yahoo Finance)",
+      "time": "12/22 04:26",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SoftBank Group",
+          "market": "GLOBAL",
+          "code": "9984.T",
+          "effect": "positive"
+        },
+        {
+          "name": "Arm",
+          "market": "US",
+          "code": "ARM",
+          "effect": "positive"
+        }
+      ],
+      "insight": "Arm 지분가치가 소프트뱅크 주가를 끌어올리는 구조가 이어짐. Arm 변동성이 그대로 전이되는 점은 유의",
+      "signals": {
+        "value_chain": "GPU/가속기(설계 IP)"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "[단독] HBM에 20조+α…삼성, 물량 총공세",
+      "url": "https://www.hankyung.com/article/2026122136981",
+      "summary": "삼성전자가 HBM4E 라인에 20조원 이상을 투자해 월 최대 16만 장 규모를 구축할 계획. 평택 P4·P5에 1c D램 11만~12만 장을 신설하고 P3 범용 D램 라인 3만~4만 장을 전환. 16만 장은 현재 HBM 생산능력보다 약 30% 많고 연말 전체 D램 생산능력 75만 장의 약 21%. 내년 HBM 공급은 이미 매진",
+      "source": "한국경제",
+      "time": "12/21 17:51",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 불확실성 논란 속에서도 공급사가 증설로 답한 것은 수요 가시성이 높다는 뜻. SK하이닉스에는 점유율 경쟁 부담",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "capex": "HBM4E 20조원+, 월 16만 장",
+        "competition": "삼성 물량 공세 vs SK하이닉스"
+      }
+    },
+    {
+      "category": "market",
+      "title": "삼성전자, 내년 HBM 출하량 1위 탈환 전망…HBM4가 판 바꾼다",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150312.html",
+      "summary": "카운터포인트리서치는 2027년 HBM 출하 점유율을 삼성 40%, SK하이닉스 37%, 마이크론 23%로 전망(2026년은 SK하이닉스 46%, 삼성 31%, 마이크론 22%). 3분기 매출 점유율은 삼성 35%(전년 23%), SK하이닉스 44%(전년 56%)",
+      "source": "뉴데일리",
+      "time": "12/21 15:16",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "HBM4 전환으로 점유율 구도가 바뀌는 전망. 출하량 기준이므로 매출·수익성 순위와는 다를 수 있음",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "competition": "삼성 출하 1위 전망, SK하이닉스 점유율 하락"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[마감시황] 코스피, 기관 1.3조원 '사자'에 2.72% 상승…5290선 회복",
+      "url": "https://www.newspim.com/news/view/20261221000944",
+      "summary": "코스피는 139.86포인트(2.72%) 오른 5,290.34에 마감. 삼성전자 185,600원(+4.21%), SK하이닉스 1,247,000원(+1.80%). 기관 1조2962억원 순매수, 외국인 4210억원·개인 9076억원 순매도",
+      "source": "뉴스핌",
+      "time": "12/21 16:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "수출 호조와 기관 매수로 반등했지만 외국인 매도는 이어져 수급 주도권은 아직 바뀌지 않음",
+      "signals": {}
+    },
+    {
+      "category": "market",
+      "title": "외인 12거래일째 올해 세 번째 장기 '팔자'…반도체 매도 행진 끝 보이나",
+      "url": "https://www.etoday.co.kr/news/view/2663583",
+      "summary": "외국인은 12월 4일 이후 코스피에서 약 12조5440억원을 순매도했고 삼성전자(4조2580억원)와 SK하이닉스(4조7780억원)가 약 72%. 연간 순매도는 229조8000억원으로 2000년 이후 최대, 약 87%가 반도체. 삼성전자 외국인 지분율은 45.6%로 약 17년 만의 최저",
+      "source": "이투데이",
+      "time": "12/21 16:49",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "외국인 지분율이 낮아진 만큼 매도 압력이 줄어드는 시점이 반등 변수. SK하이닉스 자사주 매입 종료로 하방 지지는 약해짐",
+      "signals": {}
+    },
+    {
+      "category": "earnings",
+      "title": "12월 1~20일 수출 789억달러로 신기록…반도체가 절반 견인",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150059.html",
+      "summary": "12월 1~20일 수출은 788억5800만달러로 전년보다 83.5% 증가. 반도체는 392억7900만달러(+237.3%)로 같은 기간 역대 최대, 전체의 49.8%. 컴퓨터 주변기기 +382.2%, 대중국 +129.2%, 대미국 +109.3%",
+      "source": "뉴데일리",
+      "time": "12/21 09:21",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 서버용 메모리 수요가 수출 통계로 확인됨. 4분기 메모리 실적 기대를 뒷받침하는 선행 지표",
+      "signals": {
+        "value_chain": "HBM/메모리 · 서버",
+        "monetization": "반도체 수출 +237.3%"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "韓 HBM 장비도 中수출 막히나…美하원, 오늘 수출통제법 표결",
+      "url": "https://www.news1.kr/world/usa-canada/6394416",
+      "summary": "미 하원이 현지 21일 수출통제법을 표결할 예정. 법안은 TC 본더·하이브리드 본딩 등 HBM 제조 장비를 명시하고 장비 유지보수까지 통제 대상에 포함. 삼성·SK하이닉스의 기존 중국 팹은 면제될 수 있고 트럼프 대통령 서명 여부가 변수",
+      "source": "뉴스1",
+      "time": "12/22 00:54",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중국 메모리 추격이 늦어지면 국내 메모리 2사에는 반사이익. 대신 HBM 장비를 중국에 팔던 국내 장비사에는 부담",
+      "signals": {
+        "value_chain": "HBM/메모리 · 장비",
+        "competition": "CXMT 등 중국 추격 둔화"
+      }
+    },
+    {
+      "category": "model",
+      "title": "네이버 AI 에이전트 '버드' 초반 흥행…구글 플레이스토어 3위",
+      "url": "https://www.news1.kr/it-science/internet-platform/6393539",
+      "summary": "네이버 AI 에이전트 '버드'가 21일 오전 구글 플레이스토어 3위. 출시 후 3~4위를 유지하며 두 앱마켓에서 챗GPT를 앞섬. 국내 경쟁 에이전트는 피클·메타 뮤즈. 다운로드·이용자 수는 공개되지 않음",
+      "source": "뉴스1",
+      "time": "12/21 11:25",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "네이버",
+          "market": "KR",
+          "code": "035420",
+          "effect": "positive"
+        }
+      ],
+      "insight": "초기 순위는 긍정적이지만 이용자 수가 공개되지 않아 지속성과 수익화는 아직 확인 전",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "네이버 vs 챗GPT·피클"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "훌쩍 다가온 AI 에이전트 시대, 네카오 과제는 '토큰 값'",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150147.html",
+      "summary": "네이버 3분기 영업이익은 4513억원(전분기 대비 -13.3%), 인프라 비용은 28.4% 늘어난 2823억원. 카카오 3분기 외주·인프라비는 8% 증가한 2410억원, AI 서비스 부문 적자는 640억원(이전 570억원). 오픈라우터는 에이전트 주간 토큰 사용량이 사람 직접 사용의 8.3배라고 분석",
+      "source": "뉴데일리",
+      "time": "12/21 11:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "네이버",
+          "market": "KR",
+          "code": "035420",
+          "effect": "negative"
+        },
+        {
+          "name": "카카오",
+          "market": "KR",
+          "code": "035720",
+          "effect": "negative"
+        }
+      ],
+      "insight": "에이전트 확산은 사용량보다 비용이 먼저 늘어나는 구조. 내년까지 수익화보다 마진 압박이 클 수 있음",
+      "signals": {
+        "value_chain": "모델 · 앱/SaaS",
+        "monetization": "인프라 비용 급증, 수익화는 이르다는 평가"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "'제조 AI' 인터엑스 코스닥 상장 첫날 공모가보다 165% 올라",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454935",
+      "summary": "제조 AI 플랫폼 기업 인터엑스가 21일 코스닥에 상장. 공모가는 희망범위(1만~1만3000원) 하단보다 20% 낮은 8000원. 시초가 1만7700원, 오전 10시30분 2만1200원(+165%)",
+      "source": "비즈니스포스트",
+      "time": "12/21 10:49",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "공모가를 낮춘 AI IPO에 수요가 몰림. 24일 상장하는 생성형 AI 기업 제논의 흥행 여부를 가늠할 참고 사례",
+      "signals": {
+        "value_chain": "앱/SaaS(제조 AI)"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "통신업계, 새 리더십의 원년…해킹 딛고 회복으로",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150123.html",
+      "summary": "SKT는 SK브로드밴드 AI 데이터센터 사업을 SK호라이즌으로 분할하고 KKR·IMM-스톤브릿지 컨소시엄에서 3조원을 유치. KT는 2031년까지 1GW 이상 AI 데이터센터 공급 계획과 KT클라우드 합병을 검토. LG유플러스는 카카오와 함께 만든 '톡톡박사'를 모두의 AI에 공급",
+      "source": "뉴데일리",
+      "time": "12/21 10:36",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "positive"
+        },
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "positive"
+        },
+        {
+          "name": "LG유플러스",
+          "market": "KR",
+          "code": "032640",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "통신사가 AI 데이터센터를 별도 법인과 외부 자본으로 키우는 흐름. 자산 가치가 드러나는 계기가 될 수 있음",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "SKT 외부 자본 3조원 유치, KT 1GW+ 계획"
+      }
+    }
+  ]
+}
