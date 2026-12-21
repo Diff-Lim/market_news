@@ -728,5 +728,233 @@
         "segment": "메모리"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-22T06:36+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-21",
+        "title": "자기주식취득결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086390",
+        "name": "유니테스트",
+        "date": "2026-12-21",
+        "title": "주식소각결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900211",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086390",
+        "name": "유니테스트",
+        "date": "2026-12-21",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900126",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011930",
+        "name": "신성이엔지",
+        "date": "2026-12-21",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800110",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "183300",
+        "name": "코미코",
+        "date": "2026-12-21",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000155",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059090",
+        "name": "미코",
+        "date": "2026-12-21",
+        "title": "주권관련사채권의취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900625",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059090",
+        "name": "미코",
+        "date": "2026-12-21",
+        "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900624",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059090",
+        "name": "미코",
+        "date": "2026-12-21",
+        "title": "주요사항보고서(전환사채권발행결정)(자회사의 주요경영사항)              (제6회차)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900437",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 178100.0,
+        "change_pct": -0.5,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1225000.0,
+        "change_pct": 0.08,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:042700": {
+        "symbol": "042700.KS",
+        "close": 177800.0,
+        "change_pct": -1.0,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 800.0,
+        "change_pct": -0.79,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "KR:036930": {
+        "symbol": "036930.KQ",
+        "close": 151700.0,
+        "change_pct": -1.56,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:084370": {
+        "symbol": "084370.KQ",
+        "close": 77800.0,
+        "change_pct": -1.77,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1295.4,
+        "change_pct": -2.06,
+        "currency": "EUR",
+        "date": "12/21"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.44,
+        "change_pct": 0.16,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 317.75,
+        "change_pct": -3.2,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 191.13,
+        "change_pct": -3.07,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:KLAC": {
+        "symbol": "KLAC",
+        "close": 147.04,
+        "change_pct": -3.78,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "GLOBAL:6525.T": {
+        "symbol": "6525.T",
+        "close": 5349.0,
+        "change_pct": -0.65,
+        "currency": "JPY",
+        "date": "12/21"
+      },
+      "GLOBAL:7735.T": {
+        "symbol": "7735.T",
+        "close": 7897.0,
+        "change_pct": -0.98,
+        "currency": "JPY",
+        "date": "12/21"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 8606.0,
+        "change_pct": 0.15,
+        "currency": "JPY",
+        "date": "12/21"
+      },
+      "GLOBAL:6920.T": {
+        "symbol": "6920.T",
+        "close": 38260.0,
+        "change_pct": 2.24,
+        "currency": "JPY",
+        "date": "12/21"
+      },
+      "GLOBAL:6857.T": {
+        "symbol": "6857.T",
+        "close": 29285.0,
+        "change_pct": 4.95,
+        "currency": "JPY",
+        "date": "12/21"
+      },
+      "KR:086390": {
+        "symbol": "086390.KQ",
+        "close": 10650.0,
+        "change_pct": -1.84,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:011930": {
+        "symbol": "011930.KS",
+        "close": 11120.0,
+        "change_pct": -2.63,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:183300": {
+        "symbol": "183300.KS",
+        "close": 17410.0,
+        "change_pct": 4.82,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:059090": {
+        "symbol": "059090.KQ",
+        "close": 25300.0,
+        "change_pct": -0.39,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 399.79,
+        "change_pct": 2.24,
+        "currency": "USD",
+        "date": "12/21"
+      }
+    },
+    "quotes_as_of": "12/21",
+    "notes": []
+  }
 }
