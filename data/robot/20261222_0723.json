@@ -548,5 +548,199 @@
         "component": "로봇 AI 컴퓨팅"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-22T07:24+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-21",
+        "title": "자기주식처분결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000061",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "204320",
+        "name": "HL만도",
+        "date": "2026-12-21",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000098",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "204320",
+        "name": "HL만도",
+        "date": "2026-12-21",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000094",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "011210",
+        "name": "현대위아",
+        "date": "2026-12-21",
+        "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000273",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "HSAI",
+        "name": "Hesai",
+        "date": "2026-12-21",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926139435/tm2632445d1_6k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 314000.0,
+        "change_pct": 15.23,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 447000.0,
+        "change_pct": 8.5,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:000270": {
+        "symbol": "000270.KS",
+        "close": 103200.0,
+        "change_pct": 7.17,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:307950": {
+        "symbol": "307950.KS",
+        "close": 473500.0,
+        "change_pct": 13.69,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:204320": {
+        "symbol": "204320.KS",
+        "close": 44150.0,
+        "change_pct": 8.21,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:448900": {
+        "symbol": "448900.KS",
+        "close": 83900.0,
+        "change_pct": -5.62,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:011210": {
+        "symbol": "011210.KS",
+        "close": 54100.0,
+        "change_pct": 5.46,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 185600.0,
+        "change_pct": 4.21,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 78.5,
+        "change_pct": -0.63,
+        "currency": "HKD",
+        "date": "12/21"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 168600.0,
+        "change_pct": 4.27,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 548000.0,
+        "change_pct": 3.98,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 58100.0,
+        "change_pct": 3.57,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:005850": {
+        "symbol": "005850.KS",
+        "close": 52900.0,
+        "change_pct": 5.59,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:160190": {
+        "symbol": "160190.KS",
+        "close": 28150.0,
+        "change_pct": -7.86,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:092200": {
+        "symbol": "092200.KS",
+        "close": 6600.0,
+        "change_pct": 13.79,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:065350": {
+        "symbol": "065350.KQ",
+        "close": 39450.0,
+        "change_pct": 12.88,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 16.17,
+        "change_pct": 19.87,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "GLOBAL:IFX.DE": {
+        "symbol": "IFX.DE",
+        "close": 49.79,
+        "change_pct": -0.41,
+        "currency": "EUR",
+        "date": "12/21"
+      },
+      "US:HSAI": {
+        "symbol": "HSAI",
+        "close": 17.39,
+        "change_pct": 8.72,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.44,
+        "change_pct": 0.16,
+        "currency": "USD",
+        "date": "12/21"
+      }
+    },
+    "quotes_as_of": "12/21",
+    "notes": []
+  }
 }
