@@ -708,5 +708,338 @@
         "next_catalyst": "2027년 하반기 FDA 신청(더바이오)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-22T06:49+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "298380",
+        "name": "에이비엘바이오",
+        "date": "2026-12-21",
+        "title": "투자판단관련주요경영사항              (ABL001(Tovecimig) 관련 마일스톤 기술료 수령)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900202",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "141080",
+        "name": "리가켐바이오",
+        "date": "2026-12-21",
+        "title": "투자판단관련주요경영사항(임상시험계획승인신청)              (BCMA 항체약물 접합체 (ADC) LCB43의 제 1a/1b상 임상시험의 미국 임상시험계획(IND) 승인 신청)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900434",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "476830",
+        "name": "알지노믹스",
+        "date": "2026-12-21",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000337",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001060",
+        "name": "JW중외제약",
+        "date": "2026-12-21",
+        "title": "투자판단관련주요경영사항              (당뇨병치료제 Bofanglutide Injection의 한국 식약처(MFDS) 제3상 임상시험 계획 승인)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800415",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "002720",
+        "name": "국제약품",
+        "date": "2026-12-21",
+        "title": "생산중단",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800497",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "059210",
+        "name": "메타바이오메드",
+        "date": "2026-12-21",
+        "title": "주요사항보고서(자기주식취득결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000135",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "039200",
+        "name": "오스코텍",
+        "date": "2026-12-21",
+        "title": "소송등의제기ㆍ신청(경영권분쟁소송)              (주주총회소집허가)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900525",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "128940",
+        "name": "한미약품",
+        "date": "2026-12-21",
+        "title": "[기재정정]투자판단관련주요경영사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800650",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "008930",
+        "name": "한미사이언스",
+        "date": "2026-12-21",
+        "title": "[기재정정]투자판단관련주요경영사항(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800673",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "MLYS",
+        "name": "Mineralys Therapeutics",
+        "date": "2026-12-21",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys-20261217.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "TRDA",
+        "name": "Entrada Therapeutics",
+        "date": "2026-12-21",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1689375/000110465926139617/tm2632498d1_8k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVS",
+        "name": "Novartis",
+        "date": "2026-12-21",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008183/f6k_122126.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CSBR",
+        "name": "Champions Oncology",
+        "date": "2026-12-21",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026080560/csbr-20261218.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "SANA",
+        "name": "Sana Biotechnology",
+        "date": "2026-12-21",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526505350/sana-20261221.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "SANA",
+        "name": "Sana Biotechnology",
+        "date": "2026-12-21",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 287.33,
+        "change_pct": 0.76,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1314.47,
+        "change_pct": -0.04,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 38.14,
+        "change_pct": -0.91,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:VKTX": {
+        "symbol": "VKTX",
+        "close": 28.03,
+        "change_pct": -27.72,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:MLYS": {
+        "symbol": "MLYS",
+        "close": 13.68,
+        "change_pct": 8.23,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:AZN": {
+        "symbol": "AZN",
+        "close": 173.85,
+        "change_pct": 0.32,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:VRTX": {
+        "symbol": "VRTX",
+        "close": 524.14,
+        "change_pct": -0.16,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:TRDA": {
+        "symbol": "TRDA",
+        "close": 4.26,
+        "change_pct": -2.96,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:NVS": {
+        "symbol": "NVS",
+        "close": 146.82,
+        "change_pct": -1.34,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 254.43,
+        "change_pct": 0.13,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:CSBR": {
+        "symbol": "CSBR",
+        "close": 13.1,
+        "change_pct": 94.07,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "US:SANA": {
+        "symbol": "SANA",
+        "close": 2.98,
+        "change_pct": 31.86,
+        "currency": "USD",
+        "date": "12/21"
+      },
+      "KR:298380": {
+        "symbol": "298380.KS",
+        "close": 52600.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 67400.0,
+        "change_pct": 0.15,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:476830": {
+        "symbol": "476830.KQ",
+        "close": 32250.0,
+        "change_pct": -10.04,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:001060": {
+        "symbol": "001060.KS",
+        "close": 24700.0,
+        "change_pct": -0.4,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:195940": {
+        "symbol": "195940.KS",
+        "close": 41900.0,
+        "change_pct": -1.3,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1365000.0,
+        "change_pct": -0.87,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:002720": {
+        "symbol": "002720.KS",
+        "close": 3100.0,
+        "change_pct": 0.81,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:456160": {
+        "symbol": "456160.KQ",
+        "close": 57000.0,
+        "change_pct": -5.94,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:059210": {
+        "symbol": "059210.KQ",
+        "close": 5060.0,
+        "change_pct": 17.67,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:039200": {
+        "symbol": "039200.KQ",
+        "close": 32200.0,
+        "change_pct": -1.53,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 450000.0,
+        "change_pct": -2.39,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:008930": {
+        "symbol": "008930.KS",
+        "close": 58600.0,
+        "change_pct": -6.24,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:009420": {
+        "symbol": "009420.KS",
+        "close": 57900.0,
+        "change_pct": -6.46,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:005250": {
+        "symbol": "005250.KS",
+        "close": 9990.0,
+        "change_pct": 6.84,
+        "currency": "KRW",
+        "date": "12/21"
+      },
+      "KR:302440": {
+        "symbol": "302440.KS",
+        "close": 36800.0,
+        "change_pct": -0.41,
+        "currency": "KRW",
+        "date": "12/21"
+      }
+    },
+    "quotes_as_of": "12/21",
+    "notes": []
+  }
 }
