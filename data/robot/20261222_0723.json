@@ -1,0 +1,552 @@
+{
+  "published_at": "2026-12-22T07:23",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "Benzinga",
+    "CBC뉴스",
+    "Crowdfund Insider",
+    "Motley Fool",
+    "Robotics & Automation News",
+    "글로벌이코노믹",
+    "뉴데일리",
+    "뉴스핌",
+    "더나은미래",
+    "로봇신문",
+    "이데일리",
+    "파이낸셜뉴스",
+    "핀포인트뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "아틀라스 CES 물류 전략 → 현대차 +15%, 모비스·기아·오토에버 동반 급등",
+    "모비스 액추에이터 시험생산·2028 양산 → 그룹 부품 밸류체인 장기 수혜",
+    "한국피아이엠 북미 휴머노이드 첫 양산 PO → 실제 수주형 부품주 부각",
+    "과기정통부 피지컬 AI 1.95조 투입 → 국내 로봇 실증·양산 수요 기반",
+    "애질리티 상장 후 최고가·모건스탠리 주목 → 미국 휴머노이드주 재평가"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "로봇 부문은 매출의 약 1%(분기 23억달러)로 아직 옵션 가치라는 분석",
+      "article_urls": [
+        "https://www.fool.com/investing/2026/12/21/jensen-huang-thinks-robots-will-be-nvidia-s-next-big-market-here-s-what-usd10-000-invested-in-the-chipmaker-today-could-become/"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-04",
+      "event": "삼성전자 'The First Look 2027' (CES 전 행사)",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://www.hankyung.com/article/2026122136861"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "기아 CES 2027 미디어데이 — 아틀라스 물류 전략·신형 로봇 공개",
+      "tickers": [
+        "000270",
+        "005380",
+        "012330"
+      ],
+      "source_url": "https://www.mt.co.kr/stock/2026/12/21/2026122110514330232"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(라스베이거스, ~1/9) — 삼성·LG 휴머노이드, 모비스 액추에이터 전시",
+      "tickers": [
+        "005930",
+        "066570",
+        "012330"
+      ],
+      "source_url": "https://www.mt.co.kr/stock/2026/12/21/2026122110514330232"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "로보틱스·피지컬 AI 기대감 폭발…현대차그룹주·협력사 일제히 강세",
+      "url": "https://www.hankyung.com/article/202612213118i",
+      "summary": "21일 현대차 +15.05%(31만3500원, 약 2개월 만에 30만원 회복), 기아 +7.27%, 현대모비스 +8.37%(44만6500원), 현대오토에버 +13.69%, SL +5.99%, HL만도 +8.21%. 기아의 CES 2027 아틀라스 물류 전략 발표 계획이 직접적 계기.",
+      "source": "한국경제",
+      "time": "12/21 16:19",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "기아",
+          "market": "KR",
+          "code": "000270",
+          "effect": "positive"
+        },
+        {
+          "name": "현대오토에버",
+          "market": "KR",
+          "code": "307950",
+          "effect": "positive"
+        },
+        {
+          "name": "HL만도",
+          "market": "KR",
+          "code": "204320",
+          "effect": "positive"
+        }
+      ],
+      "insight": "로봇 테마의 중심이 순수 로봇주에서 '수요처+부품'인 현대차그룹 밸류체인으로 이동. CES(1/6~9)까지 이벤트 기대가 이어질 수 있으나 실적 반영은 2028년 이후.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "현대차그룹 미국 공장(2028년 연 3만대 생산능력 목표)"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "한국피아이엠, 북미 휴머노이드 업체서 첫 양산 PO…MIM 기술로 글로벌 공략",
+      "url": "https://www.newspim.com/news/view/20261221000109",
+      "summary": "한국피아이엠이 북미 휴머노이드 제조사로부터 관절용 초정밀 소재 부품 첫 양산 발주서(PO)를 받아 2027년 1월부터 공급 예정. 국내 MIM 업체로는 처음이라고 보도. 200% 무상증자 결정, iM증권 목표가 8만5000원.",
+      "source": "뉴스핌",
+      "time": "12/21 08:52",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "positive"
+        }
+      ],
+      "insight": "'시연'이 아닌 실제 양산 발주라는 점에서 국내 휴머노이드 부품주 중 드문 매출 가시화 사례. 다만 21일 주가는 -5.62%로 무상증자·차익실현 영향이 겹침.",
+      "signals": {
+        "segment": "부품",
+        "component": "관절용 MIM 정밀부품",
+        "mass_production": "2027년 1월 공급 시작"
+      }
+    },
+    {
+      "category": "components",
+      "title": "車처럼 로봇도 수직계열화...현대차그룹, '제2의 밸류체인' 짠다",
+      "url": "https://www.newspim.com/news/view/20261221000755",
+      "summary": "현대모비스가 지난달 말 아틀라스용 액추에이터 시험 생산에 착수, 2028년 양산 공급 목표(아직 매출 미반영). 액추에이터는 휴머노이드 제조원가의 약 60%. 조지아 실증에서 부품 서열화 98% 완수, 약 20분마다 사람 개입. 현대위아·현대오토에버도 수혜 거론.",
+      "source": "뉴스핌",
+      "time": "12/21 14:11",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "현대위아",
+          "market": "KR",
+          "code": "011210",
+          "effect": "positive"
+        },
+        {
+          "name": "현대오토에버",
+          "market": "KR",
+          "code": "307950",
+          "effect": "positive"
+        }
+      ],
+      "insight": "원가 60%인 액추에이터를 그룹 내 부품사가 맡는 구조라 모비스가 휴머노이드 밸류체인의 핵심 수혜처로 부각. 매출 인식은 2028년 이후라 장기 관점.",
+      "signals": {
+        "segment": "부품",
+        "component": "액추에이터",
+        "mass_production": "2028년 양산 공급 목표"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "현대모비스, 1.6조 매수청구가 주주환원 호재로…[株토피아]",
+      "url": "https://www.fnnews.com/news/202612211058483779",
+      "summary": "흥국증권이 현대모비스 목표가를 58만원으로 5.5% 상향(투자의견 매수). 램프사업 분할 관련 주식매수청구가 약 1.6조원으로 철회 기준(2300억원)을 크게 웃돌았으나 회사는 진행 후 자사주 소각 계획. 아틀라스 액추에이터 양산 확정, 그리퍼 수주 가능성 언급.",
+      "source": "파이낸셜뉴스",
+      "time": "12/21 11:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        }
+      ],
+      "insight": "대규모 매수청구가 자사주 소각으로 이어지면 주주환원 효과. 로봇 부품 기대와 지배구조 이벤트가 동시에 주가를 지지하는 구도.",
+      "signals": {
+        "segment": "부품",
+        "component": "액추에이터·그리퍼"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "현대차그룹, CES서 신형 물류 로봇 내놓는다",
+      "url": "https://www.hankyung.com/article/2026122136861",
+      "summary": "현대차그룹이 CES 2027에서 이름 미공개 신형 물류 로봇을 공개하고, 현대모비스는 로봇용 액추에이터를 전시. 기아는 PBV 콘셉트 4종과 이지 스와프 시연을 선보이며 2030년 PBV 연 23만2000대 목표. 삼성전자는 1월 4일 'The First Look 2027' 개최.",
+      "source": "한국경제",
+      "time": "12/21 17:59",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "기아",
+          "market": "KR",
+          "code": "000270",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "CES가 국내 로봇 테마의 다음 촉매. 신제품 '공개'는 이벤트성이라 이후 실제 외부 수주 여부로 옥석이 갈릴 가능성.",
+      "signals": {
+        "segment": "물류",
+        "component": "액추에이터"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "휴머노이드 '양산 전쟁' 막 올랐다 … 中 독주에 삼성·LG 가세",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150115.html",
+      "summary": "유비테크는 류저우에 10분당 1대 수준(연 1만대 이상) 스마트공장을 가동, 선전·포산에도 연 1만대 이상 라인 구축 중. 삼성전자는 CES 2027에서 자체 휴머노이드 2종 공개 예정. LG전자는 창원 파일럿 라인에서 액추에이터 'AXIUM' 초도 생산을 시작해 외부 판매도 계획.",
+      "source": "뉴데일리",
+      "time": "12/21 10:27",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국은 이미 연 1만대 단위 양산 체제로 원가 경쟁을 주도. LG의 액추에이터 외판은 국내 감속기·액추에이터 중소형주에 경쟁 요인이 될 수 있음.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "액추에이터(LG AXIUM)",
+        "mass_production": "유비테크 류저우 연 1만대+"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "정부, '피지컬 AI' 2조 원 투입…\"2030년까지 세계 1강 도전\"",
+      "url": "https://futurechosun.com/archives/170320",
+      "summary": "과기정통부가 2030년까지 4년간 피지컬 AI에 1조9500억원 투입, 2027년 예산 5080억원. 2027년 현장 실증, 2028년 상용화 목표로 법·제도 로드맵 초안 마련. 얼라이언스 참여 기관 120곳→490곳+, 실증 과제 26개 중 4개를 국민성장펀드에 추천.",
+      "source": "더나은미래",
+      "time": "12/21 17:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "정부 예산이 실증·양산 단계까지 연결되면 국내 로봇·부품 중소형주의 수요 기반이 됨. 개별 기업 수혜는 실증 과제 선정 결과를 확인해야 함.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "정부 실증 과제 26개"
+      }
+    },
+    {
+      "category": "market",
+      "title": "에스엘 6%대 상승에 로봇주 반등…두산로보틱스 4%대, 하이젠알앤엠 7%대 내려",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638148",
+      "summary": "21일 레인보우로보틱스 +3.98%(54만8000원), 두산로보틱스 +3.57%(5만8100원), 에스엘 +5.59%(5만2900원), 로보티즈 +1.68%. 반면 하이젠알앤엠 -7.86%(2만8150원), 한국피아이엠 -5.62%(8만3900원) 하락.",
+      "source": "CBC뉴스",
+      "time": "12/22 06:10",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "positive"
+        },
+        {
+          "name": "에스엘",
+          "market": "KR",
+          "code": "005850",
+          "effect": "positive"
+        },
+        {
+          "name": "하이젠알앤엠",
+          "market": "KR",
+          "code": "160190",
+          "effect": "negative"
+        },
+        {
+          "name": "한국피아이엠",
+          "market": "KR",
+          "code": "448900",
+          "effect": "negative"
+        }
+      ],
+      "insight": "현대차 효과가 완성 로봇주로 번졌지만 부품주는 종목별로 엇갈림. 테마 순환이 빠르므로 개별 수주 근거 유무를 구분할 필요.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "market",
+      "title": "레인보우로보틱스부터 부품주까지…로봇 테마 매수 온기 확산",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516361",
+      "summary": "로봇 테마 매수세가 완성품에서 감속기·모터·제어기 부품주로 확산. 디아이씨 +13.79%(6600원), 신성델타테크 +12.88%(3만9450원). 레인보우로보틱스·두산로보틱스·뉴로메카 등도 상승, 코스모로보틱스·유일로보틱스 등은 하락.",
+      "source": "핀포인트뉴스",
+      "time": "12/21 15:44",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "디아이씨",
+          "market": "KR",
+          "code": "092200",
+          "effect": "positive"
+        },
+        {
+          "name": "신성델타테크",
+          "market": "KR",
+          "code": "065350",
+          "effect": "positive"
+        }
+      ],
+      "insight": "감속기 관련 디아이씨 등 부품주의 동반 급등은 수주 근거보다 테마 수급 성격이 강함.",
+      "signals": {
+        "segment": "부품",
+        "component": "감속기·모터"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "[특징주] LG전자, CES서 AI 노트북·휴머노이드 로봇 공개.. '강세'",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/20261221100820969044093b5d4e_1",
+      "summary": "LG전자가 21일 오전 10시8분 기준 6.86% 오른 17만2800원. CES 2027에서 이족보행 휴머노이드 'CLOiD'를 선보이고, 개막 전날 'LG 월드 프리미어'에서 피지컬 AI 비전을 발표할 예정.",
+      "source": "글로벌이코노믹",
+      "time": "12/21 10:12",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        }
+      ],
+      "insight": "가전 대기업도 휴머노이드를 CES 핵심 메시지로 내세우며 로봇 테마에 편입. 실적 기여는 아직 불확실.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "market",
+      "title": "모건스탠리가 휴머노이드 주목하자 애질리티 로보틱스 주가 상장 후 최고가",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64351846/agility-robotics-stock-hits-new-high-as-morgan-stanley-puts-humanoids-in-focus-whats-going-on",
+      "summary": "애질리티(AGLT)가 장중 13.56% 오른 15.32달러로 상장 후 최고가, 이달 약 80% 상승. 모건스탠리가 '휴머노이드 톱100'에 애질리티·유니트리 추가. 디짓5 확정 주문 3억달러 초과(마일스톤 조건부), 고객·잠재고객 40곳. 씨티는 목표가 8→12달러.",
+      "source": "Benzinga",
+      "time": "12/22 02:55",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국 상장 휴머노이드 순수 기업에 수주잔고 근거가 붙으며 밸류에이션 재평가. 다만 월간 80% 급등으로 변동성 위험도 큼.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "GXO·AGCO 등 40곳",
+        "mass_production": "디짓5 확정 주문 3억달러+"
+      }
+    },
+    {
+      "category": "market",
+      "title": "중국 로봇 거품론? \"기술 성장하면 성장 폭발적일 것\"",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03391526645680816",
+      "summary": "베이징 휴머노이드 로봇 혁신센터장이 거품론을 반박하며 투자자들이 이성적으로 변하고 있다고 언급. 중국 공업정보화부는 상반기 휴머노이드 400여 종 출시, 생산량 4만대 초과, 연간 10만대 돌파 전망.",
+      "source": "이데일리",
+      "time": "12/21 17:06",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "중국 연 10만대 규모 생산은 부품 원가 하락 압력과 동시에 글로벌 수요 확대 신호. 국내 부품사엔 가격 경쟁 리스크.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "中 상반기 4만대+, 연 10만대 전망"
+      }
+    },
+    {
+      "category": "components",
+      "title": "이여우-인피니언, 휴머노이드용 관절 부품 공동 개발",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50220",
+      "summary": "중국 관절 모듈 업체 이여우(EYOU)와 인피니언이 휴머노이드 관절 모듈 전략 협약 체결. 인피니언 GaN 전력소자를 관절에 적용·시험해 허리·발목 등 좁은 부위용 초소형 관절 개발 목표. 금액은 미공개.",
+      "source": "로봇신문",
+      "time": "12/21 22:36",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Infineon",
+          "market": "GLOBAL",
+          "code": "IFX.DE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "전력반도체 업체가 휴머노이드 관절 구동부로 영역 확장. GaN 소자가 액추에이터 소형화의 새 수요처가 될 수 있음.",
+      "signals": {
+        "segment": "부품",
+        "component": "관절 모듈·GaN 전력소자"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[단독] 세계 최대 라이다 업체 허사이, 피지컬 AI 인프라 구축을 말하다",
+      "url": "https://roboticsandautomationnews.com/2026/12/21/exclusive-worlds-largest-lidar-maker-hesai-on-building-the-infrastructure-for-physical-ai/109196",
+      "summary": "허사이는 누적 500만 개 이상 센서를 출하했고 2026년 3분기 비자동차 매출 비중이 처음 50%를 넘음(분기 매출 1억5930만달러). JT 라이다를 로봇 업체 50곳 이상이 채택, 로봇 구동 모듈 3만5000개+ 출하, 2027년 연 수십만 개 규모 예상(회사 제시).",
+      "source": "Robotics & Automation News",
+      "time": "12/22 06:29",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Hesai",
+          "market": "US",
+          "code": "HSAI",
+          "effect": "positive"
+        }
+      ],
+      "insight": "라이다 업체의 매출 축이 자동차에서 로봇으로 이동 중이라는 회사 측 수치. 인터뷰 기반이라 실적 발표로 확인 필요.",
+      "signals": {
+        "segment": "부품",
+        "component": "라이다 센서",
+        "customer": "로봇 업체 50곳+"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "싱가포르 라이온스봇, 시리즈 B2로 8440만달러 유치",
+      "url": "https://www.crowdfundinsider.com/2026/12/330775-singapores-lionsbot-raises-84-4m-in-series-b2-round/",
+      "summary": "청소 로봇 업체 라이온스봇이 독일 프로이덴베르크 주도로 8440만달러 시리즈 B2(전액 신규 자금) 유치. 40개국 이상에 8000대 이상 배치, 고객사는 이케아·까르푸·영국 NHS 등. 자회사 그리핀랩스로 임바디드 AI 확장 계획.",
+      "source": "Crowdfund Insider",
+      "time": "12/21 22:05",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "서비스 로봇 분야에 대형 사모 자금 유입 지속. 상장사 직접 영향은 제한적이나 상업용 청소 로봇 경쟁 심화 신호.",
+      "signals": {
+        "segment": "서비스",
+        "customer": "이케아·까르푸·NHS"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "젠슨 황은 로봇이 엔비디아의 다음 거대 시장이라 본다",
+      "url": "https://www.fool.com/investing/2026/12/21/jensen-huang-thinks-robots-will-be-nvidia-s-next-big-market-here-s-what-usd10-000-invested-in-the-chipmaker-today-could-become/",
+      "summary": "엔비디아 자동차·로보틱스 부문 직전 분기 매출은 23억달러로 전체의 약 1%(데이터센터 1076억달러). 골드만삭스의 2035년 휴머노이드 시장 1380억달러 전망 기준 반도체 수요는 연 195억~390억달러로 추산.",
+      "source": "Motley Fool",
+      "time": "12/22 01:40",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "로봇은 엔비디아 매출의 1% 수준으로 아직 옵션 가치. 단기 주가 변수는 여전히 데이터센터.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 AI 컴퓨팅"
+      }
+    }
+  ]
+}
