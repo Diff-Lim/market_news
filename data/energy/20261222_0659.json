@@ -1,0 +1,647 @@
+{
+  "published_at": "2026-12-22T06:59",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "24/7 Wall St.",
+    "Business Recorder(Reuters)",
+    "ESS News",
+    "Invezz",
+    "OilPrice.com",
+    "Rigzone(Bloomberg)",
+    "StockTitan",
+    "Yahoo Finance",
+    "아시아투데이",
+    "이데일리",
+    "한국경제"
+  ],
+  "briefing": [
+    "한전 1분기 요금 9분기째 동결, SMP +41.5% → 한국전력 수익성 압박(악재)",
+    "아마존 비버밸리 PPA·SMR에 VST +6%, X-energy +9% → 원전 IPP·SMR 강세",
+    "GEV 터빈 122GW·한미 프로젝트 스타 → 두산에너빌리티·BHI 수주 기대(호재)",
+    "브렌트 90.61달러 상승, TTF·헨리허브는 하락 → 유가와 가스 방향 엇갈림",
+    "2차전지 25개사 중 12곳 유동비율 100% 미만 → 소재주 재무 리스크 부각(악재)"
+  ],
+  "market_snapshot": [
+    {
+      "label": "브렌트(2월물)",
+      "value": "$90.61 (+0.7%)",
+      "source": "Rigzone(Bloomberg)",
+      "url": "https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article"
+    },
+    {
+      "label": "WTI(2월물)",
+      "value": "$81.67 (+1.2%)",
+      "source": "Rigzone(Bloomberg)",
+      "url": "https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article"
+    },
+    {
+      "label": "헨리허브(1월물)",
+      "value": "$3.53/MMBtu (-1.1%)",
+      "source": "Business Recorder(Reuters)",
+      "url": "https://www.brecorder.com/news/40454678/us-natgas-prices-fall-on-mild-weather-outlook-strong-output"
+    },
+    {
+      "label": "TTF 근월물",
+      "value": "€67.95/MWh (-5.2%)",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-23",
+      "event": "미국 EIA 주간 원유 재고 발표",
+      "tickers": [],
+      "source_url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "CATL 나트륨이온 포함 런추 100MW/400MWh 저장소 전면 가동 목표",
+      "tickers": [
+        "300750.SZ"
+      ],
+      "source_url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "NYMEX 천연가스 1월물 만기",
+      "tickers": [],
+      "source_url": "https://naturalgasintel.com/news/no-santa-rally-in-sight-as-technicals-turn-bearish-for-natural-gas-futures"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "숨만 쉬어도 하루에 115억 줄줄…'210조 빚더미' 한전 어쩌나",
+      "url": "https://hankyung.com/article/2026122136561",
+      "summary": "한전은 내년 1분기 연료비조정단가를 +5원/kWh로 유지해 2024년 10월 산업용 인상 이후 9분기 연속 요금 동결. 3분기 말 총부채 209.6조원, 하루 이자 약 115억원. 지난달 SMP는 134.16원/kWh로 전년비 41.5% 상승. 정부·한전은 조정 상한 ±5원→±10원 확대 검토 중으로 전해짐.",
+      "source": "한국경제",
+      "time": "12/21 17:43",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "negative"
+        }
+      ],
+      "insight": "SMP 급등 속 요금 동결로 한전 4분기 이후 수익성 압박 지속. 조정단가 상한 확대 여부가 다음 주가 변수(1원 인상 시 연 5,000억원 증수).",
+      "signals": {
+        "segment": "전력시장",
+        "commodity": "SMP 134.16원/kWh(+41.5% YoY)",
+        "policy": "1Q27 연료비조정단가 +5원 동결, 상한 ±10원 확대 검토"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "비스트라 6%대·X-에너지 9%대 급등…아마존 비버밸리 원전 PPA·SMR 계약 반응(12월 21일 장 마감)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026",
+      "summary": "21일(현지) 비스트라(VST)는 장 마감 직전 +6.45%, X-energy(XE)는 +9.25%로 마감. 아마존은 비버밸리 원전 기존 설비 약 1,900MW에 대한 20년 PPA와 Xe-100 SMR 12기(최대 960MW) 공동개발에 참여. SPY +0.57%.",
+      "source": "StockTitan",
+      "time": "12/22 06:14",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Vistra",
+          "market": "US",
+          "code": "VST",
+          "effect": "positive"
+        },
+        {
+          "name": "X-energy",
+          "market": "US",
+          "code": "XE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "하이퍼스케일러의 기존 원전 장기 PPA가 주가로 즉시 재평가되는 흐름 재확인. 원전 보유 IPP(CEG·TLN)로 기대가 번질 수 있음.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "아마존 20년 PPA 약 1,900MW + Xe-100 12기(최대 960MW)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "공급 리스크 확대에 유가 상승 이어가(브렌트 90.61달러)",
+      "url": "https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article",
+      "summary": "21일 브렌트 2월물은 0.7% 오른 배럴당 90.61달러, WTI 2월물은 1.2% 오른 81.67달러에 마감. 브렌트는 올해 약 50% 올라 2022년 이후 최대 연간 상승 전망. 미·이란 전쟁이 11개월째로 접어든 가운데 연말 얇은 유동성이 변동성을 키울 수 있다고 전함.",
+      "source": "Rigzone(Bloomberg)",
+      "time": "12/22 05:25",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Exxon Mobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중동 공급 차질 프리미엄이 유지되며 업스트림엔 우호적, 정유·항공 등 원가 부담 업종엔 부담.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 $90.61(+0.7%), WTI $81.67(+1.2%)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "오늘의 유가: 중동 해상 리스크 고조 속 브렌트 90달러 아래로 후퇴",
+      "url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/",
+      "summary": "21일 아시아·유럽장에서 브렌트는 90.84달러까지 올랐다 89.76달러로 밀림. 호르무즈에서 벌크선·유조선 화재 신고(UKMTO)와 후티의 사우디 지잔항(정제 40만b/d) 공격이 이어짐. IEA는 11월 걸프 수출이 1,780만b/d로 전쟁 전보다 28% 적다고 집계.",
+      "source": "Invezz",
+      "time": "12/21 18:47",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Saudi Aramco",
+          "market": "GLOBAL",
+          "code": "2222.SR",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "걸프 수출이 전쟁 전 대비 28% 줄어든 상태라 추가 시설 피격 시 급등 여지. 23일 EIA 재고가 단기 변수.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 89.76~90.84달러 등락"
+      }
+    },
+    {
+      "category": "market",
+      "title": "골드만삭스 \"30달러 급락 이후 유가엔 상방 리스크\"",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Upside-Risk-for-Oil-After-30-Price-Crash.html",
+      "summary": "골드만삭스는 10월 이후 배럴당 약 30달러 하락한 브렌트가 적정가치 추정치를 밑돈다며 리스크가 '균형적이나 상방으로 약간 기울었다'고 평가. 2027년 하루 200만배럴 공급과잉 전망은 유지하고, 시장이 이란 전쟁 해결을 과신한다고 지적. 디젤·휘발유 가격은 역사적 평균의 약 2배.",
+      "source": "OilPrice.com",
+      "time": "12/21 19:45",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "내년 공급과잉 전망과 지정학 상방 리스크가 공존. 높은 제품가(크랙)는 정유사 마진엔 지지 요인.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 10월 이후 약 -30달러"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "기록적 LNG 유입에 유럽 가스값 5% 급락",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
+      "summary": "21일 네덜란드 TTF 근월물은 5.2% 내린 MWh당 67.95유로로 8월 말 이후 최저. 다만 1년 전 약 30유로의 두 배 이상. 유럽 12월 LNG 수입은 사상 최대 1,300만톤(+30% YoY) 전망(Kpler). EU 저장률 55.7%, 독일 44.6%(12/20).",
+      "source": "OilPrice.com",
+      "time": "12/21 22:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Cheniere Energy",
+          "market": "US",
+          "code": "LNG",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국산 LNG 수출 물량 확대는 수출업체에 우호적이나, 저장률이 낮아 한파 시 가격 재반등 위험이 남음.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "TTF €67.95/MWh(-5.2%)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "온화한 날씨 전망·생산 호조에 美 천연가스 가격 하락",
+      "url": "https://www.brecorder.com/news/40454678/us-natgas-prices-fall-on-mild-weather-outlook-strong-output",
+      "summary": "21일 NYMEX 1월물 천연가스는 1.1% 내린 MMBtu당 3.53달러로 3주 저점. LSEG의 2주 난방도일(HDD) 전망이 378에서 330으로 낮아졌고, 12월 18일 주간 저장량은 평년보다 7.0% 많은 것으로 추정.",
+      "source": "Business Recorder(Reuters)",
+      "time": "12/22 06:20",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "EQT",
+          "market": "US",
+          "code": "EQT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미국 가스 가격 약세는 가스 생산업체엔 부담이지만 가스발전 원가와 LNG 수출 마진에는 우호적.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "Henry Hub $3.53(-1.1%)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "AI 전력주 반등 재개…GE 버노바 아직 고점 대비 30% 낮아",
+      "url": "https://247wallst.com/investing/2026/12/21/ai-power-stocks-are-roaring-back-ge-vernova-is-still-30-off-its-high/",
+      "summary": "GE 버노바는 지난주 19.4% 올라 817.66달러로 상장 이후 최고의 한 주를 기록했지만 사상 최고가(1,174.86달러)보다 30.4% 낮음. 수주잔고 1,970억달러, 가스터빈 122GW(확정 64+예약 58). 같은 주 CEG +21.1%, BE +21.0%, VST +11.5%, NRG +10.7%.",
+      "source": "24/7 Wall St.",
+      "time": "12/22 00:23",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "GE Vernova",
+          "market": "US",
+          "code": "GEV",
+          "effect": "positive"
+        },
+        {
+          "name": "Constellation Energy",
+          "market": "US",
+          "code": "CEG",
+          "effect": "positive"
+        },
+        {
+          "name": "Talen Energy",
+          "market": "US",
+          "code": "TLN",
+          "effect": "positive"
+        }
+      ],
+      "insight": "가스터빈 122GW 슬롯이 잠긴 공급 부족 구조가 지속돼 두산에너빌리티 등 국내 터빈·기자재 업체 수주 기대로 연결.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "order": "GEV 수주잔고 1,970억달러, 터빈 122GW"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "오클로 4%·뉴스케일 0.5% 상승…아마존, 비스트라 비버밸리 X-에너지 12기 지원",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-rises-4-nuscale-0-152536352.html",
+      "summary": "아마존의 비버밸리 SMR 지원 소식에 21일 오전 오클로는 약 4%, 뉴스케일은 약 0.5% 상승. 오클로는 현금성자산 약 31.3억달러, 평균 목표가는 1년 전 113달러에서 47달러로 하향. 뉴스케일은 루마니아 도이체슈티 프로젝트에서 배제됐다는 보도가 있음.",
+      "source": "Yahoo Finance",
+      "time": "12/22 00:25",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Oklo",
+          "market": "US",
+          "code": "OKLO",
+          "effect": "positive"
+        },
+        {
+          "name": "NuScale Power",
+          "market": "US",
+          "code": "SMR",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "SMR 수혜가 계약을 가진 X-energy로 집중되고, 수주 공백이 있는 뉴스케일은 상대적으로 소외되는 차별화 장세.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "원전도 대량으로 찍어낸다…\"두산에너빌리티 2.6조 잭팟 기회\"",
+      "url": "https://www.hankyung.com/article/2026122117846",
+      "summary": "유진투자증권은 글로벌 원전이 표준화 노형 시리즈 생산으로 전환 중이라며 두산에너빌리티를 최선호주로 제시. X-energy가 12월에만 Xe-100 48기(3.84GW) 신규 프로젝트를 발표했고 원자로·증기발생기 16세트를 예약해, 48기 모두 건설 시 국내 공급망 계약이 약 2.6조원에 이를 수 있다고 추정.",
+      "source": "한국경제",
+      "time": "12/21 08:34",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국 SMR 확산이 두산의 원자로·증기발생기 반복 수주로 이어질 수 있다는 근거. 실제 발주 시점 확인 필요.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "X-energy 48기 실현 시 국내 공급망 약 2.6조원 추정(유진투자증권)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "iM증권 \"두산에너빌리티, 한미 전략투자로 가스·스팀터빈 수주 임박\"",
+      "url": "https://en.edaily.co.kr/news/eda202612215079/",
+      "summary": "iM증권은 두산에너빌리티가 한미 전략투자 1호 '프로젝트 스타'(텍사스 6.5GW 엔시널 가스복합, 총사업비 223억달러, AI 데이터센터 공급)에서 가스·스팀터빈 수주에 근접했다고 분석. 변압기 일부는 이미 국내 업체가 수주. '프로젝트 파워'(APR1400 2기·AP1000 6기)에서도 원자로·증기발생기 수주 가능성 제시.",
+      "source": "이데일리",
+      "time": "12/21 08:54",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "한미 투자 프로젝트가 구체 수주로 전환되면 대형 가스터빈 레퍼런스 확보. 단일판매·공급계약 공시가 확인 포인트.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "order": "프로젝트 스타 6.5GW 가스복합(총사업비 223억달러)",
+        "policy": "한미 전략투자"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "中에 밀리고 CB에 치이고…2차전지社 '생존 기로'",
+      "url": "https://www.hankyung.com/article/2026122136191",
+      "summary": "조사 대상 2차전지 25개사 중 12곳의 9월 말 유동비율이 100% 미만. 엔켐(12/9)·하나기술 등 올해 10곳 넘는 공급사가 법정관리 신청. 1~10월 글로벌 전기차 배터리 사용량 중국 점유율 73.6%, LG엔솔·삼성SDI·SK온 합산은 16.0%→12.0%. 한국기업평가는 내년 업황 '비우호적', 신용 '부정적' 전망.",
+      "source": "한국경제",
+      "time": "12/21 17:51",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "negative"
+        },
+        {
+          "name": "엘앤에프",
+          "market": "KR",
+          "code": "066970",
+          "effect": "negative"
+        }
+      ],
+      "insight": "셀 점유율 하락과 중소 소재사 유동성 위기가 겹쳐 공급망 재편 리스크. 재무 취약 소재주 선별이 중요.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "\"K배터리株 열풍, 3년만에 악몽으로\"",
+      "url": "https://www.hankyung.com/article/2026122136181",
+      "summary": "KRX 2차전지 TOP10 지수는 21일 3,202.08로 3년 전(5,414.69)보다 40.9% 하락. 같은 기간 에코프로비엠 -66.8%, 엘앤에프 -62.1%, 포스코퓨처엠 -62.2%. 엔켐은 고점 30만원대에서 6,710원으로 98% 하락. 2020~2023년 배터리 기업 VC 투자 1,382억원의 회수도 지연.",
+      "source": "한국경제",
+      "time": "12/21 17:36",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "에코프로비엠",
+          "market": "KR",
+          "code": "247540",
+          "effect": "negative"
+        },
+        {
+          "name": "포스코퓨처엠",
+          "market": "KR",
+          "code": "003670",
+          "effect": "negative"
+        }
+      ],
+      "insight": "소재주 밸류에이션이 크게 낮아졌지만 CB 오버행과 중국 경쟁으로 반등 촉매가 부족한 상태.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "\"서버부터 전력망까지\"…AI 데이터센터가 삼키는 구리",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03532566645680816",
+      "summary": "ING는 데이터센터가 MW당 구리 약 11.5톤을 쓰며 내년 구리 수요 증가분의 약 절반을 차지할 것으로 추정. HD현대일렉트릭·효성중공업·LS ELECTRIC 3사 합산 수주잔고는 약 40조원으로 1년 새 약 33% 증가. HD현대일렉트릭은 울산 신공장·미국 단지에 5,919억원, LS ELECTRIC은 유타 배전반 공장에 2,500억원 투자.",
+      "source": "이데일리",
+      "time": "12/21 17:55",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "positive"
+        },
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "positive"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "positive"
+        }
+      ],
+      "insight": "잔고 40조원이 증설 투자로 이어져 2028~29년 생산능력 확대 국면. 구리 가격 상승은 원가 부담 요인.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "commodity": "구리(데이터센터 MW당 약 11.5t)",
+        "order": "전력기기 3사 수주잔고 약 40조원(+33%)"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "비에이치아이, 수주잔고 2.4조…글로벌 확장 가속",
+      "url": "https://en.edaily.co.kr/news/eda202612215328/",
+      "summary": "비에이치아이의 12월 수주잔고는 2조4,580억원으로 2년 연속 2조원 이상. 3분기 누적 매출 8,600억원(+68.9%), 영업이익 1,200억원(+134.4%)으로 회사는 이미 2025년 연간 전망치를 넘었다고 밝힘. LNG 복합발전용 배열회수보일러(HRSG)가 주력이며 원전 BOP 7종도 공급.",
+      "source": "이데일리",
+      "time": "12/21 14:33",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "비에이치아이",
+          "market": "KR",
+          "code": "083650",
+          "effect": "positive"
+        }
+      ],
+      "insight": "글로벌 가스복합 발주 증가의 국내 중소형 수혜주. 잔고가 연매출의 2배 이상이라 실적 가시성 높음.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "order": "수주잔고 2.458조원"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "\"정부 지원에 무임승차\"…與, 전략수출기금 강행",
+      "url": "https://www.hankyung.com/article/2026122135991",
+      "summary": "민주당이 방산·원전 대형 수출 구매국에 저리·장기 대출을 지원하는 전략수출금융지원법 처리를 추진. 내년 예산에 기금채 1.21조원을 반영하고, 수혜 기업은 금융액의 최대 1%를 상생기여금으로 내는 구조. 수출입은행 단일 프로젝트 한도(약 25조원)로는 대형 G2G 사업에 부족하다는 판단. 국민의힘은 20일 반대.",
+      "source": "한국경제",
+      "time": "12/21 17:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "mixed"
+        },
+        {
+          "name": "한국전력기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "원전 수출 금융 경쟁력은 높아지지만 최대 1% 상생기여금은 수출 기업 수익성에 부담. 법안 통과 여부 확인 필요.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "전략수출금융지원법, 기금채 1.21조원"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "일본, 전고체배터리 소재 생산능력 2배로…한중일 상용화 경쟁",
+      "url": "https://en.edaily.co.kr/news/eda202612215432/",
+      "summary": "미쓰이금속은 내년 4월 황화물계 고체전해질 생산능력을 2배로 늘림. 삼성SDI는 900Wh/L 목표로 2027년 하반기 휴머노이드용 배터리를 계획하고, 10월 에코프로비엠과 양극재·고체전해질 협약. 에코프로비엠은 연 40톤 파일럿을 운영하며 이르면 내년 양산 계획. CATL은 16일 250MWh 파일럿 라인 승인.",
+      "source": "이데일리",
+      "time": "12/21 16:27",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "mixed"
+        },
+        {
+          "name": "에코프로비엠",
+          "market": "KR",
+          "code": "247540",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "전고체 상용화 경쟁이 소재 증설 단계로 진입. 국내는 삼성SDI-에코프로비엠 협력 진척이 관전 포인트.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "CATL, 중국서 첫 나트륨이온 ESS 출하",
+      "url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/",
+      "summary": "CATL이 허베이성 런추 100MW/400MWh 하이브리드 저장소에 첫 중국 내 나트륨이온 ESS를 출하. CATL 몫은 10MW/40MWh로 kWh당 1,035위안에 낙찰, 나머지 LFP 90MW/360MWh는 엔비전이 kWh당 518위안(약 76달러)에 수주. 나트륨이온은 LFP 대비 약 2배 비싼 수준.",
+      "source": "ESS News",
+      "time": "12/21 20:45",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "CATL",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 LFP ESS 낙찰가가 kWh당 약 76달러로 국내 업체 북미 ESS 가격 경쟁의 기준점이 됨. 나트륨이온은 아직 비용 열위.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "commodity": "中 LFP ESS 낙찰가 518위안/kWh"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "'해양영토' 확장나선 김동관… 한화오션 '바다 위 원전' 띄운다",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010008880",
+      "summary": "한화오션은 11일 미국 플리트뉴클리어와 100MW급 해상원전 MOU를, 14일 한국전력기술과 BANDI SMR 기반 부유식 원전 공동개발 협약을 체결. 한전기술은 원자로·전력변환 계통을 맡음. 2027년 개념설계·기본승인(AIP), 2028년 기본설계 목표.",
+      "source": "아시아투데이",
+      "time": "12/21 17:50",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한화오션",
+          "market": "KR",
+          "code": "042660",
+          "effect": "positive"
+        },
+        {
+          "name": "한국전력기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "positive"
+        }
+      ],
+      "insight": "조선·원전 융합 신사업 옵션. 실적 기여는 2028년 이후라 당장은 테마성 재료.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "호주 가스 수출액, LNG 가격 급등에 금 수출 추월 전망",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html",
+      "summary": "호주 정부 12월 자원·에너지 분기보고서는 2026~27회계연도 LNG 수출액이 약 3분의 1 늘어난 760억호주달러로 금(약 670억호주달러)을 앞설 것으로 전망. 다만 2027년 중동 정상화를 가정해 2030~31년에는 약 420억호주달러로 감소 예상.",
+      "source": "OilPrice.com",
+      "time": "12/22 00:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Woodside Energy",
+          "market": "GLOBAL",
+          "code": "WDS.AX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중동 공급 차질로 비중동 LNG 수출국 수혜가 이어지나, 정상화 시 가격 하락을 전제로 한 전망이라 장기 지속성은 제한적.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    }
+  ]
+}
