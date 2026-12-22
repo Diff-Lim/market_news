@@ -1,0 +1,783 @@
+{
+  "published_at": "2026-12-23T07:06",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "24/7 Wall St.",
+    "CyberScoop",
+    "EBN",
+    "Insurance Journal",
+    "Reuters",
+    "SBS Biz",
+    "SecurityWeek",
+    "The Hacker News",
+    "Yahoo Finance",
+    "글로벌이코노믹",
+    "뉴데일리",
+    "데이터넷",
+    "데일리시큐",
+    "르데스크",
+    "머니투데이",
+    "보안뉴스",
+    "와이드경제",
+    "전자신문",
+    "쿠키뉴스",
+    "핀포인트뉴스"
+  ],
+  "briefing": [
+    "현대차증권까지 유출·금감원 반복 해킹 제재 검토 → 금융·증권주 비용 부담, 보안주 수요 기대",
+    "4대 은행 2027 보안예산 760억~1150억원 급증 → 국내 보안 솔루션 수주 확대 근거",
+    "보안주 테마 한 달 +92%·한컴위드 +25% → 테마 과열, 실적 동반(안랩) 여부로 차별화",
+    "이반티·클릭 등 SaaS 자격증명 연쇄 침해·USPS 피해 → ID·SaaS 보안(OKTA·CYBR) 수요 부각",
+    "PANW·FTNT·OKTA 사상 최고 연간 수익률 페이스 → 높은 밸류로 실적 민감도↑"
+  ],
+  "market_snapshot": [
+    {
+      "label": "PANW 종가(12/21)",
+      "value": "$493.26 (YTD +167.8%)",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/"
+    },
+    {
+      "label": "FTNT 종가(12/21)",
+      "value": "$195.13 (YTD +145.7%)",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/"
+    },
+    {
+      "label": "국내 보안주 테마 1개월 수익률(12/22)",
+      "value": "+92.07%",
+      "source": "글로벌이코노믹",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/20261222153441247923c501012_1"
+    },
+    {
+      "label": "TIGER 글로벌AI사이버보안 순자산",
+      "value": "1418억원 (연초比 4.2배)",
+      "source": "글로벌이코노믹",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/20261222153441247923c501012_1"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-25",
+      "event": "성탄 연휴(12/25~27) — 국정원·KISA 보안 경계 상향, 연휴 중 사고 공개 리스크",
+      "tickers": [],
+      "source_url": "https://www.etnews.com/20261222000365"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "금융당국, 금융사 약 580곳 보안점검 연내 완료 목표",
+      "tickers": [],
+      "source_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735009"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "신정 연휴(1/1~3) — 보안 경계 유지 권고",
+      "tickers": [],
+      "source_url": "https://www.etnews.com/20261222000365"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "breach",
+      "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
+      "summary": "12/18 모바일 홈페이지 비로그인 조회 서비스에 비정상 접속이 반복돼 1만9225명 피해. 계좌번호·성명·주소와 암호화된 실명번호·계좌 비밀번호 등 11개 항목 유출. 20일 홈페이지 중단, 금감원 신고, 보상안 마련 중. 대신·한양·미래에셋·삼성·NH투자증권에 이은 증권사 연쇄 유출.",
+      "source": "데일리시큐",
+      "time": "12/22 16:02",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "현대차증권",
+          "market": "KR",
+          "code": "001500",
+          "effect": "negative"
+        },
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "증권사로 유출이 번지며 금감원 반복 해킹 제재 검토와 맞물려 피해사 보상·제재 비용 리스크가 커짐. 금융권 보안 투자 확대 기대는 보안주 수급을 지지.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 현대차증권 / 수혜 기대: 금융권 보안 솔루션",
+        "demand_driver": "금융권 제재 강화"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "반복 해킹엔 제재한다지만 … 은행 CEO 보안 책임 어디까지",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250118.html",
+      "summary": "금감원장이 21일 기본 통제 소홀로 2~3회 반복 해킹된 금융사 제재를 검토한다고 밝힘(CEO 해임 등 중징계는 배제). 내년 IT보안 예산·인력 컨설팅 검사 계획. 2027년 보안예산은 신한은행 1150억원(올해 406억원의 2.8배), 하나 1001억원, 우리 763억원, KB 1000억원 이상.",
+      "source": "뉴데일리",
+      "time": "12/22 10:51",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "신한지주",
+          "market": "KR",
+          "code": "055550",
+          "effect": "mixed"
+        },
+        {
+          "name": "하나금융지주",
+          "market": "KR",
+          "code": "086790",
+          "effect": "mixed"
+        },
+        {
+          "name": "우리금융지주",
+          "market": "KR",
+          "code": "316140",
+          "effect": "mixed"
+        },
+        {
+          "name": "KB금융",
+          "market": "KR",
+          "code": "105560",
+          "effect": "mixed"
+        },
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "4대 은행 내년 보안예산이 각 760억~1150억원으로 급증해 국내 보안 SI·솔루션 업체의 2027년 수주 파이프라인 확대 근거. 은행엔 비용 증가 요인.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "금융권 보안예산 확대·제재 강화",
+        "affected": "비용↑: 4대 금융지주 / 수혜: 국내 보안 솔루션"
+      }
+    },
+    {
+      "category": "market",
+      "title": "금융권 덮친 해킹에 보안株 '불기둥'…한 달간 92% 급등",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/20261222153441247923c501012_1",
+      "summary": "보안주 테마는 22일 기준 한 달 92.07% 상승, 이날 51종목 중 44개 상승. 한컴위드 +25.86%, 안랩 +3.79%. TIGER 글로벌AI사이버보안 순자산 1418억원(연초 대비 4.2배). 1~11월 국내 랜섬웨어 피해기업 89곳(전년 43곳). 한투증권은 안랩 내년 매출 3486억원(+14.4%), 영업이익 588억원(+38.2%) 전망.",
+      "source": "글로벌이코노믹",
+      "time": "12/22 15:47",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        },
+        {
+          "name": "한컴위드",
+          "market": "KR",
+          "code": "054920",
+          "effect": "positive"
+        }
+      ],
+      "insight": "한 달 92% 급등은 사고 뉴스 기반 테마 수급 성격이 강해 변동성 확대 국면. 실적 전망(안랩 영업익 +38%)이 뒷받침되는 종목과 아닌 종목의 구분이 중요.",
+      "signals": {
+        "event_type": "시장 수급",
+        "demand_driver": "연쇄 해킹·랜섬웨어 증가",
+        "metric": "안랩 2027E 매출 3486억·영업익 588억(한투)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "또 불려간 지주·은행…해킹 대응책 실효성 '물음표'",
+      "url": "https://biz.sbs.co.kr/article/20000354443",
+      "summary": "12/22 금융위 디지털금융정책관 주재로 5대 금융지주·은행 관계자를 소집해 해킹 대응·보안관리 실태를 점검. 최근 두 달간 당국 회의·대책이 10여 차례였지만 유출이 계속돼 실효성 의문 제기.",
+      "source": "SBS Biz",
+      "time": "12/22 16:56",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "KB금융",
+          "market": "KR",
+          "code": "105560",
+          "effect": "negative"
+        },
+        {
+          "name": "신한지주",
+          "market": "KR",
+          "code": "055550",
+          "effect": "negative"
+        },
+        {
+          "name": "하나금융지주",
+          "market": "KR",
+          "code": "086790",
+          "effect": "negative"
+        },
+        {
+          "name": "우리금융지주",
+          "market": "KR",
+          "code": "316140",
+          "effect": "negative"
+        }
+      ],
+      "insight": "당국 소집이 반복되는 만큼 추가 제재·의무 보안투자 강화 가능성. 금융지주엔 비용·평판 부담, 보안 업체엔 수요 신호.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "5대 금융지주"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "개인정보 유출 넘어 출금 시도까지…해킹 급속 진화 중",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735009",
+      "summary": "SC제일은행 해커가 유출 정보로 고객 236명 계좌정보를 확보해 출금을 시도했으나 코어시스템에서 차단. 13일 이상 조회 발견 후 서비스 중단, 개인정보위 조사 착수. 당국은 연내 금융사 약 580곳 보안점검을 마치고 내년 1분기 보안 내부통제 가이드라인 발표 예정.",
+      "source": "EBN",
+      "time": "12/22 13:50",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "유출이 실제 출금 시도로 진화하며 금융권 이상거래탐지·인증 강화 수요 확대. 내년 1분기 가이드라인이 의무 투자 규모를 가를 변수.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "보안 내부통제 가이드라인(2027 1Q)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "정태영 현대카드 부회장, 해킹사고 사과…\"저희가 부족했다\"",
+      "url": "https://www.mt.co.kr/finance/2026/12/22/2026122211005767521",
+      "summary": "현대카드 홈페이지 '가맹점별 적립률 조회' 페이지에서 12/6 유출 정황 발견, 8일 신고. 가맹점주 약 80만명의 이름·휴대폰·주소·이메일·암호화된 계좌번호 유출 추정. 주민번호·카드결제정보는 유출되지 않았다고 밝힘. 정 부회장이 공개 사과.",
+      "source": "머니투데이",
+      "time": "12/22 11:08",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "비상장사지만 카드업계로 유출이 확산된 사례. 약 80만명 규모라 개인정보위 과징금 등 제재 수위가 업계 기준점이 될 수 있음.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "현대카드(비상장)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "\"선제적 보호체계 갖추면 과징금 감경하겠다\"... 개인정보위, 네카오 등 CPO들 만나",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148179",
+      "summary": "개인정보위가 22일 기업 27곳·공공 13곳 CPO 간담회 개최. 1~11월 유출 신고 1508건(민간 1153, 공공 355)으로 전년 447건의 3배 이상. 5개 분야 20개 중점조치 제시, 선제적 보호투자 기업은 과징금 감경 가능. 내년 예방 예산 확대.",
+      "source": "보안뉴스",
+      "time": "12/22 17:37",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "파수",
+          "market": "KR",
+          "code": "150900",
+          "effect": "positive"
+        },
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "'보안 투자 시 과징금 감경'은 민간 기업의 자발적 보안 투자를 끌어내는 인센티브. 개인정보 보호·데이터 보안 솔루션 수요에 우호적.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "과징금 감경 인센티브·유출 신고 3배 증가"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "[특징주] 한컴위드, 양자내성암호 웹 보안 핵심 기술 특허 등록에 22%대 급등",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306768",
+      "summary": "11:14 기준 7850원(+22.27%), 거래대금 1735억원, 시총 약 2215억원. 6월 출시한 PQC 웹구간 암호화 솔루션 '한컴 xFWeb'의 세션키 교환 기술 특허 등록. 3분기 연결 매출 1288억원, 영업이익 94억원. 실제 계약·매출 연결에 대한 회의론도 제기.",
+      "source": "와이드경제",
+      "time": "12/22 11:29",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한컴위드",
+          "market": "KR",
+          "code": "054920",
+          "effect": "positive"
+        }
+      ],
+      "insight": "시총 대비 거래대금이 80%에 육박해 테마성 단기 수급. PQC 매출화 여부를 확인하기 전까지 변동성 높음.",
+      "signals": {
+        "event_type": "신제품",
+        "demand_driver": "양자내성암호(PQC) 전환"
+      }
+    },
+    {
+      "category": "market",
+      "title": "고객정보 넘어 은행 돈까지 털렸다…유럽 해킹공포에 K-보안주 수혜 기대",
+      "url": "https://www.ledesk.co.kr/view.php?uid=17008",
+      "summary": "포르투갈 CGD가 21일 공격으로 웹·앱 중단, 佛 크레디뮤추엘 아르케아는 손실을 약 1억유로로 추산. 22일 12:40 기준 안랩 주간 +26.91%, 파수 주간 +10.43%, 지니언스 6만원대. 라온시큐어 12,760→25,500원, 이글루 6950→12,260원(+76.4%). 실적 뒷받침 필요 지적.",
+      "source": "르데스크",
+      "time": "12/22 16:31",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        },
+        {
+          "name": "파수",
+          "market": "KR",
+          "code": "150900",
+          "effect": "positive"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "positive"
+        },
+        {
+          "name": "라온시큐어",
+          "market": "KR",
+          "code": "042510",
+          "effect": "positive"
+        },
+        {
+          "name": "이글루",
+          "market": "KR",
+          "code": "067920",
+          "effect": "positive"
+        }
+      ],
+      "insight": "유럽 은행 실손 사례로 해킹이 '정보 유출'에서 '금전 손실'로 확대되며 국내 보안주 동반 강세. 단기 급등분 대비 실적 확인이 관건.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: CGD·크레디뮤추엘 아르케아 / 수혜 기대: K-보안주"
+      }
+    },
+    {
+      "category": "market",
+      "title": "진위 가리는 사이버 방패...라온시큐어 향하는 매수 버튼",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516642",
+      "summary": "AI 생성 영상·음성 확산으로 딥페이크 관련주 강세. 10:19 기준 파수AI 13,050원(+13.28%), M83 -4.21%. 이스트소프트·에스피소프트 상승, 한빛소프트·시선AI·디지캡 하락. 라온시큐어는 생체인증·디지털ID 기술로 주목.",
+      "source": "핀포인트뉴스",
+      "time": "12/22 10:22",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "라온시큐어",
+          "market": "KR",
+          "code": "042510",
+          "effect": "positive"
+        },
+        {
+          "name": "파수",
+          "market": "KR",
+          "code": "150900",
+          "effect": "positive"
+        }
+      ],
+      "insight": "딥페이크 방어·디지털ID가 보안 테마의 하위 축으로 부상. 종목별 등락이 엇갈려 실제 제품·매출 보유 여부로 차별화.",
+      "signals": {
+        "event_type": "시장 수급",
+        "demand_driver": "딥페이크·디지털ID"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "안랩, '프로스트 레이더 2026 엔드포인트 보안 부문' 등재",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301515",
+      "summary": "프로스트앤설리번이 40여 개 글로벌 엔드포인트 보안 기업 중 12곳을 등재, 안랩이 MS·크라우드스트라이크·센티넬원·팔로알토와 함께 처음 포함. AI 보안운영·아태 위협 인텔리전스 평가. 12/1 'AhnLab AI PLUS Endpoint' 출시.",
+      "source": "데이터넷",
+      "time": "12/22 08:14",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "글로벌 평가 등재는 해외 영업·레퍼런스에 도움. 실제 해외 매출 비중 확대로 이어지는지가 장기 관전 포인트.",
+      "signals": {
+        "event_type": "신제품",
+        "affected": "수혜: 안랩"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "에스투더블유·마이크로소프트, AI 기반 금융권 보안 협력",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301519",
+      "summary": "S2W가 한국MS의 멀티에이전트 보안 시스템 '퍼셉션'(11월 출시)을 도입하는 국내 금융사에 취약점 분석·위험도 평가·대응 우선순위 서비스를 제공. 다크웹·텔레그램 위협정보를 결합하고 결과는 국내 금융권 보고 양식에 맞춤.",
+      "source": "데이터넷",
+      "time": "12/22 08:55",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "에스투더블유",
+          "market": "KR",
+          "code": "488280",
+          "effect": "positive"
+        },
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "금융권 보안 투자 확대 국면에서 MS 플랫폼에 올라탄 위협 인텔리전스 공급 구조. 레퍼런스 확보 시 수주로 연결 가능.",
+      "signals": {
+        "event_type": "신제품",
+        "demand_driver": "AI 보안·금융권"
+      }
+    },
+    {
+      "category": "others",
+      "title": "\"AI 해커는 휴가 없다\"…연말연시 보안 공백 비상",
+      "url": "https://www.etnews.com/20261222000365",
+      "summary": "연말 인력 공백을 노린 AI 공격 경고. CISA·ACSC·CERT-EU 대비 촉구. 그레이노이즈 분석에서 12/23~26 공격 요청 5940건 중 68%(4014건)가 성탄절에 집중. 올해는 3일 연휴가 두 번이라 국정원·KISA가 경계 상향.",
+      "source": "전자신문",
+      "time": "12/22 16:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "연휴 중 대형 사고 공개 시 보안주 변동성 재확대 가능. 관제(MSS)·MDR 업체 수요 시즌.",
+      "signals": {
+        "event_type": "위협 경보",
+        "demand_driver": "보안관제·MDR"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "해킹 후폭풍 딛고 AI에 베팅…통신 3사, 신뢰 회복 관건 [2026 산업 결산]",
+      "url": "https://www.kukinews.com/article/view/kuk202612220205",
+      "summary": "과징금 SKT 1347.9억원, KT 539.8억원, LGU+는 수사의뢰. 1~11월 번호이동은 KT -25만695명, SKT +16만6205명, LGU+ +7만9835명. 2025년 통신4사 보안투자 3675억원(+22%), SKT+SKB 1434억원(+53.7%).",
+      "source": "쿠키뉴스",
+      "time": "12/23 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "mixed"
+        },
+        {
+          "name": "케이티",
+          "market": "KR",
+          "code": "030200",
+          "effect": "negative"
+        },
+        {
+          "name": "LG유플러스",
+          "market": "KR",
+          "code": "032640",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "해킹이 과징금과 가입자 이탈(KT -25만명)로 실적에 직접 반영된 사례. 통신사 보안투자 +22%는 국내 보안 수요의 바닥을 받침.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "KT·SKT·LGU+",
+        "metric": "통신4사 보안투자 3675억원(+22%)"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "마이크로소프트, 이반티 자격증명 악용을 AI 활용 추정 'Storm-3429' 캠페인과 연결",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "summary": "MS가 12/19부터 Entra ID 테넌트 내 이반티 서비스 프린시펄을 노린 공격을 공개. 이반티는 클라우드 ITSM과 VPN·BIDS 서비스 중단. 에이전틱 공격 프레임워크 'ARTEX'가 쓰였고 유출 가능 자격증명 30종(Exchange·SAP·Salesforce·GitHub·Rapid7 등). 이반티는 제로데이 증거 없다고 밝힘.",
+      "source": "The Hacker News",
+      "time": "12/22 11:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "mixed"
+        },
+        {
+          "name": "Rapid7",
+          "market": "US",
+          "code": "RPD",
+          "effect": "negative"
+        },
+        {
+          "name": "Salesforce",
+          "market": "US",
+          "code": "CRM",
+          "effect": "negative"
+        }
+      ],
+      "insight": "SaaS 공급망 자격증명이 연쇄 침해 경로로 부각돼 ID 보안(OKTA·CYBR)·SaaS 보안 수요에 우호적. 연결된 SaaS 벤더엔 신뢰 리스크.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "피해: 이반티(비상장)·연동 SaaS / 수혜: ID·SaaS 보안",
+        "demand_driver": "AI 에이전틱 공격 대응"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "클릭디멘션즈, 18개 테넌트에서 앱 시크릿 악용되자 플랫폼 오프라인 전환",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "summary": "마케팅 자동화 업체 Click(구 ClickDimensions)의 고객 앱 시크릿이 악용돼 헌트리스가 M365·구글 워크스페이스 테넌트 18곳에서 탐지. 공격자는 Dataverse·Azure·Graph 토큰을 탈취했고 한 테넌트에선 앱 3개에 새 시크릿 6개 추가.",
+      "source": "The Hacker News",
+      "time": "12/22 11:45",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "이반티 건과 같은 'SaaS 앱 자격증명' 공격 흐름이 반복돼 비인간 ID(NHI)·SaaS 보안 상품 수요 근거가 쌓이는 중.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "SaaS·비인간 ID 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "애플, 표적 공격 악용 의심 제로데이 포함 아이폰 취약점 패치",
+      "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup",
+      "summary": "iOS 27.3.1 배포로 MobileBackup 취약점 CVE-2026-145459(CVSS 7.0) 수정. 조작된 SQLite DB로 코드 실행 가능하며 특정 인물 대상 '극히 정교한 공격'에 쓰였을 가능성. 발견자는 OpenAI·시티즌랩. WebKit·BoringSSL 취약점도 패치.",
+      "source": "CyberScoop",
+      "time": "12/23 02:06",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Apple",
+          "market": "US",
+          "code": "AAPL",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "표적형 제로데이로 주가 영향은 제한적. OpenAI가 발견자로 이름을 올린 점은 AI 기반 취약점 발굴 흐름을 보여줌.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "Apple"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "미 우정청(USPS), 갈취조직의 고객·직원 데이터 탈취 주장 후 사이버공격 확인",
+      "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft",
+      "summary": "USPS가 공격을 확인하고 \"봉쇄됐으며 연말 서비스는 정상\"이라고 밝힘. 'The Cabal'은 고객·직원·재무 DB를 확보했다고 주장. 이 조직은 DoorDash(이메일 약 2.74억 건)·Nestlé(약 100만 건) 침해도 주장. 국무·재무·국방부 등에 이은 연방기관 침해.",
+      "source": "CyberScoop",
+      "time": "12/23 02:49",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "DoorDash",
+          "market": "US",
+          "code": "DASH",
+          "effect": "negative"
+        },
+        {
+          "name": "CrowdStrike",
+          "market": "US",
+          "code": "CRWD",
+          "effect": "positive"
+        },
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        }
+      ],
+      "insight": "연방기관 연쇄 침해는 미 정부 보안 예산·조달 확대 논리를 강화. 같은 조직이 주장한 DoorDash 유출은 피해 기업 리스크로 확인 필요.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: USPS·DoorDash(주장) / 수혜: 연방 조달 보안 기업",
+        "demand_driver": "연방 보안 예산"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "이리 인슈어런스 고객이 알아야 할 사이버공격 사항",
+      "url": "https://finance.yahoo.com/technology/ai/articles/erie-insurance-customers-know-cyberattacks-193954075.html",
+      "summary": "2025년 6월 이후 두 번째 사고로, 비인가 접근으로 일부 데이터가 열람됐다고 회사가 확인. 12/22 현재 온라인 계정 서비스·모바일 앱 중단 중. 12/17 임시 CEO는 언더라이팅 대시보드가 오프라인이라고 공지.",
+      "source": "Yahoo Finance",
+      "time": "12/23 04:39",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Erie Indemnity",
+          "market": "US",
+          "code": "ERIE",
+          "effect": "negative"
+        }
+      ],
+      "insight": "18개월 내 두 번째 사고이자 영업 시스템 장기 중단이라 피해 기업 주가·보험 영업에 부담. 반복 사고는 SEC 사고 공시·소송 리스크로 연결.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: Erie Indemnity"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "AT&T, FCC와 합의해 사이버보안에 7,500만 달러 투자",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/22/896834.htm",
+      "summary": "FCC가 2024년 스노우플레이크 경유 고객 데이터 유출 조사를 종결. AT&T는 보안 투자 7,500만 달러와 미 재무부 '자발적 기여금' 1,500만 달러 약속(4,500만 달러는 집행). NIST CSF·FedRAMP Moderate 반영 준수 계획 시행.",
+      "source": "Insurance Journal",
+      "time": "12/23 01:45",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "AT&T",
+          "market": "US",
+          "code": "T",
+          "effect": "mixed"
+        },
+        {
+          "name": "Snowflake",
+          "market": "US",
+          "code": "SNOW",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "규제 합의가 '의무 보안투자' 형태로 결론나는 선례. 사고 기업 제재가 보안 지출로 전환되는 구조는 보안 업체 수요에 우호적.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "AT&T",
+        "demand_driver": "FCC 합의에 따른 의무 보안투자"
+      }
+    },
+    {
+      "category": "market",
+      "title": "팔로알토·옥타·포티넷, 사상 최고의 연간 수익률 기록 페이스",
+      "url": "https://247wallst.com/investing/2026/12/22/palo-alto-okta-and-fortinet-stocks-are-all-on-pace-for-their-best-years-ever/",
+      "summary": "12/21 종가 기준 PANW $493.26로 사상 최고 종가, 연초대비 +167.8%(시총 $405B, 선행 PER 112배, BofA 목표가 $560·웰스파고 $540). FTNT $195.13(+145.7%), OKTA $224.23(+159.3%).",
+      "source": "24/7 Wall St.",
+      "time": "12/22 22:13",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "Fortinet",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "positive"
+        },
+        {
+          "name": "Okta",
+          "market": "US",
+          "code": "OKTA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미 보안 대형주가 연 +145~168%로 사상 최고 수익률 페이스. PANW 선행 PER 112배로 밸류 부담이 커 실적·가이던스 민감도 상승.",
+      "signals": {
+        "event_type": "시장 수급",
+        "metric": "PANW 선행 PER 112배"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "이탈리아 사이버보안청, 연휴 기간 공격 위험 고조 경고",
+      "url": "https://www.cp24.com/news/world/2026/12/22/italy-cybersecurity-agency-warns-of-heightened-risk-of-attacks-over-holidays/",
+      "summary": "이탈리아 ACN이 연말 감시 인력 공백을 노린 AI 활용 공격을 경고하며 비필수 시스템 차단과 IT 대기 인력 배치를 권고(로이터).",
+      "source": "Reuters",
+      "time": "12/22 19:56",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "유럽 은행 피해 직후 각국 당국 경보가 잇따라 연휴 기간 사고 공개 리스크가 큼. 보안주 단기 이벤트 변수.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "AI 활용 공격 경보"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "미 의료진 6.5만 명이 쓰는 헬스케어 플랫폼, 사이버공격으로 마비",
+      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "summary": "AdvancedMD가 12/17 비인가 활동을 발견하고 클라우드 전체를 차단. 의료진 6.5만 명, 진료소 1.4만 곳, 청구업체 900곳 이상의 EMR·예약·전자처방·청구 중단. 12/21 유타 연방법원에 집단소송 제기. PHI 유출은 현재 없다고 회사 측 설명.",
+      "source": "SecurityWeek",
+      "time": "12/22 21:18",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "헬스케어 SaaS 장기 마비와 즉각적 집단소송은 의료 IT 보안·백업/복구 수요를 키우는 사례.",
+      "signals": {
+        "event_type": "침해사고",
+        "demand_driver": "헬스케어 SaaS 복원력"
+      }
+    }
+  ]
+}
