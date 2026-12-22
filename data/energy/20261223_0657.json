@@ -1,0 +1,779 @@
+{
+  "published_at": "2026-12-23T06:57",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "Benzinga",
+    "ESS News",
+    "Energy-Storage.news",
+    "Longbridge",
+    "The Circuitry",
+    "Trefis",
+    "Utility Dive",
+    "World Nuclear News",
+    "Yahoo Finance",
+    "더구루",
+    "데일리안",
+    "아시아경제",
+    "이데일리",
+    "파이낸셜뉴스",
+    "프라임경제",
+    "한국신용신문"
+  ],
+  "briefing": [
+    "중동 탱커 공격 확산에 브렌트 93.90달러(+3.6%) → XOM·CVX 강세, 국내 정유 손익 엇갈림",
+    "EU, 체코 두코바니 원전 국가지원 승인 → 한전·두산에너빌리티 수출 불확실성 완화",
+    "AI 매도세에 오클로 -6%·뉴스케일 -7% → SMR주 아마존 호재 하루 만에 되돌림",
+    "포스코퓨처엠 국내 첫 LFP 양극재 출하·르노 LG엔솔 셀 추가 → K배터리 공급망 호재",
+    "CATL 美 국방부 제소·북미 BESS 11월 19% 감소 → ESS 경쟁·물량 점검 필요"
+  ],
+  "market_snapshot": [
+    {
+      "label": "브렌트(2월물)",
+      "value": "$93.90 (+3.6%)",
+      "source": "The Circuitry",
+      "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"
+    },
+    {
+      "label": "WTI(2월물)",
+      "value": "$84.34 (+3.3%)",
+      "source": "The Circuitry",
+      "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"
+    },
+    {
+      "label": "우라늄 U3O8 현물(12/21)",
+      "value": "$89.85/lb",
+      "source": "MeltValue",
+      "url": "https://meltvalue.com/uranium-price.md"
+    },
+    {
+      "label": "탄산리튬(중국, 12/22)",
+      "value": "약 $13,600/t (-0.8%)",
+      "source": "MeltValue",
+      "url": "https://meltvalue.com/lithium-price"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-23",
+      "event": "기후부 ESS 보안 점검회의(한전 전력인프라센터)",
+      "tickers": [
+        "015760"
+      ],
+      "source_url": "https://www.dailian.co.kr/news/view/1730562/ESS-%EC%82%AC%EC%9D%B4%EB%B2%84%EA%B3%B5%EA%B2%A9-%EB%8C%80%EB%B9%84%EA%B8%B0%ED%9B%84%EB%B6%80-%EC%A0%84%EB%A0%A5%EB%A7%9D-2026"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "美 EIA 주간 석유재고 발표(10:30 ET)",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "美 EIA 주간 석유재고 발표(10:30 ET)",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "아마존, 비스트라 비버밸리 원전 전력 20년 PPA 공급 개시",
+      "tickers": [
+        "VST",
+        "AMZN"
+      ],
+      "source_url": "https://kalkine.com/news/energy/why-nuclear-power-stocks-from-oklo-to-nuscale-bounced-on-monday"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "美 EIA 주간 석유재고 발표(10:30 ET)",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "oilgas",
+      "title": "탱커 공격 확산에 브렌트 93.90달러·WTI 84.34달러로 마감",
+      "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b",
+      "summary": "12/22 브렌트(2월물)는 3.6% 오른 93.90달러, WTI는 3.3% 오른 84.34달러에 마감. 이란은 유조선 4척 추가 화재를 밝혔고 공격이 호르무즈 밖 오만·UAE 환적 거점과 홍해로 확산. 후티는 사우디 동부 가스시설·아람코 리야드 시설·지잔항 공격을 주장. 브렌트는 5거래일간 약 13% 상승.",
+      "source": "The Circuitry",
+      "time": "12/23 06:34",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중동 공급 리스크가 해상 물류 전반으로 번지며 유가 급등. 업스트림엔 호재, 국내 정유는 재고평가 이익과 원가 부담이 엇갈림.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 93.90달러(+3.6%), WTI 84.34달러(+3.3%)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "엑슨모빌 주가, 화요일 무슨 일이?",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64379167/whats-going-on-with-exxonmobil-stock-tuesday-2",
+      "summary": "기술주 매도 속에 에너지로 자금이 순환하며 XOM이 2.09% 오른 159.16달러에 거래. 나스닥 -1.49%, S&P500 -0.51%, 에너지 섹터 +1.81%로 업종 1위. 미즈호는 12/18 투자의견을 Outperform(목표가 192달러)으로 상향. 4분기 실적은 1/29 예정.",
+      "source": "Benzinga",
+      "time": "12/23 01:01",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 인프라주 조정기에 유가 상승이 겹치며 에너지가 방어·순환매 대상으로 부각.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "유가 상승"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "EU 집행위, 체코 두코바니 원전 국가지원 승인",
+      "url": "https://world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+      "summary": "EU 집행위원회가 두코바니 APR1000 2기(각 976MW)에 대한 40년 차액계약(CfD), 건설비 전액(230억~300억유로) 국가대출, 비용초과 위험분담을 EU 국가지원 규정에 맞는다고 결론. 발전량 70% 이상은 공개시장 판매 조건. 공급사는 한수원으로 2029년 착공, 2036~37년 가동 예정.",
+      "source": "World Nuclear News",
+      "time": "12/22 09:00",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "positive"
+        },
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        },
+        {
+          "name": "대우건설",
+          "market": "KR",
+          "code": "047040",
+          "effect": "neutral"
+        },
+        {
+          "name": "CEZ",
+          "market": "GLOBAL",
+          "code": "CEZ.PR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "체코 원전의 마지막 규제 관문 중 하나가 해소돼 사업 진행 불확실성이 줄어듦. 다만 대우·두산 컨소시엄 계약은 2027년 7월까지 재협상 예정.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "EU 국가지원 승인(CfD 40년·국가대출)",
+        "order": "APR1000 2기, 230억~300억유로"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "K원전 '278조' 동남아 시장 진출 탄력",
+      "url": "https://www.fnnews.com/news/202612221812427368",
+      "summary": "베트남 닌투안2 원전 수주가 가시권에 들어왔다는 보도. 우드매켄지는 2050년까지 동남아에 원전 25GW, 약 2080억달러(약 278조원) 투자를 전망. 필리핀은 2032년 1.2GW 목표로 2026년 말부터 건설허가 신청 접수, 인도네시아는 2040년까지 최대 7GW 원전 계획.",
+      "source": "파이낸셜뉴스",
+      "time": "12/22 18:12",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "positive"
+        },
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        },
+        {
+          "name": "한전기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "positive"
+        }
+      ],
+      "insight": "체코 이후 차기 수출 후보로 동남아가 거론되나 구체 일정·규모는 미확정이라 장기 옵션 성격.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "X-에너지, NRC 환경심사 조기착수 면제 획득…이달 최고 월간 상승",
+      "url": "https://longbridge.com/en/news/309462845",
+      "summary": "NRC가 12/21 X-에너지의 워싱턴주 프로젝트 파트너 에너지노스웨스트에 환경심사를 앞당겨 시작할 수 있는 면제를 부여해 건설허가 신청 절차가 빨라짐(건설허가 자체는 아님). XE는 월초 대비 약 20% 올랐으나 연초 대비 64% 이상 하락.",
+      "source": "Longbridge",
+      "time": "12/22 16:53",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "X-energy",
+          "market": "US",
+          "code": "XE",
+          "effect": "positive"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "아마존 SMR 타당성 조사에 이어 인허가 일정 단축이 더해져 SMR 기대가 재부각. 실적 기여는 수년 뒤.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "NRC 환경심사 조기착수 면제"
+      }
+    },
+    {
+      "category": "market",
+      "title": "오클로 6%·뉴스케일 7% 하락…AI 매도세가 '가장 먼 미래' 종목 강타",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-sinks-6-nuscale-down-174757790.html",
+      "summary": "회사 뉴스 없이 AI 인프라주 매도세에 OKLO -6%, SMR -7%. VST -1%, CEG -0.6%. 오클로는 현금성 자산 31.3억달러를 보유하나 2028년 매출 전망은 3,520만달러에 불과. 뉴스케일은 이달 루마니아 프로젝트를 잃음.",
+      "source": "Yahoo Finance",
+      "time": "12/23 02:47",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Oklo",
+          "market": "US",
+          "code": "OKLO",
+          "effect": "negative"
+        },
+        {
+          "name": "NuScale Power",
+          "market": "US",
+          "code": "SMR",
+          "effect": "negative"
+        },
+        {
+          "name": "Vistra",
+          "market": "US",
+          "code": "VST",
+          "effect": "neutral"
+        },
+        {
+          "name": "Constellation Energy",
+          "market": "US",
+          "code": "CEG",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "매출이 먼 SMR주는 AI 투자심리에 가장 민감. 아마존 계약 호재 하루 만에 되돌림이 나와 변동성 확대 국면.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "비스트라, 아마존 원전 계약에 6.5% 상승…탈렌은 첫 계약 후 3개월간 52%↑",
+      "url": "https://www.trefis.com/stock/vst/articles/637211/vistra-stock-jumps-6-on-amazon-s-nuclear-deal-talen-rose-52-in-3-months-after-its-own/2026-12-22",
+      "summary": "VST는 아마존이 비버밸리 원전 전력을 20년간 구매하는 PPA를 맺은 뒤 12/21 6.5% 오른 148.90달러에 마감. 분석한 빅테크 원전 계약 5건 중 4건에서 판매사 주가가 3개월 뒤 더 높았음. 비스트라 2026년 9개월 매출 160억달러(+22%).",
+      "source": "Trefis",
+      "time": "12/22 14:38",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Vistra",
+          "market": "US",
+          "code": "VST",
+          "effect": "positive"
+        },
+        {
+          "name": "Talen Energy",
+          "market": "US",
+          "code": "TLN",
+          "effect": "positive"
+        },
+        {
+          "name": "Constellation Energy",
+          "market": "US",
+          "code": "CEG",
+          "effect": "positive"
+        }
+      ],
+      "insight": "빅테크-원전 PPA 이후 주가 흐름의 과거 사례를 정리. 장기 고정가 계약이 원전 보유 발전사 밸류에이션을 지지.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "비버밸리 1,872MW 20년 PPA"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "오라노 美 우라늄 농축 프로젝트, 인허가 전 단계 진전",
+      "url": "https://world-nuclear-news.org/articles/pre-licence-milestones-for-oranos-us-enrichment-project",
+      "summary": "오라노가 테네시주 오크리지 607에이커 부지 소유권을 확보. 50억달러 규모, 연 400만 SWU 농축공장으로 2031년 가동 목표. NRC 환경영향평가 초안(11/25)은 인허가를 예비 권고했고 심사는 2027년 중반 완료 예정. U-235 10%까지 농축 허용.",
+      "source": "World Nuclear News",
+      "time": "12/22 09:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Centrus Energy",
+          "market": "US",
+          "code": "LEU",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "미국 내 농축 공급망 확충은 SMR 연료(HALEU 포함) 병목 완화 요인이나 센트러스에는 경쟁 심화.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "LBNL \"송전 투자가 소매 전기요금 상승의 20% 원인\"",
+      "url": "https://www.utilitydive.com/news/transmission-spending-to-blame-for-20-of-retail-electricity-price-rise-lb/886599/",
+      "summary": "미국 송전 투자는 2010년 연 약 260억달러에서 2025년 약 510억달러로 두 배가 됐고 소매요금 상승의 약 20%를 설명. 유틸리티 주도 투자 비중은 52%→80%로 확대된 반면 고압선 증설은 연 2,940마일→1,400마일로 감소. LBNL은 7개 ISO 지역 송전 투자가 향후 2년간 약 67% 증가할 것으로 전망.",
+      "source": "Utility Dive",
+      "time": "12/23 02:51",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "GE Vernova",
+          "market": "US",
+          "code": "GEV",
+          "effect": "positive"
+        },
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "positive"
+        },
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "positive"
+        }
+      ],
+      "insight": "송전 투자 증가 전망은 변압기·전력기기 수요에 우호적. 다만 요금 부담 논란은 규제 리스크로 작용할 수 있음.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "policy": "송전 투자-요금 논란"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "HD현대일렉트릭, 북미 전력기기 수요 '견조'…중장기 실적 성장 기대",
+      "url": "https://www.newsprime.co.kr/news/article/?no=760187",
+      "summary": "NH투자증권은 HD현대일렉트릭 투자의견 BUY, 목표주가 101만원을 유지. 4분기 매출 약 1.2조원(+1%), 영업이익 약 2,996억원(-7%), 영업이익률 25.5%로 컨센서스를 소폭 밑돌 것으로 추정. 울산·앨라배마 증설로 2029년 생산능력이 2026년 대비 30% 이상 늘고 올해 수주분은 2030년부터 인도.",
+      "source": "프라임경제",
+      "time": "12/22 08:47",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "단기 실적은 환율 탓에 다소 약하나 2030년 인도분까지 쌓인 수주와 증설로 중장기 성장 가시성은 유지.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "order": "올해 수주분 2030년부터 인도"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "ESS 사이버공격 대비…기후부, 전력망 보안체계 점검",
+      "url": "https://www.dailian.co.kr/news/view/1730562/ESS-%EC%82%AC%EC%9D%B4%EB%B2%84%EA%B3%B5%EA%B2%A9-%EB%8C%80%EB%B9%84%EA%B8%B0%ED%9B%84%EB%B6%80-%EC%A0%84%EB%A0%A5%EB%A7%9D-2026",
+      "summary": "기후에너지환경부가 12/23 여의도 한전 전력인프라센터에서 ESS 보안 점검회의를 열어 ESS 원격제어·통신 보안기준을 추가로 마련할 예정. 지금까지 중앙계약시장 송전망 연계 ESS 2.3GW, VPP 통한 배전망 연계 ESS 212MW가 선정됨.",
+      "source": "데일리안",
+      "time": "12/22 14:53",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "neutral"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "neutral"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "국내 ESS 시장 확대와 함께 보안 요건이 강화되면 중국산 장비 견제 효과와 국내 업체 인증 부담이 함께 생길 수 있음.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "ESS 보안기준 추가 마련"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "SK이노·SKIET 양사 합병승인…배터리 사업 시너지 속도",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05434966645681144",
+      "summary": "SKIET는 12/22 임시주총에서 출석주식 94.5%, 발행주식 55.5% 찬성으로 SK이노베이션과의 합병을 승인. SK이노는 소규모합병으로 이사회 승인. 합병비율 SKIET 1주당 SK이노 0.1174540주, 합병기일 2027-02-01, 신주 상장 2027-02-19 예정. SKIET는 3분기 누적 영업손실 1,735억원.",
+      "source": "이데일리",
+      "time": "12/22 18:47",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK아이이테크놀로지",
+          "market": "KR",
+          "code": "361610",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "분리막 적자 자회사를 흡수해 배터리 밸류체인을 통합. 지배구조 단순화와 연결 손익 부담이 엇갈림.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "포스코퓨처엠, 국내 최초 LFP 양극재 양산 출하…'ESS 시장 정조준'",
+      "url": "https://www.fnnews.com/news/202612221502082544",
+      "summary": "포스코퓨처엠이 12/22 포항공장에서 북미 ESS용 LFP 양극재를 국내 최초로 양산 출하. 10월 국내 대형 배터리사와 맺은 중장기 계약의 첫 물량으로 금액은 비공개. 2027년 초 국내 3사 대상 대규모 공급, 2028년 전기차용 4세대 LFP 양산 계획. 미국 OBBBA의 금지외국기관(PFE) 공급망 세액공제 배제가 기회로 거론.",
+      "source": "파이낸셜뉴스",
+      "time": "12/22 15:37",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "포스코퓨처엠",
+          "market": "KR",
+          "code": "003670",
+          "effect": "positive"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 독점이던 LFP 소재의 비중국 공급원이 생겨 북미 ESS용 K배터리의 세액공제 요건 충족에 유리.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "OBBBA 금지외국기관(PFE) 배제",
+        "order": "중장기 공급계약 첫 출하(금액 비공개)"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "'프랑스산 믿었다가 낭패'…르노, 배터리 공백 메우려 LG엔솔 긴급 투입",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111340",
+      "summary": "베르코르의 생산 지연으로 르노가 세닉·알핀 A390에 LG에너지솔루션 89kWh NCM 셀을 탑재하기로 함. LG엔솔은 이미 메간·세닉 엔트리 모델에 67kWh LFP 팩을 공급 중. 베르코르는 내년 말 본격 양산, 2030년 16GWh가 목표.",
+      "source": "더구루",
+      "time": "12/22 09:23",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "positive"
+        }
+      ],
+      "insight": "유럽 신생 셀 업체의 양산 차질이 기존 K배터리 물량 확대로 이어지는 사례. 폴란드 공장 가동률에 우호적.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "르노 세닉·알핀 89kWh NCM 셀"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "SK온, 현대글로비스와 美 ESS 배터리 물류 손잡는다",
+      "url": "https://view.asiae.co.kr/article/2026122208114583300",
+      "summary": "SK온과 현대글로비스가 12/21 MOU를 맺고 글로비스가 ESS 셀·모듈·팩·컨테이너의 국제 및 미국 내 운송과 배터리 재활용 물류를 맡기로 함. SK온은 조지아 공장 일부를 LFP ESS 라인으로 전환 중이며 플랫아이언(1GWh), 네오볼타(9GWh) 등 미국 ESS 계약을 확보.",
+      "source": "아시아경제",
+      "time": "12/22 08:11",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "positive"
+        },
+        {
+          "name": "현대글로비스",
+          "market": "KR",
+          "code": "086280",
+          "effect": "positive"
+        }
+      ],
+      "insight": "SK온의 미국 ESS 전환이 물류까지 구체화되는 단계. 계약 금액은 없는 MOU라 실적 영향은 제한적.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "물류 MOU(금액 없음)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "CATL, '중국 군사기업' 지정 두고 美 국방부 제소",
+      "url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation/",
+      "summary": "CATL이 12/18 워싱턴 연방지법에 미 국방부의 1260H(중국 군사기업) 목록 지정 취소 소송을 제기. 2025년 1월 지정 후 2026년 6월 재지정됐으며, CATL은 법이 공업정보화부·국자위와의 '간접 연관'까지 허용하지 않는다고 주장.",
+      "source": "Energy-Storage.news",
+      "time": "12/22 13:23",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CATL",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "negative"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "positive"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "1260H 지정이 유지되면 미국 ESS·조달 시장에서 CATL 배제가 굳어져 K배터리 반사이익. 승소 시 경쟁 재개 리스크.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "미 국방부 1260H 목록"
+      }
+    },
+    {
+      "category": "market",
+      "title": "글로벌 BESS 설치, 11월 5% 감소…연간 누적은 41% 증가",
+      "url": "https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/",
+      "summary": "벤치마크에 따르면 11월 세계 계통용 BESS 설치는 약 19.1GWh(6.66GW)로 전년 대비 5% 감소, 1~11월 누적은 257GWh로 41% 증가. 중국이 11.96GWh(약 62%), 북미는 2.36GWh로 19% 감소. 유럽은 7개월 연속 2GWh 이상.",
+      "source": "Energy-Storage.news",
+      "time": "12/23 00:05",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Fluence Energy",
+          "market": "US",
+          "code": "FLNC",
+          "effect": "mixed"
+        },
+        {
+          "name": "CATL",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "positive"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "연간 고성장은 이어지나 북미 월간 설치가 꺾인 점은 미국 ESS 비중이 큰 업체의 단기 물량 점검 포인트.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "텍사스 규제당국, 엑셀 BESS PPA 6건 비용회수 승인",
+      "url": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
+      "summary": "텍사스 공공유틸리티위원회(PUCT)가 텍사스·오클라호마·뉴멕시코 3개 주 BESS 6건(총 570MW)의 15년 PPA 비용회수를 승인. 개발·소유는 넥스트에라로, SPS의 약 4GW·93억달러 규모 전원 입찰 포트폴리오의 일부.",
+      "source": "Energy-Storage.news",
+      "time": "12/22 23:07",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NextEra Energy",
+          "market": "US",
+          "code": "NEE",
+          "effect": "positive"
+        },
+        {
+          "name": "Xcel Energy",
+          "market": "US",
+          "code": "XEL",
+          "effect": "positive"
+        }
+      ],
+      "insight": "규제 승인으로 넥스트에라의 ESS 파이프라인 일부가 확정 단계로 진입.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "BESS 6건 570MW, 15년 PPA"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "중국, 착공 지연 ESS 프로젝트 정리 규정 초안",
+      "url": "https://www.ess-news.com/2026/12/22/china-targets-stalled-energy-storage-projects-in-new-draft-rules/",
+      "summary": "중국 국가에너지국 초안은 신고 후 2년간 착공하지 않고 해명도 없는 ESS 프로젝트의 신고를 무효화하도록 함(12/11부터 30일 의견수렴). 중국 ESS 운영 용량은 9월 말 167GW/435GWh(양수 제외), 2030년 목표는 300GW.",
+      "source": "ESS News",
+      "time": "12/22 18:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CATL",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "neutral"
+        },
+        {
+          "name": "Sungrow",
+          "market": "GLOBAL",
+          "code": "300274.SZ",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "허수 프로젝트 정리로 중국 ESS 수요 통계의 질은 높아지지만 단기 파이프라인 규모는 줄어들 수 있음.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "중국 NEA 신고 무효화 초안"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "연 최대 200만톤 '더 얹었다'…가스공사, 카타르 LNG 3년 계약",
+      "url": "https://www.creditnews.kr/news/articleView.html?idxno=34099",
+      "summary": "한국가스공사가 카타르에너지트레이딩으로부터 2028~2030년 연 최대 200만톤(총 최대 600만톤)의 LNG를 도입하는 계약을 체결. 특정 가스전이 아닌 포트폴리오 물량이며 금액은 비공개. 앞서 3월 이란 공격으로 카타르 LNG 트레인 2기(1,280만톤)가 피해를 입었음.",
+      "source": "한국신용신문",
+      "time": "12/22 18:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한국가스공사",
+          "market": "KR",
+          "code": "036460",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중동 공급 불안 속 중기 도입 물량을 확보해 수급 리스크 완화. 가격 조건이 비공개라 원가 영향은 판단 어려움.",
+      "signals": {
+        "segment": "석유/가스",
+        "order": "2028~2030년 연 최대 200만톤"
+      }
+    }
+  ]
+}
