@@ -1,0 +1,725 @@
+{
+  "published_at": "2026-12-23T06:47",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "BioPharma Dive",
+    "Fierce Biotech",
+    "Fierce Pharma",
+    "GlobeNewswire",
+    "HCPLive",
+    "Investing.com",
+    "Pharmacy Times",
+    "Yahoo Finance",
+    "더바이오",
+    "데일리팜",
+    "메디코파마뉴스",
+    "바이오스펙테이터",
+    "서울경제",
+    "이투데이",
+    "파이낸셜투데이"
+  ],
+  "briefing": [
+    "美 바이오시밀러 상호교환성 법안 의회 통과 → 삼성에피스홀딩스·셀트리온 호재",
+    "길리어드 BCMA CAR-T FDA 가속승인 → GILD 상승, 경쟁사 레전드(LEGN) 급락",
+    "AZ 볼루스토미그 3상 무용성으로 개발 전면 중단 → AZN 항암 파이프라인 악재",
+    "머크·모더나 흑색종 mRNA 백신 우선심사, PDUFA 27년 6월 → MRNA 촉매 확정",
+    "디티앤씨알오 할인 유증 신주 12/24 상장 앞두고 하한가 → 희석 리스크 주의"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스피 의약품지수(12/22)",
+      "value": "16,068.81 (+2.4%)",
+      "source": "메디코파마뉴스",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71051"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-24",
+      "event": "디티앤씨알오 유상증자 신주 2,339,400주 상장",
+      "tickers": [
+        {
+          "name": "디티앤씨알오",
+          "market": "KR",
+          "code": "383930",
+          "effect": "negative"
+        }
+      ],
+      "source_url": "https://www.etoday.co.kr/news/view/2664203"
+    },
+    {
+      "date": "2026-12-27",
+      "event": "비아트리스 속효성 멜록시캄(MR-107A-02) 급성통증 PDUFA",
+      "tickers": [
+        {
+          "name": "Viatris",
+          "market": "US",
+          "code": "VTRS",
+          "effect": "neutral"
+        }
+      ],
+      "source_url": "https://www.biopharmawatch.com/blog/fda-calendar-december-2026"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "코젠트 bezuclastinib(NonAdvSM) 원래 PDUFA — REMS 요구로 연장 예상",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT",
+          "effect": "neutral"
+        }
+      ],
+      "source_url": "https://www.hcplive.com/view/bezuclastinib-pdufa-date-extended-fda-requires-rems-nonadvsm"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "365270",
+      "name": "큐라클",
+      "date": "2026-12-22",
+      "title": "투자판단관련주요경영사항(임상시험계획승인신청등결정) — CU06 미국 FDA 2b상 IND 승인",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900435"
+    }
+  ],
+  "articles": [
+    {
+      "category": "approval",
+      "title": "길리어드, FDA 'Zenddmya(anito-cel)' 가속승인에 주가 상승",
+      "url": "https://finance.yahoo.com/healthcare/articles/gilead-sciences-rises-fda-grants-143411296.html",
+      "summary": "FDA가 BCMA CAR-T 'Zenddmya'를 3차 이상 치료(PI·IMiD·항CD38 경험) 재발/불응성 다발골수종 성인에 가속승인. CRS·신경독성 박스경고 포함, 약 200개 미국 치료기관 준비. 길리어드는 프리마켓 3.4% 상승. 애널리스트 추정 정가 61.8만달러(카빅티 57.2만달러).",
+      "source": "Yahoo Finance",
+      "time": "12/22 23:34",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD",
+          "effect": "positive"
+        },
+        {
+          "name": "Legend Biotech",
+          "market": "US",
+          "code": "LEGN",
+          "effect": "negative"
+        },
+        {
+          "name": "Johnson & Johnson",
+          "market": "US",
+          "code": "JNJ",
+          "effect": "negative"
+        }
+      ],
+      "insight": "78억달러에 인수한 아셀릭스 자산의 첫 허가로 길리어드 세포치료 매출 재가속 기대. BCMA CAR-T 시장에서 카빅티와 정면 경쟁 구도.",
+      "signals": {
+        "stage": "시판(가속승인)",
+        "event": "FDA 가속승인",
+        "indication": "다발골수종 / BCMA CAR-T"
+      }
+    },
+    {
+      "category": "market",
+      "title": "레전드 바이오텍, 경쟁사 길리어드 CAR-T FDA 승인에 급락",
+      "url": "https://finance.yahoo.com/healthcare/articles/legend-biotech-plunges-fda-approves-142724507.html",
+      "summary": "J&J와 카빅티를 공동 판매하는 레전드 바이오텍 주가가 길리어드(아셀릭스 개발) anito-cel 승인 후 프리마켓 6% 넘게 하락. 길리어드는 3% 이상 상승.",
+      "source": "Yahoo Finance",
+      "time": "12/22 23:27",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Legend Biotech",
+          "market": "US",
+          "code": "LEGN",
+          "effect": "negative"
+        },
+        {
+          "name": "Gilead Sciences",
+          "market": "US",
+          "code": "GILD",
+          "effect": "positive"
+        }
+      ],
+      "insight": "카빅티 점유율 잠식 우려가 즉시 주가에 반영. 라벨상 CR률·파킨슨증 경고 유무 등 차별점이 향후 처방 경쟁의 관전 포인트.",
+      "signals": {
+        "event": "경쟁 약물 FDA 승인",
+        "indication": "다발골수종 / BCMA CAR-T"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "FDA, 머크·모더나 흑색종 mRNA 치료제 허가신청 접수…우선심사",
+      "url": "https://www.investing.com/news/company-news/fda-accepts-merckmoderna-melanoma-therapy-application-for-review-93CH-5100011",
+      "summary": "FDA가 절제된 IIB~IV기 흑색종 보조요법 intismeran autogene+키트루다 BLA를 우선심사로 접수, PDUFA는 2027년 6월 28일. INTerpath-001(1,137명)에서 재발·사망 위험 42% 감소(HR 0.58, p<0.0001).",
+      "source": "Investing.com",
+      "time": "12/22 20:48",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Moderna",
+          "market": "US",
+          "code": "MRNA",
+          "effect": "positive"
+        },
+        {
+          "name": "Merck & Co.",
+          "market": "US",
+          "code": "MRK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "모더나의 첫 항암 백신 상업화 일정이 확정돼 코로나 이후 성장 스토리의 핵심 촉매가 생김. 키트루다 특허만료 대비 머크 포트폴리오에도 의미.",
+      "signals": {
+        "stage": "허가신청(우선심사)",
+        "event": "BLA 접수",
+        "indication": "흑색종 / 개인맞춤 mRNA 항암백신",
+        "next_catalyst": "PDUFA 2027-06-28"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "아스트라제네카, 볼루스토미그 개발 중단…50억달러 기대주에서 폐기로",
+      "url": "https://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap",
+      "summary": "AZ가 두경부암 3상 사전 지정 무용성(futility) 분석 결과에 따라 PD-1/CTLA-4 이중항체 볼루스토미그 프로그램 전체(두경부·자궁경부·중피종 3상)를 중단. 7월엔 최대 매출 50억달러 이상을 제시했었음.",
+      "source": "Fierce Biotech",
+      "time": "12/22 21:30",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "AstraZeneca",
+          "market": "US",
+          "code": "AZN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AZ 중장기 항암 파이프라인 기대치 하향 요인. PD-1/CTLA-4 이중항체 계열 전반의 임상 성공 가능성에 대한 시장 눈높이도 낮아질 수 있음.",
+      "signals": {
+        "stage": "3상",
+        "event": "무용성 분석 후 개발 중단",
+        "indication": "두경부암 등 / PD-1×CTLA-4 이중항체"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "아스트라제네카, 사프넬로 피부홍반루푸스 3상 LAVENDER 성공",
+      "url": "https://www.fiercepharma.com/pharma/az-plots-lupus-expansion-phase-3-saphnelo-win",
+      "summary": "피하주사 사프넬로가 피부홍반루푸스(CLE) 3상(339명)에서 '1차 평가변수를 충족'(24주 CLASI-70 도달 환자 증가). 구체적 반응률·p값은 미공개.",
+      "source": "Fierce Pharma",
+      "time": "12/23 01:03",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "AstraZeneca",
+          "market": "US",
+          "code": "AZN",
+          "effect": "positive"
+        }
+      ],
+      "insight": "루푸스 적응증 확장과 피하주사 제형 전환으로 사프넬로 성장 여지 확대. 상세 데이터는 학회 발표에서 확인 필요.",
+      "signals": {
+        "stage": "3상",
+        "event": "탑라인: 1차 평가변수 충족",
+        "indication": "피부홍반루푸스 / 항IFNAR 항체(SC)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "바이오에이지, NLRP3 억제제 BGE-102 2상 1차 평가변수 충족…주가는 25% 급락",
+      "url": "https://www.fiercebiotech.com/biotech/bioage-answers-key-question-mid-stage-nlrp3-inhibitor-trial-win",
+      "summary": "비만·염증·심혈관 위험 환자 156명 대상 QUELL-CV 2상에서 BGE-102가 30/60/90mg 모두 '1차 평가변수 충족'. hsCRP 중앙값 71~78% 감소(위약 10%). 직전 한 달 57% 오른 주가는 발표 후 약 25% 하락.",
+      "source": "Fierce Biotech",
+      "time": "12/22 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "BioAge Labs",
+          "market": "US",
+          "code": "BIOA",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "염증 마커 개선은 확인됐지만 기대 선반영으로 '뉴스에 판다' 패턴. 비만 병용 NLRP3 테마의 다음 근거는 체중·심혈관 지표.",
+      "signals": {
+        "stage": "2상",
+        "event": "1차 평가변수 충족",
+        "indication": "비만 동반 심혈관 위험 / NLRP3 억제제"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "컬리넌, CD19 T세포 인게이저 CLN-978 자가면역 3개 질환 초기 데이터 공개",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425857/0/en/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three-autoimmune-diseases-with-cd19-t-cell-engager-cln-978.html",
+      "summary": "63명 투여. 루푸스 목표용량에서 DORIS 관해 36%(8/22), LLDAS 73%. 류마티스관절염 목표용량 DAS28-CRP 관해 60%(6/10). RA 환자 1명에서 3등급 ICANS 발생 후 48시간 내 회복.",
+      "source": "GlobeNewswire",
+      "time": "12/22 21:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Cullinan Therapeutics",
+          "market": "US",
+          "code": "CGEM",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "자가면역 T세포 인게이저 경쟁에서 효능 수치와 3등급 신경독성 1건이 함께 평가될 사안. 같은 계열 국내 이중항체 개발사에도 벤치마크.",
+      "signals": {
+        "stage": "1상",
+        "event": "초기 임상 데이터",
+        "indication": "루푸스·RA 등 / CD19 T세포 인게이저"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "GSK·즈페이, 싱그릭스 중국 계약 종료…RSV 백신 계획도 폐기",
+      "url": "https://www.fiercepharma.com/pharma/gsk-and-zhifei-end-shingrix-china-pact-scrap-rsv-vaccine-plans",
+      "summary": "즈페이가 약 30억달러어치 싱그릭스를 구매하기로 한 2023년 계약(2024~2029년으로 연장)을 양사가 종료하고 아렉스비 중국 계획도 접음. 싱그릭스는 올해 1~3분기 즈페이 매출의 33.5%. 즈페이는 '외부 환경 변화'를 사유로 언급.",
+      "source": "Fierce Pharma",
+      "time": "12/22 07:38",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "GSK",
+          "market": "US",
+          "code": "GSK",
+          "effect": "negative"
+        },
+        {
+          "name": "Chongqing Zhifei",
+          "market": "GLOBAL",
+          "code": "300122.SZ",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국 백신 수요 둔화가 GSK 백신 매출 가이던스의 하방 리스크로 확인됨. 중국 판매 의존 백신 사업 전반에 경계 신호.",
+      "signals": {
+        "deal": "약 30억달러 구매계약 종료",
+        "indication": "대상포진·RSV 백신"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "FDA, 다케다 엔티비오 정맥주사 소아 궤양성대장염·크론병 승인",
+      "url": "https://www.pharmacytimes.com/view/fda-approves-iv-vedolizumab-for-pediatric-uc-and-crohn-disease",
+      "summary": "2세 이상 소아 UC·크론병에 IV 베돌리주맙 승인. KEPLER(UC, 114명) 14주 반응률 77%, 54주 관해율 50%; WEBB(크론병, 91명) 반응률 79%, 관해율 54%.",
+      "source": "Pharmacy Times",
+      "time": "12/23 05:43",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Takeda",
+          "market": "GLOBAL",
+          "code": "4502.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "특허만료를 앞둔 엔티비오의 수명주기 연장용 적응증 확대. 향후 바이오시밀러 진입 시점과 함께 봐야 할 이슈.",
+      "signals": {
+        "stage": "시판(적응증 확대)",
+        "event": "FDA 승인",
+        "indication": "소아 IBD / 항인테그린 항체"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "인사이트 '옵젤루라' 화농성한선염 3상 2건 중 1건만 1차 평가변수 충족",
+      "url": "https://www.hcplive.com/view/ruxolitinib-cream-primary-end-point-phase-3-true-hs-trials",
+      "summary": "TRuE-HS1은 16주 HiSCR75에서 위약 대비 유의(P=.0001), TRuE-HS2는 '통계적으로 유의하지 않음'. 통합 분석은 유의(P=.0034). 반응률 수치는 미공개.",
+      "source": "HCPLive",
+      "time": "12/22 23:40",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Incyte",
+          "market": "US",
+          "code": "INCY",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "3상 1건 실패로 HS 적응증 허가 경로의 불확실성 확대. 옵젤루라 적응증 확장 기대치 조정 요인.",
+      "signals": {
+        "stage": "3상",
+        "event": "2건 중 1건 1차 평가변수 충족",
+        "indication": "화농성한선염 / JAK 크림"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "엔테라, 경구 PTH 'EB613' 골다공증 글로벌 3상 착수",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425869/0/en/entera-announces-initiation-of-global-phase-3-registrational-program-for-eb613-oral-pth-1-34-in-postmenopausal-women-with-osteoporosis.html",
+      "summary": "폐경 후 여성 약 900명 대상, 1차 평가변수는 12개월 고관절 골밀도. 2027년 1분기 등록 시작, 2028년 하반기 탑라인 예상 후 505(b)(2) NDA 계획.",
+      "source": "GlobeNewswire",
+      "time": "12/22 21:30",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Entera Bio",
+          "market": "US",
+          "code": "ENTX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "주사제 중심 골형성제 시장에 경구 제형 도전. 결과는 2028년이라 단기 촉매보다는 장기 옵션 성격.",
+      "signals": {
+        "stage": "3상 착수",
+        "indication": "골다공증 / 경구 펩타이드",
+        "next_catalyst": "2028년 하반기 탑라인"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "중국 바이오 딜이 막히면 무엇이 걸려 있나…숫자 3개로 본 영향",
+      "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+      "summary": "올해 3분기까지 선급금 5천만달러 이상 빅파마 도입 계약의 51%가 중국 자산. 중국 도입 약물 기반 7개사는 선급금 3.25억달러 대비 인수·IPO 가치 95.3억달러(약 29배). 미 재무부는 COINS법에 따른 대외투자 규제안을 제시.",
+      "source": "BioPharma Dive",
+      "time": "12/22 21:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "중국발 라이선스 경로가 막히면 빅파마의 대체 도입처로 한국 등 비중국 바이오 자산의 협상력이 높아질 수 있음. 규제 확정 여부가 관건.",
+      "signals": {
+        "event": "미 대외투자 규제 논의"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "셀트리온, 비만 '4중작용 주사제' 美 IND \"내달 제출\"",
+      "url": "https://www.biospectator.com/news/view/30799",
+      "summary": "셀트리온이 GLP-1·GIP·글루카곤·아밀린 4중작용 비만 후보 CT-G32 FDA IND를 당초 2월에서 내년 1월로 앞당겨 제출. 동물시험 3주 체중 -24.9%로 같은 용량 레타트루타이드(-12.7%)보다 감량 폭이 컸음. 내년 상반기 1상 투여 계획.",
+      "source": "바이오스펙테이터",
+      "time": "12/22 13:56",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "바이오시밀러 중심 셀트리온의 신약 비만 파이프라인 가시화. 다만 전임상 비교 수치라 임상 데이터 전까지는 기대감 단계.",
+      "signals": {
+        "stage": "전임상→IND",
+        "indication": "비만 / 4중작용 펩타이드",
+        "next_catalyst": "2027년 1월 FDA IND 제출"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "SK바이오팜, 'NTSR1 RPT' 고형암 1상 \"첫 환자투여\"",
+      "url": "https://www.biospectator.com/news/view/30794",
+      "summary": "악티늄-225 기반 방사성의약품 SKL35501 글로벌 1상에서 서울아산병원 첫 환자 투여. 동반 영상진단제로 환자를 선별하며, 한·미 진행성 고형암 약 100명 모집. 췌장암 희귀의약품 지정 보유.",
+      "source": "바이오스펙테이터",
+      "time": "12/22 09:36",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "positive"
+        }
+      ],
+      "insight": "세노바메이트 이후 성장축으로 내세운 방사성의약품(RPT) 사업의 첫 임상 진입. 정부도 RPT를 차세대 모달리티로 육성 중.",
+      "signals": {
+        "stage": "1상",
+        "event": "첫 환자 투여",
+        "indication": "고형암(췌장암 등) / Ac-225 RPT"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 바이오시밀러 규제 완화 수혜 기대감에 삼성에피스홀딩스 13%대 급등 [Why 바이오]",
+      "url": "https://m.sedaily.com/article/20129773",
+      "summary": "미 상원이 12/20(현지) H.R.2290을 통과(하원 12/14 통과), 대통령 서명만 남음. 승인된 바이오시밀러는 시행 60일 뒤 원칙적으로 상호교환성 인정, 비교 효능시험 생략도 쉬워짐(FDA 추산 평균 2,400만달러 소요). 삼성에피스홀딩스는 장중 40만1천원(+13.60%).",
+      "source": "서울경제",
+      "time": "12/22 15:25",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국 바이오시밀러 개발비·기간 단축과 약국 대체조제 확대로 K-바이오시밀러의 미국 침투 속도가 빨라질 수 있는 구조적 호재.",
+      "signals": {
+        "event": "美 상·하원 통과, 대통령 서명 대기",
+        "indication": "바이오시밀러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[바이오 마감 브리핑]지수 급락에도 제약주 역주행…삼성에피스홀딩스 14%↑",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71051",
+      "summary": "코스피 2.2% 하락 속 코스피 의약품지수는 2.4% 오른 16,068.81. 삼성에피스홀딩스 +14.2%, 셀트리온·삼성바이오로직스 +2.9%. 그레일 다중암 혈액검사 FDA 승인에 마크로젠(+14.0%) 등 유전체주 강세, 비대면진료 관련주는 하락.",
+      "source": "메디코파마뉴스",
+      "time": "12/22 16:45",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "증시 급락일에 대형 바이오가 방어주 역할. 미국 바이오시밀러 법안이 대형주 수급을 끌어올린 하루.",
+      "signals": {
+        "event": "업종 수급"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "대웅제약, 노안 점안제 '니어에이드' 식약처 허가…안과 사업 진출",
+      "url": "https://www.etoday.co.kr/news/view/2664007",
+      "summary": "필로카르핀염산염 1.2% 점안제가 식약처 허가. 국내 3상(167명)에서 근거리 시력 3줄 이상 개선 비율 38.27%로 위약(11.63%) 대비 유의하게 높았음. 2027년 2월 출시 예정, 대웅제약의 첫 안과 제품.",
+      "source": "이투데이",
+      "time": "12/22 13:41",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "positive"
+        }
+      ],
+      "insight": "신규 안과 포트폴리오 확보. 매출 기여는 출시 후 처방 추이 확인 필요.",
+      "signals": {
+        "stage": "시판(허가)",
+        "event": "식약처 허가",
+        "indication": "노안 / 점안제",
+        "next_catalyst": "2027년 2월 출시"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "큐라클, 경구용 당뇨병성 황반부종 치료제 후보물질 'CU06' 美 임상2b상 승인",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31702",
+      "summary": "FDA가 경구 DME 치료제 CU06 2b상 IND를 승인. 156명을 200mg·300mg·위약군으로 24주 투여, 1차 지표는 최대교정시력 변화. 앞선 2a상(67명)에서 300mg군 일부 환자 평균 약 6글자 개선.",
+      "source": "더바이오",
+      "time": "12/22 16:57",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "큐라클",
+          "market": "KR",
+          "code": "365270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "주사제 위주 DME 시장에 경구 치료제 옵션으로 기술이전 협상 재료. 2b상 결과가 핵심 가치 변곡점.",
+      "signals": {
+        "stage": "2b상 IND 승인",
+        "event": "FDA IND 승인",
+        "indication": "당뇨병성 황반부종 / 경구 혈관내피기능 개선제"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "[급등락주 짚어보기] 비트맥스·AP위성 '상한가'⋯유상증자 앞둔 디티앤씨알오 下",
+      "url": "https://www.etoday.co.kr/news/view/2664203",
+      "summary": "CRO 디티앤씨알오가 12/22 코스닥 유일 하한가(1,460원, -29.98%). 12/24 유상증자 신주 2,339,400주(발행가 1,242원, 직전 종가 대비 약 40% 낮음) 상장 예정에 따른 희석 우려.",
+      "source": "이투데이",
+      "time": "12/22 17:57",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "디티앤씨알오",
+          "market": "KR",
+          "code": "383930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "신주 상장일 전후 차익 매물 출회 가능성. 중소형 바이오의 할인 유증이 주가에 주는 충격을 보여준 사례.",
+      "signals": {
+        "event": "유상증자 신주 상장 예정",
+        "next_catalyst": "2026-12-24 신주 상장"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "신테카바이오, 유상증자 납입일 2027년 1월 29일로 변경…상장 예정일 2월 17일",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=410523",
+      "summary": "제3자배정 유상증자(루츠 대상 2,275,312주, 예정 발행가 879원) 납입일을 12/29에서 1/29로, 신주 상장일을 1/18에서 2/17로 연기.",
+      "source": "파이낸셜투데이",
+      "time": "12/22 17:28",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "신테카바이오",
+          "market": "KR",
+          "code": "226330",
+          "effect": "negative"
+        }
+      ],
+      "insight": "납입일 연기는 자금 조달 불확실성 신호로 읽힐 수 있어 실제 납입 여부 확인 필요.",
+      "signals": {
+        "event": "유상증자 납입일 연기",
+        "next_catalyst": "2027-01-29 납입"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "복지부, 차세대 신약 모달리티 육성...유망기술 30개 선정",
+      "url": "https://dailypharm.com/user/news/346018",
+      "summary": "정부가 ADC·방사성의약품·면역세포·유전자치료 등 차세대 모달리티 지원을 위해 유망 보건기술 30개 선정. 내년 5개 부처 보건 R&D 예산 2조5,290억원(+4.3%), 복지부 1조562억원.",
+      "source": "데일리팜",
+      "time": "12/22 19:48",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "ADC·RPT 등 국내 상장 바이오가 집중하는 모달리티에 정책 자금이 실리는 방향. 개별 종목 실적 영향은 제한적.",
+      "signals": {
+        "indication": "ADC·RPT·세포유전자치료"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "채산성 악화에 공급 접는데…약가 승계 제한으로 '진퇴양난'",
+      "url": "https://dailypharm.com/user/news/345952",
+      "summary": "올해 공급중단 보고 135건 중 44.4%가 경제·시장 사유. 내년 8월부터 양수도 품목은 기존 상한금액과 신규 산정가 중 낮은 값 적용, 4월부터 등재의약품 11,953개 첫 재평가 시작.",
+      "source": "데일리팜",
+      "time": "12/23 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "negative"
+        }
+      ],
+      "insight": "제네릭 중심 중소 제약사의 품목 정리·수익성 압박 요인. 약가 재평가 결과가 내년 전통제약 실적 변수.",
+      "signals": {
+        "event": "약가 승계 제한·재평가 예정"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "삼성바이오 2.7조 빅딜…급식·신발기업도 제약바이오 눈독",
+      "url": "https://dailypharm.com/user/news/346008",
+      "summary": "연말 M&A 결산. 삼성바이오로직스는 스위스 펩타이드 CDMO 폴리펩타이드를 2조7,062억원에 인수(EU 예비심사 기한 2/1, 1분기 완료 예정). TKG·IMM은 에이프릴바이오 경영권을 4,050억원에 인수, 현대그린푸드는 메디굿파트너스 51%를 1,500억원에 인수.",
+      "source": "데일리팜",
+      "time": "12/23 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "삼성바이오의 펩타이드(비만약 등) CDMO 진출이 내년 1분기 마무리 예정. 이종업종 자본 유입이 바이오 밸류에이션 지지 요인.",
+      "signals": {
+        "deal": "폴리펩타이드 인수 2조7,062억원",
+        "next_catalyst": "EU 예비심사 기한 2027-02-01"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "프로티나, 임원 2인 보유 주식 매각…\"스톡옵션 행사대금·세금 마련 목적\"",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31701",
+      "summary": "프로티나 임원 2명이 스톡옵션 행사 주식 일부를 해외 펀드에 장외 블록딜로 매각. 회사는 차익실현이 아닌 행사대금·세금 마련 목적이라고 설명.",
+      "source": "더바이오",
+      "time": "12/22 16:03",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "프로티나",
+          "market": "KR",
+          "code": "468530",
+          "effect": "negative"
+        }
+      ],
+      "insight": "경영진 지분 매각은 사유와 무관하게 단기 수급 부담. 추가 옵션 행사 물량 여부 확인 필요.",
+      "signals": {
+        "event": "임원 지분 블록딜"
+      }
+    }
+  ]
+}
