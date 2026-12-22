@@ -1,0 +1,904 @@
+{
+  "published_at": "2026-12-23T06:25",
+  "industry": "ai",
+  "title": "AI 투자 브리핑",
+  "emoji": "🤖",
+  "sources": [
+    "AI타임스",
+    "FX Leaders",
+    "Motley Fool",
+    "Reuters",
+    "StockAnalysis",
+    "Tech Times",
+    "TechCrunch",
+    "Yahoo Finance",
+    "뉴데일리",
+    "머니투데이방송",
+    "서울경제",
+    "스타뉴스",
+    "이데일리",
+    "인베스팅닷컴",
+    "전자신문",
+    "지디넷코리아",
+    "파이낸셜뉴스",
+    "핀포인트뉴스"
+  ],
+  "briefing": [
+    "美하원 칩 수출통제법 331대0 통과 → 엔비디아 -4.6%, 반도체지수 -4.57%",
+    "S&P, 엔비디아 등급 AA- 강등(지배구조·내부통제) → HBM 공급사 심리 부담",
+    "코스피 5,173(-2.21%), 하이닉스 -5.21% → 23일 추가 하락 압력",
+    "트럼프 서명 시한·보류거부 가능성 → 법안 발효 불확실, 반등 변수",
+    "골드만 빅5 2027 AI CAPEX 1.2조달러 전망 → 인프라 수요는 견조"
+  ],
+  "market_snapshot": [
+    {
+      "label": "나스닥 종합 (12/22)",
+      "value": "24,745.98 (-1.08%)",
+      "source": "이데일리",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02118886645681472"
+    },
+    {
+      "label": "필라델피아 반도체지수 (12/22)",
+      "value": "-4.57%",
+      "source": "이데일리",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02118886645681472"
+    },
+    {
+      "label": "엔비디아 (12/22)",
+      "value": "-4.6%",
+      "source": "이데일리",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02118886645681472"
+    },
+    {
+      "label": "코스피 (12/22)",
+      "value": "5,173.41 (-2.21%)",
+      "source": "머니투데이방송",
+      "url": "https://news.mtn.co.kr/article/2026122216021964873"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "수출통제법 의회 통과·S&P 등급 강등에 -4.6%. 중국 시장에선 인텔이 대규모 구매 약정 확보",
+      "article_urls": [
+        "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02118886645681472",
+        "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+        "https://www.cp24.com/news/world/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "22일 -5.21%(1,182,000원). 12월 HBM4 웨이퍼 테스트장비 등 1,714억원 발주",
+      "article_urls": [
+        "https://news.mtn.co.kr/article/2026122216021964873",
+        "https://www.starnewskorea.com/business-life/2026/12/22/2026122210460874210"
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "note": "22일 -3.61%(178,900원). 中 공장 장비 반입 우려, AI 서버용 SOCAMM2 CES 혁신상",
+      "article_urls": [
+        "https://zdnet.co.kr/view/?no=20261222083728",
+        "https://kr.investing.com/news/stock-market-news/article-2216580"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "양사 DRAM 캐파 2027년말 13.9% 증가 전망, HBM 웨이퍼 투입 비중 22%→30%(트렌드포스)",
+      "article_urls": [
+        "https://www.starnewskorea.com/business-life/2026/12/22/2026122210460874210"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-23",
+      "event": "美 11월 PCE 물가 발표",
+      "tickers": [],
+      "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02118886645681472"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "생성형 AI 기업 제논 코스닥 상장(공모가 8,000원)",
+      "tickers": [],
+      "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05264406645681144"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "美 증시 조기 폐장, 25일 휴장",
+      "tickers": [],
+      "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3790350"
+    },
+    {
+      "date": "2027-01-02",
+      "event": "칩 수출통제법(S.6088) 대통령 서명 시한(22일 이송 기준, 이후 이송 시 보류거부 가능)",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "앤트로픽 1차 보호예수 해제(3억300만 주)",
+      "tickers": [
+        "ANT"
+      ],
+      "source_url": "https://cryptobriefing.com/anthropic-ant-share-unlock-february-2"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "CES 2027 개막(~1/9), 1/6 엔비디아 쇼케이스",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://fourweekmba.com/ai-huang-set-for-ces-report-says-the-show-opens-in-21-days/"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "000660",
+      "name": "SK하이닉스",
+      "date": "2026-12-21",
+      "title": "자기주식취득결과보고서",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336"
+    }
+  ],
+  "articles": [
+    {
+      "category": "market",
+      "title": "[속보]美증시, 반도체 수출통제법에 휘청…엔비디아 4.6%↓",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02118886645681472",
+      "summary": "22일(현지) 나스닥 -1.08%(24,745.98), S&P500 -0.42%, 다우 -0.04%로 연속 상승 마감. 필라델피아 반도체지수 -4.57%, 엔비디아 -4.6%, AMD -5.8%, 마이크론 -3.26%, ASML -4.16%. 하원 수출통제법 통과와 S&P의 엔비디아 등급 강등 영향.",
+      "source": "이데일리",
+      "time": "12/23 06:08",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 반도체 대표주가 하루 4~6% 빠지며 AI 인프라 밸류체인 전반 투자심리가 위축. 23일 국내 반도체·AI 대형주 갭 하락 압력.",
+      "signals": {
+        "value_chain": "GPU/가속기 · HBM/메모리",
+        "competition": "미국 칩·장비주 전반 피해"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "워싱턴의 AI 수출통제 강화 움직임에 반도체주 급락",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chip-stocks-tumble-washington-moves-133400954.html",
+      "summary": "하원이 상원에 이어 '2026 수출통제현대화법'을 331대0으로 통과. 최첨단 AI칩의 대중 수출을 최소 18개월 차단하고 칩 위치검증, 동맹국 장비 규제 동참을 요구. 트럼프 서명만 남았고 미·중 무역휴전은 1월 10일 만료. 엔비디아는 10월 고점 대비 40% 넘게 하락.",
+      "source": "Yahoo Finance",
+      "time": "12/22 22:34",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국 AI칩 수요 차단이 법으로 고정되면 행정부 재량으로 되돌리기 어려워 구조적 리스크. 다만 엔비디아 가이던스는 이미 중국 데이터센터 매출 0을 가정.",
+      "signals": {
+        "value_chain": "GPU/가속기 · 장비",
+        "competition": "미국 칩 피해, 중국 내 대체칩(인텔 등) 반사이익 가능"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美하원도 반도체 수출통제법 만장일치 가결…트럼프 서명만 남아",
+      "url": "https://zdnet.co.kr/view/?no=20261222083728",
+      "summary": "AI 감독법(블랙웰급 대중 수출 금지·의회 라이선스 감독), BLADE법(미국 AI 모델 이용한 독자 모델 개발 제한), MATCH법(핵심 장비 대중 판매 중단·일본·네덜란드 동참 압박)을 묶은 법안. 동맹이 150일 내 미동참 시 미국 기술 포함 장비 전반에 적용. 삼성·하이닉스 中 낸드 공장 장비 조달 차질 우려.",
+      "source": "지디넷코리아",
+      "time": "12/22 09:03",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "국내 메모리 2사의 중국 공장 장비 반입·유지보수 제약이 커질 수 있어 HBM 호황과 별개의 디스카운트 요인. 기존 시설 예외 존속 여부가 관건.",
+      "signals": {
+        "value_chain": "HBM/메모리 · 장비",
+        "competition": "국내 메모리 중국 공장 운영 리스크"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "S&P, 지배구조 우려·수출 조사 이유로 엔비디아 신용등급 한 단계 강등",
+      "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+      "summary": "S&P가 엔비디아 장기 신용등급을 AA에서 AA-로 낮추고 전망 '부정적' 유지. 경영진 감독 실패, 수출 위반 의혹 조사(위반 확정은 없음), 공시된 내부통제 중대한 취약점을 이유로 제시. 엔비디아는 재무제표 오류는 없다는 입장. 주가 134.93달러(-4.60%).",
+      "source": "Reuters",
+      "time": "12/23 03:47",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "수출규제에 지배구조·내부통제 이슈가 겹쳐 엔비디아 밸류에이션 할인이 길어질 수 있음. 추가 강등 가능성도 열려 있어 HBM 공급사 심리에도 부담.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "competition": "엔비디아 신뢰도 하락"
+      }
+    },
+    {
+      "category": "market",
+      "title": "앤트로픽 주가가 또 떨어진 이유",
+      "url": "https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/",
+      "summary": "나스닥100 편입 이틀째인 22일 앤트로픽(ANT)은 오후 1시25분(ET) 기준 8.76% 내린 135.49달러. 반도체 급락, 데이터센터 증설 우려, 지수 편입 매수 종료 뒤 '뉴스에 팔기'가 원인. 시가총액 1.98조달러, 거래량 9,860만주(평균 2억2,750만주).",
+      "source": "Motley Fool",
+      "time": "12/23 03:44",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "신규 상장 대형 AI 모델주가 이틀 연속 급락하며 수급 부담 노출. 1월 5일 첫 보호예수 해제를 앞두고 변동성 확대 가능.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "모델 기업 밸류에이션 재조정"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "中, 미국 칩 수출법에 대응조치 경고…무역휴전 1월 10일 만료 임박",
+      "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/",
+      "summary": "중국 상무부는 미국이 법안을 강행하면 '단호히 조치하겠다'고 밝힘. 중국 반도체산업협회는 관세 재검토·제재를 촉구했다가 성명을 삭제. 애널리스트들은 희토류 통제를 가능한 대응으로 지목. 중국의 일부 수출통제는 2027년 1월 10일까지 유예 중.",
+      "source": "StockAnalysis",
+      "time": "12/23 02:44",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "MP Materials",
+          "market": "US",
+          "code": "MP",
+          "effect": "positive"
+        }
+      ],
+      "insight": "1월 10일 휴전 만료와 맞물려 희토류 보복이 현실화하면 AI 인프라 공급망 비용 상승. 미국 희토류주는 반사이익 기대.",
+      "signals": {
+        "competition": "장비·칩주 피해, 희토류주 수혜"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "331대0 통과한 칩 수출법, 화요일 이후 트럼프에 전달되면 서명 없이 폐기될 수도",
+      "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
+      "summary": "법안번호 S.6088. 대통령은 이송 후 일요일 제외 10일 안에 서명해야 함. 22일 이송 시 시한은 1월 2일, 23일 이후 이송되면 시한이 의회 회기 종료(1월 3일) 뒤로 넘어가 보류거부(pocket veto)가 가능. 상원 형식적 회의가 이를 막는지는 논란.",
+      "source": "Tech Times",
+      "time": "12/22 21:38",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "mixed"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "백악관이 '검토 중'이라며 서명을 확약하지 않아 법안 발효 자체가 불확실. 이송 시점과 서명 여부가 연말 반도체·AI주 방향을 가를 변수.",
+      "signals": {
+        "competition": "서명 무산 시 칩주 반등 여지"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "인텔, 엔비디아 흔들리는 사이 中 빅테크로부터 대규모 AI칩 구매 약정 확보(로이터 단독)",
+      "url": "https://www.cp24.com/news/world/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/",
+      "summary": "바이트댄스·알리바바·텐센트가 인텔 'Crescent Island' 칩 200만개 이상 구매를 약정, 규모는 160억~220억달러로 추정(확정 주문은 아직). 개당 8,000~11,000달러로 엔비디아(약 11,400달러)보다 저렴. 인텔은 2027년 2분기 양산 시작, 연 50만개 이상 공급 가능.",
+      "source": "Reuters",
+      "time": "12/22 19:49",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Intel",
+          "market": "US",
+          "code": "INTC",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "연 500억달러 규모로 알려진 중국 AI칩 시장에서 엔비디아 공백을 인텔이 일부 메울 수 있다는 신호. 다만 새 수출법 적용 범위에 따라 무산 가능성.",
+      "signals": {
+        "value_chain": "GPU/가속기",
+        "monetization": "약정 160억~220억달러",
+        "competition": "인텔 수혜, 엔비디아 피해"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "분석-중간선거에 혼쭐난 데이터센터 업계, 미국인 민심 달래기 나서",
+      "url": "https://www.investing.com/news/stock-market-news/analysischastened-by-the-us-midterms-data-center-industry-tries-to-win-over-wary-americans-5099958",
+      "summary": "골드만삭스는 미국 상위 5개 빅테크의 2027년 AI 인프라 투자가 올해 약 8,000억달러에서 1.2조달러로 늘 것으로 전망. 구글·MS·아마존·메타는 지자체 공무원에 비밀유지계약 요구를 중단하고, MS는 재산세 감면 요청을 중단하기로.",
+      "source": "Reuters",
+      "time": "12/22 20:13",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "mixed"
+        },
+        {
+          "name": "Alphabet",
+          "market": "US",
+          "code": "GOOGL",
+          "effect": "mixed"
+        },
+        {
+          "name": "Amazon",
+          "market": "US",
+          "code": "AMZN",
+          "effect": "mixed"
+        },
+        {
+          "name": "Meta",
+          "market": "US",
+          "code": "META",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "CAPEX 증가 전망은 GPU·HBM·전력 수요에 우호적이나, 지역 반발로 세제 혜택 축소·인허가 지연이 데이터센터 비용을 높일 수 있음.",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "빅5 2027년 1.2조달러(골드만 전망, 올해 약 8,000억달러)"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "수출통제 격화 속 코어위브·네비우스·샌디스크 급락",
+      "url": "https://fxleaders.com/news/2026/12/22/coreweave-crwv-nebius-and-sandisk-sndk-dive-as-the-chip-war-heats-up",
+      "summary": "22일 코어위브 약 5%, 네비우스·샌디스크 약 7% 하락. 코어위브는 SOFR+300bp(약 7.4%) 조건의 43억달러 자금조달을 마쳤고, 베어드는 목표가를 100달러에서 75달러로, 미즈호는 60달러에서 50달러로 낮춤. 네비우스의 계약 잔고는 400억달러 이상.",
+      "source": "FX Leaders",
+      "time": "12/23 05:34",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "CoreWeave",
+          "market": "US",
+          "code": "CRWV",
+          "effect": "negative"
+        },
+        {
+          "name": "Nebius",
+          "market": "US",
+          "code": "NBIS",
+          "effect": "negative"
+        },
+        {
+          "name": "SanDisk",
+          "market": "US",
+          "code": "SNDK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "네오클라우드는 GPU 담보 차입 의존도가 높아 칩 가격·금리 변화에 민감. 목표가 하향이 이어지며 부채 조달 비용 부담이 주가 할인 요인.",
+      "signals": {
+        "value_chain": "클라우드(네오클라우드)",
+        "capex": "코어위브 43억달러 조달"
+      }
+    },
+    {
+      "category": "others",
+      "title": "MS CEO, 사이버보안 위기를 만들고 이를 수익화하는 AI 연구소들 비판",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "summary": "사티아 나델라가 블로그 에세이에서 AI 연구소들이 사이버 위험을 만들고 그로부터 이익을 얻는다고 비판하며 방어 중심 접근과 인프라 사업자의 공격 차단 역할을 강조. 2025년 말 기준 오픈AI는 MS 상업용 수주잔고의 약 45%를 차지.",
+      "source": "TechCrunch",
+      "time": "12/22 06:55",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Microsoft",
+          "market": "US",
+          "code": "MSFT",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "MS와 모델 연구소 간 거리두기 신호. 오픈AI 의존도가 큰 MS 수주잔고 구조를 감안하면 파트너십 변화 여부를 지켜볼 필요.",
+      "signals": {
+        "value_chain": "클라우드 · 모델",
+        "competition": "MS vs AI 연구소 긴장"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "인도 비영리단체, 경쟁 AI 비서 허용 전까지 왓츠앱 내 '뮤즈' 차단 요청",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "인도 경쟁위원회(CCI)에 505쪽 분량 진정 제기. 인도 왓츠앱 이용자는 5억명 이상. 영국 CMA는 이미 메타에 경쟁 AI 비서 허용을 명령했고, EU는 6월 임시명령, 브라질은 절차를 개시.",
+      "source": "TechCrunch",
+      "time": "12/22 22:33",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Meta",
+          "market": "US",
+          "code": "META",
+          "effect": "negative"
+        }
+      ],
+      "insight": "메타 AI 비서의 메신저 독점 배포 전략이 주요국에서 연이어 견제받아 AI 수익화 경로가 좁아질 수 있음.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "메타 배포 우위 약화"
+      }
+    },
+    {
+      "category": "market",
+      "title": "코스피, 美 반도체 수출통제 강화에 5200선 붕괴…외국인 13거래일째 '팔자'",
+      "url": "https://news.mtn.co.kr/article/2026122216021964873",
+      "summary": "22일 코스피 -2.21%(5,173.41), 코스닥 -1.97%(744.27). 외국인 13거래일 연속 순매도. 삼성전자 -3.61%, SK하이닉스 -5.21%, SK스퀘어 -5.86%, 삼성전기 -5.70%. 동맹국 장비 수출통제·중국 내 기존 장비 유지보수까지 다뤄 중국 공장 우려 확대.",
+      "source": "머니투데이방송",
+      "time": "12/22 16:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "SK스퀘어",
+          "market": "KR",
+          "code": "402340",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전기",
+          "market": "KR",
+          "code": "009150",
+          "effect": "negative"
+        }
+      ],
+      "insight": "국내 AI 반도체 대형주 수급이 외국인 매도에 눌린 상태에서 미국 반도체지수 -4.57%가 더해져 23일 추가 하락 압력.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "competition": "국내 메모리 수급 악화"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "삼성전자·SK하이닉스, 이달 반도체 장비 3623억 원 발주…증설 본격화",
+      "url": "https://www.starnewskorea.com/business-life/2026/12/22/2026122210460874210",
+      "summary": "두 회사가 이달 13개 업체와 14건, 3,623억원 장비 계약(DART 공시 기준). 삼성 1,909억원(테크윙 HBM 테스트장비 86억 포함), 하이닉스 1,714억원(HBM4 웨이퍼 테스트장비 포함 848억). 양사 DRAM 캐파는 2026년말 월 133만장에서 2027년말 151.5만장으로 13.9% 증가 전망.",
+      "source": "스타뉴스",
+      "time": "12/22 10:50",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI향 HBM 수요에 대응한 증설이 장비 발주로 확인. 신규 팹의 의미 있는 공급은 2028년 이후로 전망돼 당분간 공급 타이트 지속 근거.",
+      "signals": {
+        "value_chain": "HBM/메모리",
+        "capex": "12월 장비 발주 3,623억원"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "미중 AI 전쟁, 데이터센터로 번졌다…삼성SDS·네이버·전력기기 '눈길'",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516731",
+      "summary": "미국이 중국 기업의 미국 데이터센터 원격접근 차단을 추진. 러트닉 상무장관은 규정이 거의 마무리돼 약 2주 안에 발표할 수 있다고 언급. 미 싱크탱크는 중국 해외 AI 연산의 약 13%가 미국 데이터센터 원격접근에 의존한다고 추정. 국내 기업 직접 수혜는 불확실.",
+      "source": "핀포인트뉴스",
+      "time": "12/22 13:51",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성에스디에스",
+          "market": "KR",
+          "code": "018260",
+          "effect": "mixed"
+        },
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "클라우드 경유 우회로까지 막히면 중국 AI 연산이 비미국 데이터센터로 이동할 수 있어 국내 클라우드·전력기기 테마 부각 가능. 실수혜는 미확인.",
+      "signals": {
+        "value_chain": "데이터센터/전력 · 클라우드",
+        "competition": "미국 클라우드 중국 매출 감소, 제3국 반사이익 가능"
+      }
+    },
+    {
+      "category": "infra",
+      "title": "과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 2월 출범",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218753",
+      "summary": "SK브로드밴드의 데이터센터·해저케이블 사업을 인적분할한 'SK호라이즌'이 2월 1일 출범. 조건은 5년간 망 투자 4.17조원 이상, 318MW 이상 데이터센터 계획, 해저케이블 3개 이상 신설 등. SKT는 KKR·IMM에서 3.08조원을 유치(지분 SKT 51%, KKR 29%, IMM 20%).",
+      "source": "AI타임스",
+      "time": "12/22 15:01",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "positive"
+        },
+        {
+          "name": "SK스퀘어",
+          "market": "KR",
+          "code": "402340",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 통신사 AI 데이터센터 사업이 외부 자본 3조원을 끌어들인 별도 법인으로 독립, 밸류에이션 재평가와 투자 확대 근거.",
+      "signals": {
+        "value_chain": "데이터센터/전력",
+        "capex": "5년 망 투자 4.17조원, 데이터센터 318MW+"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218731",
+      "summary": "브록먼 사장은 기업용 'Voyager' 프로그램에서 사용량 과금 외에 수익배분·목표 기반 보상을 검토 중이라고 밝힘. Axios는 오픈AI·앤트로픽이 협상 중인 일부 계약이 1억달러 이상이라고 보도. 오픈AI는 9월 시놉시스와 칩설계 모델 수익배분 계약을 체결.",
+      "source": "AI타임스",
+      "time": "12/22 12:15",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Synopsys",
+          "market": "US",
+          "code": "SNPS",
+          "effect": "positive"
+        },
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "토큰 단가 인하 경쟁에서 성과 연동 과금으로 수익모델이 확장되는 흐름. 대형 기업 계약 단가가 1억달러 이상으로 커지는지 주목.",
+      "signals": {
+        "value_chain": "모델",
+        "monetization": "수익배분형 과금, 일부 계약 1억달러+"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "'피클'에 손 내민 통신3사…AI·통신사업 시너지 모색",
+      "url": "https://m.sedaily.com/article/20129855",
+      "summary": "KT와 LG유플러스가 22일 AI 에이전트 '피클'과 각각 MOU 체결, SKT도 협력 검토. KT는 '토큰팩토리' 연동, LG유플러스는 소버린 클라우드·GPU·모델 서빙 지원과 익시오·U+ONE 연계. 피클 누적 투자 약 7,300만달러.",
+      "source": "서울경제",
+      "time": "12/22 17:22",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "positive"
+        },
+        {
+          "name": "LG유플러스",
+          "market": "KR",
+          "code": "032640",
+          "effect": "positive"
+        }
+      ],
+      "insight": "통신사가 자체 에이전트 대신 인기 앱에 GPU·모델 서빙을 공급하는 인프라 사업자로 수익화를 모색. 계약 규모는 미공개.",
+      "signals": {
+        "value_chain": "클라우드 · 앱/SaaS",
+        "competition": "통신사 vs 네이버 에이전트"
+      }
+    },
+    {
+      "category": "model",
+      "title": "'버드' 키우는 네이버…외부 서비스 API 연결 본격 추진",
+      "url": "https://www.etnews.com/20261222000295",
+      "summary": "네이버가 내년 초 AI 에이전트 '버드'와 외부 서비스의 공식 API 연동을 추진. 현재 네이버 서비스 7개, 외부 26개(CUA 방식)와 연결. 12/14~20 주간 사용자는 버드 34.2만, 피클 268.2만, 메타 뮤즈 141.3만, 에이닷 114.0만.",
+      "source": "전자신문",
+      "time": "12/22 16:09",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NAVER",
+          "market": "KR",
+          "code": "035420",
+          "effect": "positive"
+        }
+      ],
+      "insight": "초기 흥행 이후에도 주간 사용자는 피클·뮤즈에 크게 뒤져, 외부 API 생태계 확장이 버드 수익화의 관건.",
+      "signals": {
+        "value_chain": "앱/SaaS",
+        "competition": "피클·메타 뮤즈 대비 사용자 열세"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "독파모 3사, 내년 2월 최종평가 앞두고 막판 총력전 … \"AI 인재 더 뽑아라\"",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250105.html",
+      "summary": "독자 AI 파운데이션 모델 사업에 남은 SKT·업스테이지·LG AI연구원이 인재 채용 확대. 내년 2월 3차 평가에서 1곳 탈락. 후속 '프론티어 AI' 사업 예산은 약 4.7조원으로 1~2차 지원(약 2,700억원)보다 큼. SKT는 6,880억 파라미터 'A.X K2' 공개.",
+      "source": "뉴데일리",
+      "time": "12/22 10:38",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "mixed"
+        },
+        {
+          "name": "LG",
+          "market": "KR",
+          "code": "003550",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "4.7조원 규모 후속 사업이 걸린 2월 평가가 SKT·LG 소버린 AI 사업 가치의 분기점.",
+      "signals": {
+        "value_chain": "모델",
+        "competition": "SKT·업스테이지·LG 중 1곳 탈락"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "KB금융, 오픈AI 손잡고 'AI 기반 보안' 강화",
+      "url": "https://www.fnnews.com/news/202612221822151459",
+      "summary": "양종희 회장과 제이슨 권 오픈AI 최고전략책임자가 18일 만나 그룹 AX와 보안을 논의. KB는 오픈AI 보안 모델 'Daybreak Blue·Red'를 도입하고, 오픈AI 현장 파견 엔지니어와 핵심 은행업무 AI 협업을 검토.",
+      "source": "파이낸셜뉴스",
+      "time": "12/22 18:22",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "KB금융",
+          "market": "KR",
+          "code": "105560",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 금융권의 프런티어 모델 직접 도입 사례. 계약 규모는 미공개라 실적 영향보다는 기업 AI 도입 확산 지표로 볼 만함.",
+      "signals": {
+        "value_chain": "모델 · 앱/SaaS",
+        "monetization": "금융권 기업 도입"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "거래소 \"제논, 오는 24일 코스닥시장 신규상장\"",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05264406645681144",
+      "summary": "AI 통합 플랫폼 'GenOS' 개발사 제논이 24일 코스닥 상장. 공모가 8,000원, 공모금액 140.8억원, 주관사 삼성증권. 작년 매출 117.4억원, 영업이익 7억원, 순이익 11.4억원.",
+      "source": "이데일리",
+      "time": "12/22 18:10",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "인터엑스에 이은 AI 소프트웨어 상장. 반도체 급락장에서 AI 공모주 수요가 유지되는지 가늠할 이벤트.",
+      "signals": {
+        "value_chain": "앱/SaaS"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "삼성전자 DS, AI 서버 메모리 판 바꾼다…크기 70% 줄인 수평 탈착형 모듈",
+      "url": "https://kr.investing.com/news/stock-market-news/article-2216580",
+      "summary": "AI 서버용 LPDDR5X 기반 SOCAMM2는 DDR5 RDIMM 대비 크기 약 70% 작고 전력효율 70% 이상 개선. 모듈당 대역폭 최대 153.6GB/s. CES 2027 혁신상 수상.",
+      "source": "인베스팅닷컴",
+      "time": "12/22 12:41",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "HBM 외 AI 서버용 저전력 메모리 모듈로 제품군 확대. 엔비디아 등 고객 채택 여부가 실적 반영 조건.",
+      "signals": {
+        "value_chain": "HBM/메모리"
+      }
+    }
+  ]
+}
