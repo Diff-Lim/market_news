@@ -721,5 +721,287 @@
         "event": "임원 지분 블록딜"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-23T06:48+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "365270",
+        "name": "큐라클",
+        "date": "2026-12-22",
+        "title": "투자판단관련주요경영사항(임상시험계획승인신청등결정)              (당뇨병성 황반부종 치료제(CU06) 미국 FDA 제2b상 임상시험계획(IND) 승인)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900435",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "383930",
+        "name": "디티앤씨알오",
+        "date": "2026-12-21",
+        "title": "자산재평가실시결정(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900687",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "226330",
+        "name": "신테카바이오",
+        "date": "2026-12-22",
+        "title": "[기재정정]소액공모공시서류(지분증권)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000631",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "226330",
+        "name": "신테카바이오",
+        "date": "2026-12-22",
+        "title": "[기재정정]주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000620",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "468530",
+        "name": "프로티나",
+        "date": "2026-12-22",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000157",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "468530",
+        "name": "프로티나",
+        "date": "2026-12-22",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000156",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "468530",
+        "name": "프로티나",
+        "date": "2026-12-22",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000155",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "468530",
+        "name": "프로티나",
+        "date": "2026-12-22",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000153",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AZN",
+        "name": "AstraZeneca",
+        "date": "2026-12-22",
+        "title": "해외기업 수시보고(6-K) — UPDATE ON VOLRUSTOMIG DEVELOPMENT PROGRAMME",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010717/a2171i.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AZN",
+        "name": "AstraZeneca",
+        "date": "2026-12-22",
+        "title": "해외기업 수시보고(6-K) — SAPHNELO MET PRIMARY ENDPOINT IN PHIII CLE TRIAL",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010712/a2165i.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "BIOA",
+        "name": "BioAge Labs",
+        "date": "2026-12-22",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-20261222.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "CGEM",
+        "name": "Cullinan Therapeutics",
+        "date": "2026-12-22",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526506121/cgem-20261222.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "GSK",
+        "name": "GSK",
+        "date": "2026-12-22",
+        "title": "해외기업 수시보고(6-K) — BEXSERO RECEIVES EU APPROVAL FOR MENB BOOSTER",
+        "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010720/a2195i.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "GSK",
+        "name": "GSK",
+        "date": "2026-12-21",
+        "title": "해외기업 수시보고(6-K) — DIRECTOR/PDMR SHAREHOLDING",
+        "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010684/a1706i.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:GILD": {
+        "symbol": "GILD",
+        "close": 161.51,
+        "change_pct": 3.76,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:LEGN": {
+        "symbol": "LEGN",
+        "close": 17.16,
+        "change_pct": -12.14,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 254.42,
+        "change_pct": -0.0,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:MRNA": {
+        "symbol": "MRNA",
+        "close": 249.31,
+        "change_pct": 1.49,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 136.19,
+        "change_pct": 0.08,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:AZN": {
+        "symbol": "AZN",
+        "close": 175.61,
+        "change_pct": 1.01,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:BIOA": {
+        "symbol": "BIOA",
+        "close": 4.94,
+        "change_pct": -26.6,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:CGEM": {
+        "symbol": "CGEM",
+        "close": 7.47,
+        "change_pct": -15.69,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:GSK": {
+        "symbol": "GSK",
+        "close": 48.52,
+        "change_pct": 1.55,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "GLOBAL:300122.SZ": {
+        "symbol": "300122.SZ",
+        "close": 13.23,
+        "change_pct": -5.16,
+        "currency": "CNY",
+        "date": "12/22"
+      },
+      "GLOBAL:4502.T": {
+        "symbol": "4502.T",
+        "close": 6993.0,
+        "change_pct": 1.92,
+        "currency": "JPY",
+        "date": "12/22"
+      },
+      "US:INCY": {
+        "symbol": "INCY",
+        "close": 114.06,
+        "change_pct": -1.89,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "US:ENTX": {
+        "symbol": "ENTX",
+        "close": 3.22,
+        "change_pct": 2.88,
+        "currency": "USD",
+        "date": "12/22"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 213500.0,
+        "change_pct": 2.89,
+        "currency": "KRW",
+        "date": "12/22"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 87600.0,
+        "change_pct": 2.34,
+        "currency": "KRW",
+        "date": "12/22"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1405000.0,
+        "change_pct": 2.93,
+        "currency": "KRW",
+        "date": "12/22"
+      },
+      "KR:069620": {
+        "symbol": "069620.KS",
+        "close": 99800.0,
+        "change_pct": 2.89,
+        "currency": "KRW",
+        "date": "12/22"
+      },
+      "KR:365270": {
+        "symbol": "365270.KS",
+        "close": 7450.0,
+        "change_pct": 6.58,
+        "currency": "KRW",
+        "date": "12/22"
+      },
+      "KR:383930": {
+        "symbol": "383930.KS",
+        "close": 1460.0,
+        "change_pct": -29.98,
+        "currency": "KRW",
+        "date": "12/22"
+      },
+      "KR:226330": {
+        "symbol": "226330.KS",
+        "close": 887.0,
+        "change_pct": 5.85,
+        "currency": "KRW",
+        "date": "12/22"
+      },
+      "KR:468530": {
+        "symbol": "468530.KQ",
+        "close": 93200.0,
+        "change_pct": -5.48,
+        "currency": "KRW",
+        "date": "12/22"
+      }
+    },
+    "quotes_as_of": "12/22",
+    "notes": []
+  }
 }
