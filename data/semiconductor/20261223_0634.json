@@ -1,0 +1,736 @@
+{
+  "published_at": "2026-12-23T06:34",
+  "industry": "semiconductor",
+  "title": "반도체 투자 브리핑",
+  "emoji": "💾",
+  "sources": [
+    "NL Times",
+    "Reuters(MarketScreener)",
+    "StockAnalysis",
+    "Tom's Hardware",
+    "Yahoo Finance",
+    "mlq.ai",
+    "데일리안",
+    "디일렉",
+    "디지털데일리",
+    "지디넷코리아",
+    "파이낸셜뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "美 수출통제법 하원 331-0 통과 → 트럼프 서명만 남아, 장비·AI칩 악재",
+    "코스피 -2.21%, 외국인 1.1조 순매도 → 삼성전자 -3.61%·SK하이닉스 -5.21%",
+    "SOX 장중 -4.8%, LRCX·AMAT 7~8%↓ → 오늘 국내 장비주 추가 부담 가능",
+    "S&P 엔비디아 등급 AA- 하향·인텔 中 220억달러 약정 → AI칩 판도 변수",
+    "국내 팹 장비 발주 3,623억원 지속 → 국내 고객 중심 장비사는 상대 방어"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스피 (12/22 종가)",
+      "value": "5,173.41 (-2.21%)",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026122215512814464"
+    },
+    {
+      "label": "SK하이닉스 (12/22 종가)",
+      "value": "1,182,000원 (-5.21%)",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026122215512814464"
+    },
+    {
+      "label": "삼성전자 (12/22 종가)",
+      "value": "178,900원 (-3.61%)",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026122215512814464"
+    },
+    {
+      "label": "필라델피아 반도체지수 (12/22 장중 14:04 ET)",
+      "value": "9,642.74 (-4.8%)",
+      "source": "mlq.ai",
+      "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/"
+    },
+    {
+      "label": "11월 생산자물가 D램 (YoY)",
+      "value": "+274.1%",
+      "source": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026122216155129122"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "수출통제법 여파로 -3.61% 마감. 2세대 2나노 엑시노스 2700 공개·양산, 12월 장비 발주 1,909억원.",
+      "article_urls": [
+        "https://www.ddaily.co.kr/page/view/2026122215512814464",
+        "https://www.ddaily.co.kr/page/view/2026122215245914221",
+        "https://www.fnnews.com/news/202612220700461201"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "-5.21%로 120만원선 근처 마감. 中 메모리 추격 둔화 반사이익 논의, 12월 장비 발주 1,714억원.",
+      "article_urls": [
+        "https://www.ddaily.co.kr/page/view/2026122215512814464",
+        "https://www.dailian.co.kr/news/view/1730426/",
+        "https://www.fnnews.com/news/202612220700461201"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "S&P 신용등급 AA-로 하향(전망 부정적), 수출통제법으로 장중 약 5% 하락. 제프리스 최대 440억달러 매출 위험 추정.",
+      "article_urls": [
+        "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21",
+        "https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "MATCH법이 HBM용 하이브리드·TC본딩 장비를 통제 대상으로 명시. 테크윙 HBM 테스트장비 86억원 수주.",
+      "article_urls": [
+        "https://www.dailian.co.kr/news/view/1730426/",
+        "https://www.fnnews.com/news/202612220700461201"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-29",
+      "event": "코미코 6회차 CB 1,500억원 납입(미코 인수)",
+      "tickers": [
+        {
+          "name": "코미코",
+          "market": "KR",
+          "code": "183300"
+        }
+      ],
+      "source_url": "https://www.thelec.kr/news/articleView.html?idxno=67223"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "삼성전자 'The First Look' 신제품 공개(라스베이거스, PST 19시)",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930"
+        }
+      ],
+      "source_url": "https://news.samsung.com/us/samsung-electronics-unveils-wide-range-new-2027-products-the-first-look/"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(1/6~9, 라스베이거스)",
+      "tickers": [],
+      "source_url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+    },
+    {
+      "date": "2027-01-10",
+      "event": "미중 무역휴전 만료",
+      "tickers": [],
+      "source_url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "美하원도 반도체 수출통제법 만장일치 가결…트럼프 서명만 남아",
+      "url": "https://zdnet.co.kr/view/?no=20261222083728",
+      "summary": "美하원이 21일(현지) 수출통제현대화법을 331대0으로 가결, 트럼프 서명만 남음. AI감독법(블랙웰 中수출 금지)·MATCH법(中에 주요 장비 판매 중단, 日·네덜란드 동참 압박) 등으로 구성. 동맹국이 150일 내 미동참 시 일괄 통제. 삼성·SK 中 낸드팹 장비 조달 차질 우려.",
+      "source": "지디넷코리아",
+      "time": "12/22 09:03",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "상·하원 만장일치로 법제화가 사실상 확정 단계. 대중 장비·AI칩 매출과 삼성·SK 中팹 운영이 구조적 불확실성에 놓임.",
+      "signals": {
+        "segment": "장비 · AI칩",
+        "trade": "MATCH법 하원 331-0 통과, 동맹국 150일 내 동참 요구"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"반도체 수출 규제에 외국인 1조원 투매\"…코스피 2.21% 급락, 5200선 붕괴",
+      "url": "https://www.ddaily.co.kr/page/view/2026122215512814464",
+      "summary": "코스피 5,173.41(-2.21%) 마감. 외국인 1조1,319억원 순매도로 13거래일 연속 매도. 삼성전자 178,900원(-3.61%), SK하이닉스 1,182,000원(-5.21%), SK스퀘어 -5.86%. 美 수출통제법, 전일 급등 차익실현, 美10년물 금리 5% 돌파가 원인으로 꼽힘.",
+      "source": "디지털데일리",
+      "time": "12/22 15:55",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "전일 +2.72% 반등분을 대부분 반납. 외국인 매도 연속성과 美 금리 5%가 단기 반도체 대형주 수급의 핵심 변수."
+    },
+    {
+      "category": "equipment",
+      "title": "中에 팔았던 장비, 수리도 美허가 받나…주성엔지니어링 장중 6% 급락",
+      "url": "https://www.hankyung.com/article/202612225027i",
+      "summary": "법안이 中에 이미 판 장비의 수리·업데이트까지 통제한다는 우려. 11시 전후 주성엔지니어링 -5.99%(147,400원), 원익IPS -4.79%, 이오테크닉스 -4.08%, HPSP -3.60%, 유진테크 -5.17%. 한미반도체 장중 170,600원까지 하락.",
+      "source": "한국경제",
+      "time": "12/22 11:23",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "주성엔지니어링",
+          "market": "KR",
+          "code": "036930",
+          "effect": "negative"
+        },
+        {
+          "name": "원익IPS",
+          "market": "KR",
+          "code": "240810",
+          "effect": "negative"
+        },
+        {
+          "name": "이오테크닉스",
+          "market": "KR",
+          "code": "039030",
+          "effect": "negative"
+        },
+        {
+          "name": "HPSP",
+          "market": "KR",
+          "code": "403870",
+          "effect": "negative"
+        },
+        {
+          "name": "한미반도체",
+          "market": "KR",
+          "code": "042700",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국향 매출·서비스 비중이 큰 국내 장비주가 대형주보다 낙폭이 큼. 시행세칙에서 유지보수 범위가 확정될 때까지 할인 요인.",
+      "signals": {
+        "segment": "장비",
+        "trade": "中 판매 장비 유지보수까지 美허가 대상 우려"
+      }
+    },
+    {
+      "category": "equipment",
+      "title": "中 반도체 옥죄는 美…삼성·SK 반사이익 기대, 장비업계는 韓 증설 주목",
+      "url": "https://www.dailian.co.kr/news/view/1730426/",
+      "summary": "MATCH법은 일부 액침 DUV와 HBM용 하이브리드·TC본딩 장비를 명시. 삼성·SK 기존 中팹은 예외 근거 존재. 원익IPS 3분기 누적 中 매출 1,201억원(+82%). 11/12~12/17 STI·케이씨텍·테스·미래컴퍼니 공급계약 6건 약 2,035억원. CXMT D램 점유율 4%→10%.",
+      "source": "데일리안",
+      "time": "12/22 14:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "원익IPS",
+          "market": "KR",
+          "code": "240810",
+          "effect": "negative"
+        },
+        {
+          "name": "에스티아이",
+          "market": "KR",
+          "code": "039440",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CXMT 등 中 메모리 추격 둔화는 삼성·SK에 반사이익, 장비주는 中 매출 공백을 국내 증설 수주로 메울 수 있는지가 관건.",
+      "signals": {
+        "segment": "메모리 · 장비",
+        "capacity": "국내 장비 공급계약 6건 약 2,035억원",
+        "trade": "하이브리드·TC본딩 장비 명시"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "삼성·SK, 반도체 장비 3600억 발주…평택·용인 신규 팹 가동 속도전",
+      "url": "https://www.fnnews.com/news/202612220700461201",
+      "summary": "이달 13개사와 14건, 3,623억원 규모 공급계약(삼성 1,909억원, SK하이닉스 1,714억원). STI·씨앤지하이테크 1,390억원, 테크윙 HBM 테스트장비 86억원, 유니테스트·디지털프론티어 848억원 등. 평택 P4(1c D램), 용인 Y1(27년 2월 장비 반입), 청주 M15X 증설용.",
+      "source": "파이낸셜뉴스",
+      "time": "12/22 07:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "에스티아이",
+          "market": "KR",
+          "code": "039440",
+          "effect": "positive"
+        }
+      ],
+      "insight": "수출통제 악재 속에서도 국내 메모리 증설 발주는 지속. 국내 고객 비중이 높은 장비사는 상대적으로 방어적.",
+      "signals": {
+        "segment": "장비 · HBM",
+        "capacity": "12월 장비 계약 14건 3,623억원, P4·Y1·M15X"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 반도체 '매치법' 통과에 韓·日·유럽 비상…EU \"모든 선택지 열어둬\"·엔비디아 매출 59조원 위태",
+      "url": "https://fnnews.com/news/202612222310469943",
+      "summary": "S6088 수출통제현대화법은 동맹국에 150일 내 동참 요구, 미동참 시 역외 적용. EUV·액침 DUV, 하이브리드·TC본딩, 中팹 유지보수 규제. EU '모든 선택지', 네덜란드 총리 '매우 나쁜 법'. JP모건은 ASML 2028년 매출 10% 감소 가능, 제프리스는 엔비디아 매출 최대 440억달러 타격 추산.",
+      "source": "파이낸셜뉴스",
+      "time": "12/22 23:26",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "도쿄일렉트론",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "EU 반발로 동맹국 동참 여부가 새 변수. 증권사 추정 피해 규모(ASML -10%, NVDA 최대 440억달러)가 밸류에이션 하단 논거로 쓰일 수 있음.",
+      "signals": {
+        "segment": "장비 · AI칩",
+        "trade": "동맹국 150일 동참 요구, EU 대응 검토"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 반도체 규제 패키지 통과에 반발한 中…'실리콘 장막' 경고",
+      "url": "https://www.ddaily.co.kr/page/view/2026122208194308088",
+      "summary": "美 의회가 AI칩·장비 대중 규제 패키지 통과. 블랙웰급 판매 금지, 칩 위치추적, 네덜란드·일본 장비 판매·서비스 제한 포함. 中 왕이 외교부장 19일 '실리콘 장막' 반대, 궈자쿤 대변인 21일 '단호한 조치' 예고. 싱가포르는 엔비디아칩 밀수 의혹 4개사 조사 착수.",
+      "source": "디지털데일리",
+      "time": "12/22 08:29",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "中 보복 수위(희토류 등)가 다음 리스크. 미중 갈등 재점화는 반도체 전반 밸류에이션 할인 요인.",
+      "signals": {
+        "trade": "中 '단호한 조치' 예고"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "삼성전자, 2세대 2나노 '엑시노스 2700' 공식 공개… SbS 패키징으로 발열 잡았다",
+      "url": "https://www.ddaily.co.kr/page/view/2026122215245914221",
+      "summary": "삼성이 2세대 2나노 엑시노스 2700을 공개하고 양산 중이라고 밝힘. 갤럭시 S27 일부 모델 탑재 전망. SbS 패키징으로 열저항 최대 20% 감소. CPU 성능 19%·전력효율 38%, GPU 성능 33%, NPU 성능 33%·전력효율 50% 개선.",
+      "source": "디지털데일리",
+      "time": "12/22 15:25",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "2나노 자체 AP 양산은 삼성 파운드리 수율·경쟁력 회복을 가늠할 지표. 외부 고객 수주로 이어질지가 주가 포인트.",
+      "signals": {
+        "segment": "파운드리 · 팹리스",
+        "capacity": "2세대 2나노 양산"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"돼지고기값 내리고 반도체는 급등\"…11월 생산자물가 0.4% 하락",
+      "url": "https://www.ddaily.co.kr/page/view/2026122216155129122",
+      "summary": "한국은행 11월 생산자물가 0.4% 하락. 반도체는 전월 대비 2.5%, 전년 동월 대비 86.6% 상승. D램은 전년 대비 274.1%, 컴퓨터기억장치는 319.5% 급등.",
+      "source": "디지털데일리",
+      "time": "12/22 16:16",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 D램 가격이 전년 대비 3.7배 수준. 4분기 메모리 실적의 가격 효과를 확인하는 보조 지표.",
+      "signals": {
+        "segment": "메모리",
+        "price": "11월 PPI D램 +274.1% YoY"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "빚내서 코미코에 1500억원 무이자로 넣는 미코…세라믹스 합병 포석인가",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67223",
+      "summary": "미코가 외부차입 1,500억원으로 코미코 6회차 CB(표면·만기이자 0%)를 전액 인수. 청약 23일, 납입 29일. 전환가 17,370원에 전량 전환 시 신주 863만주(16.81%), 미코 지분 41.85%→50.22%. 자금은 안성공장 증설 700억원 등에 사용.",
+      "source": "디일렉",
+      "time": "12/22 16:33",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "코미코",
+          "market": "KR",
+          "code": "183300",
+          "effect": "mixed"
+        },
+        {
+          "name": "미코",
+          "market": "KR",
+          "code": "059090",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "전량 전환 시 16.81% 희석은 코미코 소액주주에 부담, 증설 자금 확보와 지배력 강화는 긍정 요인.",
+      "signals": {
+        "segment": "소재 · 부품",
+        "capacity": "안성공장 증설 700억원"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "의회, 3개 법안 묶은 대중 AI칩 규제 패키지 만장일치 통과 — ASML 장비 겨냥, 밀수 방지책 추가, 트럼프 허가권 제한",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+      "summary": "하원 331-0, 상원 만장일치 통과. AI OVERWATCH(의회의 개별 수출허가 거부권), Chip Security(칩 위치 탐지 장치), MATCH(동맹국 장비업체의 적성국 공급 금지) 3법 묶음. ASML·TEL 장비가 겨냥됨. 트럼프 일부 반대 가능성 거론.",
+      "source": "Tom's Hardware",
+      "time": "12/22 20:25",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "도쿄일렉트론",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "의회가 행정부 허가권까지 제약해 '딜'로 규제를 완화할 여지가 줄어듦. 트럼프 거부권 행사 여부가 단기 분기점.",
+      "signals": {
+        "segment": "AI칩 · 장비",
+        "trade": "AI OVERWATCH·Chip Security·MATCH 3법"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 의회, ASML에 영향 줄 MATCH법 반도체 규제 통과",
+      "url": "https://nltimes.nl/2026/12/22/us-congress-passes-match-act-microchip-regulations-will-impact-asml",
+      "summary": "MATCH법 포함 S.6088이 하원 331-0 통과. ASML 매출의 약 20%가 중국 판매·서비스. 대상 공정은 약 11년 된 기술이라고 ASML 설명. 네덜란드 정부 '나쁜 소식', EU 집행위 유감 표명. TEL도 영향권.",
+      "source": "NL Times",
+      "time": "12/22 16:26",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "도쿄일렉트론",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "ASML 中 비중 약 20%가 직접 노출. 유럽·일본 장비사 실적 추정 하향 시 글로벌 장비 업황 전반에 부담.",
+      "signals": {
+        "segment": "장비",
+        "trade": "ASML 中 매출 비중 약 20%"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "인텔, 中 클라우드 3사로부터 최대 220억달러 규모 Crescent Island AI GPU 구매 약정 확보 보도",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+      "summary": "로이터 보도. 인텔이 알리바바·바이트댄스·텐센트로부터 Crescent Island 200만개 이상, 160억~220억달러 규모 구매 약정 확보(확정 주문은 아님). 개당 8천~1.1만달러, TSMC N3P, 2027년 2분기 양산. TPP 10,400으로 수출 기준(4,800) 초과.",
+      "source": "Tom's Hardware",
+      "time": "12/22 23:42",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Intel",
+          "market": "US",
+          "code": "INTC",
+          "effect": "mixed"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        }
+      ],
+      "insight": "엔비디아 中 출하 공백을 인텔이 노리지만 성능이 수출 기준을 넘어 신법 하에서 허가가 관건. 실현 여부가 불확실한 약정.",
+      "signals": {
+        "segment": "AI칩 · 파운드리",
+        "trade": "TPP 10,400 > 수출 기준 4,800"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "S&P, 지배구조 우려·수출 조사 이유로 엔비디아 신용등급 한 단계 하향",
+      "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21",
+      "summary": "S&P가 엔비디아 장기 신용등급을 AA에서 AA-로 한 단계 하향, 전망 '부정적'. 경영진 감독 실패, 수출통제 위반 조사, 재무보고 내부통제의 중대한 취약점을 이유로 듦. 대만행 수출통제 제품 선적도 검토 중. 주가는 당일 약 5% 하락.",
+      "source": "Reuters(MarketScreener)",
+      "time": "12/23 03:38",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "수출통제 위반 조사와 내부통제 취약점이 신용평가에 반영됨. 'AI 대장주' 프리미엄에 거버넌스 리스크가 추가된 것.",
+      "signals": {
+        "segment": "AI칩",
+        "trade": "수출통제 위반 조사"
+      }
+    },
+    {
+      "category": "market",
+      "title": "칩 매도세 심화…케이던스, 2020년 이후 최악의 하루 향해",
+      "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/",
+      "summary": "SOX는 21일 종가 10,125.62에서 22일 오후 2시4분(ET) 9,642.74(-4.8%), 장중 저점 9,494.75. 오전 9시50분 기준 NVDA -4.4%, AMD -7.6%, LRCX -7.0%, MU -4.9%, AMAT -6.8%, KLA -6.4%.",
+      "source": "mlq.ai",
+      "time": "12/23 04:58",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "KLA",
+          "market": "US",
+          "code": "KLAC",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        }
+      ],
+      "insight": "中 매출 비중이 큰 장비 3사 낙폭이 가장 커 오늘 국내 장비주에도 추가 부담 가능. 마이크론 하락은 메모리 대형주 심리에도 영향.",
+      "signals": {
+        "segment": "장비 · 메모리",
+        "trade": "SOX 장중 -4.8%"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "中, 무역휴전 1월 10일 만료 앞두고 美 칩 수출법에 대응 조치 경고",
+      "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/",
+      "summary": "中 상무부 '단호히 조치할 것', 구체 내용은 없음. 중국반도체협회는 美 칩 관세 재검토 촉구(이후 성명 삭제). 희토류 통제 거론. 미중 무역휴전은 1월 10일 만료. 12:33 ET 기준 LRCX -8.1%, AMAT -7.9%, ASML -5.1%, NVDA -5.0%.",
+      "source": "StockAnalysis",
+      "time": "12/23 02:44",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "1월 10일 휴전 만료와 서명 일정이 겹쳐 연초까지 정책 변동성 확대. 희토류 보복 시 공급망 전반 리스크.",
+      "signals": {
+        "trade": "미중 휴전 1/10 만료, 희토류 보복 거론"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "칩 수출법에 무엇이 담겼나, 누가 손해 보고 트럼프는 서명할까",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html",
+      "summary": "제프리스는 엔비디아 내년 데이터센터 매출 최대 440억달러가 위험하다고 추정. AMD는 MI308·MI325 中 판매 라이선스 보유. 인텔 中 약정 200억달러 이상. ASML 中 비중 약 20%. 트럼프는 법안 수령 후 10일(일요일 제외) 내 결정해야 함.",
+      "source": "Yahoo Finance",
+      "time": "12/23 03:50",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        },
+        {
+          "name": "Intel",
+          "market": "US",
+          "code": "INTC",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        }
+      ],
+      "insight": "서명 시한이 연말·연초에 걸려 있어 거부권 여부가 단기 이벤트. 中 라이선스 보유 기업일수록 노출이 큼.",
+      "signals": {
+        "trade": "트럼프 서명 시한 수령 후 10일(일요일 제외)"
+      }
+    }
+  ]
+}
