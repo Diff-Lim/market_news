@@ -1,0 +1,551 @@
+{
+  "published_at": "2026-12-24T07:04",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "BleepingComputer",
+    "PR Newswire",
+    "Reuters",
+    "SecurityWeek",
+    "데이터넷",
+    "보안뉴스",
+    "아시아투데이",
+    "이투데이",
+    "파이낸셜뉴스",
+    "한국경제TV"
+  ],
+  "briefing": [
+    "증권사 6곳 연쇄 해킹 → 피해 증권사 악재, 금융권 2027 보안 예산 증액은 보안주 수요 요인",
+    "1/1 정보보호 공시 전 상장사 확대 → 안랩·지니언스 등 3개월 2~4배 급등, 선반영 변동성 주의",
+    "팔로알토, 테라 시큐리티 인수 → PANW 플랫폼화 가속, 취약점 관리 벤더엔 경쟁 압력",
+    "한전 해킹 군사자료까지 유출 → 한전 평판 리스크, 공공 보안 예산 명분 강화",
+    "솜포 2,757만건·카시오 등 서드파티 경유 유출 → 공급망 리스크 관리 수요 부각"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-25",
+      "event": "CISA, 서비스나우 CVE-2026-138442 연방기관 패치 기한",
+      "tickers": [
+        "NOW"
+      ],
+      "source_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "정보보호 공시 의무, 스팩 제외 전 상장사로 확대 시행",
+      "tickers": [
+        "053800",
+        "263860"
+      ],
+      "source_url": "https://byline.network/2026/10/20-654/"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "호주 ASIC 온라인 등록부·포털 서비스 재개 예정",
+      "tickers": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "042510",
+      "name": "라온시큐어",
+      "date": "2026-12-22",
+      "title": "주식등의대량보유상황보고서(약식) - J.P.MORGAN SECURITIES PLC",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000502"
+    },
+    {
+      "market": "KR",
+      "code": "203650",
+      "name": "드림시큐리티",
+      "date": "2026-12-23",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000727"
+    }
+  ],
+  "articles": [
+    {
+      "category": "breach",
+      "title": "두달새 6곳 뚫린 증권가…연말 인사부터 내년 예산까지 '보안 강화'",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009821",
+      "summary": "10월 말 이후 대신·한양·미래에셋·삼성·NH투자·현대차증권 등 6곳이 해킹 피해. 메리츠는 2027년 보안 예산 대폭 증액, 키움(SOAR 자동화)·신한투자(AI 모의해킹)·하나·LS도 투자 확대. 금융위는 대형 금융사 취약점 점검을 연 1회→2회로 늘리고, 금감원은 기본 보안 소홀로 반복 사고 시 제재 검토.",
+      "source": "아시아투데이",
+      "time": "12/23 17:32",
+      "region": "KR",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "대신증권",
+          "market": "KR",
+          "code": "003540",
+          "effect": "negative"
+        },
+        {
+          "name": "미래에셋증권",
+          "market": "KR",
+          "code": "006800",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성증권",
+          "market": "KR",
+          "code": "016360",
+          "effect": "negative"
+        },
+        {
+          "name": "NH투자증권",
+          "market": "KR",
+          "code": "005940",
+          "effect": "negative"
+        },
+        {
+          "name": "현대차증권",
+          "market": "KR",
+          "code": "001500",
+          "effect": "negative"
+        }
+      ],
+      "insight": "피해 증권사는 제재·신뢰 리스크, 반면 업권 전반의 2027년 보안 예산 증액과 점검 강화는 국내 보안관제·모의해킹 기업 수주로 이어질 수 있는 신호.",
+      "signals": {
+        "event_type": "침해사고 · 제도/예산",
+        "affected": "피해: 증권사 6곳 / 수혜: 보안관제·모의해킹 기업",
+        "demand_driver": "금융위 점검 연 2회, 금융사 보안 예산 증액"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "100만원 넣었더니 483만원 됐다…3개월 새 383% 뛴 종목",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230164",
+      "summary": "안랩이 3개월 383.76% 올라 코스닥 상승률 1위(22일 종가 34만2500원). 지니언스 252%, 파수AI 210%, 라온시큐어 136%, 이글루 110% 등 동반 급등. 내년부터 스팩 제외 전 상장사에 정보보호 공시 의무(소기업 2029년). 한국투자증권은 안랩 2027년 영업이익 588억원(+38.2%) 전망.",
+      "source": "한국경제TV",
+      "time": "12/23 20:37",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "positive"
+        },
+        {
+          "name": "파수",
+          "market": "KR",
+          "code": "150900",
+          "effect": "positive"
+        },
+        {
+          "name": "라온시큐어",
+          "market": "KR",
+          "code": "042510",
+          "effect": "positive"
+        },
+        {
+          "name": "이글루",
+          "market": "KR",
+          "code": "067920",
+          "effect": "positive"
+        }
+      ],
+      "insight": "1월 1일 정보보호 공시 대상이 전 상장사로 확대돼 보안 투자 가시화 압력이 커짐. 다만 3개월 2~4배 오른 주가는 기대를 상당 부분 선반영해 변동성 주의.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "수혜: 안랩·지니언스·파수·라온시큐어·이글루",
+        "demand_driver": "정보보호 공시 의무 전 상장사 확대(2027.1.1)",
+        "metric": "안랩 2027E 영업이익 588억원(한국투자증권)"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "팔로알토 네트웍스, 에이전틱 공격형 보안 스타트업 테라 시큐리티 인수",
+      "url": "https://www.streetinsider.com/PRNewswire/Palo+Alto+Networks+to+Acquire+Terra+Security,+Bringing+Agentic+Offensive+Security+to+Defenders/27509623.html",
+      "summary": "팔로알토는 AI 에이전트로 상시 모의해킹·레드팀을 수행하고 취약점에 가상 패치를 적용하는 테라 시큐리티를 인수해 Cortex 플랫폼에 통합한다고 발표. 거래 종결은 2027 회계연도 3분기 예상, 인수가는 비공개.",
+      "source": "PR Newswire",
+      "time": "12/23 23:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Palo Alto Networks",
+          "market": "US",
+          "code": "PANW",
+          "effect": "positive"
+        },
+        {
+          "name": "Tenable",
+          "market": "US",
+          "code": "TENB",
+          "effect": "negative"
+        },
+        {
+          "name": "Rapid7",
+          "market": "US",
+          "code": "RPD",
+          "effect": "negative"
+        }
+      ],
+      "insight": "클러치 시큐리티에 이은 연말 연속 인수로 플랫폼화 전략 가속. 취약점 관리·모의해킹 단독 벤더에는 경쟁 압력.",
+      "signals": {
+        "event_type": "M&A",
+        "affected": "수혜: PANW / 경쟁 압력: 취약점 관리 벤더",
+        "demand_driver": "AI 에이전트 기반 공격 시뮬레이션"
+      }
+    },
+    {
+      "category": "market",
+      "title": "삼성SDS, 보안 수요 증가에 목표가 34만원↑",
+      "url": "https://www.fnnews.com/news/202612231014403054",
+      "summary": "한국투자증권은 삼성SDS 목표주가를 29만원에서 34만원으로 올리고 매수 의견 유지(전일 종가 29만3000원). AI 해킹 증가로 SI에서 보안이 필수 인프라가 되고 있으며, 3분기 금융사 보안·AX 수요로 MSP 대외 매출이 110% 증가했다고 분석.",
+      "source": "파이낸셜뉴스",
+      "time": "12/23 10:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성에스디에스",
+          "market": "KR",
+          "code": "018260",
+          "effect": "positive"
+        }
+      ],
+      "insight": "보안 수요가 순수 보안 소형주를 넘어 대형 IT서비스 기업의 실적 동인으로 확산되고 있다는 증권가 시각.",
+      "signals": {
+        "event_type": "신제품",
+        "affected": "수혜: 삼성SDS",
+        "demand_driver": "금융권 보안·AX 수요",
+        "metric": "3Q MSP 대외매출 +110%"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "한전 지난달 해킹 여파⋯비공개 군사자료 6건도 유출",
+      "url": "https://www.etoday.co.kr/news/view/2664842",
+      "summary": "한전은 23일 지난달 해킹으로 군 관련 파일명 문서 466건이 유출됐고, 이 중 공군과의 공동사업 비공개 자료 6건(수전설비 배치도 5건, 전기설계도 1건)이 포함됐다고 밝힘. 앞서 한전ON·전자조달시스템에서 개인정보 약 152만건이 유출됨. 해외 IP 차단과 AI 이상탐지를 도입.",
+      "source": "이투데이",
+      "time": "12/24 05:59",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "negative"
+        }
+      ],
+      "insight": "공기업·국가기반시설 침해가 군사자료로 번지면서 공공 보안 예산·점검 확대 명분이 강화됨. 한전에는 제재·평판 리스크.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 한국전력 / 수혜: 공공 보안관제",
+        "demand_driver": "국가기반시설 보안 강화"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148203",
+      "summary": "12일 외부 공격자가 일부 가맹점용 SmartRPA 정산 시스템 관리자 계정을 탈취, 16일에야 탐지. 고객번호·이름·암호화된 신용카드번호(복호화 기능 실행)·현금영수증 전화번호가 유출. 병원 가맹점 환자 정보도 노출, 피해 규모는 미공개. VAN망은 정상 운영.",
+      "source": "보안뉴스",
+      "time": "12/23 16:27",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "비상장 VAN사지만 결제 인프라까지 침해가 번져 카드·결제 업권 전반의 보안 투자 압력이 커질 수 있음.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 한국신용카드결제(비상장)",
+        "demand_driver": "결제 인프라 보안"
+      }
+    },
+    {
+      "category": "market",
+      "title": "韓 정보보호 산업, 연매출 첫 20조원 돌파... 반도체값 급등에 수출은 타격",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148194",
+      "summary": "과기정통부·KISIA 2025년 실태조사에서 정보보호 산업 매출이 처음 20조원을 넘어 11.1% 성장. 정보보안 7조7755억원(+9.1%), 그중 보안컨설팅 8986억원(+39.8%). 수출은 1조7417억원으로 7% 감소, 물리보안 수출은 메모리 가격 상승 등으로 8.2% 줄어.",
+      "source": "보안뉴스",
+      "time": "12/23 12:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "컨설팅(+39.8%)·네트워크 보안(+14.7%)이 성장을 주도. 반면 메모리 가격 상승은 영상보안 등 물리보안 하드웨어 수출 원가 부담.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "수혜: 보안 컨설팅·네트워크 보안 / 부담: 물리보안 수출",
+        "metric": "산업 매출 20조원(+11.1%)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148198",
+      "summary": "2005년 이후 첫 2차 공공기관 이전(174곳, 인원 약 3.5만명) 확정. 2027년 상반기 계획 수립, 하반기부터 이전 시작. 사회보장정보원(울산)·재정정보원(세종) 등 정보 관련 기관이 이동해 보안관제·데이터 시스템 이전이 수반.",
+      "source": "보안뉴스",
+      "time": "12/23 13:31",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "기관 이전에 따른 데이터센터·네트워크·보안관제 재구축 수요가 2027년 하반기 이후 공공 IT 발주로 나타날 수 있음.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "공공기관 이전에 따른 보안관제·인프라 재구축"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "라온시큐어, 암호자산 진단 솔루션 무상 제공",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301558",
+      "summary": "라온시큐어가 네트워크·서버·코드의 암호 자산을 찾아 CBOM을 만들고 양자취약 알고리즘 전환 우선순위를 제시하는 'PQC 스캐너'를 무상 공개하고, 웹서버 앞단에서 하이브리드 PQC 키교환을 적용하는 'PQC 게이트웨이'도 출시. 금융·공공 폐쇄망을 겨냥.",
+      "source": "데이터넷",
+      "time": "12/23 08:28",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "라온시큐어",
+          "market": "KR",
+          "code": "042510",
+          "effect": "positive"
+        }
+      ],
+      "insight": "무상 진단으로 PQC 전환 수요를 선점해 유료 게이트웨이·암호모듈 판매로 연결하려는 전략. 매출 기여 수치는 아직 없음.",
+      "signals": {
+        "event_type": "신제품",
+        "affected": "수혜: 라온시큐어",
+        "demand_driver": "양자내성암호(PQC) 전환"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "CISA, 제로데이로 악용된 서비스나우 결함 긴급 패치 촉구",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "summary": "CISA가 서비스나우 AI 플랫폼의 CVSS 9.3 샌드박스 탈출 취약점(CVE-2026-138442)을 KEV에 추가하고 연방기관에 25일까지 패치를 명령. 인증 없이 원격 코드 실행이 가능하며, 서비스나우는 패치 전 제한적 악용을 확인. 호스팅 인스턴스는 이미 패치됨.",
+      "source": "SecurityWeek",
+      "time": "12/23 18:22",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "ServiceNow",
+          "market": "US",
+          "code": "NOW",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 플랫폼 자체의 제로데이 악용은 엔터프라이즈 AI 도입 기업에 신뢰 이슈. 호스팅 고객은 패치 완료로 실질 피해는 제한적일 수 있음.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "피해: ServiceNow",
+        "demand_driver": "AI 플랫폼 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "트렐릭스 엔드포인트 장비 치명적 취약점, 제로데이 공격과 연관",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "summary": "트렐릭스 HX 엔드포인트 보안 장비의 치명적 취약점 3건이 악용 중. 트렐릭스는 12월 5일 제로데이 악용을 확인하고 7일 1차 패치, 12일 자동 업데이트 개시. 캐나다·네덜란드 당국이 경보를 냈고 ENISA는 KEV에 추가. 피해 고객 수는 미공개.",
+      "source": "SecurityWeek",
+      "time": "12/23 15:47",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "보안 제품 자체가 공격 통로가 된 사례로, 비상장 레거시 EDR 고객의 교체 검토 요인이 될 수 있음.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "피해: 트렐릭스(비상장, STG 소유)",
+        "demand_driver": "엔드포인트 보안 교체 수요"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "협력사 침해로 솜포 고객 기록 최대 2,757만 건 위험",
+      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "summary": "12월 4일 스칼라 커뮤니케이션즈가 운영하는 고객 설문 시스템 i-entry가 약 15시간 침해돼 솜포 기록 최대 2,757만 건이 영향을 받을 수 있음. 1,630만 건은 이름·연락처·보험증권번호 포함, 약 96만 건 자유응답에는 건강정보가 있을 수 있음. 금융·카드 정보는 무관.",
+      "source": "SecurityWeek",
+      "time": "12/23 20:49",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "SOMPO홀딩스",
+          "market": "GLOBAL",
+          "code": "8630.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "공급망(위탁사) 경유 대규모 유출로 일본 금융당국의 위탁관리 규제 강화 가능성. 서드파티 리스크 관리 수요 확대 신호.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: SOMPO홀딩스",
+        "demand_driver": "서드파티·공급망 리스크 관리"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "금융서비스 대기업 보야, 어드바이저 정보 유출 공시",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "summary": "운용자산 1.19조 달러의 보야 파이낸셜이 8-K로 침해를 공시. 10월 말 온라인 포털 2곳이 침해돼 금융 어드바이저 8,400명 이상의 이름·사회보장번호가 노출. 고객 자금·운영에는 영향 없음.",
+      "source": "BleepingComputer",
+      "time": "12/23 19:40",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Voya Financial",
+          "market": "US",
+          "code": "VOYA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "SEC 사고 공시 규정에 따른 8-K 공시 사례. 고객 자금 피해가 없어 주가 영향은 제한적일 전망.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: Voya Financial",
+        "demand_driver": "SEC 사고 공시 규정"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "카시오, 욧포 침해로 고객 기록 135만 건 노출",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "summary": "카시오는 이커머스 마케팅 업체 욧포 침해로 일본·미국·영국 온라인 스토어 고객 기록 135만867건(이름·이메일·전화번호)이 노출됐다고 밝힘. 카드정보는 무관, 카시오 자체 시스템 침해는 없음. 케이마트·반스앤노블 등도 욧포 고객.",
+      "source": "BleepingComputer",
+      "time": "12/24 05:56",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "카시오",
+          "market": "GLOBAL",
+          "code": "6952.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "마케팅 SaaS 한 곳의 침해가 여러 유통 브랜드로 번지는 SaaS 공급망 리스크 사례.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 카시오 등 욧포 고객사"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "디지서트·반스앤노블 사이트, 카드정보 탈취 스크립트에 감염",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "summary": "공격자 QuickFetch가 21일 클라립의 스크립트 2개를 변조해 반스앤노블·스파크노츠 등에 영향을 줬고, 22일엔 트랜스퍼펙트 번역 서비스를 통해 디지서트 결제 페이지에 카드 스키머가 삽입된 것이 발견됨.",
+      "source": "BleepingComputer",
+      "time": "12/24 02:40",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "연말 쇼핑 시즌 서드파티 스크립트 경유 공격으로 웹 공급망·클라이언트측 보안 수요가 부각됨.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 디지서트·반스앤노블(비상장)",
+        "demand_driver": "웹 공급망·클라이언트측 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "AI 활용 공격 캠페인, 미·유럽 항공우주·방산 기업 겨냥",
+      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "summary": "Hunt.io는 미·유럽 항공우주·방산 공급사 130여 곳 표적 목록과 3만 개 파일이 있는 서버 4대를 발견. AI 에이전트(Hermes·ARTEX, DeepSeek·xAI 모델)가 공격 대부분을 수행했고, JFrog Artifactory 서버 138대의 관리자 권한을 획득.",
+      "source": "SecurityWeek",
+      "time": "12/23 22:49",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "JFrog",
+          "market": "US",
+          "code": "FROG",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 에이전트 주도 공격이 실전에서 확인돼 방산 공급망 보안·AI 위협 탐지 수요의 근거가 됨. JFrog에는 제품 노출 리스크.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: JFrog 제품 사용 방산 공급사",
+        "demand_driver": "AI 기반 공격 대응"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "싱가포르, 사이버공격 증가에 금융권 '경계 강화' 지시",
+      "url": "https://www.newsbreak.com/reuters-555486/5086697575069-singapore-places-financial-sector-on-heightened-alert-as-cyberattacks-rise",
+      "summary": "싱가포르 통화청(MAS)이 금융기관에 보안 모니터링 강화를 지시했고 사이버보안청은 국가 위협 경보 수준을 높임. 증권사 UOB-Kay Hian은 추가 조사로 피해 고객이 약 9만5천 명으로 늘었다고 밝힘.",
+      "source": "Reuters",
+      "time": "12/23 16:28",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "한국·홍콩·싱가포르 등 아시아 증권사 연쇄 침해가 규제 대응으로 이어지는 흐름. 금융권 보안 투자 확대는 지역 공통 테마.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "피해: UOB-Kay Hian",
+        "demand_driver": "아시아 금융당국 경계 강화"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "호주 정부기관, 해커 차단 위해 연휴 기간 온라인 서비스 중단",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "summary": "호주 신호국(ASD)은 7월 1일~12월 21일 사이버 사고 신고가 1,089건으로 전년 대비 70% 늘었다며 불필요한 인터넷 노출 시스템 차단을 권고. 증권투자위원회(ASIC)는 23일 오후 5시~1월 4일 등록부·포털을 중단.",
+      "source": "BleepingComputer",
+      "time": "12/24 05:19",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "정부가 서비스를 끄는 극단적 방어까지 등장할 만큼 연말 위협 인식이 높아져 보안 예산 확대 논거가 강화됨.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "사이버 사고 신고 +70%(호주)"
+      }
+    }
+  ]
+}
