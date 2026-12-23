@@ -547,5 +547,397 @@
         "demand_driver": "사이버 사고 신고 +70%(호주)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-24T07:05+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-12-23",
+        "title": "일괄신고서(기타파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000155",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-12-23",
+        "title": "일괄신고서(파생결합사채-주가연계파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000148",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-12-23",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000491",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-12-23",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000484",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003540",
+        "name": "대신증권",
+        "date": "2026-12-23",
+        "title": "일괄신고추가서류(기타파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000450",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006800",
+        "name": "미래에셋증권",
+        "date": "2026-12-23",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000696",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006800",
+        "name": "미래에셋증권",
+        "date": "2026-12-23",
+        "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000470",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006800",
+        "name": "미래에셋증권",
+        "date": "2026-12-23",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000436",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006800",
+        "name": "미래에셋증권",
+        "date": "2026-12-23",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000432",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006800",
+        "name": "미래에셋증권",
+        "date": "2026-12-23",
+        "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000413",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-23",
+        "title": "일괄신고서(기타파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000103",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-23",
+        "title": "일괄신고서(파생결합사채-주가연계파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000095",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-23",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000578",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-23",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000345",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-23",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000226",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-22",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000322",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-21",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800405",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-21",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000084",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-21",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000072",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005940",
+        "name": "NH투자증권",
+        "date": "2026-12-21",
+        "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000042",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001500",
+        "name": "현대차증권",
+        "date": "2026-12-23",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000748",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001500",
+        "name": "현대차증권",
+        "date": "2026-12-23",
+        "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000743",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001500",
+        "name": "현대차증권",
+        "date": "2026-12-23",
+        "title": "투자설명서(일괄신고)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000327",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001500",
+        "name": "현대차증권",
+        "date": "2026-12-23",
+        "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000183",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001500",
+        "name": "현대차증권",
+        "date": "2026-12-22",
+        "title": "자기주식처분결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000488",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "042510",
+        "name": "라온시큐어",
+        "date": "2026-12-22",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000502",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "VOYA",
+        "name": "Voya Financial",
+        "date": "2026-12-21",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/voya-20261221.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:003540": {
+        "symbol": "003540.KS",
+        "close": 23250.0,
+        "change_pct": 1.75,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:006800": {
+        "symbol": "006800.KS",
+        "close": 25500.0,
+        "change_pct": 0.2,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:016360": {
+        "symbol": "016360.KS",
+        "close": 80600.0,
+        "change_pct": 0.37,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:005940": {
+        "symbol": "005940.KS",
+        "close": 25350.0,
+        "change_pct": 2.84,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:001500": {
+        "symbol": "001500.KS",
+        "close": 7620.0,
+        "change_pct": 2.7,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 355000.0,
+        "change_pct": 3.65,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 65800.0,
+        "change_pct": 5.11,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:150900": {
+        "symbol": "150900.KQ",
+        "close": 11690.0,
+        "change_pct": -6.48,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:042510": {
+        "symbol": "042510.KQ",
+        "close": 28100.0,
+        "change_pct": 11.29,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:067920": {
+        "symbol": "067920.KQ",
+        "close": 11880.0,
+        "change_pct": -2.62,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 496.6,
+        "change_pct": 0.68,
+        "currency": "USD",
+        "date": "12/23"
+      },
+      "US:TENB": {
+        "symbol": "TENB",
+        "close": 55.27,
+        "change_pct": -0.66,
+        "currency": "USD",
+        "date": "12/23"
+      },
+      "US:RPD": {
+        "symbol": "RPD",
+        "close": 19.19,
+        "change_pct": -6.98,
+        "currency": "USD",
+        "date": "12/23"
+      },
+      "KR:018260": {
+        "symbol": "018260.KS",
+        "close": 290000.0,
+        "change_pct": -1.02,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 27150.0,
+        "change_pct": 3.43,
+        "currency": "KRW",
+        "date": "12/23"
+      },
+      "US:NOW": {
+        "symbol": "NOW",
+        "close": 78.08,
+        "change_pct": -0.65,
+        "currency": "USD",
+        "date": "12/23"
+      },
+      "GLOBAL:8630.T": {
+        "symbol": "8630.T",
+        "close": 7076.0,
+        "change_pct": -1.17,
+        "currency": "JPY",
+        "date": "12/23"
+      },
+      "US:VOYA": {
+        "symbol": "VOYA",
+        "close": 88.71,
+        "change_pct": 0.89,
+        "currency": "USD",
+        "date": "12/23"
+      },
+      "GLOBAL:6952.T": {
+        "symbol": "6952.T",
+        "close": 2167.5,
+        "change_pct": -1.23,
+        "currency": "JPY",
+        "date": "12/23"
+      },
+      "US:FROG": {
+        "symbol": "FROG",
+        "close": 117.45,
+        "change_pct": -2.77,
+        "currency": "USD",
+        "date": "12/23"
+      }
+    },
+    "quotes_as_of": "12/23",
+    "notes": []
+  }
 }
