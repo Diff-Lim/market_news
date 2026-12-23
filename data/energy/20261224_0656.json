@@ -1,0 +1,714 @@
+{
+  "published_at": "2026-12-24T06:56",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "Korea Times(Reuters)",
+    "OilPrice.com",
+    "World Nuclear News",
+    "Yahoo Finance",
+    "뉴데일리경제",
+    "뉴스1",
+    "뉴스핌",
+    "더구루",
+    "디지털투데이",
+    "에너지신문",
+    "파이낸셜뉴스",
+    "한국경제TV"
+  ],
+  "briefing": [
+    "트럼프 '이란 즉각 공격 없다'에 브렌트 90.65달러(-3.5%) → 정유·업스트림 변동성 확대",
+    "두산에너빌리티 6,195억원 해상풍력 EPC 수주·장중 11%↑ → 원전·가스터빈 이어 수주 다변화",
+    "체코 원전 기자재 200개 품목 입찰 개시·원전주 동반 강세 → 한전기술·현대건설 등 밸류체인 수혜",
+    "삼성SDI 4Q 영업익 컨센 42% 하회 전망, SK온 美 ESS 팩 9GWh → 배터리는 ESS 중심 재편",
+    "PJM 감시기관 데이터센터 연결 중단 요구 → CEG·VST 등 美 발전사 수요 경로 점검"
+  ],
+  "market_snapshot": [
+    {
+      "label": "브렌트(12/23 종가)",
+      "value": "$90.65 (-3.46%)",
+      "source": "Reuters(재게재)",
+      "url": "https://fresnochamber.com/news/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
+    },
+    {
+      "label": "WTI(12/23 종가)",
+      "value": "$81.29 (-3.62%)",
+      "source": "Reuters(재게재)",
+      "url": "https://fresnochamber.com/news/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
+    },
+    {
+      "label": "헨리허브 천연가스(1월물, 12/22)",
+      "value": "$3.56/MMBtu (+1.6%)",
+      "source": "Business Recorder",
+      "url": "https://www.brecorder.com/news/40454892/us-natural-gas-rebounds"
+    },
+    {
+      "label": "우라늄 U3O8 현물(12/22)",
+      "value": "$90.13/lb",
+      "source": "Yellowcake Analytics",
+      "url": "https://www.yellowcakeanalytics.com/spot-price"
+    },
+    {
+      "label": "탄산리튬(중국, 12/23)",
+      "value": "93,250위안/t (+0.76%)",
+      "source": "Trading Economics",
+      "url": "https://www.tradingeconomics.com/commodity/lithium"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2027-01-01",
+      "event": "산업부 12월·2026년 연간 수출입 동향 발표(11:00)",
+      "tickers": [
+        "373220",
+        "006400",
+        "267260"
+      ],
+      "source_url": "https://knowingasset.com/app/calendar/16355"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(~1/9, 라스베이거스, 에너지·AI 전시)",
+      "tickers": [
+        "373220",
+        "006400"
+      ],
+      "source_url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "date": "2026-12-23",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800588"
+    },
+    {
+      "market": "KR",
+      "code": "112610",
+      "name": "씨에스윈드",
+      "date": "2026-12-23",
+      "title": "단일판매ㆍ공급계약체결",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800193"
+    },
+    {
+      "market": "KR",
+      "code": "009830",
+      "name": "한화솔루션",
+      "date": "2026-12-23",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000695"
+    }
+  ],
+  "articles": [
+    {
+      "category": "oilgas",
+      "title": "트럼프 '이란 즉각 군사행동 없다'에 유가 약 3% 하락",
+      "url": "https://www.koreatimes.co.kr/world/20261224/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran",
+      "summary": "12/23 트럼프 대통령의 이란 즉각 군사행동 배제 발언에 브렌트 90.65달러(-3.46%), WTI 81.29달러(-3.62%)로 마감. EIA 주간 원유재고는 82.8만배럴 증가한 4억2,330만배럴로 시장예상(-76.4만배럴)과 반대. 중동 인프라·선박 공격 지속이 낙폭을 제한.",
+      "source": "Korea Times(Reuters)",
+      "time": "12/24 02:39",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "negative"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "negative"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "전일 급등분 대부분 반납. 지정학 헤드라인에 하루 3%씩 움직이는 고변동 구간이라 정유·업스트림주 단기 변동성 확대 요인.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 90.65달러(-3.46%), WTI 81.29달러(-3.62%), 원유재고 +82.8만배럴"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "두산에너빌리티, 6195억원 규모 한동평대해상풍력 발전소 구매·시공 계약 체결",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725066",
+      "summary": "두산에너빌리티가 한동평대해상풍력㈜와 6,195억원(VAT 제외) 규모 발전소 구매·시공 계약을 공시. 최근 매출 17.06조원 대비 3.6%, 계약기간 2026.12.22~2031.4.30.",
+      "source": "디지털투데이",
+      "time": "12/23 17:14",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "원전·가스터빈에 이어 국내 해상풍력 EPC 수주가 더해져 수주잔고 다변화. 매출 대비 3.6%로 단건 영향은 제한적이나 4년여에 걸쳐 인식.",
+      "signals": {
+        "segment": "태양광/풍력",
+        "order": "6,195억원, 매출 대비 3.6%, ~2031.4"
+      }
+    },
+    {
+      "category": "market",
+      "title": "두산에너빌리티, 원전·가스터빈 겹호재…장중 11% 급등(종합)",
+      "url": "https://www.news1.kr/finance/market-exr/6396996",
+      "summary": "두산에너빌리티가 12/23 장중 최대 11.18% 상승. 무역보험공사의 가스터빈 생산설비 증설 자금 지원과 아마존의 미국 SMR 12기 추진 보도로 수주 기대가 커진 영향.",
+      "source": "뉴스1",
+      "time": "12/23 17:19",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "가스터빈 증설 자금 확보와 미국 SMR 기대가 동시에 반영. 4거래일 연속 상승으로 단기 기대가 상당 부분 선반영된 상태.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "무역보험공사 가스터빈 증설 자금 지원"
+      }
+    },
+    {
+      "category": "market",
+      "title": "외국인 14거래일 만에 '사자'…희토류·원전 강세 [마켓인사이트]",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230165",
+      "summary": "12/23 원전주 마감 등락률은 한전기술 +10.24%, 현대건설 +8.55%, 두산에너빌리티 +7.71%, 한전산업 +5.33%, 한국전력 +3.43%. 체코 두코바니 원전 EU 국가지원 승인으로 불확실성이 해소된 점이 배경으로 꼽힘.",
+      "source": "한국경제TV",
+      "time": "12/23 18:20",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한전기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "positive"
+        },
+        {
+          "name": "현대건설",
+          "market": "KR",
+          "code": "000720",
+          "effect": "positive"
+        },
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        },
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "positive"
+        }
+      ],
+      "insight": "EU 승인 뉴스가 원전 밸류체인 전반 매수로 이어짐. 설계(한전기술)·시공(현대건설) 순으로 탄력이 컸음.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "한수원, 체코 원전 기자재 조달 본격화…200개 품목 순차 입찰",
+      "url": "https://www.newspim.com/news/view/20261223001194",
+      "summary": "한수원이 12/23 두코바니 원전 보조기기 첫 사전공고를 냄. 기계·전기·계측·배관 등 8개 분야 약 200개 품목을 2027년 1월~2030년 3월 순차 입찰. 첫 품목은 격납건물 수소검출기로 2027년 1월 공고, 하반기 계약 예정.",
+      "source": "뉴스핌",
+      "time": "12/23 17:26",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "positive"
+        },
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "체코 원전이 승인 단계에서 실제 조달 단계로 진입. 2027년부터 국내 원전 기자재 업체들의 순차 수주 공시가 나올 수 있는 구간.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "8개 분야 약 200개 품목, 2027.1~2030.3 순차 입찰"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "바다 위 원전 시대 열릴까…120MW급 부유식 원전 개념승인",
+      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230863",
+      "summary": "한국선급이 HD현대중공업·HD한국조선해양과의 위험도 평가를 거쳐 120MW급 부유식 원전(일체형 PWR 2기, 비자항 바지형) 설계에 기본승인(AIP)을 부여. 도서·해상설비·AI 데이터센터 전력 공급이 목표.",
+      "source": "에너지신문",
+      "time": "12/23 16:40",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "HD현대중공업",
+          "market": "KR",
+          "code": "329180",
+          "effect": "positive"
+        },
+        {
+          "name": "HD한국조선해양",
+          "market": "KR",
+          "code": "009540",
+          "effect": "positive"
+        }
+      ],
+      "insight": "조선사의 SMR 신사업 옵션. 개념승인 단계라 실적 기여는 먼 미래이며 테마성 관심에 그칠 수 있음.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "테슬라 대규모 수주에도…삼성SDI 목표가 17% 하향",
+      "url": "https://www.fnnews.com/news/202612230836091533",
+      "summary": "DB증권이 삼성SDI 목표가를 84만원에서 70만원으로 내리고 매수 의견 유지. 4분기 영업이익 추정 1,210억원으로 컨센서스(2,080억원)를 41.9% 밑돌고 EV 부문 1,350억원 적자 예상. ESS 매출은 전분기 대비 50% 이상 증가, 올해 수주 목표 120GWh 달성.",
+      "source": "파이낸셜뉴스",
+      "time": "12/23 08:42",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "ESS 수주는 2029년까지 확보됐지만 EV 적자로 4분기 실적 눈높이 하향 압력. 1월 잠정실적 전후 컨센서스 조정 가능성.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "ESS 수주 120GWh 목표 달성"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "SK온·네오볼타 '밀월' 강화…배터리 셀 이어 배터리 팩 공급계약 체결",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111411",
+      "summary": "SK온이 미국 ESS 업체 네오볼타와 9GWh 규모 배터리 팩 공급계약 체결. 조지아 공장 LFP 셀 기반 팩을 2028년부터 4년간 공급. 8월 셀 계약 9GWh를 더해 누적 18GWh.",
+      "source": "더구루",
+      "time": "12/23 15:45",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "positive"
+        }
+      ],
+      "insight": "SK온 미국 공장의 ESS용 LFP 전환이 고객 확보로 이어짐. EV 수요 둔화에 따른 북미 가동률 우려를 일부 완화.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "팩 9GWh(누적 18GWh), 2028년부터 4년"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "전력·전선 '호황'에도 긴장 … 생활가전은 돌파구 모색",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350146.html",
+      "summary": "3분기 말 수주잔고는 효성중공업 중공업부문 18.9조원(+71%), HD현대일렉트릭 11.8조원(+26.6%), LS일렉트릭 7.04조원(+73%)으로 3사 합계 약 38조원. LS전선 9.99조원, 대한전선 4.31조원. 리스크로 미국 데이터센터 착공 지연과 고객 과잉예약 가능성을 지적.",
+      "source": "뉴데일리경제",
+      "time": "12/23 11:49",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "mixed"
+        },
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "mixed"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "mixed"
+        },
+        {
+          "name": "대한전선",
+          "market": "KR",
+          "code": "001440",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "잔고는 사상 최대 수준이나 시장 관심이 '피크 수주'와 데이터센터 착공 지연 리스크로 이동 중. 신규 수주 속도가 주가 변수.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "order": "전력기기 3사 수주잔고 약 38조원"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "PJM 시장감시기관 \"데이터센터 계통연결 즉시 중단해야\"",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html",
+      "summary": "PJM 독립 시장감시기관(Monitoring Analytics)이 용량이 부족하면 대형 데이터센터 연결을 즉시 멈추라고 촉구. 최근 용량경매가 신뢰도 기준 대비 16GW 부족해 직전 두 차례 부족분의 2배 이상. 1~11월 데이터센터로 늘어난 용량비용은 75.2억달러.",
+      "source": "OilPrice.com",
+      "time": "12/24 01:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Constellation Energy",
+          "market": "US",
+          "code": "CEG",
+          "effect": "mixed"
+        },
+        {
+          "name": "Vistra",
+          "market": "US",
+          "code": "VST",
+          "effect": "mixed"
+        },
+        {
+          "name": "Talen Energy",
+          "market": "US",
+          "code": "TLN",
+          "effect": "mixed"
+        },
+        {
+          "name": "GE Vernova",
+          "market": "US",
+          "code": "GEV",
+          "effect": "positive"
+        }
+      ],
+      "insight": "공급 부족은 발전사 용량가격엔 우호적이지만 데이터센터 연결 규제가 현실화하면 수요 성장 경로에 제동. 신규 발전설비 수요엔 긍정적.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "policy": "PJM 데이터센터 연결 제한 요구, 용량 16GW 부족"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "원전 출력증강으로 미국 전력망에 1,049MW 추가 전망",
+      "url": "https://world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
+      "summary": "EIA에 따르면 미국 원전 출력증강(uprate)으로 2034년까지 1,049MW가 추가될 예정이며 약 60%가 데이터센터 수요가 몰린 PJM 지역. Vistra Perry 213MW(2031), PSEG Salem 2호기 110MW, Duke 6기가 전체의 약 25%. Constellation의 구글·아마존 PPA 관련 증강은 미집계.",
+      "source": "World Nuclear News",
+      "time": "12/23 19:30",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Vistra",
+          "market": "US",
+          "code": "VST",
+          "effect": "positive"
+        },
+        {
+          "name": "PSEG",
+          "market": "US",
+          "code": "PEG",
+          "effect": "positive"
+        },
+        {
+          "name": "Duke Energy",
+          "market": "US",
+          "code": "DUK",
+          "effect": "positive"
+        },
+        {
+          "name": "Constellation Energy",
+          "market": "US",
+          "code": "CEG",
+          "effect": "positive"
+        }
+      ],
+      "insight": "신규 원전보다 빠른 기존 원전 증강이 데이터센터 전력 공급의 현실적 수단. 미집계 CEG 물량까지 고려하면 추가 상향 여지.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "Vistra Perry 213MW, PSEG Salem2 110MW"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "카메코, 한 달 새 15% 올랐지만 2026년 여전히 27% 하락…11월이 바닥이었나?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cameco-just-gained-15-month-131221080.html",
+      "summary": "카메코 주가는 12/22 66.69달러로 11/20 대비 15% 올랐으나 연초 대비 27% 하락. 같은 기간 CEG +18%, VST +29%. 우라늄 장기계약가는 11월 말 사상 최고 98달러/lb. 웨스팅하우스 지분 49% 가치는 IPO 500억달러 이상 가정 시 약 245억달러.",
+      "source": "Yahoo Finance",
+      "time": "12/23 22:12",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Cameco",
+          "market": "US",
+          "code": "CCJ",
+          "effect": "positive"
+        }
+      ],
+      "insight": "우라늄 장기계약가 최고치와 웨스팅하우스 IPO 기대가 반등 근거. 연간 낙폭이 커 바닥 논쟁 구간.",
+      "signals": {
+        "segment": "원전/SMR",
+        "commodity": "우라늄 장기계약가 98달러/lb(11월 말)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "DBS \"이란 원유 봉쇄 장기화 시 전쟁 재점화 가능\"",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
+      "summary": "DBS는 미국 봉쇄로 이란 원유 수출이 거의 0인 상태가 6개월 넘게 이어지면 확전 위험이 있다고 진단. 브렌트 시나리오는 교착(50%) 85~95달러, 확전(25%) 110달러 초과, 심각한 확전(5%) 120~140달러, 완화(20%) 75~85달러.",
+      "source": "OilPrice.com",
+      "time": "12/23 23:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "기본 시나리오가 85~95달러로 현 수준 유지. 상방 꼬리위험(30%)이 커 업스트림엔 옵션, 정유·항공엔 원가 리스크.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 기본 시나리오 85~95달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "골드만 \"호르무즈 둔화에도 중동 원유 수출 견조\"",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+      "summary": "골드만삭스 추정 걸프 원유 수출은 12월 중순 약 2,200만b/d로 월초(약 2,500만b/d)보다 감소. 12/14~20 호르무즈 일대 선박 최소 13척이 피격돼 주간 최다. 골드만은 유가 위험이 상방으로 기울어 있다고 평가.",
+      "source": "OilPrice.com",
+      "time": "12/23 22:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "실제 물량 감소는 약 300만b/d로 공급 충격이 진행 중. 단기 하락에도 유가 하방은 제한적이라는 시각.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "걸프 원유 수출 약 2,200만b/d"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "IEA 사무총장 \"이란 전쟁, 향후 25년 세계 에너지 재편\"",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html",
+      "summary": "파티 비롤 IEA 사무총장은 이란 전쟁의 에너지 영향이 25년 이어질 것이라 전망. 4Q26~2027 공급과잉 전망은 하향하고 재고 재축적·비축 수요가 과잉분을 흡수할 것으로 예상. 걸프 LNG 차질로 올해 석탄 수요는 사상 최대 89억톤.",
+      "source": "OilPrice.com",
+      "time": "12/23 17:40",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Shell",
+          "market": "US",
+          "code": "SHEL",
+          "effect": "positive"
+        },
+        {
+          "name": "Cheniere Energy",
+          "market": "US",
+          "code": "LNG",
+          "effect": "positive"
+        }
+      ],
+      "insight": "'2027년 공급과잉' 전제가 약해지면 유가 하단이 높아짐. 에너지 안보 수요로 비중동 LNG·원전 투자 확대 논리 강화.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "2027 공급과잉 전망 하향, 석탄 수요 89억톤"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "우드사이드, 125억달러 스카버러 프로젝트서 첫 LNG 선적",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
+      "summary": "우드사이드가 125억달러 규모 호주 스카버러(연 800만톤)에서 첫 LNG를 일본으로 선적. 지분은 우드사이드 74.9%, JERA·LNG Japan 각 10%. 2032년까지 LNG 수출능력을 30% 이상 늘릴 계획. 카타르는 불가항력 선언을 2027년까지 연장.",
+      "source": "OilPrice.com",
+      "time": "12/23 16:35",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Woodside Energy",
+          "market": "GLOBAL",
+          "code": "WDS.AX",
+          "effect": "positive"
+        },
+        {
+          "name": "한국가스공사",
+          "market": "KR",
+          "code": "036460",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "카타르 불가항력 연장 속 아시아 LNG 공급 숨통. 아시아 수입사엔 조달선 다변화 여지.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "스카버러 연 800만톤 첫 선적"
+      }
+    },
+    {
+      "category": "market",
+      "title": "미국 석유 재고 큰 폭 증가(API)",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
+      "summary": "API 집계(12/18 주간) 원유 재고 248만배럴, 휘발유 406만배럴, 정제유 380만배럴, 쿠싱 170만배럴 증가. SPR은 370만배럴 줄어 2억5,940만배럴. 미국 원유 생산 1,420.2만b/d.",
+      "source": "OilPrice.com",
+      "time": "12/23 07:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Valero",
+          "market": "US",
+          "code": "VLO",
+          "effect": "negative"
+        },
+        {
+          "name": "Marathon Petroleum",
+          "market": "US",
+          "code": "MPC",
+          "effect": "negative"
+        }
+      ],
+      "insight": "제품 재고 동반 증가는 연말 수요 둔화 신호로 정제마진에 부담. 이후 EIA 공식치도 원유 재고 증가로 확인.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "원유 +248만, 휘발유 +406만, 정제유 +380만배럴"
+      }
+    },
+    {
+      "category": "renewable",
+      "title": "태양광주 다시 급등…지난 클린에너지 광풍이 주는 교훈",
+      "url": "https://finance.yahoo.com/energy/articles/solar-stocks-surging-again-last-133847488.html",
+      "summary": "블룸에너지 주가 1주 +16.2%(207.01달러), 1개월 +45.4%. SolarEdge 1주 +14.7%. Sunrun은 7.92달러로 연초 대비 -56.5%. ICLN은 14.82달러로 2021년 고점 대비 -57%. 미 10년물 금리 5.02%가 태양광 금융 부담 요인.",
+      "source": "Yahoo Finance",
+      "time": "12/23 22:38",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Bloom Energy",
+          "market": "US",
+          "code": "BE",
+          "effect": "positive"
+        },
+        {
+          "name": "SolarEdge",
+          "market": "US",
+          "code": "SEDG",
+          "effect": "positive"
+        },
+        {
+          "name": "Sunrun",
+          "market": "US",
+          "code": "RUN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "데이터센터 전원(연료전지)·인버터 중심 단기 급등이나 고금리로 주거용 태양광은 부진. 종목 간 차별화가 큼.",
+      "signals": {
+        "segment": "태양광/풍력",
+        "commodity": "미 10년물 5.02%"
+      }
+    }
+  ]
+}
