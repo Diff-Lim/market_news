@@ -1,0 +1,604 @@
+{
+  "published_at": "2026-12-25T06:30",
+  "industry": "semiconductor",
+  "title": "반도체 투자 브리핑",
+  "emoji": "💾",
+  "sources": [
+    "Kalkine",
+    "Reuters(Spokesman-Review)",
+    "SBS",
+    "Tech Times",
+    "ad-hoc-news",
+    "뉴스1",
+    "디일렉",
+    "디지털데일리",
+    "비즈워치",
+    "서울경제(영문)",
+    "아시아경제",
+    "이투데이",
+    "한국경제"
+  ],
+  "briefing": [
+    "트럼프 수출통제법 '서명' 선회 → 26일 장비·AI칩주(ASML·LRCX·한미반도체) 부담",
+    "SOX 24일 -0.9%·주간 -4.4%, 마이크론 -1.4% → SK하이닉스·삼성전자 26일 출발 부담",
+    "SK하이닉스 13.4조 외부 펀드 출자 공시 → 주주환원 기대 조정, 장기 생태계 투자",
+    "中공장 장비 반입 허가 12/31 만료 임박 → 삼성·SK 중국 팹 리스크 단기 변수",
+    "미·중 휴전 7/10까지 연장·SpaceX 엔비디아 2,500억달러 구매 전망 → 매크로·AI 수요는 지지"
+  ],
+  "market_snapshot": [
+    {
+      "label": "필라델피아 반도체지수 (12/24)",
+      "value": "-0.90% (주간 -4.4%)",
+      "source": "서울경제(영문)·Reuters",
+      "url": "https://en.sedaily.com/world/2026/12/25/wall-street-rallies-on-santa-hopes-but-chip-stocks-slip"
+    },
+    {
+      "label": "코스피 (12/24 종가)",
+      "value": "5,246.43 (+0.44%)",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2665257"
+    },
+    {
+      "label": "삼성전자 (12/24 종가)",
+      "value": "183,700원 (+1.60%)",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2665257"
+    },
+    {
+      "label": "SK하이닉스 (12/24 종가)",
+      "value": "1,178,000원 (+0.08%)",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2665257"
+    },
+    {
+      "label": "Micron (12/24 종가)",
+      "value": "$760.19 (-1.41%)",
+      "source": "Kalkine",
+      "url": "https://kalkine.com/news/general-news/president-says-he-will-sign-chip-export-bill-as-nvidia-nasdaqnvda-gains-and-broadcom-nasdaqavgo-slips"
+    },
+    {
+      "label": "DDR4 1Gx8 3200 현물 (12/22)",
+      "value": "$38.56 (주간 -3.12%)",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "SK하이닉스",
+      "note": "100억달러 외부 펀드 출자 공시(CAPEX·환원정책 유지). 24일 +0.08%, 외국인 1,603억 순매도.",
+      "article_urls": [
+        "https://view.asiae.co.kr/article/2026122409015468884",
+        "https://www.etoday.co.kr/news/view/2665257"
+      ]
+    },
+    {
+      "name": "삼성전자",
+      "note": "24일 +1.60%. IBK 4Q 영업익 전망 125.4조로 하향(목표가 유지). 시안 낸드 장비 반입 허가 미정.",
+      "article_urls": [
+        "https://www.ddaily.co.kr/page/view/2026122314022256955",
+        "https://hankyung.com/article/202612249680i",
+        "https://www.etoday.co.kr/news/view/2665257"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "24일 +0.72%. 수출법 서명 선회로 중국 리스크 재부각, SpaceX 2027년 2,500억달러 구매 전망.",
+      "article_urls": [
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909339",
+        "https://en.sedaily.com/world/2026/12/24/spacex-becomes-nvidias-biggest-customer-taking-a-third-of"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "HBM 본딩장비가 美 수출통제 규제 대상에 포함돼 국내 후공정 장비업계 영향권.",
+      "article_urls": [
+        "https://news1.kr/world/usa-canada/6398618"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-31",
+      "event": "삼성 시안·SK하이닉스 우시·다롄 공장 2026년분 미국 장비 반입 허가 만료(2027년분 미정)",
+      "tickers": [
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://hankyung.com/article/202612249680i"
+    },
+    {
+      "date": "2027-01-02",
+      "event": "트럼프 수출통제현대화법 서명·거부 시한(매체에 따라 1/1)",
+      "tickers": [
+        "NVDA",
+        "ASML.AS",
+        "LRCX"
+      ],
+      "source_url": "https://theinference.org/article/trump-has-until-january-2-to-act-on-the-331-0-ai-chip-export-bill"
+    },
+    {
+      "date": "2027-01-03",
+      "event": "현 미국 의회 임기 종료, 새 의회 개원",
+      "tickers": [],
+      "source_url": "https://theinference.org/article/trump-has-until-january-2-to-act-on-the-331-0-ai-chip-export-bill"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "CES 2027 개막(1/5~9), 엔비디아 패널 1/6",
+      "tickers": [
+        "NVDA",
+        "005930"
+      ],
+      "source_url": "https://www.nvidia.com/en-au/events/ces/"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "000660",
+      "name": "SK하이닉스",
+      "date": "2026-12-24",
+      "title": "투자판단관련주요경영사항(AI·반도체 펀드 100억달러 출자)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001"
+    }
+  ],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "트럼프 \"칩 수출통제 법안에 서명…거부권 행사 않을 것\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909339",
+      "summary": "트럼프 대통령이 24일(현지) NBC 인터뷰에서 대중 반도체 수출통제 강화법에 법안이 전달되는 대로 곧 서명하고 거부권은 쓰지 않겠다고 밝힘. 전날 WSJ에 거부권을 시사했던 입장을 하루 만에 바꿈. 법안은 상원(20일)·하원(21일) 반대 없이 통과. 미·중 무역휴전은 2027년 7월 10일까지 6개월 연장됨.",
+      "source": "SBS",
+      "time": "12/25 04:07",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "도쿄일렉트론",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "24일 국내 장은 '서명 보류' 기대로 마감해, 서명 확정 소식은 26일 개장 때 처음 반영됨. 장비·AI칩주 중국 매출 리스크가 다시 커지는 재료.",
+      "signals": {
+        "trade": "수출통제현대화법 서명 확정 발언(서명일 미정)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "트럼프 \"블랙웰만 보호하면 돼\"…칩 수출법, 中 라이선스 금지·추적 의무 담아",
+      "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+      "summary": "S.6088은 21,000 TPP 이상(블랙웰 포함) '제한' 칩의 대중 라이선스를 금지하고, H200 등 '대상' 칩은 의회 15일 통보 후 허가하되 중국·마카오 물량을 미국 내 사용량의 50%로 제한. 클라우드 접근 규칙 60일, 동맹 동참(MATCH) 150일 등 시한 명시. 제프리스는 엔비디아 내년 데이터센터 매출 440억달러 이상이 위험할 수 있다고 추정.",
+      "source": "Tech Times",
+      "time": "12/24 17:45",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "H200급은 허가 여지가 남아 엔비디아 중국 매출이 '0'이 되진 않지만, 물량 상한(50%)이 생겨 상단이 막힘. 장비주는 150일 동맹 동참 시한이 다음 변곡점.",
+      "signals": {
+        "trade": "제한칩 대중 금지, 대상칩 물량 50% 상한, MATCH 150일"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "트럼프 \"칩 통제법 서명할 것\"…美의원 \"中 보복땐 동맹 관세 깎아주자\"",
+      "url": "https://news1.kr/world/usa-canada/6398618",
+      "summary": "트럼프 대통령이 법안 서명·거부권 불행사를 언급한 가운데, 리케츠 상원의원이 USTR에 서한을 보내 중국이 동맹국에 보복하면 해당 동맹국 관세를 인하하자고 제안. 일본·네덜란드가 거론됐고 한국 포함 여부는 불투명. HBM 본딩장비가 규제 대상에 포함돼 국내 장비업계가 영향권.",
+      "source": "뉴스1",
+      "time": "12/25 03:24",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미반도체",
+          "market": "KR",
+          "code": "042700",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "mixed"
+        },
+        {
+          "name": "도쿄일렉트론",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "동맹 장비사에 관세 인하라는 보상 논의가 나왔지만 한국은 빠질 수 있음. HBM 본딩장비 규제는 국내 후공정 장비주의 중국 매출에 직접 변수.",
+      "signals": {
+        "segment": "장비(HBM 본딩)",
+        "trade": "동맹 보복 시 관세 인하 제안"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "中 눈치보는 트럼프…\"반도체 수출통제법이 美농업 위협\" 주장 [이상은의 워싱턴나우]",
+      "url": "https://hankyung.com/article/202612249680i",
+      "summary": "법에는 기존 공장 예외와 5년 유효기간이 담김. 삼성 시안 낸드, SK하이닉스 우시 D램·다롄 낸드는 VEU에서 빠져 매년 장비 반입 허가가 필요한데, 내년분 허가가 이달 말까지 처리돼야 하나 아직 답이 없음. 도쿄일렉트론·고쿠사이일렉트릭은 대중 매출 비중이 약 3분의 1.",
+      "source": "한국경제",
+      "time": "12/24 08:58",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "도쿄일렉트론",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        },
+        {
+          "name": "고쿠사이일렉트릭",
+          "market": "GLOBAL",
+          "code": "6525.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "법안과 별개로 12/31 중국 공장 연간 장비 반입 허가 만료가 임박. 미승인 시 SK하이닉스 중국 생산 차질 우려가 단기 변수로 부각될 수 있음.",
+      "signals": {
+        "segment": "메모리(중국 팹)",
+        "trade": "VEU 제외, 2027년분 반입 허가 미정"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…중장기 투자 확대",
+      "url": "https://view.asiae.co.kr/article/2026122409015468884",
+      "summary": "SK하이닉스는 2027년 100억달러(약 13조4천억원)를 외부 AI·반도체 펀드에 출자한다고 공시. 펀드 설립 후 1년간 분기별 분할 납입하며 규모·기간은 경영환경에 따라 바뀔 수 있음. 외부 운용사가 독립적으로 투자처를 고르는 간접투자 방식. 설비투자 계획과 FCF 50% 이상 주주환원 정책은 유지.",
+      "source": "아시아경제",
+      "time": "12/24 09:01",
+      "region": "KR",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "CAPEX·주주환원 유지를 못 박았지만 13조원대 현금이 외부 펀드로 나가는 만큼 추가 환원 기대는 낮출 요인. AI 생태계 지분 확보로 장기 고객 락인 효과는 긍정.",
+      "signals": {
+        "segment": "메모리",
+        "capacity": "설비투자 계획 유지"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "SpaceX, 엔비디아 최대 고객으로 부상…2027년 칩 구매 2,500억달러 전망",
+      "url": "https://en.sedaily.com/world/2026/12/24/spacex-becomes-nvidias-biggest-customer-taking-a-third-of",
+      "summary": "NYT 인용, SpaceX가 2027년 엔비디아 칩을 약 2,500억달러어치 구매할 것으로 예상되며 이는 엔비디아 예상 연매출 7,000억달러의 3분의 1 이상. SpaceX AI 부문은 엔비디아 칩 약 200만개를 운용. ",
+      "source": "서울경제(영문)",
+      "time": "12/24 17:16",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 규제 공백을 미국 내 초대형 수요가 메우는 그림으로, 24일 엔비디아 강세의 배경. 다만 단일 고객 집중도 상승은 리스크 요인.",
+      "signals": {
+        "segment": "팹리스(AI GPU)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "월가, 무역 낙관론에 성탄 전야 상승 마감…반도체지수는 주간 4.4% 하락",
+      "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+      "summary": "(로이터) 24일 다우 50,539.15(+0.86%), S&P500 7,430.92(+0.71%), 나스닥 25,187.15(+0.63%)로 조기 마감. 미·중 휴전 6개월 연장과 대형주 강세가 견인. 필라델피아 반도체지수는 주간 4.4% 하락. 엔비디아 +0.7%, 마벨 -2.4%. 중국은 칩 법안에 대한 보복을 검토 중.",
+      "source": "Reuters(Spokesman-Review)",
+      "time": "12/25 03:50",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        },
+        {
+          "name": "Marvell",
+          "market": "US",
+          "code": "MRVL",
+          "effect": "negative"
+        }
+      ],
+      "insight": "지수는 휴전 연장에 올랐지만 반도체만 주간 -4.4%로 소외. 수출법 리스크가 섹터 할인 요인으로 굳어지는 흐름.",
+      "signals": {
+        "trade": "미·중 휴전 7/10까지 연장, 中 보복 검토"
+      }
+    },
+    {
+      "category": "market",
+      "title": "트럼프 서명 발언에 반도체주 하락 전환…마이크론 -1.4%, AMD -1.3%",
+      "url": "https://kalkine.com/news/general-news/president-says-he-will-sign-chip-export-bill-as-nvidia-nasdaqnvda-gains-and-broadcom-nasdaqavgo-slips",
+      "summary": "24일 엔비디아 +0.72%($141.83)로 장중 고점에서 밀렸고 브로드컴 -0.32%($398.38), AMD -1.34%($481.10), 마이크론 -1.41%($760.19), AXT -3.80%로 마감. 트럼프의 법안 서명 발언 이후 반도체주 상승세가 꺾임.",
+      "source": "Kalkine",
+      "time": "12/25 04:32",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        },
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "negative"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "마이크론 약세는 26일 SK하이닉스·삼성전자 출발에 부담. 서명 소식이 장 후반에 나와 반영이 덜 됐을 가능성도 있음.",
+      "signals": {
+        "segment": "메모리·AI칩"
+      }
+    },
+    {
+      "category": "market",
+      "title": "\"반도체 산타 왔다?\"…외국인 '하루 만의 변심'에 반쪽 선물 그친 코스피",
+      "url": "https://www.etoday.co.kr/news/view/2665257",
+      "summary": "24일 코스피 5,246.43(+0.44%), 코스닥 737.23(-0.45%). 삼성전자 183,700원(+1.60%), SK하이닉스 1,178,000원(+0.08%). 외국인은 3,937억원 순매도(SK하이닉스 1,603억, 삼성전자 958억)했고 기관은 1조7,874억원 순매수(삼성전자 5,540억, SK하이닉스 4,577억). 거래대금 10조4천억원으로 올해 최저.",
+      "source": "이투데이",
+      "time": "12/24 17:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "외국인이 반도체 대형주를 다시 팔고 기관이 받아내는 구도. 거래대금 연중 최저라 26일 서명 뉴스에 변동성이 커질 수 있음.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "크리스마스 이브 코스피, 미·중 무역 휴전 연장에 소폭 상승",
+      "url": "https://news.bizwatch.co.kr/article/market/2026/12/24/0032",
+      "summary": "코스피는 1.34% 오른 5,293.32로 출발했으나 상승폭을 줄여 0.44% 상승 마감. 미·중 무역휴전이 1월 10일에서 7월 10일로 연장. 외국인은 13거래일 연속 순매도 후 23일 소폭 순매수했다가 다시 매도. SK스퀘어 +2.88%. 신한투자증권은 1월 실적 시즌에 방향성이 정해질 것으로 봄.",
+      "source": "비즈워치",
+      "time": "12/24 16:42",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK스퀘어",
+          "market": "KR",
+          "code": "402340",
+          "effect": "positive"
+        }
+      ],
+      "insight": "1/10 휴전 만료라는 단기 악재가 6개월 뒤로 밀린 점은 긍정. 다만 방향성은 1월 실적 시즌으로 미뤄진 상태.",
+      "signals": {
+        "trade": "미·중 휴전 2027-07-10까지 연장"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "\"삼성전자 35만원 간다\"…IBK투자증권, 4분기 실적 전망 낮춰도 목표가 유지",
+      "url": "https://www.ddaily.co.kr/page/view/2026122314022256955",
+      "summary": "IBK투자증권은 삼성전자 목표가 35만원·매수를 유지하면서 4분기 매출 전망 212조5천억원(-6.2%), 영업이익 125조4천억원(-9.3%)으로 하향. D램 출하 증가율 17%→11%, ASP 상승률 15%→12%로 낮춤. 4분기 배당 약 40조원, 2027년 영업이익 649조4천억원 전망.",
+      "source": "디지털데일리",
+      "time": "12/24 10:43",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "1월 초 잠정실적을 앞두고 4분기 눈높이가 내려가는 중. 하향 폭(D램 출하·ASP)이 실제 발표 서프라이즈 여부의 기준점.",
+      "signals": {
+        "segment": "메모리",
+        "price": "4Q D램 ASP +12%(하향)"
+      }
+    },
+    {
+      "category": "foundry",
+      "title": "TSMC, 4분기 파운드리 성장 독식",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67398",
+      "summary": "카운터포인트에 따르면 3분기 순수 파운드리 매출은 623억달러(+36%)로 TSMC가 467억달러(+41%), 점유율 75%. 4분기 증가분의 약 90%를 TSMC가 가져갈 전망. 삼성 파운드리는 약 40억달러로 HBM 베이스다이가 뒷받침, 인텔 외부 매출 4억1,100만달러. 2026년 순수 파운드리 2,360억달러(+37%) 전망.",
+      "source": "디일렉",
+      "time": "12/24 19:58",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "Intel",
+          "market": "US",
+          "code": "INTC",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "TSMC 독주가 심화되는 가운데 삼성 파운드리는 HBM 베이스다이라는 메모리 연계 수요로 버티는 구조. 1월 TSMC 실적에서 확인될 포인트.",
+      "signals": {
+        "segment": "파운드리",
+        "capacity": "TSMC 점유율 75%"
+      }
+    },
+    {
+      "category": "market",
+      "title": "타이엑스, 기술주 반등에 2.06% 상승한 38,040.02 마감",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiex-closes-2-06-prozent-higher-at-38-040-02-on-tech-rebound/70699187",
+      "summary": "24일 대만 TAIEX는 768.89포인트(2.06%) 오른 38,040.02로 마감해 전날 3.61% 급락을 일부 만회. TSMC +2.66%(NT$2,120), 미디어텍 +0.14%, 델타 +4.55%, 훙하이 +2.51%.",
+      "source": "ad-hoc-news",
+      "time": "12/24 21:07",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        }
+      ],
+      "insight": "서명 발언 전 아시아장 반등분이라 26일 대만·일본 장비주는 되돌림 압력 가능.",
+      "signals": {
+        "segment": "파운드리"
+      }
+    }
+  ]
+}
