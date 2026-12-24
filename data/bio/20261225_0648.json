@@ -468,5 +468,182 @@
         "deal": "2026년 기술수출 17건·약 23조원(총액 기준)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-25T06:49+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "249420",
+        "name": "일동제약",
+        "date": "2026-12-24",
+        "title": "투자판단관련주요경영사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800065",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "249420",
+        "name": "일동제약",
+        "date": "2026-12-22",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000256",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "003220",
+        "name": "대원제약",
+        "date": "2026-12-24",
+        "title": "투자판단관련주요경영사항              (파도원정(DW4421) 식품의약품안전처 국내 품목허가 신청)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800067",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000250",
+        "name": "삼천당제약",
+        "date": "2026-12-24",
+        "title": "주요사항보고서(신주인수권부사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000250",
+        "name": "삼천당제약",
+        "date": "2026-12-24",
+        "title": "주요사항보고서(신주인수권부사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000523",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000250",
+        "name": "삼천당제약",
+        "date": "2026-12-24",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000520",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "141080",
+        "name": "리가켐바이오",
+        "date": "2026-12-24",
+        "title": "[기재정정]투자판단관련주요경영사항(임상시험계획승인신청)              (BCMA 항체약물 접합체(ADC) LCB43의 제 1a/1b상 임상시험 계획 승인 신청)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900860",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:249420": {
+        "symbol": "249420.KS",
+        "close": 13300.0,
+        "change_pct": -0.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:003220": {
+        "symbol": "003220.KS",
+        "close": 8010.0,
+        "change_pct": -1.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:084110": {
+        "symbol": "084110.KQ",
+        "close": 22200.0,
+        "change_pct": 0.91,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:243070": {
+        "symbol": "243070.KQ",
+        "close": 16650.0,
+        "change_pct": 0.12,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:000250": {
+        "symbol": "000250.KQ",
+        "close": 186700.0,
+        "change_pct": -0.95,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:069620": {
+        "symbol": "069620.KS",
+        "close": 98800.0,
+        "change_pct": -1.59,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1349.81,
+        "change_pct": 1.55,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "GLOBAL:GSK.L": {
+        "symbol": "GSK.L",
+        "close": 1929.0,
+        "change_pct": 0.39,
+        "currency": "GBp",
+        "date": "12/24"
+      },
+      "GLOBAL:3692.HK": {
+        "symbol": "3692.HK",
+        "close": 34.04,
+        "change_pct": -0.53,
+        "currency": "HKD",
+        "date": "12/24"
+      },
+      "US:MRNA": {
+        "symbol": "MRNA",
+        "close": 250.86,
+        "change_pct": -0.5,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 176300.0,
+        "change_pct": -2.22,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:170900": {
+        "symbol": "170900.KS",
+        "close": 36500.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:141080": {
+        "symbol": "141080.KQ",
+        "close": 63800.0,
+        "change_pct": -2.45,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "GLOBAL:6990.HK": {
+        "symbol": "6990.HK",
+        "close": 442.2,
+        "change_pct": 0.55,
+        "currency": "HKD",
+        "date": "12/24"
+      },
+      "US:CLRB": {
+        "symbol": "CLRB",
+        "close": 1.2,
+        "change_pct": 106.9,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/24",
+    "notes": []
+  }
 }
