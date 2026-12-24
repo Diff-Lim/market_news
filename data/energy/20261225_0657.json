@@ -1,0 +1,587 @@
+{
+  "published_at": "2026-12-25T06:57",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "Business Recorder(Reuters)",
+    "EnergyTrend",
+    "Kalkine",
+    "Rigzone(Bloomberg)",
+    "StockTitan",
+    "Yahoo Finance",
+    "글로벌이코노믹",
+    "뉴데일리",
+    "뉴스저널리즘",
+    "뉴스핌",
+    "데일리안",
+    "파이낸셜뉴스",
+    "핀포인트뉴스"
+  ],
+  "briefing": [
+    "미 DOE 전력망 장비 규정안 → 효성·HD현대일렉·LS일렉 반사이익 vs 부품 심사 부담(혼조)",
+    "같은 규정 ESS 포함 → LG엔솔·삼성SDI 미국 ESS 28.5GWh 공급망 점검(혼조)",
+    "아레스, XPLR 100% 프리미엄 비상장화 → 재생에너지 자산 재평가, NEE 긍정",
+    "유가 보합(브렌트 90.80·WTI 80.93), EIA 내년 하락 전망 → XOM·CVX 부담",
+    "석유 최고가 동결·보전율 36% → SK이노·S-Oil 정유 마진 부담 지속"
+  ],
+  "market_snapshot": [
+    {
+      "label": "브렌트(2월물, 12/24)",
+      "value": "$90.80 (+0.17%)",
+      "source": "The Circuitry(Reuters)",
+      "url": "https://thecircuitry.to/article/brent-settles-at-9080-and-wti-at-8093-as-iran-fears-ease-my22vttz"
+    },
+    {
+      "label": "WTI(2월물, 12/24)",
+      "value": "$80.93 (-0.44%)",
+      "source": "The Circuitry(Reuters)",
+      "url": "https://thecircuitry.to/article/brent-settles-at-9080-and-wti-at-8093-as-iran-fears-ease-my22vttz"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-29",
+      "event": "미 DOE 전력망 장비(변압기·ESS) 거래 제한 규정안 연방관보 게재, 60일 의견수렴 시작",
+      "tickers": [
+        "298040",
+        "267260",
+        "010120",
+        "373220",
+        "006400"
+      ],
+      "source_url": "https://www.g-enews.com/article/World/2026/12/2026122408535710249a1f309431_1"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(1/6~9, 라스베이거스)",
+      "tickers": [],
+      "source_url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "美 전력망 안보 심사 강화① 韓 전력기기 3사에 새 변수…미국산 변압기도 부품 따진다",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026122408535710249a1f309431_1",
+      "summary": "미 에너지부가 외국산 전력망 장비 거래를 제한하는 규정안을 공개. 부품 생산지·구매 의무 발생 시점·장비 역할에 따라 심사. 효성중공업은 올해 765kV 등 7870억원, AI 데이터센터용 변압기 3865억원을 수주. 규정안은 12/29 연방관보 게재 후 60일 의견수렴 예정.",
+      "source": "글로벌이코노믹",
+      "time": "12/24 09:08",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "mixed"
+        },
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "mixed"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중국산 배제는 한국 3사에 반사이익이지만, 부품 원산지까지 따지면 한국 업체의 공급망도 심사 부담이 생김. 12/29 관보 원문이 분기점.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "policy": "미 DOE 외국산 전력망 장비 거래 제한 규정안"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "미국, 중국산 변압기 규제 본격화…효성중공업·HD현대일렉트릭 웃나",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517703",
+      "summary": "한국의 대미 전력기기 수출은 2020년 8억달러에서 지난해 34억달러로 증가, 미국 수입 변전설비 시장 내 한국 비중은 4.4%에서 15.6%로 상승. 업계 단체 약 12곳은 규정안이 과도하다며 반대 서한 제출.",
+      "source": "핀포인트뉴스",
+      "time": "12/24 13:50",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "positive"
+        },
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "positive"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "positive"
+        },
+        {
+          "name": "대한전선",
+          "market": "KR",
+          "code": "001440",
+          "effect": "positive"
+        }
+      ],
+      "insight": "미국 수입 시장에서 이미 점유율을 넓힌 한국 업체가 중국산 공백을 채울 후보. 다만 미국 업계 반발로 최종안이 완화될 수 있음.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "policy": "중국산 변압기 규제"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 전력망 안보 심사 강화② 미국산 배터리 누가 통제하나…LG엔솔·삼성SDI 계약 뜯어보니",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026122417324488429a1f309431_1",
+      "summary": "같은 미 DOE 규정안이 전력망 연계 ESS도 대상에 포함. 한국 기업의 미국 ESS 계약 3건 합계 28.5GWh(삼성SDI 주피터파워 LFP 16GWh, LG에너지솔루션 버테크 엑셀시어 7.5GWh·한화큐셀 5GWh).",
+      "source": "글로벌이코노믹",
+      "time": "12/25 01:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "mixed"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중국 ESS 배제는 한국 셀 업체 수주에 유리하나, 셀·소재 공급망의 중국 의존도가 심사 쟁점이 될 수 있음.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "미 DOE 전력망 장비 규정안(ESS 포함)",
+        "order": "한국 기업 미국 ESS 계약 28.5GWh"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "\"배전과 송전 쌍끌이 덕분\" … LS일렉트릭, 올해 실적 고공질주",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450174.html",
+      "summary": "LS일렉트릭 3분기 영업이익률 12.4%(전년 8.3%). 전력사업 매출 7367억→1조2924억원, 영업이익 739억→1935억원. 올해 컨센서스 매출 6조7933억원·영업이익 7762억원, 3분기 말 수주잔고 7조430억원(+73%).",
+      "source": "뉴데일리",
+      "time": "12/24 14:20",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "positive"
+        }
+      ],
+      "insight": "수주잔고가 1년 새 73% 늘어 향후 1~2년 매출 가시성이 높음. 마진 개선이 송배전 동시 호황에서 나온다는 점이 핵심.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "order": "수주잔고 7조430억원(+73%)"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "한전기술, 베트남 원전 수주 가능성↑…롯데칠성, 내년 원가 부담 완화 전망 [株토피아]",
+      "url": "https://www.fnnews.com/news/202612241056502475",
+      "summary": "KB증권이 한전기술 목표주가를 15만9000원에서 12만8000원으로 19.5% 하향(투자의견 매수 유지). 자기자본비용 상승과 대형 프로젝트 수주 시점 지연이 이유. 베트남 닌투언 원전 수주 가능성은 높아졌고, 내년 실적은 신한울 3·4호기·체코 원전 진행률로 견조 전망.",
+      "source": "파이낸셜뉴스",
+      "time": "12/24 12:14",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한국전력기술",
+          "market": "KR",
+          "code": "052690",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "실적은 견조하나 신규 수주 시점 지연이 밸류에이션을 누르는 구간. 베트남 수주 확정 여부가 재평가 트리거.",
+      "signals": {
+        "segment": "원전/SMR",
+        "order": "베트남 닌투언 원전 수주 가능성"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "석유 최고가 동결…정유사 손실보전 누적 2조 [종합]",
+      "url": "https://www.fnnews.com/news/202612241552102272",
+      "summary": "정부가 14차 석유제품 최고가격을 동결(휘발유 L당 1724원, 경유 1713원, 등유 1320원), 12/25부터 2주 적용. 3·4분기 정유사 손실보전액 1조78억원 확정, 누적 2조752억원으로 업계 추산 손실(약 5조7000억원)의 약 36%. 정부는 최고가격제를 단계적으로 해제할 방침.",
+      "source": "파이낸셜뉴스",
+      "time": "12/24 18:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "보전율이 손실의 36%에 그쳐 정유사 이익 훼손이 이어짐. 최고가격제 해제 일정이 정유주 마진 회복의 핵심 변수.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "휘발유 1724원·경유 1713원 동결",
+        "policy": "석유 최고가격제 14차 동결"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[격변 2026] 12차 전기본에 쏠린 눈…AI 전력수요 전망 또 바뀔까",
+      "url": "https://dailian.co.kr/news/view/1731612/%EA%B2%A9%EB%B3%80-2026-12%EC%B0%A8-%EC%A0%84%EA%B8%B0%EB%B3%B8-%EC%8F%A0%EB%A6%B0-%EB%88%88-2026",
+      "summary": "2040년 최대 전력수요가 158.4~165GW로 재산정됐고 데이터센터 추가 수요 전망은 4GW에서 11.9GW로 확대. 기업들이 제출한 AI 데이터센터 계획 약 20.8GW 중 10.8GW만 반영. 10월 LNG 발전 정산단가는 kWh당 184.5원으로 원전(56.8원)의 약 3.2배. 정부안은 내년 1월 초·중순 마련 예정.",
+      "source": "데일리안",
+      "time": "12/24 13:56",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "neutral"
+        },
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "positive"
+        }
+      ],
+      "insight": "데이터센터 수요 상향은 신규 원전·전력망 투자 확대 근거. 1월 정부안의 신규 원전·SMR 반영 규모가 원전주 방향을 가를 것.",
+      "signals": {
+        "segment": "원전/SMR",
+        "commodity": "LNG 정산단가 184.5원/kWh vs 원전 56.8원",
+        "policy": "12차 전력수급기본계획"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "[글로벌 이슈K] 유럽, 中배터리 통제…K배터리 밀어내고 '중국판' 심화 우려",
+      "url": "https://www.newspim.com/news/view/20261224000314",
+      "summary": "유럽에서 건설 중인 셀 생산능력은 중국계 243GWh로 국내 3사(29GWh)의 약 8배. 완공 시 중국계 282.8GWh, 국내 3사 202.5GWh. EU 산업가속화법(IAA) 의회안은 발효 2년 후 핵심 구성품 3개 이상, 4년 후 5개 이상 역내산 요구. 1월 회원국 협의 재개.",
+      "source": "뉴스핌",
+      "time": "12/24 13:08",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "negative"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "negative"
+        },
+        {
+          "name": "에코프로비엠",
+          "market": "KR",
+          "code": "247540",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중국 업체가 유럽 현지 생산으로 규제를 우회하면 K배터리 점유율 압박이 커짐. 한국산 소재의 역내산 인정 여부가 소재주 변수.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "EU 산업가속화법(IAA) 역내산 요건"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "SMR 투자 2000억 몰리는데…세액공제는 1년 먼저 끝 [현장]",
+      "url": "https://ngetnews.com/news/articleView.html?idxno=557430",
+      "summary": "응답 기업 51곳의 2026~2030년 SMR 투자 예정액은 총 6759억원이며 2030년 한 해에만 2000억원 이상. 5년 투자액의 약 30%가 세액공제 기한(2029년 말) 이후에 몰려 있어 업계가 기한 연장을 건의 중.",
+      "source": "뉴스저널리즘",
+      "time": "12/24 17:58",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "SMR 공급망 투자가 2030년에 몰려 세액공제 연장 여부가 기자재 업체 투자 속도에 영향.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "SMR 국가전략기술 세액공제 기한(2029년 말)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "트럼프 이란 우려 완화·유조선 공격 속 유가 보합",
+      "url": "https://www.brecorder.com/news/40455143/oil-steadies-as-trump-eases-iran-fears-amid-tanker-attacks",
+      "summary": "브렌트 90.61달러, WTI 81.12달러(GMT 10:53)로 전날 3% 넘게 하락 후 보합. 브렌트는 연초 대비 49%, WTI 41% 상승. 오만 해역에서 유조선 2척 피격, 후티가 아람코 시설 공격 주장. 미 원유재고는 82.8만배럴 증가(예상 76.4만배럴 감소).",
+      "source": "Business Recorder(Reuters)",
+      "time": "12/24 14:57",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "지정학 공격은 이어지지만 걸프 수출이 전쟁 전 수준에 가까워 유가 상단이 제한되는 모습. 재고 증가도 하방 요인.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 90.6달러·WTI 81.1달러"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "호르무즈 물동량 유지에 유가 등락",
+      "url": "https://www.rigzone.com/news/oil_wavers_as_hormuz_flows_hold_steady-24-dec-2026-185405-article",
+      "summary": "뉴욕시간 오후 WTI 80.93달러(-0.4%), 브렌트 90.80달러(+0.2%). Vortexa는 이란 공격에도 걸프 선적이 전쟁 전 수준에 근접했다고 분석. 미국 소매 경유 가격이 7월 이후 처음 갤런당 5달러 아래로 하락.",
+      "source": "Rigzone(Bloomberg)",
+      "time": "12/25 04:38",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "공급 차질 우려가 물동량 데이터로 누그러지며 위험 프리미엄이 축소되는 흐름.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "WTI 80.93달러·브렌트 90.80달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "트럼프의 이란 결정, 에너지주에 드러난 부담",
+      "url": "https://finance.yahoo.com/energy/articles/trumps-iran-decision-reveals-trouble-170832477.html",
+      "summary": "EIA는 2027년 상반기 세계 원유 재고가 하루 340만배럴씩 늘고, 브렌트가 2027년 평균 85달러, 4분기 77달러로 하락할 것으로 전망. 긴장 완화와 공급과잉이 석유 메이저에 역풍이라는 분석. 다음 EIA 전망은 1월 12일.",
+      "source": "Yahoo Finance",
+      "time": "12/25 02:08",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "negative"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "EIA 전망대로면 내년 유가는 우하향 경로. 메이저 실적 컨센서스 하향 위험을 점검할 구간.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "EIA 2027 브렌트 평균 85달러 전망"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "XPLR 인프라스트럭처, 아레스가 주당 11달러에 비상장화…주가 97% 급등",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xplr-infrastructure-shares-surge-97-142000487.html",
+      "summary": "아레스 인프라 펀드가 XPLR 공개 지분 전량을 주당 11달러 현금(약 10.4억달러)에 인수, 전일 종가 대비 100% 프리미엄. 거래 후 아레스 약 70%, 넥스트에라 약 30% 보유. 28개 주 약 10GW 풍력·태양광·ESS 포트폴리오. 45일 고숍, 2027년 2분기 종결 예정.",
+      "source": "Yahoo Finance",
+      "time": "12/24 23:20",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "XPLR Infrastructure",
+          "market": "US",
+          "code": "XIFR",
+          "effect": "positive"
+        },
+        {
+          "name": "NextEra Energy",
+          "market": "US",
+          "code": "NEE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "사모 인프라 자본이 재생에너지 자산에 프리미엄을 지불한 사례로, 저평가된 재생 yieldco 밸류에이션의 기준점이 될 수 있음.",
+      "signals": {
+        "segment": "태양광/풍력",
+        "order": "주당 11달러·약 10.4억달러 비상장화"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "LIS 테크놀로지스, 美 NRC 면제 승인…주가 25% 급등",
+      "url": "https://www.stocktitan.net/news/LIS/lis-technologies-inc-receives-exemption-grant-from-the-u-s-nuclear-l3xtlfhekvi4.html",
+      "summary": "NRC가 LIS의 인허가 신청 순서 규정에 대한 한시적 면제를 승인, 환경보고서를 먼저 내고 안전·보안 부분은 6개월 내 제출 가능. 오크리지 레이저 우라늄 농축 시설(13.8억달러) 추진. 주가는 장중 최대 26% 상승.",
+      "source": "StockTitan",
+      "time": "12/24 23:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "LIS Technologies",
+          "market": "US",
+          "code": "LIS",
+          "effect": "positive"
+        }
+      ],
+      "insight": "신청 순서만 바뀐 것으로 인허가 승인은 아님. NRC의 신속 처리 기조가 농축·SMR 종목 전반의 심리에 우호적.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "NRC 인허가 신청 순서 면제"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "이오스 에너지, 1.5억달러 세액공제 매각에 17% 상승 마감",
+      "url": "https://kalkine.com/news/industrials/eos-energy-nasdaqeose-penny-stock-shares-close-17-higher-as-150-million-tax-credit-sale-adds-cash",
+      "summary": "EOSE는 1.72달러(+17.01%)로 마감. 매수자가 2026년·2027년 일부분 45X 세액공제를 최소 1.5억달러(최대 1.65억달러) 매입하기로 해 비희석 자금 1.35~1.485억달러 유입 예상. 3분기 매출 8270만달러(+171%).",
+      "source": "Kalkine",
+      "time": "12/25 04:33",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Eos Energy",
+          "market": "US",
+          "code": "EOSE",
+          "effect": "positive"
+        }
+      ],
+      "insight": "IRA 45X 세액공제 양도가 ESS 업체의 비희석 자금원으로 작동함을 보여줌.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "IRA 45X 세액공제 양도"
+      }
+    },
+    {
+      "category": "market",
+      "title": "원전·ESS·클린에너지 엇갈려…뉴스케일 6% 상승",
+      "url": "https://kalkine.com/news/general-news/x-energy-nasdaqxe-and-nuscale-power-nysesmr-rise-as-nuclear-storage-and-clean-energy-stocks-diverge",
+      "summary": "24일 SMR(뉴스케일) 3.03달러(+5.94%), EOSE +17.01%, XIFR +95.64%, BEP 34.61달러(-3.59%). 뉴스케일은 루마니아 뉴클리어일렉트리카 협력 종료 후 TVA 프로그램이 주요 모듈 수주 경로로 남아 있음.",
+      "source": "Kalkine",
+      "time": "12/25 04:32",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NuScale Power",
+          "market": "US",
+          "code": "SMR",
+          "effect": "positive"
+        },
+        {
+          "name": "Brookfield Renewable",
+          "market": "US",
+          "code": "BEP",
+          "effect": "negative"
+        }
+      ],
+      "insight": "전주 AI 매도세에 빠졌던 SMR주가 반등했으나 확정 수주 부재로 변동성 지속 가능.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    },
+    {
+      "category": "market",
+      "title": "크리스마스이브 단축장, 에너지주가 상승 주도",
+      "url": "https://kalkine.com/news/energy/icahn-enterprises-nasdaqiep-penny-stock-jumps-9-as-energy-shares-gain-in-shortened-christmas-eve-session",
+      "summary": "24일 S&P500 에너지 섹터 0.81% 상승, 주간 약 3.9% 상승(장중 기준). 엑슨모빌은 160.16달러(+0.62%)로 마감, 2027년 200억달러 자사주 매입 계획이 주목.",
+      "source": "Kalkine",
+      "time": "12/25 04:33",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        }
+      ],
+      "insight": "유가 하락에도 주주환원 기대가 메이저 주가를 지지하는 구도.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "BYD 브라질 ESS 공장 승인, 총 투자 8.5억위안",
+      "url": "https://www.energytrend.com/news/20261224-52911.html",
+      "summary": "브라질 아마조나스주 위원회가 12/17 BYD의 마나우스 ESS 공장 투자 약 7.24억헤알(약 8.5억위안)을 승인, 6월 발표한 5억헤알에서 증액. 3년간 연 200→280→400대 생산 계획. 브라질은 12월 2GW/8GWh 규모 ESS 입찰 진행.",
+      "source": "EnergyTrend",
+      "time": "12/24 14:52",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "BYD",
+          "market": "GLOBAL",
+          "code": "1211.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 업체가 신흥국 ESS 시장에 현지 생산으로 진입, 한국 셀 업체의 비미국 ESS 시장 경쟁 심화 신호.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    }
+  ]
+}
