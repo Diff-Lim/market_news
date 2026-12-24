@@ -1,0 +1,472 @@
+{
+  "published_at": "2026-12-25T06:48",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "GlobeNewswire",
+    "RTTNews",
+    "Yahoo Finance",
+    "뉴데일리",
+    "뉴스1",
+    "더바이오",
+    "바이오스펙테이터",
+    "시대일보",
+    "이데일리",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "일동·대원 P-CAB '파도프라잔' 허가 신청 → 일동제약·대원제약 중기 호재",
+    "휴온스 美 판권 소송 청구액 7천억대 확인 → 휴온스글로벌·휴온스 악재",
+    "삼천당제약 CB·BW 400억 발행 → 희석 부담, 단기 악재",
+    "혁신형 제약기업 10곳 신규 인증 → 대웅·휴온스 등 약가 우대 기대",
+    "GSK B7-H4 ADC 3상 등록 중단 → 동일 타깃 ADC 개발사 센티먼트 부담"
+  ],
+  "market_snapshot": [
+    {
+      "label": "XBI 종가(12/23)",
+      "value": "$157.14",
+      "source": "finzdata",
+      "url": "https://data.finzdata.com/etf/xbi"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-29",
+      "event": "올릭스 CPS 405억원 납입 예정(Weiss)",
+      "tickers": [],
+      "source_url": "https://www.thebionews.net/news/articleView.html?idxno=31736"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "코젠트(COGT) 베주클라스티닙 비진행성 전신비만세포증 PDUFA(연장 예상)",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT"
+        }
+      ],
+      "source_url": "https://www.hcplive.com/view/bezuclastinib-pdufa-date-extended-fda-requires-rems-nonadvsm"
+    },
+    {
+      "date": "2027-01-11",
+      "event": "제45회 JP모건 헬스케어 컨퍼런스 개막(~1/14, 삼성바이오로직스·셀트리온 1/12 메인 발표)",
+      "tickers": [
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940"
+        },
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270"
+        }
+      ],
+      "source_url": "https://m.sedaily.com/article/20125186"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "249420",
+      "name": "일동제약",
+      "date": "2026-12-24",
+      "title": "투자판단관련주요경영사항",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800065"
+    },
+    {
+      "market": "KR",
+      "code": "003220",
+      "name": "대원제약",
+      "date": "2026-12-24",
+      "title": "투자판단관련주요경영사항(파도원정 품목허가 신청)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800067"
+    },
+    {
+      "market": "KR",
+      "code": "000250",
+      "name": "삼천당제약",
+      "date": "2026-12-24",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000520"
+    },
+    {
+      "market": "KR",
+      "code": "203400",
+      "name": "에이비온",
+      "date": "2026-12-24",
+      "title": "투자판단관련주요경영사항(ABN501 공동개발 및 라이선스 계약 해지)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900471"
+    },
+    {
+      "market": "KR",
+      "code": "141080",
+      "name": "리가켐바이오",
+      "date": "2026-12-24",
+      "title": "[기재정정]투자판단관련주요경영사항(임상시험계획승인신청)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900860"
+    },
+    {
+      "market": "KR",
+      "code": "302440",
+      "name": "SK바이오사이언스",
+      "date": "2026-12-23",
+      "title": "투자판단관련주요경영사항(스카이코비원 국내 품목허가 취하 결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800669"
+    }
+  ],
+  "articles": [
+    {
+      "category": "approval",
+      "title": "일동·대원제약, P-CAB 신약 동시 허가 신청… 5000억 시장 '정조준'",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82019",
+      "summary": "일동제약(큐라잔)·대원제약(파도원)이 같은 성분 P-CAB '파도프라잔'의 미란성 역류성식도염 품목허가를 24일 식약처에 신청. 국내 3상(328명)에서 20·40mg 모두 에소메프라졸 대비 비열등성 1차 평가변수 충족. 대원은 2027년 허가·2028년 출시 목표, 일동은 해외 기술수출 추진.",
+      "source": "히트뉴스",
+      "time": "12/24 11:14",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "일동제약",
+          "market": "KR",
+          "code": "249420",
+          "effect": "positive"
+        },
+        {
+          "name": "대원제약",
+          "market": "KR",
+          "code": "003220",
+          "effect": "positive"
+        }
+      ],
+      "insight": "2026년 1~11월 4,828억원으로 커진 P-CAB 시장에 새 국산 후보가 진입. 허가 시점과 일동의 해외 L/O 성사 여부가 다음 변수.",
+      "signals": {
+        "stage": "허가신청",
+        "event": "식약처 품목허가 신청(3상 비열등성 충족)",
+        "indication": "미란성 역류성식도염 / P-CAB",
+        "next_catalyst": "2027년 허가 목표"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "[단독] 휴온스 美 법원 서면엔 '7000억대 손해 주장' … 국내 공시엔 빠졌다",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450281.html",
+      "summary": "휴톡스 북미 판권 분쟁에서 상대방 아쿠아빗이 미국 법원 서면에 5억달러(약 7천억원) 이상 손실과 징벌적 손해배상을 주장. 휴온스글로벌의 국내 조회공시 답변은 '청구금액 미정'으로만 기재. 2021년 계약 규모는 10년간 약 4천억원.",
+      "source": "뉴데일리",
+      "time": "12/24 16:53",
+      "region": "US",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "휴온스글로벌",
+          "market": "KR",
+          "code": "084110",
+          "effect": "negative"
+        },
+        {
+          "name": "휴온스",
+          "market": "KR",
+          "code": "243070",
+          "effect": "negative"
+        }
+      ],
+      "insight": "청구액 규모가 드러나며 소송 리스크와 공시 신뢰도 논란이 동시에 부각. 추가 공시·회사 해명이 단기 주가 변수.",
+      "signals": {
+        "event": "美 판권 분쟁 손해배상 주장 규모 확인"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "삼천당제약, CB·BW 400억 발행…바이오시밀러 임상에 투입",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04654326645681800",
+      "summary": "삼천당제약이 CB 100억원(Jane Street 인수)과 BW 300억원(푸른인베스트먼트 230억·메리디안자산운용 70억)을 사모 발행. 전환·행사가 191,265원, 표면이자 0%·만기이자 1%. 자금은 고용량 아일리아 바이오시밀러 임상에 사용.",
+      "source": "이데일리",
+      "time": "12/24 17:34",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼천당제약",
+          "market": "KR",
+          "code": "000250",
+          "effect": "negative"
+        }
+      ],
+      "insight": "저금리 조달이지만 CB·BW 합산 400억원의 잠재 희석 물량이 생김. 고용량 아일리아 시밀러 임상 진척 확인 필요.",
+      "signals": {
+        "indication": "고용량 아일리아 바이오시밀러",
+        "deal": "CB 100억 + BW 300억(전환가 191,265원)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "혁신형 제약기업 57곳으로…대웅·종근당 복귀",
+      "url": "https://www.sidae.com/article/2026122412021941936",
+      "summary": "복지부가 24일 혁신형 제약기업 10곳을 신규 인증(국내 대웅·삼성바이오에피스·삼진·일양·종근당·한국유나이티드·휴온스·JW중외, 외국계 노바티스·로슈). 58곳 신청, 바이오벤처 15곳은 모두 미인증. 인증사는 신규 제네릭 산정률 60%(비인증 45%) 등 약가 우대.",
+      "source": "시대일보",
+      "time": "12/24 13:13",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "positive"
+        },
+        {
+          "name": "휴온스",
+          "market": "KR",
+          "code": "243070",
+          "effect": "positive"
+        }
+      ],
+      "insight": "2027년 4월 기등재약 재평가를 앞두고 인증 여부가 제네릭 약가 차등으로 이어짐. 인증 전통제약사에 상대적 방어 요인.",
+      "signals": {
+        "event": "혁신형 제약기업 신규 인증(유효 2029-12-23)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "한국릴리, '키썬라' 초기 AD치료제 \"식약처 허가\"",
+      "url": "https://www.biospectator.com/news/view/30824",
+      "summary": "한국릴리가 알츠하이머병 치료제 '키썬라(도나네맙)'의 식약처 허가를 24일 발표(허가일 23일). 적응증은 알츠하이머로 인한 경도인지장애 및 경도 알츠하이머병, 월 1회 정맥주사로 최대 18개월 투여.",
+      "source": "바이오스펙테이터",
+      "time": "12/24 11:55",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국내 항아밀로이드 시장이 레켐비와 2파전으로 확대. 진단 수요 확대 기대가 국내 치매 진단 관련주 테마로 이어질 수 있음.",
+      "signals": {
+        "stage": "시판",
+        "event": "식약처 허가",
+        "indication": "초기 알츠하이머병 / 항아밀로이드 항체"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "GSK, 'B7-H4 ADC' 3상 \"패혈증 부작용 우려..임상중단\"",
+      "url": "https://www.biospectator.com/news/view/30790",
+      "summary": "GSK가 2023년 한소제약에서 선급금 8,500만달러에 도입한 B7-H4 ADC의 3상 5건 등 신규 환자 등록을 중단하고 용법을 재평가하기로 함. 패혈증 등 안전성 우려가 원인.",
+      "source": "바이오스펙테이터",
+      "time": "12/24 06:44",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "GSK",
+          "market": "GLOBAL",
+          "code": "GSK.L",
+          "effect": "negative"
+        },
+        {
+          "name": "한소제약",
+          "market": "GLOBAL",
+          "code": "3692.HK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "3상 단계 ADC의 안전성 이슈로 B7-H4 타깃 전반의 개발 리스크가 재평가될 수 있음. 동일 타깃 개발사 센티먼트 점검 필요.",
+      "signals": {
+        "stage": "3상",
+        "event": "신규 등록 중단(안전성)",
+        "indication": "B7-H4 / ADC",
+        "deal": "도입 선급금 8,500만달러(2023)"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "모더나·레코르다티, 프로피온산혈증 mRNA-3927 허가용 임상 긍정적 결과 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+      "summary": "1세 이상 환자 24명에게 2주 간격 정맥투여(약 12개월). 투여 전 기간 대비 연간 대사 보상부전 사건 54%, 질환 관련 입원 52% 감소. 회사는 'positive results'로 발표했으나 1차 평가변수 충족 여부는 보도자료에 명시되지 않음. 규제당국과 허가 신청 협의 예정.",
+      "source": "GlobeNewswire",
+      "time": "12/25 01:12",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Moderna",
+          "market": "US",
+          "code": "MRNA",
+          "effect": "positive"
+        },
+        {
+          "name": "Recordati",
+          "market": "GLOBAL",
+          "code": "REC.MI",
+          "effect": "positive"
+        }
+      ],
+      "insight": "모더나의 희귀질환 mRNA 치료제 후보가 허가 단계로 진입. 권리는 레코르다티로 넘어가 모더나 기여는 마일스톤·로열티 중심.",
+      "signals": {
+        "stage": "허가용 임상(피보탈)",
+        "event": "탑라인 긍정적 결과(1차 평가변수 명시 없음)",
+        "indication": "프로피온산혈증 / mRNA",
+        "next_catalyst": "허가 신청(일정 미공개)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "알테오젠, 고용량 아일리아 '신규 제형' 국제특허 출원",
+      "url": "https://www.biospectator.com/news/view/30815",
+      "summary": "알테오젠이 고용량 아일리아 바이오시밀러 후보 ALT-L9F의 신규 제형 PCT 특허를 출원. 회사는 아일리아 HD보다 안정성이 높다고 설명. 아일리아 HD 3분기 매출은 약 10.8억달러(+63%). 일반 아일리아 시밀러는 내년 출시 계획.",
+      "source": "바이오스펙테이터",
+      "time": "12/24 08:42",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        }
+      ],
+      "insight": "아일리아 HD로 옮겨가는 시장에 대응하는 차세대 시밀러 특허 확보 시도. 아직 초기 단계라 실적 기여는 장기.",
+      "signals": {
+        "indication": "고용량 아일리아 바이오시밀러"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "동아에스티, 릴리 AI 신약개발 플랫폼 'Lilly TuneLab' 참여",
+      "url": "https://www.biospectator.com/news/view/30826",
+      "summary": "동아에스티가 릴리의 연합학습 기반 AI/ML 플랫폼 'TuneLab'에 참여해 ADME·독성·PK 예측 모델을 활용. 금액 조건은 공개되지 않음.",
+      "source": "바이오스펙테이터",
+      "time": "12/24 11:46",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "동아에스티",
+          "market": "KR",
+          "code": "170900",
+          "effect": "positive"
+        }
+      ],
+      "insight": "재무 조건은 없지만 빅파마 AI 생태계 참여로 초기 후보물질 발굴 효율화 기대. 실적 영향은 제한적.",
+      "signals": {
+        "indication": "AI 신약개발"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "리가켐바이오, BCMA ADC 'LCB43' 美 임상1상 IND 제출",
+      "url": "https://www.thebionews.net/news/articleView.html?idxno=31798",
+      "summary": "리가켐바이오가 BCMA 타깃 ADC LCB43의 미국 1a/1b상 IND를 제출(6개국 최대 138명). 블렌렙 대비 안독성을 줄이도록 설계했다고 설명. 24일 관련 공시 기재정정도 제출.",
+      "source": "더바이오",
+      "time": "12/24 22:26",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "리가켐바이오",
+          "market": "KR",
+          "code": "141080",
+          "effect": "positive"
+        }
+      ],
+      "insight": "자체 ADC 파이프라인을 다발골수종으로 확장. 가치 반영은 1상 초기 데이터 이후.",
+      "signals": {
+        "stage": "1상(IND 제출)",
+        "indication": "다발골수종 / BCMA ADC",
+        "next_catalyst": "FDA IND 승인"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "켈룬바이오텍, RET 융합 양성 비소세포폐암 치료제 '룬보티닙' 中 NMPA 승인",
+      "url": "https://finance.yahoo.com/healthcare/articles/kelun-biotech-announces-nmpa-approval-094300320.html",
+      "summary": "켈룬바이오텍의 선택적 RET 억제제 룬보티닙이 중국 NMPA 승인을 받음(중국 자체 개발 첫 선택적 RET 억제제). 치료 경험 없는 환자 IRC 평가 cORR 81.3%, 30개월 PFS율 50.2%. 중국 외 권리는 비상장 엘립시스파마 보유.",
+      "source": "Yahoo Finance",
+      "time": "12/24 18:43",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Kelun-Biotech",
+          "market": "GLOBAL",
+          "code": "6990.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 표적항암제 시장에서 로컬 업체 경쟁력이 커지는 사례. 글로벌 RET 억제제 경쟁 구도 참고.",
+      "signals": {
+        "stage": "시판",
+        "event": "NMPA 승인",
+        "indication": "RET 융합 NSCLC / 표적항암제"
+      }
+    },
+    {
+      "category": "market",
+      "title": "목요일 바이오 급등주: CLRB +106%, FBLG +58%, LGVN +37%",
+      "url": "https://www.rttnews.com/3725504/thursday-s-biotech-stock-movers-clrb-106-fblg-58-lgvn-37-juns-33-hcwb-24.aspx",
+      "summary": "미국 반일 거래일인 24일 셀렉타 바이오사이언스(CLRB)가 1.20달러로 105.7% 상승, 23일 공개한 iopofosine I-131 원발성 CNS 림프종 환자 완전관해 데이터 영향이 이어짐. FBLG +58%, LGVN +37%(뚜렷한 재료 없음), JUNS +33%.",
+      "source": "RTTNews",
+      "time": "12/25 05:38",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Cellectar Biosciences",
+          "market": "US",
+          "code": "CLRB",
+          "effect": "positive"
+        }
+      ],
+      "insight": "연말 거래량이 얇은 구간에서 소형 바이오 변동성 확대. 개별 데이터보다 수급 영향이 큰 움직임으로 보임."
+    },
+    {
+      "category": "market",
+      "title": "기술수출 23조·'K-비만약' 탄생…2026년 제약바이오 결산",
+      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6395507",
+      "summary": "뉴스1이 2026년 국내 제약바이오 기술수출을 17건, 약 23조원 규모로 집계하고 국산 비만약 탄생 등을 한 해의 주요 성과로 정리.",
+      "source": "뉴스1",
+      "time": "12/25 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "연간 L/O 규모가 커진 만큼 1월 JPM 헬스케어 컨퍼런스 전후 추가 딜 기대가 업종 센티먼트를 좌우할 가능성.",
+      "signals": {
+        "deal": "2026년 기술수출 17건·약 23조원(총액 기준)"
+      }
+    }
+  ]
+}
