@@ -603,5 +603,306 @@
         "component": "로봇 AI 학습 데이터(촉각)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-25T07:17+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "117730",
+        "name": "티로보틱스",
+        "date": "2026-12-23",
+        "title": "신주인수권행사가액의조정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900678",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "437730",
+        "name": "삼현",
+        "date": "2026-12-22",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900826",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-24",
+        "title": "특수관계인으로부터기타유가증권매수",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000399",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "448900",
+        "name": "한국피아이엠",
+        "date": "2026-12-24",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000485",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "448900",
+        "name": "한국피아이엠",
+        "date": "2026-12-24",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000431",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "448900",
+        "name": "한국피아이엠",
+        "date": "2026-12-24",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000413",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "448900",
+        "name": "한국피아이엠",
+        "date": "2026-12-24",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000383",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "475400",
+        "name": "씨메스로보틱스",
+        "date": "2026-12-23",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000745",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "475400",
+        "name": "씨메스로보틱스",
+        "date": "2026-12-23",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000739",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "475400",
+        "name": "씨메스로보틱스",
+        "date": "2026-12-22",
+        "title": "증권발행결과(자율공시)              (제1회차 CB)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900458",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "475400",
+        "name": "씨메스로보틱스",
+        "date": "2026-12-22",
+        "title": "증권발행결과(자율공시)              (제3자배정-전환우선주)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900454",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "368600",
+        "name": "아이씨에이치",
+        "date": "2026-12-22",
+        "title": "경영권변경등에관한계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900783",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "368600",
+        "name": "아이씨에이치",
+        "date": "2026-12-22",
+        "title": "주요사항보고서(유상증자결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000495",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 536000.0,
+        "change_pct": 2.1,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 183700.0,
+        "change_pct": 1.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:117730": {
+        "symbol": "117730.KS",
+        "close": 14170.0,
+        "change_pct": 0.07,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 17.86,
+        "change_pct": 22.83,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:GXO": {
+        "symbol": "GXO",
+        "close": 58.55,
+        "change_pct": 1.46,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:AGCO": {
+        "symbol": "AGCO",
+        "close": 100.16,
+        "change_pct": 1.26,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "GLOBAL:688836.SS": {
+        "symbol": "688836.SS",
+        "close": 725.37,
+        "change_pct": 8.27,
+        "currency": "CNY",
+        "date": "12/24"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 78.35,
+        "change_pct": 6.82,
+        "currency": "HKD",
+        "date": "12/24"
+      },
+      "GLOBAL:002472.SZ": {
+        "symbol": "002472.SZ",
+        "close": 56.9,
+        "change_pct": 9.99,
+        "currency": "CNY",
+        "date": "12/24"
+      },
+      "GLOBAL:000837.SZ": {
+        "symbol": "000837.SZ",
+        "close": 12.43,
+        "change_pct": 10.0,
+        "currency": "CNY",
+        "date": "12/24"
+      },
+      "GLOBAL:6723.T": {
+        "symbol": "6723.T",
+        "close": 2539.5,
+        "change_pct": 1.34,
+        "currency": "JPY",
+        "date": "12/24"
+      },
+      "KR:437730": {
+        "symbol": "437730.KS",
+        "close": 77700.0,
+        "change_pct": 2.24,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 460500.0,
+        "change_pct": 3.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:011070": {
+        "symbol": "011070.KS",
+        "close": 369000.0,
+        "change_pct": 7.42,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 177800.0,
+        "change_pct": 5.52,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 326500.0,
+        "change_pct": 3.16,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:307950": {
+        "symbol": "307950.KS",
+        "close": 500000.0,
+        "change_pct": 9.17,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:448900": {
+        "symbol": "448900.KS",
+        "close": 86500.0,
+        "change_pct": 6.79,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 265500.0,
+        "change_pct": 1.92,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 57600.0,
+        "change_pct": -0.52,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:000270": {
+        "symbol": "000270.KS",
+        "close": 111500.0,
+        "change_pct": 1.46,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:475400": {
+        "symbol": "475400.KQ",
+        "close": 25100.0,
+        "change_pct": 6.36,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:368600": {
+        "symbol": "368600.KS",
+        "close": 3630.0,
+        "change_pct": -4.35,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:005850": {
+        "symbol": "005850.KS",
+        "close": 52700.0,
+        "change_pct": 0.76,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.83,
+        "change_pct": 0.72,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/24",
+    "notes": []
+  }
 }
