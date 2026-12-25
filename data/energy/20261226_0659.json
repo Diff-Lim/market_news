@@ -1,0 +1,248 @@
+{
+  "published_at": "2026-12-26T06:59",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": ["뉴스1", "Yahoo News(Investing.com)", "Al Jazeera", "Investing.com(파이낸셜포스트)", "The Korea Times", "글로벌이코노믹", "독립신문", "파이낸셜뉴스", "24/7 Wall St.", "Motley Fool", "SquawkNews(Renewables Now)"],
+  "briefing": [
+    "성탄절 사우디 주베일 앞바다 유조선 피격 → 12/28 재개장 때 유가·탱커주 변동성 확대 가능",
+    "유가 12/24 혼조 마감(WTI 80.93달러·브렌트 90.80달러) → 정유주 S-Oil·SK이노베이션 영향",
+    "삼성SDI 올해 ESS 수주 120GWh 달성 보도 → K배터리 ESS·LFP 전환, 양극재주 관심",
+    "번스타인 '전력망 투자 2030년 연 6천억달러' → 변압기 공급부족, 전력기기 3사 긍정적",
+    "국내 증시는 성탄절 휴장, 공시 없음. 미 섹션232 배터리 조사 의견접수 1/6 마감"
+  ],
+  "market_snapshot": [
+    {"label": "WTI(2월물, 12/24 정산)", "value": "$80.93 (-0.44%)", "source": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"},
+    {"label": "브렌트(2월물, 12/24 정산)", "value": "$90.80 (+0.17%)", "source": "The Company Chronicle", "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"},
+    {"label": "우라늄 현물(U3O8, 12/24)", "value": "$89.65/lb", "source": "MeltValue", "url": "https://meltvalue.com/uranium-price.md"},
+    {"label": "중국 배터리급 탄산리튬(12/23)", "value": "93,250위안/t (주간 +5.4%)", "source": "SMM", "url": "https://news.metal.com/newscontent/ZKFRF6LR4RBA3UOVNGVSFI76MK4KCTQCWKGJXXQ-china-lithium-converter-margin-turns-positive-as-carbonate-rises"}
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {"date": "2026-12-30", "event": "미국 EIA 주간 석유재고 발표(10:30 ET)", "tickers": ["XOM", "CVX"], "source_url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"},
+    {"date": "2027-01-06", "event": "미국 섹션232 배터리 수입 조사 의견 접수 마감", "tickers": ["373220", "006400", "096770"], "source_url": "https://kr.investing.com/news/stock-market-news/article-2219003"},
+    {"date": "2027-01-06", "event": "CES 2027 개막(1/6~9, 라스베이거스)", "tickers": [], "source_url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"}
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "oilgas",
+      "title": "UKMTO \"사우디 알주베일 앞바다 유조선에 발사체 명중\"",
+      "url": "https://www.yahoo.com/news/world/articles/projectile-strikes-tanker-off-saudi-170402853.html",
+      "summary": "성탄절인 25일 사우디 걸프 연안 알주베일 66해리 해상에서 유조선이 발사체에 맞았음. 화재는 진화됐고 선원은 모두 무사하며 환경 피해는 보고되지 않음. UKMTO가 조사 중이며 공격 주체는 밝혀지지 않음. 24일 오만 인근 유조선 공격에 이은 것임.",
+      "source": "Yahoo News(Investing.com)",
+      "time": "12/26 02:04",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {"name": "Frontline", "market": "US", "code": "FRO", "effect": "positive"},
+        {"name": "DHT Holdings", "market": "US", "code": "DHT", "effect": "positive"},
+        {"name": "S-Oil", "market": "KR", "code": "010950", "effect": "mixed"}
+      ],
+      "insight": "공격이 오만에서 사우디 걸프 연안으로 넓어져, 휴장 뒤 재개장 때 유가 위험 프리미엄과 탱커 운임·보험료가 오를 수 있음.",
+      "signals": {"segment": "석유/가스", "commodity": "유가 상방 리스크(해상 물류 차질)"}
+    },
+    {
+      "category": "oilgas",
+      "title": "국제유가, 중동 긴장 완화 속 혼조…WTI 0.4%↓",
+      "url": "https://www.news1.kr/world/international-economy/6398667",
+      "summary": "24일(현지) 국제유가는 장중 대부분 하락하다 혼조로 마감(브렌트 +0.2%, WTI -0.4%). 중동 분쟁 악화 우려 완화가 하락 압력이 됐고, 미국 원유재고가 예상 밖으로 늘며 상승도 제한됨. 중동 수출 차질로 브렌트는 올해 50% 가까이 오를 전망.",
+      "source": "뉴스1",
+      "time": "12/25 09:31",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {"name": "S-Oil", "market": "KR", "code": "010950", "effect": "neutral"},
+        {"name": "SK이노베이션", "market": "KR", "code": "096770", "effect": "neutral"}
+      ],
+      "insight": "지정학 완화와 재고 증가가 맞서며 박스권. 연간 급등 이후 2027년 공급과잉이 하방 변수라 정유 마진 방향성은 제한적.",
+      "signals": {"segment": "석유/가스", "commodity": "WTI 80.93달러, 브렌트 90.80달러(12/24 정산)"}
+    },
+    {
+      "category": "oilgas",
+      "title": "트럼프 이란 재차 위협…2027년 전쟁 전망은",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+      "summary": "트럼프는 성탄 전야 방송에서 미국이 이란 원유와 호르무즈 해협을 통제한다며 즉각 추가 조치 계획은 없다고 했으나 경고를 이어감. 전쟁은 교착 상태로 외교는 정체. 브렌트는 2025년 12월 약 60달러에서 3월 110달러 이상을 거쳐 이달 약 89달러. IEA는 내년 공급 2.5mb/d 증가를 예상.",
+      "source": "Al Jazeera",
+      "time": "12/26 05:12",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "ExxonMobil", "market": "US", "code": "XOM", "effect": "mixed"},
+        {"name": "Chevron", "market": "US", "code": "CVX", "effect": "mixed"}
+      ],
+      "insight": "전쟁 교착과 내년 공급 증가 전망이 겹쳐, 유가는 지정학 뉴스에 따라 단기 등락하되 중기 하방 압력이 함께 존재.",
+      "signals": {"segment": "석유/가스", "policy": "미국-이란 대치 장기화"}
+    },
+    {
+      "category": "battery",
+      "title": "K배터리, ESS로 버티고 LFP로 바꾼다…삼성SDI·SK온·LG엔솔 총력전",
+      "url": "https://kr.investing.com/news/stock-market-news/article-2219003",
+      "summary": "삼성SDI는 올해 ESS 수주 목표 120GWh를 달성한 것으로 알려짐(정부 3차 ESS 입찰 62.9% 확보). SK온은 목표 20GWh 이상 중 약 13GWh, LG엔솔은 목표 90GWh에 3분기까지 약 50GWh 추정. 포스코퓨처엠 LFP 첫 출하, 엘앤에프 2.81조원 계약, 에코프로비엠 LFP 최대 5만톤 증설 계획. 미 섹션232 배터리 조사 의견접수 1/6까지.",
+      "source": "Investing.com(파이낸셜포스트)",
+      "time": "12/25 07:57",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "삼성SDI", "market": "KR", "code": "006400", "effect": "positive"},
+        {"name": "LG에너지솔루션", "market": "KR", "code": "373220", "effect": "positive"},
+        {"name": "SK이노베이션", "market": "KR", "code": "096770", "effect": "mixed"},
+        {"name": "엘앤에프", "market": "KR", "code": "066970", "effect": "positive"},
+        {"name": "포스코퓨처엠", "market": "KR", "code": "003670", "effect": "positive"}
+      ],
+      "insight": "EV 둔화를 ESS 수주가 메우는 구도. 업체별 수주 달성률 차이와 LFP 양극재 증설이 내년 실적 차별화 포인트, 섹션232는 리스크.",
+      "signals": {"segment": "2차전지/ESS", "order": "삼성SDI ESS 수주 120GWh 달성 보도", "policy": "미 섹션232 배터리 수입 조사"}
+    },
+    {
+      "category": "battery",
+      "title": "AI 전력수요 급증에 배터리 업체들 미국 ESS 공략 강화",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261225/battery-makers-ramp-up-us-ess-push-as-ai-power-demand-surges",
+      "summary": "LG엔솔은 3분기 말 ESS 수주잔고 약 160GWh, 북미 ESS 생산능력을 2027년 말 70GWh 이상으로 확대. 삼성SDI 스타플러스(인디애나) 합작공장이 LFP 기반 제품 출하 시작, SK온은 조지아·서산 일부 라인 LFP 전환. 미 EIA는 전력부문 배터리 저장용량이 2026년 말 64.9GW에서 2027년 말 92.6GW로 42.7% 늘 것으로 전망.",
+      "source": "The Korea Times",
+      "time": "12/25 12:00",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "LG에너지솔루션", "market": "KR", "code": "373220", "effect": "positive"},
+        {"name": "삼성SDI", "market": "KR", "code": "006400", "effect": "positive"},
+        {"name": "SK이노베이션", "market": "KR", "code": "096770", "effect": "positive"}
+      ],
+      "insight": "미국 ESS 설치가 내년 40% 이상 늘 전망이라, 북미 LFP 라인 전환 속도가 K배터리 공장 가동률 회복의 열쇠.",
+      "signals": {"segment": "2차전지/ESS", "order": "LG엔솔 ESS 수주잔고 약 160GWh"}
+    },
+    {
+      "category": "grid",
+      "title": "발전소는 늘어나는데 전력망이 못 따라간다…2030년 6000억 달러 쏟아진다",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026122515274826558c1ed9d56c_1",
+      "summary": "번스타인은 글로벌 전력망 투자가 연 약 3천억달러에서 2030년 6천억달러로 2배 늘 것으로 전망. 2030년까지 대형 변압기 생산능력은 약 25% 늘지만 수요는 약 40% 증가하며, 일부 초고압 변압기 납기는 2030년 이후까지 밀려 있음. GIS도 병목.",
+      "source": "글로벌이코노믹",
+      "time": "12/25 15:51",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "HD현대일렉트릭", "market": "KR", "code": "267260", "effect": "positive"},
+        {"name": "효성중공업", "market": "KR", "code": "298040", "effect": "positive"},
+        {"name": "LS ELECTRIC", "market": "KR", "code": "010120", "effect": "positive"},
+        {"name": "GE Vernova", "market": "US", "code": "GEV", "effect": "positive"}
+      ],
+      "insight": "변압기 수요가 공급 증가를 웃도는 구간이 2030년까지 이어질 수 있어, 전력기기 업체의 가격 결정력과 수주잔고 장기화에 우호적.",
+      "signals": {"segment": "전력망/전력기기", "order": "초고압 변압기 납기 2030년 이후"}
+    },
+    {
+      "category": "capital",
+      "title": "[리더십] 원전·반도체 쌍끌이 탄력…박정원, 두산 3대 성장축 안착",
+      "url": "https://kr.investing.com/news/stock-market-news/article-2219005",
+      "summary": "두산에너빌리티는 원전·가스터빈 수주 확대. 두산은 SK실트론 지분 70.6%를 약 2.3조원에 인수하며 6개국 기업결합 심사를 마치고 내년 1월 31일 종결 예정. 인수금융 1조원 담보로 두산에너빌리티 주식 약 6,283만주(9.81%)를 제공.",
+      "source": "Investing.com(파이낸셜포스트)",
+      "time": "12/25 07:57",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "두산", "market": "KR", "code": "000150", "effect": "positive"},
+        {"name": "두산에너빌리티", "market": "KR", "code": "034020", "effect": "neutral"}
+      ],
+      "insight": "두산에너빌리티 지분 약 9.8%가 인수금융 담보로 잡혀 있어, 주가 급락 시 담보 관련 수급 변수가 될 수 있음.",
+      "signals": {"segment": "원전/SMR"}
+    },
+    {
+      "category": "policy",
+      "title": "김성환 장관의 녹색대전환, 산업용 전기요금은 내리고 한전 부채는 어떻게 해결할 것인가",
+      "url": "https://www.ainews1.co.kr/news/articleView.html?idxno=40173",
+      "summary": "2027년 4월 1일부터 산업용 전기요금을 11개 권역별로 차등 적용, 평균 182원에서 173원/kWh(-4.9%)로 내려 연 2.5조원 인하 효과. 2027년 예산에 한전 지원 8,500억원 반영. 3분기 말 한전 연결 부채 209.6조원, 연 이자비용 약 4.6조원(칼럼형 기사).",
+      "source": "독립신문",
+      "time": "12/25 08:43",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "한국전력", "market": "KR", "code": "015760", "effect": "negative"}
+      ],
+      "insight": "산업용 요금 인하는 한전 매출에 연 2.5조원 감소 요인이라, 부채 감축 속도와 추가 요금 조정 여부가 한전 주가 변수.",
+      "signals": {"segment": "전력시장", "policy": "산업용 전기요금 권역별 차등(2027.4.1~)", "commodity": "산업용 평균 173원/kWh"}
+    },
+    {
+      "category": "market",
+      "title": "에너지 수입국들, 올해 연료비로 911조원 더 썼다",
+      "url": "https://www.fnnews.com/news/202612260257215295",
+      "summary": "FT가 인용한 CREA 추정에 따르면 미국-이란 전쟁 등의 영향으로 올해 에너지 수입국 연료비가 6,800억달러(약 911조원) 늘었음. 10월이 정점이었고, 12월 LNG 추가비용은 190억달러로 6월의 4배.",
+      "source": "파이낸셜뉴스",
+      "time": "12/26 04:05",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "한국가스공사", "market": "KR", "code": "036460", "effect": "mixed"}
+      ],
+      "insight": "LNG 추가비용이 연말에 오히려 커지고 있어, 수입국 유틸리티의 원가 부담과 요금 조정 압력이 이어질 수 있음.",
+      "signals": {"segment": "석유/가스", "commodity": "12월 LNG 추가비용 190억달러"}
+    },
+    {
+      "category": "tech",
+      "title": "블룸에너지 올해 144% 상승…제프리스 'SpaceX가 핵심 전력 촉매'",
+      "url": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/",
+      "summary": "BE는 24일 212.42달러로 마감, 올해 144% 상승. 제프리스는 내년 10GW 컴퓨팅을 목표로 하는 SpaceX를 자사 전력 커버리지에서 가장 중요한 회사로 꼽음. SpaceX가 스타베이스에 블룸 연료전지 4.3GW 설치를 신청했다는 11월 블룸버그 보도는 미확인.",
+      "source": "24/7 Wall St.",
+      "time": "12/26 02:05",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "Bloom Energy", "market": "US", "code": "BE", "effect": "positive"}
+      ],
+      "insight": "데이터센터 현장 전원(연료전지) 수요 기대가 주가에 크게 반영돼, SpaceX 대형 계약 확정 여부가 다음 변곡점.",
+      "signals": {"segment": "수소", "order": "SpaceX 4.3GW 설치 신청 보도(미확인)"}
+    },
+    {
+      "category": "nuclear",
+      "title": "지금 장기 포트폴리오에 담을 원전주 1순위(컨스텔레이션)",
+      "url": "https://www.fool.com/investing/2026/12/25/the-1-nuclear-energy-stock-id-add-to-a-long-term-portfolio-right-now/",
+      "summary": "CEG는 올해 약 20% 하락. 3분기 매출 95.5억달러(+45.4%), 조정 영업 EPS 5.06달러(+66%). 아마존(캘버트클리프스)·알파벳(원전 11기, 약 890MW 출력증강)과 20년 PPA 보유. 연간 조정 EPS 가이던스 12.50~12.80달러(의견 기사).",
+      "source": "Motley Fool",
+      "time": "12/26 01:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "Constellation Energy", "market": "US", "code": "CEG", "effect": "positive"}
+      ],
+      "insight": "빅테크 장기 PPA로 실적 가시성은 높은데 주가는 연간 하락해, 원전 PPA 테마의 밸류에이션 재평가 여부를 볼 만함.",
+      "signals": {"segment": "원전/SMR", "order": "아마존·알파벳 20년 PPA"}
+    },
+    {
+      "category": "deal",
+      "title": "헥사, 도쿄가스와 미야자키 49MW ESS 오프테이크 계약",
+      "url": "https://squawknews.com/news/1158689-hexa-agrees-49-mw-energy-storage-offtake-with-tokyo-gas-in-miyazaki",
+      "summary": "헥사 에너지 서비스가 미야자키현 49.1MW/202.1MWh 배터리 저장 프로젝트에 대해 도쿄가스와 20년 오프테이크 계약을 체결.",
+      "source": "SquawkNews(Renewables Now)",
+      "time": "12/25 23:13",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "도쿄가스", "market": "GLOBAL", "code": "9531.T", "effect": "positive"}
+      ],
+      "insight": "일본 장주기 ESS 시장이 20년 계약 형태로 커지고 있어, 아시아 ESS 셀 수요 확대의 한 축.",
+      "signals": {"segment": "2차전지/ESS", "order": "49.1MW/202.1MWh, 20년"}
+    }
+  ]
+}
