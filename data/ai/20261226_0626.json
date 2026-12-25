@@ -436,5 +436,171 @@
         "competition": "선도 모델 8개사 공동 안전기준"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-26T06:27+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 183700.0,
+        "change_pct": 1.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1178000.0,
+        "change_pct": 0.08,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 760.19,
+        "change_pct": -1.41,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "KR:009150": {
+        "symbol": "009150.KS",
+        "close": 940000.0,
+        "change_pct": 1.18,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "GLOBAL:9984.T": {
+        "symbol": "9984.T",
+        "close": 4517.0,
+        "change_pct": 1.99,
+        "currency": "JPY",
+        "date": "12/25"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.83,
+        "change_pct": 0.72,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1271.8,
+        "change_pct": 0.76,
+        "currency": "EUR",
+        "date": "12/24"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 8165.0,
+        "change_pct": 1.29,
+        "currency": "JPY",
+        "date": "12/25"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 158500.0,
+        "change_pct": 1.08,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 76900.0,
+        "change_pct": 5.34,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 76000.0,
+        "change_pct": 3.4,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 47650.0,
+        "change_pct": 0.74,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:032640": {
+        "symbol": "032640.KS",
+        "close": 15060.0,
+        "change_pct": 0.47,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 274.21,
+        "change_pct": 0.35,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 466.63,
+        "change_pct": 1.4,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 292.91,
+        "change_pct": 1.21,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/25",
+    "notes": []
+  }
 }
