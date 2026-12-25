@@ -339,5 +339,128 @@
         "component": "로봇 파운데이션 모델"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-26T07:19+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-24",
+        "title": "특수관계인으로부터기타유가증권매수",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000399",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 326500.0,
+        "change_pct": 3.16,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 536000.0,
+        "change_pct": 2.1,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 265500.0,
+        "change_pct": 1.92,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 57600.0,
+        "change_pct": -0.52,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:307950": {
+        "symbol": "307950.KS",
+        "close": 500000.0,
+        "change_pct": 9.17,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 183700.0,
+        "change_pct": 1.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:009150": {
+        "symbol": "009150.KS",
+        "close": 940000.0,
+        "change_pct": 1.18,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 427500.0,
+        "change_pct": -0.93,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 460500.0,
+        "change_pct": 3.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 177800.0,
+        "change_pct": 5.52,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:092200": {
+        "symbol": "092200.KS",
+        "close": 7100.0,
+        "change_pct": 5.34,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:090460": {
+        "symbol": "090460.KS",
+        "close": 19900.0,
+        "change_pct": 22.76,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 393.52,
+        "change_pct": -0.13,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 78.35,
+        "change_pct": 6.82,
+        "currency": "HKD",
+        "date": "12/24"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.83,
+        "change_pct": 0.72,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/24",
+    "notes": []
+  }
 }
