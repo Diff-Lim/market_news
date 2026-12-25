@@ -1,0 +1,343 @@
+{
+  "published_at": "2026-12-26T07:18",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "한국경제",
+    "매일경제",
+    "파이낸셜뉴스",
+    "이투데이",
+    "더구루",
+    "SBS",
+    "로봇신문",
+    "Pandaily"
+  ],
+  "briefing": [
+    "휴머노이드 ETF 한 달 15~23% 상승 → 현대차그룹·로봇 부품주 수급 집중",
+    "삼성 휴머노이드 HE·HR CES 시연 준비 → 삼성전자·삼성전기·레인보우 기대(시연 단계)",
+    "현대차 아틀라스 티저 후 현대오토에버 +9.2% → CES 전후 재료 소멸 변동성 유의",
+    "상반기 휴머노이드 출하 1.91만대·중국 97% → 액추에이터 부품 기회와 원가 경쟁 공존",
+    "중국 보행로봇 수출허가제 12/29 시행 → 중국 로봇주 수출 리스크 점검"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-29",
+      "event": "중국 고성능 보행로봇·부품·소프트웨어 수출허가제 시행",
+      "tickers": [
+        "9880.HK"
+      ],
+      "source_url": "https://longbridge.com/en/news/308170451"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "삼성전자 '더 퍼스트 룩 2027'(CES 사전행사) — 첫 휴머노이드 공개 예상",
+      "tickers": [
+        "005930",
+        "277810"
+      ],
+      "source_url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56327"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "LG 월드 프리미어 — 이족보행 '클로이드' 첫 공개",
+      "tickers": [
+        "066570"
+      ],
+      "source_url": "https://biz.heraldcorp.com/article/10977591"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(~1/9, 라스베이거스) — 현대차그룹 아틀라스, 삼성·LG 휴머노이드",
+      "tickers": [
+        "005380",
+        "000270",
+        "005930",
+        "066570"
+      ],
+      "source_url": "https://www.hankyung.com/article/2026122373096"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시 밸류체인 대해부下]",
+      "url": "https://www.hankyung.com/article/2026122373096",
+      "summary": "최근 1개월 수익률 RISE 현대차고정피지컬AI 23.36%, RISE AI&로봇 19.03%, ACE K휴머노이드로봇산업TOP2+ 15.30%, TIGER 코리아휴머노이드로봇 15.06%. 미래에셋은 글로벌 휴머노이드 출하가 2026년 5.4만대→2027년 8.6만대로 늘 것으로 전망. CES 로보틱스 참가사 674곳.",
+      "source": "한국경제",
+      "time": "12/25 15:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "positive"
+        },
+        {
+          "name": "현대오토에버",
+          "market": "KR",
+          "code": "307950",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CES 앞 휴머노이드 ETF로 개인 수급이 몰리며 현대차그룹·로봇 부품주가 동반 상승. 행사 전후 기대감 소멸(차익실현) 변동성에 유의.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "글로벌 출하 2026년 5.4만→2027년 8.6만대(미래에셋 전망)"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "삼성전자, CES 2027서 휴머노이드 로봇 K팝 댄스 공개…하이브·A2O 선곡 물망",
+      "url": "https://www.mk.co.kr/news/business/12242877",
+      "summary": "삼성전자가 고성능형 'HE'와 사람 크기 기본형 'HR' 두 종의 휴머노이드를 개발 중이며, CES에서 HE로 K팝 군무 시연을 준비 중(확정 아님). 삼성SDI(배터리)·삼성전기(MLCC·카메라모듈) 공급 시나리오가 거론됨.",
+      "source": "매일경제",
+      "time": "12/25 17:52",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전기",
+          "market": "KR",
+          "code": "009150",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
+      ],
+      "insight": "1/4 '더 퍼스트 룩'에서 첫 자체 휴머노이드가 공개되면 레인보우로보틱스와 그룹 부품 계열사로 기대가 번질 수 있음. 다만 시연 단계로 양산·출하 일정은 미정.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "배터리(삼성SDI), MLCC·카메라모듈(삼성전기) 거론"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[이번주 증시는?] 5300선 문턱서 뒷걸음…산타랠리 실종된 답답한 증시",
+      "url": "https://fnnews.com/news/202612251502439136",
+      "summary": "아틀라스·로보택시 티저 공개로 24일 현대차 +3.16%, 현대모비스 +3.6%, 현대오토에버 +9.2% 상승. LG전자·LG씨엔에스도 피지컬AI 기대로 올라. 연말 관망세 이후 1월 실적 시즌과 CES로 관심 이동 전망.",
+      "source": "파이낸셜뉴스",
+      "time": "12/26 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "현대오토에버",
+          "market": "KR",
+          "code": "307950",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        }
+      ],
+      "insight": "지수가 정체된 가운데 로봇·피지컬AI가 연말 주도 테마로 작동. CES(1/6~9)가 단기 촉매이자 재료 소멸 시점이 될 수 있음.",
+      "signals": {
+        "segment": "휴머노이드·로보택시"
+      }
+    },
+    {
+      "category": "market",
+      "title": "[베스트&워스트] 코스피, BGF 35% 급등…경영권 이슈·로봇주 강세",
+      "url": "https://www.etoday.co.kr/news/view/2665277",
+      "summary": "12/21~24 주간 코스피 1.86% 오른 5246.43. 로봇 관련주 디아이씨 22.41%(5800→7100원), 비에이치 21.86%(16330→19900원) 상승. 업종별로는 운송장비·부품이 +11.72%로 1위.",
+      "source": "이투데이",
+      "time": "12/26 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "디아이씨",
+          "market": "KR",
+          "code": "092200",
+          "effect": "positive"
+        },
+        {
+          "name": "비에이치",
+          "market": "KR",
+          "code": "090460",
+          "effect": "positive"
+        }
+      ],
+      "insight": "감속기(디아이씨) 등 부품 테마주로 순환매가 확산. 실적 근거보다 테마 수급 성격이 강함.",
+      "signals": {
+        "segment": "부품",
+        "component": "감속기"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "[로봇 온사이트] '상용화' 시작된 휴머노이드, 2027년 경쟁 본격화",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111543",
+      "summary": "2026년 상반기 글로벌 휴머노이드 출하 1.91만대(전년 동기 0.51만대), 중국 비중 97% 이상. 산업 현장 투입 비중은 20% 미만. 액추에이터가 부품 원가의 40~60%(맥킨지). 2027년 출하 최대 15만대 전망(트렌드포스). 아틀라스는 2028년부터 HMGMA 단계 적용.",
+      "source": "더구루",
+      "time": "12/25 07:55",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "neutral"
+        },
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "출하는 급증하지만 중국이 사실상 독점, 산업 현장 투입은 아직 소수. 원가 40~60%를 차지하는 액추에이터가 국내 부품주의 핵심 기회이자 중국 원가 경쟁 리스크.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "액추에이터(원가 40~60%)",
+        "mass_production": "2026년 상반기 1.91만대, 2027년 최대 15만대 전망"
+      }
+    },
+    {
+      "category": "components",
+      "title": "설거지에 드릴까지…불붙은 로봇 '손끝' 경쟁",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910041",
+      "summary": "Figure AI가 로봇 400대가 24시간 학습하는 시설을 공개했고, 보스턴다이내믹스 아틀라스는 손가락 4개로 전동드릴을 잡는 모습을 보여. 국내 기업들은 CES에서 로봇 핸드 기술을 공개할 예정.",
+      "source": "SBS",
+      "time": "12/25 21:45",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "휴머노이드 경쟁 축이 보행에서 손 조작으로 이동. 로봇 핸드·촉각센서 부품사가 CES에서 주목받을 수 있음.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 핸드(그리퍼)·촉각 센서"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "美 피규어 AI, 로봇 400대가 24시간 설거지하며 배우는 '더 루프' 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50279",
+      "summary": "Figure AI가 로봇 400대가 24시간 설거지를 반복하며 학습하는 시설 '더 루프'를 공개. 로봇이 5분마다 데이터를 올리고 회사가 미세조정한 모델을 무선으로 배포. 성공률·가격은 비공개.",
+      "source": "로봇신문",
+      "time": "12/25 12:50",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "대규모 실기체 데이터 수집이 로봇 AI 경쟁력의 핵심으로 부상. 학습용 연산 수요(엔비디아)에 우호적이나 직접 매출 근거는 없음.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 AI 모델(실기체 데이터 루프)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "라이트오리진스, 이종 로봇용 범용 조작 모델 LightManip-0 공개",
+      "url": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+      "summary": "중국 선전 Light Origins가 12/24 범용 조작 파운데이션 모델 LightManip-0을 공개하고 API 베타를 열어. 듀얼암 디지털트윈 6개 과제 평균 성공률 43.8%(기존 최고 19.9%), 강화학습 후 50.9%→67.1%.",
+      "source": "Pandaily",
+      "time": "12/25 15:58",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "중국 스타트업의 로봇 파운데이션 모델 경쟁이 가속. 상장사 직접 영향은 없으나 GR00T 등 플랫폼 경쟁 구도 참고.",
+      "signals": {
+        "component": "로봇 파운데이션 모델"
+      }
+    }
+  ]
+}
