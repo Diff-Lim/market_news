@@ -1,0 +1,412 @@
+{
+  "published_at": "2026-12-26T06:48",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "PHARMA JAPAN",
+    "The Dallas Express",
+    "데일리팜",
+    "이데일리"
+  ],
+  "briefing": [
+    "성탄 휴장으로 대형 임상·허가·L/O 뉴스 없음 — 정책·후속 이슈 중심",
+    "휴온스 2공장도 FDA 수입경보 → 휴온스·휴온스글로벌 美 사업 부담 지속",
+    "L/I 마일스톤에 관세 가산 리스크 → SK바이오팜·셀트리온 등 도입사 비용 변수",
+    "메디케어 2차 협상가 1/1 시행 → NVO·PFE·BMY·AZN 1분기 실적 영향",
+    "일본, 릴리 경구 GLP-1 오포글리프론 승인 → LLY 경구 비만약 확장"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-27",
+      "event": "비아트리스(VTRS) 속효성 멜록시캄(MR-107A-02) 급성 통증 PDUFA",
+      "tickers": [
+        {
+          "name": "Viatris",
+          "market": "US",
+          "code": "VTRS"
+        }
+      ],
+      "source_url": "https://newsroom.viatris.com/2026-05-18-U-S-FDA-Accepts-Viatris-New-Drug-Application-for-Fast-Acting-Meloxicam-for-the-Treatment-of-Moderate-to-Severe-Acute-Pain"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "코젠트(COGT) 베주클라스티닙 비진행성 전신비만세포증 PDUFA(REMS 요구로 연장 예상)",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT"
+        }
+      ],
+      "source_url": "https://www.onclive.com/view/fda-will-require-rems-for-bezuclastinib-in-nonadvanced-systemic-mastocytosis"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "메디케어 2차 협상약가(15개 약물군) 시행·파트D 상한 2,400달러",
+      "tickers": [
+        {
+          "name": "노보 노디스크",
+          "market": "US",
+          "code": "NVO"
+        }
+      ],
+      "source_url": "https://dallasexpress.com/health/medicares-drug-price-cuts-expand-january-1-as-part-d-spending-cap-rises"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "심평원 약제 부서 개편 시행(신약등재부 2개, 항암제기준부 신설)",
+      "tickers": [],
+      "source_url": "https://dailypharm.com/user/news/346143"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "이뮤니티바이오(IBRX) 앤크티바+BCG 유두상 NMIBC 보충 BLA PDUFA",
+      "tickers": [
+        {
+          "name": "ImmunityBio",
+          "market": "US",
+          "code": "IBRX"
+        }
+      ],
+      "source_url": "https://www.businesswire.com/news/home/20260519760562/en/ImmunityBio-Announces-FDA-Acceptance-of-Supplemental-BLA-for-ANKTIVA-Plus-BCG-in-BCG-Unresponsive-Non-Muscle-Invasive-Bladder-Cancer-with-Papillary-Disease-PDUFA-Date-Set-for-January-6-2027"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "risk",
+      "title": "윤성태 휴온스 회장, 5년 만에 재등판…美 사업 정상화될까[화제의 바이오人]",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01098806645682456",
+      "source": "이데일리",
+      "time": "12/26 06:01",
+      "region": "KR",
+      "summary": "윤성태 회장이 휴온스 사내이사 복귀를 추진(1/26 주총 표결). 제천 1공장(4/3)에 이어 2공장도 12/22(현지) FDA 수입경보 66-40 대상. 2공장 생산능력은 연 4천만 바이알로 1공장의 1.7배. 3Q 매출 1,440억원·영업손실 45억원, 연매출 전망 6,462억원→5,846억원 하향. 휴톡스 북미 파트너 아쿠아빗과 소송 중.",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "휴온스",
+          "market": "KR",
+          "code": "243070",
+          "effect": "negative"
+        },
+        {
+          "name": "휴온스글로벌",
+          "market": "KR",
+          "code": "084110",
+          "effect": "negative"
+        }
+      ],
+      "insight": "두 공장 모두 FDA 수입경보로 미국 수출 경로가 막혀 매출 전망이 하향된 상태. 경영진 복귀가 FDA 해제 일정으로 이어지는지가 관건.",
+      "signals": {
+        "event": "FDA 수입경보(66-40) 2공장 추가, 회장 사내이사 복귀 추진",
+        "next_catalyst": "1/26 주주총회"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "해외신약 도입 잇따르는데…수백억 마일스톤 '관세' 복병",
+      "url": "https://dailypharm.com/user/news/346116",
+      "source": "데일리팜",
+      "time": "12/26 06:00",
+      "region": "KR",
+      "summary": "해외 개발 마일스톤이 수입 임상약 과세가격에 가산되면 관세·부가세 부담이 커질 수 있음(약값 10억+마일스톤 100억→과세가격 110억 예시). 올해 공개된 도입계약 약 2조원: SK바이오팜 최대 7.95억달러(선급 4억달러), 셀트리온 KG013 5.805억달러, JW중외 최대 8,110만달러. 한미약품은 마일스톤 600만달러 관세 부과에 조세심판원에서 취소 결정 받음.",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "negative"
+        },
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "negative"
+        },
+        {
+          "name": "JW중외제약",
+          "market": "KR",
+          "code": "001060",
+          "effect": "negative"
+        },
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "라이선스 인(L/I) 전략을 쓰는 국내사에 숨은 비용 리스크. 한미약품 심판 사례가 과세 기준 다툼의 선례가 될 수 있음.",
+      "signals": {
+        "deal": "SK바이오팜 선급 4억달러/총 7.95억달러, 셀트리온 총 5.805억달러"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "릴리 AI 신약 생태계 확장…국내 제약바이오 7곳 '튠랩' 합류",
+      "url": "https://dailypharm.com/user/news/346123",
+      "source": "데일리팜",
+      "time": "12/26 06:00",
+      "region": "KR",
+      "summary": "일라이 릴리의 AI 플랫폼 TuneLab에 국내 7곳 합류. 퍼스트바이오·아리바이오·파로스아이바이오·지놈앤컴퍼니에 이어 12월 동아에스티, 아이엠바이오로직스(21일 계약), 에이비엘바이오가 참여. 10억달러 이상 규모 연구 데이터 기반의 연합학습 방식.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "동아에스티",
+          "market": "KR",
+          "code": "170900",
+          "effect": "positive"
+        },
+        {
+          "name": "에이비엘바이오",
+          "market": "KR",
+          "code": "298380",
+          "effect": "positive"
+        },
+        {
+          "name": "파로스아이바이오",
+          "market": "KR",
+          "code": "388870",
+          "effect": "positive"
+        },
+        {
+          "name": "지놈앤컴퍼니",
+          "market": "KR",
+          "code": "314130",
+          "effect": "positive"
+        },
+        {
+          "name": "일라이 릴리",
+          "market": "US",
+          "code": "LLY",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "직접 매출 계약은 아니지만 릴리와의 접점 확대로 향후 공동연구·L/O 가능성의 기반. 단기 주가 재료로는 제한적.",
+      "signals": {
+        "indication": "AI 신약개발 플랫폼(연합학습)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "568억 테넬리아, 자디앙 성분 결합해 시장 수성 나선다",
+      "url": "https://dailypharm.com/user/news/346144",
+      "source": "데일리팜",
+      "time": "12/26 06:00",
+      "region": "KR",
+      "summary": "한독이 테네리글립틴+엠파글리플로진 복합제 '테네디앙정'을 24일 허가받음(이 조합 국내 첫 제품). 3상(214명)에서 24주 HbA1c가 위약 대비 약 0.7%p 추가 감소. 테넬리아 제품군 2025년 생산실적 568억원, 제네릭은 30여 개사 출시.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한독",
+          "market": "KR",
+          "code": "002390",
+          "effect": "positive"
+        }
+      ],
+      "insight": "제네릭 30여 개사 진입으로 잠식되는 테넬리아 매출을 복합제로 방어하려는 수명주기 전략. 실적 기여는 처방 확대 속도에 달림.",
+      "signals": {
+        "stage": "시판(허가)",
+        "event": "식약처 복합제 허가",
+        "indication": "제2형 당뇨(DPP-4+SGLT-2 복합제)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "인비보 CAR-T, 빅파마가 찍었다…K-바이오의 차별화 전략",
+      "url": "https://en.edaily.co.kr/news/eda202612255034/",
+      "source": "이데일리",
+      "time": "12/25 09:01",
+      "region": "GLOBAL",
+      "summary": "빅파마의 인비보 CAR-T 인수가 이어짐: 화이자는 중국 Starna 후보 3종에 최대 26.3억달러, AZ는 EsoBiotec에 최대 10억달러. 국내에선 GC녹십자가 mRNA-LNP로 T세포 전달 확인(앱클론과 공동연구), 큐로셀은 렌티바이러스 기반 인비보 CAR-T 개발 중. 아이진·HLB 자회사 베리스모도 개발 중.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "GC녹십자",
+          "market": "KR",
+          "code": "006280",
+          "effect": "positive"
+        },
+        {
+          "name": "큐로셀",
+          "market": "KR",
+          "code": "372320",
+          "effect": "positive"
+        },
+        {
+          "name": "앱클론",
+          "market": "KR",
+          "code": "174900",
+          "effect": "positive"
+        },
+        {
+          "name": "아이진",
+          "market": "KR",
+          "code": "185490",
+          "effect": "positive"
+        },
+        {
+          "name": "HLB",
+          "market": "KR",
+          "code": "028300",
+          "effect": "positive"
+        }
+      ],
+      "insight": "인비보 CAR-T가 빅파마 딜 테마로 부상하며 국내 초기 개발사에 밸류 참고점이 생김. 다만 국내 파이프라인은 전임상 단계 위주.",
+      "signals": {
+        "stage": "전임상(국내)",
+        "indication": "인비보 CAR-T(세포·유전자치료)",
+        "deal": "화이자-Starna 최대 26.3억달러, AZ-EsoBiotec 최대 10억달러(총액)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "심평원 약제 부서 대대적 개편...신약등재부 2개로 확대",
+      "url": "https://dailypharm.com/user/news/346143",
+      "source": "데일리팜",
+      "time": "12/26 06:00",
+      "region": "KR",
+      "summary": "건강보험심사평가원이 1/1부로 조직 개편. 신약등재부를 1개→2개로 늘리고 항암제기준부를 신설(15명 배치). 약제선별급여부·약가조정추진부(TF)는 폐지, 정원 8명 증가.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "신약 등재 심사 인력이 늘어나 신약·항암제 급여 속도 개선 여지. 국내 출시 신약 보유사에 우호적 시그널.",
+      "signals": {
+        "next_catalyst": "2027-01-01 개편 시행"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "일본, 릴리 경구 GLP-1 '파운다요'·노바티스 '콘다야'·첫 프롤리아 바이오시밀러 승인",
+      "url": "https://pj.jiho.jp/article/257367",
+      "source": "PHARMA JAPAN",
+      "time": "12/25 15:19",
+      "region": "GLOBAL",
+      "summary": "일본 후생노동성이 12/24 신약 승인. 파운다요(오포글리프론)는 일본 첫 경구 비만치료제, 콘다야(이아날루맙)는 일본 첫 쇼그렌증후군 전용 치료제. 프롤리아(데노수맙) 첫 바이오시밀러도 승인. 10개 성분 31품목(신규 유효성분 8개) 승인.",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "일라이 릴리",
+          "market": "US",
+          "code": "LLY",
+          "effect": "positive"
+        },
+        {
+          "name": "노바티스",
+          "market": "US",
+          "code": "NVS",
+          "effect": "positive"
+        },
+        {
+          "name": "암젠",
+          "market": "US",
+          "code": "AMGN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "오포글리프론이 일본에서 경구 비만약 첫 허가를 받으며 릴리의 경구 GLP-1 글로벌 확장 진행. 데노수맙 바이오시밀러 진입은 오리지널에 부담.",
+      "signals": {
+        "stage": "시판(허가)",
+        "event": "일본 후생노동성 승인(12/24)",
+        "indication": "비만 경구 GLP-1, 쇼그렌증후군, 골다공증 바이오시밀러"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "일본의 MFN 대응, '순가격' 공개 장벽에 제약업계 경고",
+      "url": "https://pj.jiho.jp/article/257366",
+      "source": "PHARMA JAPAN",
+      "time": "12/25 15:19",
+      "region": "GLOBAL",
+      "summary": "미국 최혜국(MFN) 약가 정책에 대응하는 일본의 조치가 기업에 해외 국가의 기밀 순가격(net price) 제출을 요구해, 3대 제약업계 단체가 우려를 제기.",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "미국 MFN 정책이 일본 약가 제도로 파급되는 흐름. 글로벌 제약사의 국가별 가격 전략·출시 순서에 변수.",
+      "signals": {}
+    },
+    {
+      "category": "policy",
+      "title": "메디케어 약가 인하 1월 1일 확대…파트D 본인부담 상한 2,400달러로 상향",
+      "url": "https://dallasexpress.com/health/medicares-drug-price-cuts-expand-january-1-as-part-d-spending-cap-rises",
+      "source": "The Dallas Express",
+      "time": "12/26 01:00",
+      "region": "US",
+      "summary": "IRA 2차 협상가격이 2027년 1월 1일 15개 약물군에 적용: 오젬픽·리벨서스·위고비, 트렐리지, 엑스탄디, 포말리스트, 입랜스, 칼퀀스, 오스테도, 시팍산, 브레일라, 오테즐라 등. 파트D 본인부담 상한은 2,100달러→2,400달러.",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "노보 노디스크",
+          "market": "US",
+          "code": "NVO",
+          "effect": "negative"
+        },
+        {
+          "name": "화이자",
+          "market": "US",
+          "code": "PFE",
+          "effect": "negative"
+        },
+        {
+          "name": "브리스톨마이어스스퀴브",
+          "market": "US",
+          "code": "BMY",
+          "effect": "negative"
+        },
+        {
+          "name": "아스트라제네카",
+          "market": "US",
+          "code": "AZN",
+          "effect": "negative"
+        },
+        {
+          "name": "암젠",
+          "market": "US",
+          "code": "AMGN",
+          "effect": "negative"
+        }
+      ],
+      "insight": "세마글루타이드 등 대형 품목의 메디케어 가격 인하가 1분기 실적부터 반영. 2027 가이던스에서 영향 규모 언급 여부 주목.",
+      "signals": {
+        "event": "IRA 2차 협상가격 시행",
+        "next_catalyst": "2027-01-01 시행, 1월 말~ 4Q 실적·2027 가이던스"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "일본, 5년간 신약개발에 1.1조엔 이상 투입",
+      "url": "https://pj.jiho.jp/article/257374",
+      "source": "PHARMA JAPAN",
+      "time": "12/25 15:19",
+      "region": "GLOBAL",
+      "summary": "일본 정부가 성장전략의 일환으로 2027회계연도부터 5년간 신약개발에 최소 1.1조엔, 첫해 3,499억엔 투입 계획.",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "약가 인하 압력과 별개로 일본 정부의 신약개발 지원이 확대되며 일본 바이오·CRO 생태계에 정책 지원.",
+      "signals": {}
+    }
+  ]
+}
