@@ -408,5 +408,229 @@
       "insight": "약가 인하 압력과 별개로 일본 정부의 신약개발 지원이 확대되며 일본 바이오·CRO 생태계에 정책 지원.",
       "signals": {}
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-26T06:49+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "388870",
+        "name": "파로스아이바이오",
+        "date": "2026-12-24",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000285",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "388870",
+        "name": "파로스아이바이오",
+        "date": "2026-12-24",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000238",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "388870",
+        "name": "파로스아이바이오",
+        "date": "2026-12-24",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000205",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "185490",
+        "name": "아이진",
+        "date": "2026-12-23",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000499",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "185490",
+        "name": "아이진",
+        "date": "2026-12-23",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000479",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "NVO",
+        "name": "노보 노디스크",
+        "date": "2026-12-23",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008244/f6k_122326.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:243070": {
+        "symbol": "243070.KQ",
+        "close": 16650.0,
+        "change_pct": 0.12,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:084110": {
+        "symbol": "084110.KQ",
+        "close": 22200.0,
+        "change_pct": 0.91,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 85200.0,
+        "change_pct": -2.96,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 212000.0,
+        "change_pct": -1.85,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:001060": {
+        "symbol": "001060.KS",
+        "close": 25550.0,
+        "change_pct": -0.2,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:128940": {
+        "symbol": "128940.KS",
+        "close": 443500.0,
+        "change_pct": -1.0,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:170900": {
+        "symbol": "170900.KS",
+        "close": 36500.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:298380": {
+        "symbol": "298380.KS",
+        "close": 50200.0,
+        "change_pct": -3.28,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:388870": {
+        "symbol": "388870.KS",
+        "close": 8020.0,
+        "change_pct": -1.47,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:314130": {
+        "symbol": "314130.KS",
+        "close": 2910.0,
+        "change_pct": -1.85,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1349.81,
+        "change_pct": 1.55,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "KR:002390": {
+        "symbol": "002390.KS",
+        "close": 7860.0,
+        "change_pct": -0.76,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:006280": {
+        "symbol": "006280.KS",
+        "close": 122800.0,
+        "change_pct": -0.89,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:372320": {
+        "symbol": "372320.KS",
+        "close": 24250.0,
+        "change_pct": -3.19,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:174900": {
+        "symbol": "174900.KS",
+        "close": 24000.0,
+        "change_pct": -2.24,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:185490": {
+        "symbol": "185490.KQ",
+        "close": 1754.0,
+        "change_pct": -1.35,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:028300": {
+        "symbol": "028300.KQ",
+        "close": 28250.0,
+        "change_pct": -1.05,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:NVS": {
+        "symbol": "NVS",
+        "close": 152.55,
+        "change_pct": 0.85,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:AMGN": {
+        "symbol": "AMGN",
+        "close": 476.44,
+        "change_pct": 0.54,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 39.61,
+        "change_pct": 0.84,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:PFE": {
+        "symbol": "PFE",
+        "close": 26.71,
+        "change_pct": 0.98,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:BMY": {
+        "symbol": "BMY",
+        "close": 56.53,
+        "change_pct": 0.77,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:AZN": {
+        "symbol": "AZN",
+        "close": 178.47,
+        "change_pct": 1.02,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/24",
+    "notes": []
+  }
 }
