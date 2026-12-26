@@ -254,5 +254,118 @@
       "tickers": [],
       "insight": "제네릭 비중이 큰 중소·중견 제약사의 2027년 마진 압박 요인. 4월 약가 인하 적용 전후 실적 가이던스 확인 필요."
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-27T06:46+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000250",
+        "name": "삼천당제약",
+        "date": "2026-12-24",
+        "title": "주요사항보고서(신주인수권부사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000250",
+        "name": "삼천당제약",
+        "date": "2026-12-24",
+        "title": "주요사항보고서(신주인수권부사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000523",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000250",
+        "name": "삼천당제약",
+        "date": "2026-12-24",
+        "title": "주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000520",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:000250": {
+        "symbol": "000250.KQ",
+        "close": 186700.0,
+        "change_pct": -0.95,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1426000.0,
+        "change_pct": -0.97,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:068760": {
+        "symbol": "068760.KQ",
+        "close": 40950.0,
+        "change_pct": -2.15,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:326030": {
+        "symbol": "326030.KS",
+        "close": 85200.0,
+        "change_pct": -2.96,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 212000.0,
+        "change_pct": -1.85,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:069620": {
+        "symbol": "069620.KS",
+        "close": 98800.0,
+        "change_pct": -1.59,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:001060": {
+        "symbol": "001060.KS",
+        "close": 25550.0,
+        "change_pct": -0.2,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:185750": {
+        "symbol": "185750.KS",
+        "close": 64000.0,
+        "change_pct": -0.16,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:AZN": {
+        "symbol": "AZN",
+        "close": 178.47,
+        "change_pct": 1.02,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "KR:028300": {
+        "symbol": "028300.KQ",
+        "close": 28250.0,
+        "change_pct": -1.05,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:102940": {
+        "symbol": "102940.KQ",
+        "close": 11800.0,
+        "change_pct": -1.26,
+        "currency": "KRW",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/24",
+    "notes": []
+  }
 }
