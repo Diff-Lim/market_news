@@ -319,5 +319,69 @@
         "demand_driver": "AI 보안·자동화 대응(연방)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-27T07:05+09:00",
+    "filings": [],
+    "quotes": {
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 158500.0,
+        "change_pct": 1.08,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 30900.0,
+        "change_pct": 0.65,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "GLOBAL:RCI-B.TO": {
+        "symbol": "RCI-B.TO",
+        "close": 55.48,
+        "change_pct": 1.09,
+        "currency": "CAD",
+        "date": "12/24"
+      },
+      "GLOBAL:NEXI.MI": {
+        "symbol": "NEXI.MI",
+        "close": 4.47,
+        "change_pct": -0.76,
+        "currency": "EUR",
+        "date": "12/23"
+      },
+      "GLOBAL:6952.T": {
+        "symbol": "6952.T",
+        "close": 2163.5,
+        "change_pct": -1.95,
+        "currency": "JPY",
+        "date": "12/25"
+      },
+      "GLOBAL:ELUX-B.ST": {
+        "symbol": "ELUX-B.ST",
+        "close": 27.89,
+        "change_pct": 0.5,
+        "currency": "SEK",
+        "date": "12/23"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 259.64,
+        "change_pct": 1.0,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 500.95,
+        "change_pct": 0.88,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/25",
+    "notes": []
+  }
 }
