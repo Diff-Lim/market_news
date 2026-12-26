@@ -1,0 +1,258 @@
+{
+  "published_at": "2026-12-27T06:46",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "메디팜헬스",
+    "뉴스웍스",
+    "이코노믹리뷰",
+    "히트뉴스",
+    "메디팜스투데이"
+  ],
+  "briefing": [
+    "성탄 연휴·주말로 국내외 신규 뉴스 적음(해외 전문지는 24시간 내 새 기사 없음)",
+    "주간 공시: 삼천당제약 CB·BW 400억, 삼성바이오로직스 기존 CMO 계약 4,289억으로 증액",
+    "K-바이오 기술도입 확대 → 대웅제약 유동비율 88.4%로 재무 부담 부각",
+    "AZ 알도스테론 합성효소 억제제 '박스펜디' 식약처 허가 → 국내 상장사 직접 영향은 제한",
+    "다음 주 1/1 메디케어 2차 협상약가 시행, 1/11 JPM 개막 → 연초 이벤트 대기"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "requests": [],
+  "filings": [],
+  "events": [
+    {
+      "date": "2026-12-30",
+      "event": "코젠트(COGT) 베주클라스티닙 비진행성 전신비만세포증 PDUFA(REMS 요구로 연장 예상)",
+      "tickers": [
+        {
+          "name": "Cogent Biosciences",
+          "market": "US",
+          "code": "COGT"
+        }
+      ],
+      "source_url": "https://www.hcplive.com/view/bezuclastinib-pdufa-date-extended-fda-requires-rems-nonadvsm"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "메디케어 2차 협상약가 15개 약물 시행(오젬픽·위고비 71% 등 할인)",
+      "tickers": [
+        {
+          "name": "노보 노디스크",
+          "market": "US",
+          "code": "NVO"
+        }
+      ],
+      "source_url": "https://www.cms.gov/files/document/infographic-negotiated-prices-ipay-2027.pdf"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "국내 약국 조제료 3.7% 인상(약가 인하는 4월 적용)",
+      "tickers": [],
+      "source_url": "https://www.sidae.com/article/2026122210390350829"
+    },
+    {
+      "date": "2027-01-10",
+      "event": "로슈 엔스프링(사트랄리주맙) MOGAD 적응증 sBLA PDUFA(우선심사)",
+      "tickers": [
+        {
+          "name": "로슈",
+          "market": "GLOBAL",
+          "code": "ROG.SW"
+        }
+      ],
+      "source_url": "https://www.pharmanow.live/latest-news/roche-fda-priority-review-enspryng-sbla-mogad-january-2027"
+    },
+    {
+      "date": "2027-01-11",
+      "event": "제45회 JP모건 헬스케어 컨퍼런스(~1/14). 삼성바이오로직스·셀트리온 1/12 메인, 한미약품·SK바이오팜 1/14 APAC 발표",
+      "tickers": [
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940"
+        },
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270"
+        },
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940"
+        },
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030"
+        }
+      ],
+      "source_url": "https://dailymedi.com/news/news_view.php?wr_id=943784"
+    }
+  ],
+  "articles": [
+    {
+      "category": "capital",
+      "title": "[제약·바이오 주간 공시 분석] 연말 자금조달·배당·지배구조 변화…중견 제약사 경영 움직임도 주목",
+      "url": "https://www.medipharmhealth.co.kr/news/article.html?no=122627",
+      "summary": "12/21~26 제약·바이오 31개사 58건 공시. 삼천당제약 CB 100억·BW 300억 발행 결정, 삼성바이오로직스 기존 CMO 계약 4,007억→4,289억 변경, 국제약품 안산 점안제 라인 12/23~2/9 중단(전년 매출 15.22%), 온코닉스·에임드바이오 실적 전망 하향.",
+      "source": "메디팜헬스",
+      "time": "12/26 13:24",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼천당제약",
+          "market": "KR",
+          "code": "000250",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "positive"
+        },
+        {
+          "name": "셀트리온제약",
+          "market": "KR",
+          "code": "068760",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "연말 메자닌 발행은 희석 부담, 삼성바이오로직스 증액은 신규 수주가 아닌 기존 계약 변경이라 영향은 제한적. 생산 중단·전망 하향 종목은 단기 실적 점검 필요.",
+      "signals": {
+        "deal": "삼성바이오로직스 CMO 계약 +282억(기존 계약 변경)"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "K-바이오 '신약 후보물질' 경쟁에 곳간 열었다…기술도입 '재무 체력' 관건",
+      "url": "https://newsworks.co.kr/news/articleView.html?idxno=908091",
+      "summary": "올해 SK바이오팜(바이오헤이븐 오파칼림, 최대 7.95억달러·선급금 4억달러), 셀트리온, JW중외제약(보판글루타이드, 선급금 500만달러), 대웅제약(ONV-008, 총 6,625억·선급금 65억) 등 기술도입 확대. 3분기 현금성자산 SK바이오팜 4,701억, 셀트리온 1조2,071억, 대웅 유동비율 88.4%.",
+      "source": "뉴스웍스",
+      "time": "12/26 15:50",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK바이오팜",
+          "market": "KR",
+          "code": "326030",
+          "effect": "mixed"
+        },
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "neutral"
+        },
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "negative"
+        },
+        {
+          "name": "JW중외제약",
+          "market": "KR",
+          "code": "001060",
+          "effect": "neutral"
+        },
+        {
+          "name": "종근당",
+          "market": "KR",
+          "code": "185750",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "기술도입은 파이프라인 확충이지만 선급금·마일스톤이 현금 유출로 이어짐. 유동비율 100% 미만인 대웅제약은 추가 도입 시 재무 부담 점검 대상.",
+      "signals": {
+        "deal": "SK바이오팜 선급금 4억달러/총 7.95억달러, 대웅 선급금 65억/총 6,625억"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "혈압 안 잡히던 환자에 새 선택지… '박스펜디' 통할까",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82036",
+      "summary": "식약처가 아스트라제네카의 알도스테론 합성효소 억제제 '박스펜디(박스드로스타트)'를 2제 이상 병용에도 조절 안 되는 성인 고혈압에 허가. 3상 BaxHTN(794명)에서 12주 수축기혈압이 위약 대비 9.8mmHg(2mg) 추가 감소. 국내 출시는 내년 상반기 비급여, 급여는 2028년 하반기 목표.",
+      "source": "히트뉴스",
+      "time": "12/27 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "아스트라제네카",
+          "market": "US",
+          "code": "AZN",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AZ의 심혈관 신규 계열 상업화 확대 신호. 국내는 비급여 출시라 초기 매출 기여는 제한적이며 국내 상장사 직접 영향은 없음.",
+      "signals": {
+        "stage": "시판(국내 허가)",
+        "indication": "저항성 고혈압 / 알도스테론 합성효소 억제제",
+        "event": "식약처 허가",
+        "next_catalyst": "2027년 상반기 국내 출시, 2028년 하반기 급여 목표"
+      }
+    },
+    {
+      "category": "others",
+      "title": "[바이오 브리프] 대웅제약·동화약품·HLB·코오롱생명과학",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=762294",
+      "summary": "대웅제약 나보타 피내주사 연구가 국제 피부과 학술지에 게재, HLB 자회사 엘레바의 리라푸그라티닙 미국 출시 소식, 코오롱생명과학의 P&G 미국 공급과 충주공장 FDA 실사 무결점 통과(3분기 매출 580억, +17.2%) 등을 정리.",
+      "source": "이코노믹리뷰",
+      "time": "12/26 22:59",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "neutral"
+        },
+        {
+          "name": "HLB",
+          "market": "KR",
+          "code": "028300",
+          "effect": "positive"
+        },
+        {
+          "name": "코오롱생명과학",
+          "market": "KR",
+          "code": "102940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "대부분 지난주 보도된 내용의 재정리로 신규 정보는 적음. 코오롱생명과학은 FDA 실사 통과로 미국향 원료 공급 확대 여부가 관전 포인트.",
+      "signals": {
+        "event": "FDA PAI 무결점 통과(코오롱생명과학)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "노연홍 회장 \"약가 개편 영향 우려…혁신 전념할 환경 조성에 최선\"",
+      "url": "https://www.pharmstoday.com/news/articleView.html?idxno=541443",
+      "summary": "한국제약바이오협회 노연홍 회장 신년사. 8월 약가 개편으로 제네릭 산정 비율이 53.55%에서 45%로 낮아져 약 16% 가격 인하 효과가 생겼다며 업계 투자 위축을 우려.",
+      "source": "메디팜스투데이",
+      "time": "12/26 08:55",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "제네릭 비중이 큰 중소·중견 제약사의 2027년 마진 압박 요인. 4월 약가 인하 적용 전후 실적 가이던스 확인 필요."
+    }
+  ]
+}
