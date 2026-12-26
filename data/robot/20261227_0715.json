@@ -1,0 +1,136 @@
+{
+  "published_at": "2026-12-27T07:15",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": ["한국경제", "이데일리", "더스쿠프", "디지털투데이", "아이뉴스24"],
+  "briefing": [
+    "주말·연휴로 신규 수주·공시 없음 → CES 2027(1/6~9) 기대감이 로봇주 수급의 핵심 변수",
+    "CES 로보틱스 혁신상 응모 74%↑, 삼성·LG·현대차 휴머노이드 공개 예고 → 대형주 로봇 테마 지속",
+    "현대차 주간 +23%로 로봇 모멘텀 주도 → 실제 양산·수주 확인 전까지 변동성 유의",
+    "샤오펑 '아이언' 1월 양산 착수·中 드리미 자금난 → 중국 로봇 업계 옥석 가리기 진행",
+    "12/29 中 보행로봇 수출허가제 시행 → 화낙·야스카와 등 비중국 공급망 반사 기대 여부 주목"
+  ],
+  "market_snapshot": [
+    {"label": "KOSPI 주간 종가(12/24)", "value": "5,246.43", "source": "더스쿠프", "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312773"},
+    {"label": "KOSDAQ 주간 종가(12/24)", "value": "737.23", "source": "더스쿠프", "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312773"},
+    {"label": "현대차 주간 종가(12/24)", "value": "326,500원", "source": "더스쿠프", "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312773"}
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {"date": "2026-12-29", "event": "중국 보행로봇·구동관절 수출허가제 시행(상무부 공고 63호)", "tickers": [{"name": "화낙", "market": "GLOBAL", "code": "6954.T"}, {"name": "야스카와전기", "market": "GLOBAL", "code": "6506.T"}], "source_url": "https://aktiencheck.de/en/artikel/china-exportkontrollen-fuer-roboter-countdown-bis-29-dezember-trifft-es-auch-die"},
+    {"date": "2026-12-30", "event": "중국 이동로봇 업체 유이봇(Youibot) 홍콩 상장 예정(공모가 HK$16.20)", "tickers": [], "source_url": "https://technode.global/2026/12/22/youibot-seeks-72-million-hong-kong-ipo/"},
+    {"date": "2027-01-06", "event": "CES 2027 개막(~1/9) — 삼성·LG·현대차(아틀라스) 로봇 공개, 애질리티 디지트5 첫 공개", "tickers": [{"name": "삼성전자", "market": "KR", "code": "005930"}, {"name": "LG전자", "market": "KR", "code": "066570"}, {"name": "현대차", "market": "KR", "code": "005380"}], "source_url": "https://www.bisinfotech.com/agility-robotics-to-bring-next-generation-humanoid-robot-capabilities-at-ces-2027/"}
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "'일하는 AI' 뜬다…CES에 주목하는 증권가",
+      "url": "https://en.edaily.co.kr/news/eda202612265022/",
+      "summary": "SK증권에 따르면 CES 2027 혁신상 응모가 로보틱스·엔터프라이즈 테크 부문에서 74% 늘어 AI(15%)를 크게 웃돌았고 로보틱스 수상은 21건. 삼성은 제조·물류용 휴머노이드 공개와 2030년 AI 자율공장 목표, LG는 이족보행 휴머노이드, 현대차는 아틀라스·로보택시 티저를 예고.",
+      "source": "이데일리",
+      "time": "12/26 10:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
+        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "positive"},
+        {"name": "현대차", "market": "KR", "code": "005380", "effect": "positive"}
+      ],
+      "insight": "CES 전후는 시연 중심 이벤트라 단기 테마 수급 성격이 강함. 실제 양산·고객 발표가 동반되는지 구분해 볼 필요.",
+      "signals": {"segment": "휴머노이드 · 산업/물류", "customer": "삼성 2030 AI 자율공장 목표"}
+    },
+    {
+      "category": "market",
+      "title": "삼전닉스 주춤하자 현대차 펄펄…자동차 아닌 로봇이 띄운 주가 [주간 증시해설서]",
+      "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312773",
+      "summary": "현대차는 12/21 15.23% 급등한 31만4000원, 주말 전(12/24) 32만6500원으로 12/17 대비 약 23.2% 상승. CES 2027 아틀라스·물류 계획 기대가 배경. 주간 외국인 약 2조3000억원 순매도, 기관 약 3조7200억원 순매수. KOSPI 5246.43, KOSDAQ 737.23 마감.",
+      "source": "더스쿠프",
+      "time": "12/26 10:05",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {"name": "현대차", "market": "KR", "code": "005380", "effect": "positive"},
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "neutral"}
+      ],
+      "insight": "완성차 대형주가 로봇 기대만으로 주간 20%대 오른 만큼 CES 이후 '뉴스에 판다' 되돌림 위험도 함께 커진 구간.",
+      "signals": {"segment": "휴머노이드 · 물류", "component": "보스턴다이내믹스 아틀라스"}
+    },
+    {
+      "category": "market",
+      "title": "'연말 코스닥 강세' 공식⋯산타랠리 주도주 '로봇·소부장'",
+      "url": "https://www.inews24.com/view/9991902",
+      "summary": "코스닥은 12/14~24 4.14% 상승. 최근 20년 산타랠리 구간(12월 마지막 5거래일+1월 첫 2거래일)에서 코스닥이 17번 코스피를 앞섰고 평균 +2.50%(코스피 +0.39%). CES 앞둔 로봇이 주도 테마로 꼽혔고, 유진투자증권은 레인보우로보틱스 RB-Y1의 FCC 조건부 승인을 언급.",
+      "source": "아이뉴스24",
+      "time": "12/27 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+      ],
+      "insight": "계절성+CES 이벤트가 겹쳐 코스닥 로봇 중소형주 수급이 몰리기 쉬운 주간. RB-Y1 FCC 최종 인증이 미국 판로의 실질 확인 포인트.",
+      "signals": {"segment": "휴머노이드 · 서비스", "customer": "RB-Y1 미국 FCC 조건부 승인"}
+    },
+    {
+      "category": "humanoid",
+      "title": "전기차 넘어 로봇으로…샤오펑, 로봇 R&D 인력 2027년 1000명 넘긴다",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725501",
+      "summary": "샤오펑은 2027년 로봇 R&D 인력을 1000명 이상으로 늘리고 휴머노이드 '아이언' 하드웨어 양산을 2027년 1월 시작할 계획. 1분기 매장 시범, 2분기 기업용, 하반기 글로벌 출시 로드맵. 로봇 자회사는 약 9억달러를 기업가치 약 63억달러에 조달했고 생산라인 자동화율은 80% 이상.",
+      "source": "디지털투데이",
+      "time": "12/26 15:03",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "샤오펑", "market": "US", "code": "XPEV", "effect": "positive"},
+        {"name": "테슬라", "market": "US", "code": "TSLA", "effect": "negative"}
+      ],
+      "insight": "중국 완성차의 휴머노이드 양산 일정이 구체화되며 옵티머스·국내 업체와의 원가·출시 속도 경쟁 압력 확대. 1월 실제 양산 착수 여부가 확인 지점.",
+      "signals": {"segment": "휴머노이드", "mass_production": "아이언 2027년 1월 양산, 하반기 글로벌 출시"}
+    },
+    {
+      "category": "risk",
+      "title": "세계 2위 中로봇청소기의 추락…머스크 따라 하다 자금난",
+      "url": "https://www.hankyung.com/article/202612262829i",
+      "summary": "1~9월 로봇청소기 출하 세계 2위(점유율 19.4%, IDC) 드리미가 전기차·위성 등 무리한 확장 끝에 자금난에 빠져 2027년 1분기 홍콩 IPO를 보류. 3분기 출하는 전분기 대비 약 42% 감소. 징둥(JD닷컴)이 20억~30억위안을 투자할 것으로 알려짐.",
+      "source": "한국경제",
+      "time": "12/26 08:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "JD닷컴", "market": "US", "code": "JD", "effect": "mixed"}
+      ],
+      "insight": "중국 소비자 로봇 업계의 과잉 확장·정부 자금 의존 리스크가 드러난 사례. 경쟁사 약화는 서비스 로봇 경쟁 완화 요인이나 중국 로봇 IPO 밸류에이션엔 부담.",
+      "signals": {"segment": "서비스(로봇청소기)", "mass_production": "3분기 출하 전분기 대비 약 42% 감소"}
+    },
+    {
+      "category": "policy",
+      "title": "추경호, 산업장관에 '2조원 피지컬 AI 거점' 지원 요청",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01439926645682456",
+      "summary": "12/23 회동에서 대구시장이 산업부 장관에게 2조원 규모 피지컬 AI 거점과 휴머노이드 생산기지 지원을 요청. 7자 투자 MOU에 HD현대로보틱스(비상장), SL, 평화홀딩스, 에이로봇, 도구로보틱스가, 인력 MOU에 삼익THK·평화발레오가 참여.",
+      "source": "이데일리",
+      "time": "12/26 17:54",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "에스엘", "market": "KR", "code": "005850", "effect": "positive"},
+        {"name": "삼익THK", "market": "KR", "code": "004380", "effect": "positive"}
+      ],
+      "insight": "지자체 지원 '요청' 단계로 예산 확정 전이라 실적 영향은 먼 이야기. 대구 부품사들의 로봇 사업 확장 테마 재료 정도로 해석.",
+      "signals": {"segment": "부품 · 휴머노이드", "customer": "대구 7자 투자 MOU"}
+    }
+  ]
+}
