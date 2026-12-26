@@ -1,0 +1,471 @@
+{
+  "published_at": "2026-12-27T06:56",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "Asharq Al-Awsat",
+    "Energies Media",
+    "Express Tribune(Anadolu)",
+    "Motley Fool",
+    "The National",
+    "The Next Web",
+    "Xinhua",
+    "데일리한국",
+    "미디어펜",
+    "아이뉴스24",
+    "톱스타뉴스",
+    "한국전력신문"
+  ],
+  "briefing": [
+    "이란, 호르무즈 유조선 5척 기뢰 피격 주장 → 28일 재개장 유가 상방, XOM·CVX 우호",
+    "이란 \"미국과 진지한 협상 없다\", 이라크 해역 유조선 피해 7억달러 → 중동 프리미엄 지속",
+    "중국 2027년 태양광·배터리 생산능력 통제 예고 → K배터리·FSLR에 우호(구체안 미정)",
+    "전력기기 3사 수주잔고 44조, 한전 변압기 입찰 잇단 유찰 → 효성·HD현대일렉 판매자 우위",
+    "석유 최고가격제 해 넘겨 → S-Oil·SK이노 손실보전 구조 지속, 해제는 경유가 관건"
+  ],
+  "market_snapshot": [
+    {
+      "label": "브렌트유(2월물, 12/24 종가)",
+      "value": "$90.80 (+0.17%)",
+      "source": "Eastern Herald",
+      "url": "https://easternherald.com/market/oil-prices-today-brent-91-christmas-iran-hormuz/"
+    },
+    {
+      "label": "WTI(2월물, 12/24 종가)",
+      "value": "$80.93 (-0.44%)",
+      "source": "Eastern Herald",
+      "url": "https://easternherald.com/market/oil-prices-today-brent-91-christmas-iran-hormuz/"
+    },
+    {
+      "label": "휘발유 전국 평균(12월 넷째주)",
+      "value": "1,810.8원/L (-22.7원)",
+      "source": "톱스타뉴스(오피넷)",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309696"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-28",
+      "event": "허상국 한전KPS 신임 사장 취임",
+      "tickers": [
+        "051600"
+      ],
+      "source_url": "https://kpenews.com/View.aspx?No=4374848"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "미국 EIA 주간 석유재고 발표(10:30 ET)",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "중국 배터리 수출 부가세 환급(현 6%) 종료",
+      "tickers": [
+        "300750.SZ",
+        "373220",
+        "006400"
+      ],
+      "source_url": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "미국 섹션232 배터리 수입 조사 의견 접수 마감",
+      "tickers": [
+        "373220",
+        "006400",
+        "096770"
+      ],
+      "source_url": "https://kr.investing.com/news/stock-market-news/article-2219003"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "oilgas",
+      "title": "이란 \"호르무즈 해협서 유조선 5척, 기뢰 접촉 후 화염\"",
+      "url": "https://english.news.cn/20261226/11a01865df3f403b90aa827825c5e127/c.html",
+      "summary": "이란 해군은 '위반' 유조선 5척이 기뢰에 걸렸다고 주장. 혁명수비대 해군이 해협 서쪽 2척, 정규군 해군이 동쪽 3척(금요일 밤 2척·토요일 새벽 1척)을 주장. 이란은 2/28부터 해협 통행을 제한 중. 이란 측 주장만 있고 독립적 확인은 없음.",
+      "source": "Xinhua",
+      "time": "12/26 21:39",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엑슨모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "셰브론",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "사실이면 크리스마스 휴장 뒤 28일 재개장 유가에 상방 압력. 미 석유 메이저엔 우호, 원가 부담을 지는 국내 정유는 가격 상승과 최고가격제 사이에서 엇갈림.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트·WTI 상방 리스크(미확인 주장)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "이라크, 7억달러 피해 낸 유조선 드론 공격 관련 친이란 정치인 테헤란 파견",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
+      "summary": "이라크 정부 대변인은 유조선 드론 공격 피해를 7억달러 이상으로 집계. 이라크 걸프 해역에서 드론 최소 13기가 선박 7척을 타격(바스라 남쪽 3척 포함). 바드르 조직 하디 알아미리가 이끄는 대표단이 토요일 테헤란에 도착해 협의.",
+      "source": "The National",
+      "time": "12/26 17:31",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엑슨모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "셰브론",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "호르무즈뿐 아니라 이라크 수출 해역까지 공격이 번져 걸프산 원유 운송 리스크 프리미엄이 이어질 가능성.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "중동 운송 리스크 프리미엄"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "이란 \"전쟁 종식 위한 미국과의 진지한 협상 없다\"",
+      "url": "https://english.aawsat.com/world/5357074-iran-says-no-serious-talks-us-end-war",
+      "summary": "아락치 외무장관은 TASS에 미국과 진지한 협상은 없으며 미국이 제재·경제압박으로 돌아갔다고 밝힘. 2/28 개전, 6/18 이슬라마바드 MOU, 7/14 미국 해상봉쇄 재개. 이란은 협상 재개 조건 11개(배상·미군 철수·제재 해제 등)를 제시.",
+      "source": "Asharq Al-Awsat",
+      "time": "12/26 20:34",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "엑슨모빌",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "셰브론",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "휴전 협상 진전이 없다는 신호라 연초에도 유가 하방이 제한될 수 있음. 정유·항공 등 원가 민감주엔 부담 요인.",
+      "signals": {
+        "segment": "석유/가스",
+        "policy": "미국 대이란 제재·해상봉쇄 지속"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "중국, 2027년 태양광·배터리 생산능력 통제 예고…방법은 미제시",
+      "url": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027",
+      "summary": "중국 공업정보화부가 2027년 10대 과제 중 하나로 태양광·리튬배터리 생산능력 통제를 명시. 목표·쿼터·기한은 없음. 중국은 세계 태양광 약 85%, 리튬이온 약 80% 생산능력 보유. 배터리 수출 부가세 환급(현 6%)은 2027/1/1 종료.",
+      "source": "The Next Web",
+      "time": "12/27 03:32",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "CATL",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "mixed"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "positive"
+        },
+        {
+          "name": "퍼스트솔라",
+          "market": "US",
+          "code": "FSLR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 과잉공급 완화와 수출 환급 종료가 겹치면 K배터리·비중국 태양광의 가격 경쟁 부담이 줄 수 있음. 다만 구체안이 없어 실행 여부 확인이 필요.",
+      "signals": {
+        "segment": "2차전지/ESS · 태양광",
+        "policy": "중국 생산능력 통제, 배터리 수출 환급 1/1 종료"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "정부는 '내년 착공', 공장은 '만석'⋯전력망 변압기 줄 선다",
+      "url": "https://m.inews24.com/v/9991914",
+      "summary": "전력기기 3사 9월말 수주잔고 합계 44.13조원(전년말 대비 +50.5%, 효성 25.42조·HD현대 11.67조·LS 7.04조). 한전 154kV 변압기 입찰 113건 중 68건 유찰, 12/3 재입찰도 32건 이상 유찰. 효성 공장 가동률 103%. 한전 2027년 송변전 투자 6.96조원 전망.",
+      "source": "아이뉴스24",
+      "time": "12/26 09:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "positive"
+        },
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "positive"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "positive"
+        },
+        {
+          "name": "일진전기",
+          "market": "KR",
+          "code": "103590",
+          "effect": "positive"
+        },
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "negative"
+        }
+      ],
+      "insight": "공급 부족으로 한전 입찰이 유찰될 만큼 판매자 우위가 이어져 전력기기 업체 단가·마진에 우호적. 한전은 설비 조달 지연·비용 상승 부담.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "order": "3사 수주잔고 44.13조원(+50.5%)"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "전기차에 울고 ESS에 웃었다…K배터리, 성장 전략 대전환",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438870",
+      "summary": "1~10월 K배터리 3사 글로벌 점유율 16%→12%, 비중국 시장 37.3%→25.5%. 북미 EV 배터리 사용량 -47.7%. 3분기 누적 설비투자 7.68조원(-45.6%). 3분기 영업이익 LG엔솔 7,560억원(절반 이상 AMPC), 삼성SDI 4,080억원, SK온 805억원 적자.",
+      "source": "데일리한국",
+      "time": "12/26 08:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "mixed"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "negative"
+        }
+      ],
+      "insight": "EV 부진을 ESS가 메우는 구조라 실적은 ESS 수주와 AMPC 의존도가 관건. SK온은 적자 지속으로 모회사 SK이노베이션 부담.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "commodity": "EV 수요 둔화, ESS로 전환"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "해 넘기는 석유 최고가격제…경유 가격에 달린 출구전략",
+      "url": "https://www.mediapen.com/news/view/1147139",
+      "summary": "14차 최고가격 동결(휘발유 1,724원·경유 1,713원·등유 1,320원/L). 브렌트유 12/23 기준 91달러. 국제 휘발유 97달러는 6월말보다 낮지만 경유 123달러·등유 121달러는 6월말(110·112달러)보다 높음. 정부는 단계적 해제 검토.",
+      "source": "미디어펜",
+      "time": "12/26 09:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "제도가 해를 넘기면서 정유사 판매가 통제와 손실보전 구조가 이어짐. 해제 시점은 경유 국제가 하락에 달려 있어 중동 리스크와 연동.",
+      "signals": {
+        "segment": "석유/가스",
+        "policy": "석유 최고가격제 14차 동결, 단계적 해제 검토"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "주유소 기름값 32주 연속 하락…휘발유 1810원, 최고가격제 정상화 변수",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309696",
+      "summary": "오피넷 12월 넷째주 휘발유 1,810.8원(-22.7원), 경유 1,803.0원(-21.2원), 휘발유 32주 연속 하락. 정유 5사 3분기 손실보전금 약 1조78억원. 두바이유는 3.4달러 오른 84.1달러로 추가 하락의 위험요인.",
+      "source": "톱스타뉴스",
+      "time": "12/26 10:02",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "소매가 하락이 최고가격제 정상화 여건을 만들지만, 두바이유 반등이 지속되면 손실보전 의존이 길어질 수 있음.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "두바이유 84.1달러(+3.4)"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "AI 수요 증가로 미국 데이터센터 전력·물 수요 급증",
+      "url": "https://tribune.com.pk/story/2647516/rising-ai-demand-drives-up-us-data-centres-electricity-water-needs",
+      "summary": "LBNL 집계 미국 데이터센터 전력소비는 2024년 192TWh(전체의 4.7%)에서 2030년 649TWh(11.8%, 범위 521~843TWh)로 전망. 골드만삭스는 2027년 용량이 28GW 늘어 92GW, 2028년 52GW 추가를 예상(버지니아·텍사스 중심).",
+      "source": "Express Tribune(Anadolu)",
+      "time": "12/26 23:30",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "2030년까지 전력소비 3배 이상 전망은 발전·전력기기·원전 수요 논리를 재확인. 새 숫자보다 기존 투자 근거의 업데이트 성격.",
+      "signals": {
+        "segment": "전력망/전력기기"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "와이오밍 데이터센터 전력 캠퍼스 2곳, 전력망 대신 자체 발전 추진",
+      "url": "https://energiesmedia.com/proposed-wyoming-power-campuses-generate-own",
+      "summary": "Bedrock Infrastructure Group이 와이오밍 캠벨카운티 약 2,610에이커에 Thunderbasin I·II 제안. 1단계로 AI 데이터센터용 2GW 현장 가스터빈 발전(계통 미연결). 와이오밍 현재 발전용량 약 10,200MW. 용도변경 심의는 2027/1/21.",
+      "source": "Energies Media",
+      "time": "12/27 03:40",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "계통 연결 지연을 피하려는 오프그리드 가스발전 확산 사례로 가스터빈·천연가스 수요에 우호적. 터빈 공급사는 미정.",
+      "signals": {
+        "segment": "석유/가스 · 전력",
+        "order": "2GW 가스터빈 자가발전(제안 단계)"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "에너지퓨얼스 주가, 이번 주 14.2% 급등한 이유",
+      "url": "https://www.fool.com/coverage/market-movers/2026/12/26/why-energy-fuels-stock-rocketed-14-2-higher-this-week/",
+      "summary": "UUUU는 12/24 6.75달러로 마감해 12/18 대비 14.2% 상승(52주 고점 27.90달러 대비 -75.8%). 호주 모나자이트 정광 구매 계약(12/21), 중국 핵심광물 수출 통제 검토 보도(12/23)가 배경. 화이트메사에서 12월부터 우라늄 100만 파운드 처리 계획.",
+      "source": "Motley Fool",
+      "time": "12/27 05:45",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에너지퓨얼스",
+          "market": "US",
+          "code": "UUUU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "우라늄·희토류 겸업주가 중국 광물 통제 이슈에 반응. 고점 대비 낙폭이 커 변동성 높은 테마성 반등에 가까움.",
+      "signals": {
+        "segment": "원전/SMR",
+        "commodity": "우라늄·희토류"
+      }
+    },
+    {
+      "category": "nuclear",
+      "title": "2년 인선 공백 끝..한전KPS 제16대 사장에 허상국 전 부사장 임명",
+      "url": "https://kpenews.com/View.aspx?No=4374848",
+      "summary": "2024년 12월 주총에서 의결된 허상국 전 부사장이 약 2년 만에 제16대 사장으로 임명. 임기 3년(2029/12/27까지). 2024년 6월 임기 만료 후 자리를 지키던 김홍연 사장은 퇴임. 28일 취임 예정.",
+      "source": "한국전력신문",
+      "time": "12/26 11:30",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한전KPS",
+          "market": "KR",
+          "code": "051600",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "장기 공백이 해소돼 해외 원전 정비 등 신사업 의사결정이 재개될 여지. 주가 영향은 제한적.",
+      "signals": {
+        "segment": "원전/SMR"
+      }
+    }
+  ]
+}
