@@ -632,5 +632,185 @@
         "monetization": "기업 도입 교육·배포 사업 확대"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-27T06:26+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-24",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.83,
+        "change_pct": 0.72,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:CRWV": {
+        "symbol": "CRWV",
+        "close": 57.05,
+        "change_pct": 2.35,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:NBIS": {
+        "symbol": "NBIS",
+        "close": 95.17,
+        "change_pct": -0.15,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:SMCI": {
+        "symbol": "SMCI",
+        "close": 27.68,
+        "change_pct": 1.02,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 398.38,
+        "change_pct": -0.32,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1178000.0,
+        "change_pct": 0.08,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 183700.0,
+        "change_pct": 1.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 760.19,
+        "change_pct": -1.41,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 274.21,
+        "change_pct": 0.35,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:META": {
+        "symbol": "META",
+        "close": 736.89,
+        "change_pct": 0.91,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:WMT": {
+        "symbol": "WMT",
+        "close": 124.71,
+        "change_pct": 1.1,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 158500.0,
+        "change_pct": 1.08,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 30900.0,
+        "change_pct": 0.65,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 292.91,
+        "change_pct": 1.21,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 466.63,
+        "change_pct": 1.4,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:BABA": {
+        "symbol": "BABA",
+        "close": 85.29,
+        "change_pct": 0.2,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "GLOBAL:0700.HK": {
+        "symbol": "0700.HK",
+        "close": 358.8,
+        "change_pct": -0.5,
+        "currency": "HKD",
+        "date": "12/24"
+      },
+      "US:BIDU": {
+        "symbol": "BIDU",
+        "close": 63.41,
+        "change_pct": 0.91,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/24",
+    "notes": []
+  }
 }
