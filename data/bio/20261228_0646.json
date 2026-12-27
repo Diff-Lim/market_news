@@ -1,0 +1,614 @@
+{
+  "published_at": "2026-12-28T06:46",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "24/7 Wall St.",
+    "FLCube",
+    "PRESS9",
+    "Yahoo Finance",
+    "데일리팜",
+    "메디파나뉴스",
+    "약사공론",
+    "한국데이터경제신문",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "美 상원, 바이오시밀러 상호교환성 자동부여 법안 통과 → 셀트리온 등 시밀러 개발 부담 완화",
+    "혁신형 제약 9개사 약가 재평가 면제 전망 → 종근당·삼진·대웅·휴온스 마진 방어",
+    "2027년 4월 제네릭 약가 재평가 시작 → 비인증 제네릭 중심 제약사 마진 압박",
+    "삼천당제약 400억 CB·BW(리픽싱 없음) → 희석 0.89%, SCD411 HD 임상 자금",
+    "JPM 헬스케어(1/11~14) 앞두고 비만·자가면역 촉매 대기 → 노보 글렘웨이 1월 출시"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2027-01-01",
+      "event": "미국 메디케어 협상 약가 15개 품목 적용 시작(파트D 본인부담 상한 2,400달러)",
+      "tickers": [
+        "NVO",
+        "MRK",
+        "PFE",
+        "BMY",
+        "AZN"
+      ],
+      "source_url": "https://qz.com/15-drugs-getting-medicare-price-cuts-2027"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "삼천당제약 CB 납입일(BW는 1/22)",
+      "tickers": [
+        "000250"
+      ],
+      "source_url": "https://dailypharm.com/user/news/346156"
+    },
+    {
+      "date": "2027-01-07",
+      "event": "동아ST DA-1726 1상 추가분석 미국 간학회 발표(1/7~9)",
+      "tickers": [
+        "170900"
+      ],
+      "source_url": "https://www.press9.kr/news/articleView.html?idxno=90971"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "머크 분기배당 0.88달러 지급",
+      "tickers": [
+        "MRK"
+      ],
+      "source_url": "https://247wallst.com/investing/2026/12/27/merck-just-raised-its-dividend-but-the-drug-behind-nearly-half-its-revenue-faces-a-2028-patent-cliff"
+    },
+    {
+      "date": "2027-01-11",
+      "event": "메타바이오메드 자사주 공개매수 종료",
+      "tickers": [
+        "059210"
+      ],
+      "source_url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82046"
+    },
+    {
+      "date": "2027-01-11",
+      "event": "제45회 JP모건 헬스케어 컨퍼런스(1/11~14, 샌프란시스코) — 삼성바이오로직스·셀트리온 메인트랙",
+      "tickers": [
+        "207940",
+        "068270",
+        "128940",
+        "326030"
+      ],
+      "source_url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/21/0010"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "000250",
+      "name": "삼천당제약",
+      "date": "2026-12-24",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000520"
+    },
+    {
+      "market": "KR",
+      "code": "000250",
+      "name": "삼천당제약",
+      "date": "2026-12-24",
+      "title": "주요사항보고서(신주인수권부사채권발행결정)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000523"
+    }
+  ],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "규제 빗장 푸는 美·유럽… K-바이오시밀러에 큰 장 열린다",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82049",
+      "summary": "미 상원이 20일 'Health Care Extenders and Improvement Act'를 통과(하원 358대 6)해 대통령 서명만 남음. 바이오시밀러 상호교환성 자동 부여, 비교 효능시험 일률 요구 폐지가 골자. FDA는 효능시험에 약 2,400만달러·1~3년 소요로 추정. 셀트리온은 2030년 18개, 삼성바이오에피스는 2030년 20개 이상 제품이 목표.",
+      "source": "히트뉴스",
+      "time": "12/28 06:08",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "효능시험 생략 시 개발비·기간이 줄어 후속 파이프라인 확장 속도가 빨라질 수 있음. 서명 여부와 FDA 세부 가이던스가 다음 확인 포인트.",
+      "signals": {
+        "event": "상원 통과, 대통령 서명 대기",
+        "indication": "바이오시밀러(상호교환성)",
+        "next_catalyst": "대통령 서명·FDA 가이던스"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "혁신형 신규 9개사, 약가인하 숨통…플래리스 최대 250억 방어",
+      "url": "https://dailypharm.com/user/news/346138",
+      "summary": "정부가 혁신형 제약기업 10곳을 신규 인증(47→57곳). 이 중 9개사 760품목이 약가 재평가 인하에서 면제될 전망. 국내 8곳은 대웅제약·삼성바이오에피스·삼진제약·일양약품·종근당·한국유나이티드제약·휴온스·JW중외제약. 760품목 중 602품목 처방액 약 1조2,610억원, 삼진제약 플래리스는 4년간 약 250억원 방어.",
+      "source": "데일리팜",
+      "time": "12/28 06:00",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "종근당",
+          "market": "KR",
+          "code": "185750",
+          "effect": "positive"
+        },
+        {
+          "name": "삼진제약",
+          "market": "KR",
+          "code": "005500",
+          "effect": "positive"
+        },
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "positive"
+        },
+        {
+          "name": "휴온스",
+          "market": "KR",
+          "code": "243070",
+          "effect": "positive"
+        },
+        {
+          "name": "JW중외제약",
+          "market": "KR",
+          "code": "001060",
+          "effect": "positive"
+        }
+      ],
+      "insight": "2027년 4월 시작되는 제네릭 약가 재평가에서 인하를 피하면 인증사와 비인증 중견사 간 마진 격차가 벌어질 수 있음.",
+      "signals": {
+        "event": "혁신형 제약기업 신규 인증(인증기간 ~2029-12-23)",
+        "next_catalyst": "2027-04-01 기등재 약가 1차 재평가"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "월가도 참여한 삼천당제약 400억 조달…세 가지가 없다",
+      "url": "https://dailypharm.com/user/news/346156",
+      "summary": "삼천당제약이 CB 100억원·BW 300억원으로 400억원을 조달. 리픽싱·풋옵션·콜옵션이 없고 표면 0%, 만기 1%. 전환·행사가 191,265원(24일 종가 대비 +2.4%), 전량 전환 시 기존 주식의 0.89%. 제인스트리트가 CB 100억원 인수. 자금은 고용량 아일리아 시밀러 SCD411 HD 글로벌 임상에 전액 사용.",
+      "source": "데일리팜",
+      "time": "12/28 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼천당제약",
+          "market": "KR",
+          "code": "000250",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "리픽싱 없는 시가 수준 발행이라 희석(0.89%)은 작지만, 자금이 SCD411 HD 글로벌 임상에 집중돼 임상 진행이 핵심 변수.",
+      "signals": {
+        "stage": "글로벌 임상 준비",
+        "indication": "고용량 아일리아 바이오시밀러(SCD411 HD)",
+        "deal": "CB 100억 + BW 300억",
+        "next_catalyst": "CB 납입 1/5, BW 납입 1/22"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "HK이노엔 中 비만약 계약 보니…자체 신약과 충돌 우려",
+      "url": "https://dailypharm.com/user/news/346157",
+      "summary": "중국 신윈드(Sinwind)의 홍콩 상장 서류에 경업금지 조항이 확인됨. 에크노글루타이드(XW003)의 국내 첫 상업 판매 전까지 HK이노엔은 경쟁 제품을 임상 개발할 수 없음. 계약(2024-04-30)은 마일스톤 최대 5,600만달러, 로열티 10% 내외, 선급금 비공개. 국내 3상은 313명·40주, 2027년 허가 신청·2028년 출시 목표. 회사는 충돌하지 않도록 협의 중.",
+      "source": "데일리팜",
+      "time": "12/28 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "HK이노엔",
+          "market": "KR",
+          "code": "195940",
+          "effect": "negative"
+        }
+      ],
+      "insight": "자체 경구 GLP-1 개발 일정이 계약 조항에 묶일 수 있어 비만 파이프라인 가치 평가에 불확실성이 생김.",
+      "signals": {
+        "stage": "국내 3상",
+        "indication": "비만 GLP-1(에크노글루타이드), 자체 경구 GLP-1",
+        "deal": "마일스톤 최대 5,600만달러, 선급금 비공개",
+        "next_catalyst": "2027년 허가 신청"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "타이가실 30%·오페브 17% 인하...퇴방약 14품목 인상",
+      "url": "https://dailypharm.com/user/news/346152",
+      "summary": "1월 약가 조정으로 약 7품목 인하, 16품목 인상. 화이자 타이가실은 제네릭 등재로 30% 인하, 오페브 100mg은 적응증 확대로 16.7% 인하. 한미 빌다글정은 1/9 20% 인하. 퇴장방지의약품 14품목은 최대 60.5% 인상(명인 이미프라민), 동아ST 씨스푸란 50mg 21.3% 인상.",
+      "source": "데일리팜",
+      "time": "12/28 06:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "negative"
+        },
+        {
+          "name": "동아에스티",
+          "market": "KR",
+          "code": "170900",
+          "effect": "positive"
+        },
+        {
+          "name": "화이자",
+          "market": "US",
+          "code": "PFE",
+          "effect": "negative"
+        }
+      ],
+      "insight": "품목별 영향은 작지만 퇴장방지약 인상은 저가 필수약 비중이 높은 중소 제약사 수익성에 소폭 우호적.",
+      "signals": {
+        "event": "2027년 1월 약가 조정"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[2027 달라지는 제도] 재평가부터 약국개설 심사까지 변화 '주목'",
+      "url": "https://kpanews.co.kr/news/articleView.html?idxno=551897",
+      "summary": "4/1부터 기등재 의약품 1차 재평가 시작. 일반 제약사 상한가는 2027년 51%에서 2030년 45%까지 단계 인하. 사용량-약가 연동(PVA)은 4/1·10/1 연 2회로 확대. 240일 신속 허가심사 도입, 첫 사례는 상반기 목표. 약국 환산지수 109.4원(+3.7%).",
+      "source": "약사공론",
+      "time": "12/28 05:55",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "제네릭 중심 제약사는 2027~2030년 단계적 약가 인하로 마진 압박이 이어지고, 신속심사는 신약 보유사에 우호적.",
+      "signals": {
+        "event": "약가 재평가·PVA 연 2회·240일 신속심사",
+        "next_catalyst": "2027-04-01 1차 재평가"
+      }
+    },
+    {
+      "category": "market",
+      "title": "2027년 특허만료 1.5배 늘지만… 차·포 떼면 만들 품목은 20개뿐",
+      "url": "https://hitnews.co.kr/news/articleView.html?idxno=82018",
+      "summary": "2027년 특허 만료 등재건은 212건(2025년 143건), 96품목. 개발 난도·기존 제네릭·허가 취하를 빼면 실제 공략 가능 품목은 20개(상반기 12, 하반기 8). 일양약품 놀텍(2025년 처방 453억원) 마지막 특허는 2027-12-28 만료, 셀트리온제약 이달비 물질특허는 2027-03-26 만료.",
+      "source": "히트뉴스",
+      "time": "12/28 06:07",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "일양약품",
+          "market": "KR",
+          "code": "007570",
+          "effect": "negative"
+        },
+        {
+          "name": "셀트리온제약",
+          "market": "KR",
+          "code": "068760",
+          "effect": "negative"
+        }
+      ],
+      "insight": "놀텍처럼 처방액이 큰 품목은 제네릭 진입 시 매출 방어가 과제. 공략 품목이 적어 제네릭 경쟁은 소수 품목에 집중될 듯.",
+      "signals": {
+        "event": "2027년 특허 만료 212건"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "M&A 대신 동맹? 지투지바이오·메타바이오 협력 모색하나",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82046",
+      "summary": "지투지바이오의 메타바이오메드 공개매수가 최소 7,064,576주 대비 202주만 응모돼 무산. 예치금 489억원은 2공장 GMP와 협력에 활용 예정. 메타바이오메드는 주당 5,500원에 최대 320만주 자사주 공개매수를 1/11까지 진행.",
+      "source": "히트뉴스",
+      "time": "12/28 06:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "지투지바이오",
+          "market": "KR",
+          "code": "456160",
+          "effect": "mixed"
+        },
+        {
+          "name": "메타바이오메드",
+          "market": "KR",
+          "code": "059210",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "경영권 분쟁 프리미엄이 빠지는 국면이며, 메타바이오메드의 대항 공개매수 종료(1/11)까지 수급 변동이 이어질 수 있음.",
+      "signals": {
+        "event": "공개매수 무산, 대항 공개매수 진행",
+        "next_catalyst": "1/11 메타바이오메드 공개매수 종료"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "AI 신약개발의 다음 승부처…기술수출 넘어 사업화로",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=425141",
+      "summary": "국회미래연구원 보고서 인용: 공공연구기관 기술이전율은 40.9%(2021)에서 28.9%(2024)로 하락, 매출로 이어진 계약은 18.7%. 유한양행 렉라자는 누적 계약금·마일스톤 약 3억달러, 유럽 상업화 시 3,000만달러 마일스톤 예정. 알테오젠은 키트루다 큐렉스 판매 기반 첫 판매 마일스톤 2,500만달러 수령 예정.",
+      "source": "메디파나뉴스",
+      "time": "12/27 09:17",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유한양행",
+          "market": "KR",
+          "code": "000100",
+          "effect": "positive"
+        },
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        }
+      ],
+      "insight": "계약 총액보다 실제 마일스톤·로열티 유입이 확인되는 기업(유한양행·알테오젠)이 차별화되는 흐름.",
+      "signals": {
+        "deal": "렉라자 누적 약 3억달러, 알테오젠 판매 마일스톤 2,500만달러",
+        "next_catalyst": "렉라자 유럽 상업화 마일스톤"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "한미약품·한올바이오파마 등 K바이오, 내년 임상 성과 봇물",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90971",
+      "summary": "2027년 결과 발표 일정: 한미 HM15275 미국 2상(267명·36주) 하반기, 한올 IMVT-1402 그레이브스병 허가용 임상 2건 연중·연말, 동아ST DA-1726 1상 추가분석 1/7~9 미국 간학회, 대웅 베르시포로신(IPF) 2상 상반기, SK바이오사이언스 GBP410 3상 하반기.",
+      "source": "PRESS9",
+      "time": "12/27 09:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "neutral"
+        },
+        {
+          "name": "한올바이오파마",
+          "market": "KR",
+          "code": "009420",
+          "effect": "neutral"
+        },
+        {
+          "name": "동아에스티",
+          "market": "KR",
+          "code": "170900",
+          "effect": "neutral"
+        },
+        {
+          "name": "대웅제약",
+          "market": "KR",
+          "code": "069620",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "2027년은 비만·자가면역 임상 결과가 몰려 있어 발표 시점 전후 주가 변동성이 커질 수 있음.",
+      "signals": {
+        "stage": "1~3상",
+        "indication": "비만(HM15275·DA-1726), 그레이브스병(IMVT-1402), IPF",
+        "next_catalyst": "DA-1726 1/7~9 학회 발표"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "日 제약사 8곳, 사이버 공격에 공동전선…한국은 준비됐나",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=425148",
+      "summary": "일본 제약사 8곳이 2027년 2월 J-Pharma-ISAC을 출범. 기사는 한미약품·한미사이언스·온라인팜이 14일 비인가 접근에 따른 개인정보 유출을 공시한 사례를 언급.",
+      "source": "메디파나뉴스",
+      "time": "12/27 11:25",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "한미약품",
+          "market": "KR",
+          "code": "128940",
+          "effect": "negative"
+        },
+        {
+          "name": "한미사이언스",
+          "market": "KR",
+          "code": "008930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "한미 그룹 정보 유출 건은 과징금·소송 등 후속 리스크를 확인할 필요가 있음.",
+      "signals": {}
+    },
+    {
+      "category": "policy",
+      "title": "日, 제약산업에 국비 1조1000억엔…신약강국 재도약 승부수",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=425146",
+      "summary": "일본 내각이 12/25 2027~2031회계연도 국비 1.1조엔 이상(2027년 3,499억엔) 투입 계획을 승인. 민관 합계 8.9조엔으로 퍼스트/베스트인클래스 신약 5.7조엔, 바이오·재생의료 3.2조엔. 약가 제도 개편도 포함.",
+      "source": "메디파나뉴스",
+      "time": "12/27 11:13",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "다이이찌산쿄",
+          "market": "GLOBAL",
+          "code": "4568.T",
+          "effect": "positive"
+        }
+      ],
+      "insight": "일본 정부의 신약 투자 확대는 한국 약가 인하 기조와 대비돼 아시아 신약 경쟁 구도에 영향.",
+      "signals": {}
+    },
+    {
+      "category": "licensing",
+      "title": "[AI신약브리핑] 12월 4째 주 AI 신약개발 동향",
+      "url": "https://www.dataeconomy.co.kr/news/articleView.html?idxno=44795",
+      "summary": "포메이션바이오가 메디비르의 MIV-711을 선급금 3,000만달러·총 최대 3억9,750만달러에 도입. 과기정통부 2027년 바이오·의료 R&D 예산 8,736억원(+15%). 동아에스티가 국내 전통 제약사 최초로 릴리 튠랩에 합류.",
+      "source": "한국데이터경제신문",
+      "time": "12/28 06:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "동아에스티",
+          "market": "KR",
+          "code": "170900",
+          "effect": "positive"
+        }
+      ],
+      "insight": "정부 바이오 R&D 예산 15% 증액은 국내 신약 개발사 지원 확대 신호.",
+      "signals": {
+        "deal": "MIV-711 선급금 3,000만달러/총 3억9,750만달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "노보 노디스크의 다음 촉매는 1월…체중감량 신약 '글렘웨이'",
+      "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisks-next-big-catalyst-155002154.html",
+      "summary": "노보는 1월 미국에서 글렘웨이(CagriSema) 출시 예정. 본인부담 가격은 시작 용량 149달러, 이후 프로모션 월 299달러(젭바운드 최저 정가 월 499달러). REIMAGINE 5에서만 티르제파타이드 대비 체중감량 우월, REIMAGINE 4·REDEFINE 4에서는 'slightly inferior'.",
+      "source": "Yahoo Finance",
+      "time": "12/28 00:50",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "mixed"
+        },
+        {
+          "name": "Eli Lilly",
+          "market": "US",
+          "code": "LLY",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "공격적 가격으로 점유율 방어를 노리지만 효능 우위가 제한적이라 출시 초기 처방 데이터가 관건.",
+      "signals": {
+        "stage": "시판(1월 미국 출시)",
+        "indication": "비만(아밀린+GLP-1)",
+        "next_catalyst": "1월 미국 출시 후 처방 추이"
+      }
+    },
+    {
+      "category": "market",
+      "title": "머크 배당 인상, 그러나 매출 절반 가까운 약물은 2028년 특허 절벽",
+      "url": "https://247wallst.com/investing/2026/12/27/merck-just-raised-its-dividend-but-the-drug-behind-nearly-half-its-revenue-faces-a-2028-patent-cliff",
+      "summary": "머크가 분기 배당을 0.88달러로 3.5% 인상(1/8 지급). 3분기 제약 매출 162.7억달러 중 키트루다 프랜차이즈 86.0억달러, IV 키트루다 5% 감소, 큐렉스 8.3억달러. 2027년 브리디온·자누비아·아뎀파스 제네릭 영향 20억달러 이상 예상. 2027 EPS 컨센서스 8.8672달러(90일 전 9.5505달러).",
+      "source": "24/7 Wall St.",
+      "time": "12/27 22:07",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Merck",
+          "market": "US",
+          "code": "MRK",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "키트루다 IV 매출 감소를 큐렉스(피하주사) 전환이 얼마나 메우느냐가 2028년 특허 절벽 완화의 핵심 변수.",
+      "signals": {
+        "indication": "키트루다 SC 전환",
+        "next_catalyst": "sac-TMT FDA 결정 2027-06-15"
+      }
+    },
+    {
+      "category": "market",
+      "title": "애브비, 2026년 28% 상승…매수 24·매도 1",
+      "url": "https://247wallst.com/investing/2026/12/27/abbvie-is-up-28-in-2026-with-24-buys-and-1-sell/",
+      "summary": "ABBV는 연초 대비 27.61% 상승, 종가 292.62달러, 평균 목표가 318.64달러. 3분기 스카이리치 57.8억달러(+22.7%), 린버크 27.1억달러(+23.9%), 휴미라 -31.2%. 2027년 컨센서스 매출 740.7억달러·EPS 16.2347달러. 분기 배당 1.82달러로 5.2% 인상.",
+      "source": "24/7 Wall St.",
+      "time": "12/27 22:33",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "AbbVie",
+          "market": "US",
+          "code": "ABBV",
+          "effect": "positive"
+        }
+      ],
+      "insight": "휴미라 감소를 스카이리치·린버크가 상쇄하는 구조가 확인돼 2027년 이익 성장 기대가 유지됨.",
+      "signals": {}
+    },
+    {
+      "category": "licensing",
+      "title": "인벤티스바이오, TYK2 억제제 노멜시티닙을 시믹스에 기술이전…선급금 3억위안",
+      "url": "https://flcube.com/inventisbio-licenses-nomelcitinib-d-2570-to-two-simcere-units-rmb-300-million-in-upfronts-and-up-to-rmb-1-245-billion-in-mainland-milestones-for-the-oral-tyk2-inhibitor/",
+      "summary": "인벤티스바이오가 판상 건선 3상 중인 경구 TYK2 억제제 D-2570을 시믹스 자회사 2곳에 이전. 선급금 합계 3억위안(본토 2.5억, 홍콩·마카오·대만 0.5억), 본토 마일스톤 최대 12.45억위안(R&D 5.85억+판매 6.6억).",
+      "source": "FLCube",
+      "time": "12/28 00:15",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Simcere",
+          "market": "GLOBAL",
+          "code": "2096.HK",
+          "effect": "positive"
+        },
+        {
+          "name": "InventisBio",
+          "market": "GLOBAL",
+          "code": "688382.SS",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 내 자가면역 경구제 거래가 활발해지며 JPM 앞두고 중국발 라이선스 흐름이 이어지는 신호.",
+      "signals": {
+        "stage": "3상",
+        "indication": "판상 건선(경구 TYK2)",
+        "deal": "선급금 3억위안, 본토 마일스톤 최대 12.45억위안"
+      }
+    }
+  ]
+}
