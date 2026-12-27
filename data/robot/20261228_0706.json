@@ -1,0 +1,363 @@
+{
+  "published_at": "2026-12-28T07:06",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "AI타임스",
+    "CGTN",
+    "The Korea Herald",
+    "The Next Web",
+    "글로벌이코노믹",
+    "뉴스웍스",
+    "로봇신문",
+    "머니투데이",
+    "한국신용신문"
+  ],
+  "briefing": [
+    "中 로봇업체 30곳 파산·실업무 투입 20% 미만 → 유니트리·유비테크 및 테마주 밸류 경계",
+    "삼성(1/4)·LG·기아(1/5) CES 휴머노이드 공개 확정 → 삼성전자·LG전자·현대차 단기 모멘텀",
+    "현대차 1주 새 19.8%↑, 아틀라스 美 생산 연 3만대 목표 → 현대차·현대모비스 사업화 구체성 확인",
+    "영구자석 수입 96.9% 중국산, 1/10 수출통제 유예 만료 → 액추에이터 부품 공급망 리스크",
+    "가와사키 CEO '양산 휴머노이드 무의미' → 日 산업로봇 진영의 전용로봇 집중 시각"
+  ],
+  "market_snapshot": [],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "두산로보틱스 AI 디팔레타이징 시스템에 엔비디아 cuMotion 적용",
+      "article_urls": [
+        "https://www.creditnews.kr/news/articleView.html?idxno=34250"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-04",
+      "event": "삼성전자 CES 프리뷰서 첫 자체 휴머노이드 공개(윈 라스베이거스)",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930"
+        }
+      ],
+      "source_url": "https://www.koreaherald.com/article/10980937"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "LG전자 이족보행 클로이드 공개, 기아 행사서 아틀라스 물류 활용안 발표",
+      "tickers": [
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570"
+        },
+        {
+          "name": "기아",
+          "market": "KR",
+          "code": "000270"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380"
+        }
+      ],
+      "source_url": "https://www.koreaherald.com/article/10980937"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(~1/9, 라스베이거스)",
+      "tickers": [],
+      "source_url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908031"
+    },
+    {
+      "date": "2027-01-10",
+      "event": "중국 희토류 수출통제 확대 유예 기한",
+      "tickers": [],
+      "source_url": "https://www.g-enews.com/article/IT-Science/2026/12/202612271731125985fbbec65dfb_1"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "중국 로봇업체 2년 새 30곳 가까이 파산…\"사람들이 거품을 깨닫고 있다\"",
+      "url": "https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed",
+      "summary": "FT를 인용해 중국 휴머노이드 업체 약 30곳이 2년간 파산·폐업(이차이 집계 11월 기준 최소 29곳). 인터랙트 애널리시스는 실제 업무 투입 휴머노이드가 20% 미만, 내년 약 25%로 전망. 유니트리 주가는 고점 대비 약 30% 낮고, 유비테크는 올해 주가가 거의 반토막.",
+      "source": "The Next Web",
+      "time": "12/27 21:14",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유니트리",
+          "market": "GLOBAL",
+          "code": "688836.SS",
+          "effect": "negative"
+        },
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "출하량 급증과 달리 실사용 비중이 20% 미만이라는 점은 '시연 vs 실제 매출' 괴리를 보여줌. CES 앞 테마 랠리 중인 국내 휴머노이드주에도 밸류에이션 경계 신호.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "中 2026년 출하 5만대+(FT), 실업무 투입 20% 미만"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "한국 대기업, CES서 휴머노이드 경쟁 본격화",
+      "url": "https://www.koreaherald.com/article/10980937",
+      "summary": "삼성전자는 1월 4일 윈 라스베이거스 프리뷰에서 첫 자체 휴머노이드를, LG전자는 1월 5일 이족보행 클로이드를 공개 예정. 현대차그룹은 1월 5일 기아 행사에서 보스턴다이내믹스 아틀라스의 물류 활용안을 소개. 카운터포인트 기준 3분기 애지봇·유니트리가 글로벌 출하 55% 차지.",
+      "source": "The Korea Herald",
+      "time": "12/27 15:14",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
+      ],
+      "insight": "1/4~1/5 공개 일정이 확정돼 단기 이벤트 모멘텀이 집중됨. 다만 시연 발표는 실제 양산·수주와 구분해 볼 필요.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "삼성·LG·현대차그룹 CES 공개"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "다시 뛰는 현대차 로봇 기대감…CES서 사업화 밑그림 구체화할까",
+      "url": "https://supple.kr/news/cmy5jg5d8gidaz2y9wnez6hey",
+      "summary": "현대차 주가는 18일 27만2500원에서 24일 32만6500원으로 19.8% 상승(6월 1일 고점 75만원). 아틀라스 생산법인(로보틱스 아메리카) 미국 부지는 미정이며 초기 자본 약 8000억원 논의. 그룹은 2028년까지 미국 로봇 연 3만대 생산능력을 목표로 함.",
+      "source": "머니투데이",
+      "time": "12/27 16:40",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "기아",
+          "market": "KR",
+          "code": "000270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CES에서 공장 부지·투자 규모 등 사업화 구체성이 나오는지가 주가 지속성의 관건. 연 3만대 목표는 모비스 액추에이터 등 부품 수요로 연결될 수 있음.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "2028년 미국 연 3만대 목표, 초기자본 약 8000억원 논의",
+        "component": "액추에이터(현대모비스)"
+      }
+    },
+    {
+      "category": "components",
+      "title": "[휴머노이드 변신 ②] 삼성·LG 휴머노이드 출격 채비…영구자석 11월 수입 96.9%가 중국산",
+      "url": "https://www.g-enews.com/article/IT-Science/2026/12/202612271731125985fbbec65dfb_1",
+      "summary": "관세 통계상 11월 국내 금속 영구자석 수입 1075톤 중 96.9%가 중국산(전년 92.9%). 중국의 희토류 수출통제 확대 시행은 2027년 1월 10일로 유예된 상태. LG이노텍·현대모비스가 아틀라스 부품을 맡고, 현대차·기아는 딥엑스와 로봇 AI 칩 협력.",
+      "source": "글로벌이코노믹",
+      "time": "12/28 03:35",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "LG이노텍",
+          "market": "KR",
+          "code": "011070",
+          "effect": "mixed"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "모터·액추에이터 핵심소재인 영구자석의 중국 의존도가 오히려 높아져, 1/10 수출통제 유예 종료 여부가 국내 휴머노이드 부품 공급망의 리스크 변수.",
+      "signals": {
+        "component": "영구자석(모터) 중국산 96.9%",
+        "segment": "부품"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218904",
+      "summary": "가와사키중공업 하시모토 야스히코 CEO는 FT 인터뷰에서 미·중의 공장 양산라인 휴머노이드 경쟁이 거의 무의미하다며, 반복 작업엔 전용 로봇이 적합하다고 언급. 자사 휴머노이드 '카레이도'는 재난대응·비정형 유지보수용으로 개발 중.",
+      "source": "AI타임스",
+      "time": "12/27 19:20",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "가와사키중공업",
+          "market": "GLOBAL",
+          "code": "7012.T",
+          "effect": "neutral"
+        },
+        {
+          "name": "화낙",
+          "market": "GLOBAL",
+          "code": "6954.T",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "일본 산업로봇 진영은 휴머노이드보다 전용·4족 로봇에 무게. 휴머노이드 낙관론 대비 반대 시각으로, 기존 산업로봇주의 상대적 방어 논리가 될 수 있음.",
+      "signals": {
+        "segment": "산업/협동"
+      }
+    },
+    {
+      "category": "market",
+      "title": "중국 휴머노이드 생산량 2026년 10만대 돌파 전망",
+      "url": "https://news.cgtn.com/news/2026-12-27/China-s-humanoid-robot-output-set-to-exceed-100-000-units-in-2026-1Td9TOiYorm/p.html",
+      "summary": "중국전자정보산업발전연구원(CCID)은 2026년 중국 휴머노이드 생산량이 10만대를 넘고, 중국산이 글로벌 출하의 90% 이상을 차지할 것으로 전망. 2027년 양산으로 원가가 낮아져 제조·창고·물류 도입이 빨라질 것으로 봄.",
+      "source": "CGTN",
+      "time": "12/27 13:49",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "유니트리",
+          "market": "GLOBAL",
+          "code": "688836.SS",
+          "effect": "positive"
+        },
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 관영 전망(생산 10만대)과 FT 출하 추정(5만대+)이 크게 달라 수치 해석에 주의. 중국 원가 경쟁은 국내 완제품 업체엔 가격 압박 요인.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "中 2026년 생산 10만대+ 전망(CCID)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "코딩·설계도 다 뺐다…두산로보틱스, AI 로봇 글로벌 공식 출시",
+      "url": "https://www.creditnews.kr/news/articleView.html?idxno=34250",
+      "summary": "두산로보틱스가 엔비디아 cuMotion을 적용한 AI 디팔레타이징 시스템과 캐나다 MARI와 개발한 복합소재 보수·마감 솔루션 'Scan & Go' 등 AI 협동로봇 패키지를 글로벌 출시. 매출·주가 수치는 제시되지 않음.",
+      "source": "한국신용신문",
+      "time": "12/28 02:50",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "하드웨어 판매에서 AI 솔루션 패키지로의 전환 시도. 실제 수주로 이어지는지 확인이 필요한 제품 출시 단계.",
+      "signals": {
+        "segment": "산업/협동",
+        "component": "로봇 AI(엔비디아 cuMotion)"
+      }
+    },
+    {
+      "category": "others",
+      "title": "'CES 2027'는 로봇대전, 승부처는 '현장 투입'…韓, 233개 中업체와 격돌",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908031",
+      "summary": "CES 2027(1월 6~9일)에 중국 로봇 업체 233곳, 미국 210곳이 참가. CTA에 따르면 CES 혁신상 로봇 부문 출품이 전년 대비 74% 증가. LG이노텍·LG디스플레이 등 부품사도 출전.",
+      "source": "뉴스웍스",
+      "time": "12/27 14:00",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "LG이노텍",
+          "market": "KR",
+          "code": "011070",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "중국 참가사가 미국보다 많아 CES가 한·중 가격·기술 비교의 장이 됨. '현장 투입' 사례 제시 여부가 옥석 가리기 기준.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "加 악시보, 새해 초부터 단일 플랫폼 휴머노이드 5개 모델 출시",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50285",
+      "summary": "캐나다 악시보가 18개월간 하나의 플랫폼으로 만든 휴머노이드 시제품 5종을 공개. 140cm 연구용 'Junior'는 2027년 1월 판매·출하 예정이며 나머지는 2027~2028년 순차 출시. 결제 없는 대기명단으로 주문을 받음.",
+      "source": "로봇신문",
+      "time": "12/28 00:29",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "비상장 신생사의 플랫폼 공용화 전략. 결제 없는 대기명단이라 실수요 확인은 어렵고, 업계 경쟁 심화 참고 정보.",
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "Junior 2027년 1월 출하 예정"
+      }
+    }
+  ]
+}
