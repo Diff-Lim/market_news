@@ -1,0 +1,533 @@
+{
+  "published_at": "2026-12-28T06:56",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "IntelliNews",
+    "Pakistan Today",
+    "The Company Chronicle",
+    "The Defense Post",
+    "Xinhua",
+    "Yahoo Finance(Houston Chronicle)",
+    "Yahoo Finance(Trefis)",
+    "매일일보",
+    "산경투데이",
+    "이데일리",
+    "이투데이",
+    "파이낸셜뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "이란 \"호르무즈 유조선 4척 기뢰 폭발\" 주장 → 12/28 원유 재개장, 메이저↑·국내 정유 부담",
+    "정유 최고가격제 미보전 7.5조원 우려·소송 검토 → S-Oil·SK이노베이션 실적 하향 위험",
+    "미 DOE 중국산 전력기기 규제 초안 → HD현대일렉트릭·효성중공업·LS ELECTRIC 수혜",
+    "2027 재생에너지 예산 1.7조(+58%)·RPS 폐지 → 한화솔루션·씨에스윈드 우호",
+    "중국 배터리·태양광 증설 통제 예고 → K배터리 가격경쟁 완화 기대"
+  ],
+  "market_snapshot": [
+    {
+      "label": "브렌트유(12/24 종가)",
+      "value": "$90.80 (+0.17%)",
+      "source": "Oklahoma Energy Today",
+      "url": "https://okenergytoday.com/2026/12/oil-held-steady-for-christmas/"
+    },
+    {
+      "label": "WTI(12/24 종가)",
+      "value": "$80.93 (-0.44%)",
+      "source": "Oklahoma Energy Today",
+      "url": "https://okenergytoday.com/2026/12/oil-held-steady-for-christmas/"
+    },
+    {
+      "label": "헨리허브 천연가스(12/24)",
+      "value": "$3.436 (-3.02%)",
+      "source": "Oklahoma Energy Today",
+      "url": "https://okenergytoday.com/2026/12/oil-held-steady-for-christmas/"
+    },
+    {
+      "label": "사우디 타다울 지수(12/27)",
+      "value": "-0.66%",
+      "source": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-28",
+      "event": "ICE·NYMEX 원유 선물 성탄 휴장 후 정상 거래 재개",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "source_url": "https://www.fxleaders.com/news/2026/12/26/strait-of-hormuz-tensions-keep-crude-oil-on-edge-as-holiday-markets-cool-below-91/"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "미 DOE 중국 연계 전력기기 규제안 관보 게재 예정(이후 60일 의견수렴)",
+      "tickers": [
+        "267260",
+        "298040",
+        "010120"
+      ],
+      "source_url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01600646645682784"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "제2차 해상풍력위원회(2.5GW 예비지구 심의)",
+      "tickers": [
+        "112610"
+      ],
+      "source_url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230875"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "국내 증시 2026년 마지막 거래일(2027년 개장 1/4 10시)",
+      "tickers": [],
+      "source_url": "https://news.bizwatch.co.kr/article/market/2026/12/17/0004"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "미국 EIA 주간 석유재고 발표(10:30 ET)",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "국내 RPS 폐지·장기 고정가격 경쟁입찰 시장 시작",
+      "tickers": [
+        "009830"
+      ],
+      "source_url": "https://etoday.co.kr/news/view/2665500"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "미국 EIA 주간 석유재고 발표(10:30 ET)",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+    },
+    {
+      "date": "2027-01-12",
+      "event": "미국 EIA 단기에너지전망(STEO) 발표",
+      "tickers": [],
+      "source_url": "https://www.eia.gov/outlooks/steo/release_schedule.php"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "oilgas",
+      "title": "이란 \"호르무즈 해협서 '위반' 유조선 4척, 기뢰 접촉 후 폭발\"",
+      "url": "https://english.news.cn/20261227/732423043acb47c1830f3d4baaea49b1/c.html",
+      "summary": "이란 해군은 12/27 새벽 유조선 4척이 기뢰에 접촉해 폭발·화재가 났다고 주장. 혁명수비대는 해협 서쪽 선박간 환적 '밀수' 유조선 2척, 정규군은 해협 동쪽 '금지구역' 진입 2척이라고 밝힘. 독립 확인은 안 됨.",
+      "source": "Xinhua",
+      "time": "12/27 20:09",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        },
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "성탄 휴장 뒤 12/28 첫 거래에서 유가 전쟁 프리미엄 재반영 여부가 관건. 메이저는 유가 상승 수혜, 국내 정유는 원가·최고가격제 부담이 겹침.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 $90.80(12/24 종가), 호르무즈 리스크 재부각"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "사우디 \"후티 미사일 잔해로 리야드서 여성 2명 사망\"",
+      "url": "https://thedefensepost.com/2026/12/27/saudi-arabia-says-houthi-missile-debris-killed-2-women-in-riyadh/",
+      "summary": "토요일 리야드 상공에서 요격된 후티 순항미사일 잔해로 2명이 숨지고 24명이 다침. 후티는 리야드 발전소 2곳과 카미스 무샤이트 레이더 기지를 노렸다고 주장(미확인). 10월 공항 공격 이후 수도 첫 사망자.",
+      "source": "The Defense Post",
+      "time": "12/27 21:09",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Saudi Aramco",
+          "market": "GLOBAL",
+          "code": "2222.SR",
+          "effect": "negative"
+        }
+      ],
+      "insight": "공격 대상이 사우디 에너지 인프라로 확대되는 양상이라 걸프 공급 차질 우려가 커질 수 있음.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "market",
+      "title": "주말 브리핑: 이란 유조선 추가 피격 주장, 유가 재개장 앞두고 사우디 증시 하락",
+      "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026",
+      "summary": "12/24 종가 기준 브렌트 $90.80(주간 +0.9%), WTI $80.93(-0.4%), S&P500 7,430.93(+1.8%), 필라델피아반도체지수 9,743.25(-4.4%), 미 10년물 5.04%. 일요일 사우디 타다울 지수 0.66% 하락.",
+      "source": "The Company Chronicle",
+      "time": "12/27 22:37",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Saudi Aramco",
+          "market": "GLOBAL",
+          "code": "2222.SR",
+          "effect": "negative"
+        }
+      ],
+      "insight": "주말 중동 사건에 먼저 반응한 사우디 증시가 약세. 월요일 원유 선물 재개장 시 변동성 확대 가능성.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "브렌트 $90.80 · WTI $80.93 (12/24)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "이란 \"핵 프로그램 강화\" 천명…걸프 해상 긴장 고조",
+      "url": "https://www.pakistantoday.com.pk/2026/12/27/iran-vows-to-intensify-nuclear-programme-as-gulf-maritime-tensions-escalate",
+      "summary": "이란 원자력청장 에슬라미는 핵 프로그램을 속도·규모 축소 없이 \"그 어느 때보다 강하게\" 이어가겠다고 밝힘. 호르무즈 동쪽 유조선 2척 기뢰 화재, 주바일 북동쪽 69해리 해상 유조선 피격(선원 무사)도 함께 보도.",
+      "source": "Pakistan Today",
+      "time": "12/28 03:48",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "positive"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        }
+      ],
+      "insight": "협상·휴전 기대를 낮추는 발언이라 유가의 지정학 프리미엄이 단기에 빠지기 어렵다는 신호.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "정유업계, 손실보전액 7조원대 격차 우려…정부 상대 소송 검토",
+      "url": "https://www.sankyungtoday.com/news/articleView.html?idxno=65089",
+      "summary": "정부는 석유 최고가격제 2분기 손실보전액을 1조674억원으로 정했으나 업계 추산 손실은 3.6조원. 12/24 3분기 보전액은 1조78억원. 같은 방식이면 올해 미보전액이 약 7.5조원으로 정유 5사 예상 영업이익(약 20조원)의 38% 수준. 일부는 이의신청 없이 행정소송 검토.",
+      "source": "산경투데이",
+      "time": "12/27 18:46",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "negative"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "negative"
+        },
+        {
+          "name": "GS",
+          "market": "KR",
+          "code": "078930",
+          "effect": "negative"
+        },
+        {
+          "name": "HD현대",
+          "market": "KR",
+          "code": "267250",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미보전 손실 규모가 업계 연간 이익의 1/3 이상이라 4분기·내년 실적 추정 하향 요인. 소송·제도 출구 여부가 주가 변수.",
+      "signals": {
+        "segment": "석유/가스",
+        "policy": "석유 최고가격제 손실보전(3분기 1조78억원)"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "美, 중국산 전력기기 규제 추진…K전력기기, 현지 생산 확대로 경쟁력↑",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01600646645682784",
+      "summary": "미 에너지부가 12/23(현지) 중국·러시아 등 연계 변압기 등 전력기기의 수입·거래를 제한할 수 있는 규칙 초안을 공개. HD현대일렉트릭은 앨라배마 2공장 투자를 3,852억원으로 늘렸고, 효성중공업은 멤피스 공장에 1억5,700만달러, LS ELECTRIC은 유타 공장에 2,500억원 투자.",
+      "source": "이데일리",
+      "time": "12/27 14:34",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "code": "267260",
+          "effect": "positive"
+        },
+        {
+          "name": "효성중공업",
+          "market": "KR",
+          "code": "298040",
+          "effect": "positive"
+        },
+        {
+          "name": "LS ELECTRIC",
+          "market": "KR",
+          "code": "010120",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국산 배제가 제도화되면 미국 현지 생산능력을 키운 국내 3사의 점유율·가격 협상력에 구조적 우호 요인.",
+      "signals": {
+        "segment": "전력망/전력기기",
+        "policy": "미 DOE 중국 연계 전력기기 규제 초안(관보 게재 후 60일 의견수렴)"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "12차 전기본 내년 1월로… 원전·석탄·송전망 계획 차질",
+      "url": "https://www.fnnews.com/news/202612271814505186",
+      "summary": "10월 예정이던 12차 전력수급기본계획(2026~2040) 정부안이 내년 1월 중순으로 밀리고 확정은 2월 이후 전망. 2040 수요 전망은 4월 657.6~694.1TWh에서 8월 847.3~885.1TWh로 상향. 공론화위는 수요 750TWh 이상이면 원전 비중 30~50% 미만을 권고.",
+      "source": "파이낸셜뉴스",
+      "time": "12/27 18:14",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "code": "034020",
+          "effect": "mixed"
+        },
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "수요 전망 상향은 원전·송전망 투자 확대 근거지만 계획 확정 지연으로 신규 발주 시점은 늦어질 수 있음.",
+      "signals": {
+        "segment": "원전/SMR",
+        "policy": "12차 전력수급기본계획 정부안 1월 중순 예정"
+      }
+    },
+    {
+      "category": "renewable",
+      "title": "재생에너지 100GW 향한 1.7조 실탄…정책금융 집중 지원",
+      "url": "https://etoday.co.kr/news/view/2665500",
+      "summary": "내년 재생에너지 예산은 1조6,994억원으로 58.1% 증가, 융자·금융이 1조1,108억원(65.4%). 산단·공장 지붕 태양광 저리융자 5,440억원, 해상풍력 등 녹색보증 600억원, 탠덤셀·대형터빈 R&D 2,058억원. 11월 말 태양광 설비는 34.8GW.",
+      "source": "이투데이",
+      "time": "12/28 05:30",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한화솔루션",
+          "market": "KR",
+          "code": "009830",
+          "effect": "positive"
+        },
+        {
+          "name": "씨에스윈드",
+          "market": "KR",
+          "code": "112610",
+          "effect": "positive"
+        }
+      ],
+      "insight": "예산 대부분이 금융지원이라 내년 국내 태양광·해상풍력 발주 속도를 끌어올릴 수 있는 요인.",
+      "signals": {
+        "segment": "태양광/풍력",
+        "policy": "2027 재생에너지 예산 1조6,994억원(+58.1%)"
+      }
+    },
+    {
+      "category": "renewable",
+      "title": "K-재생에너지, 15년 만의 대전환…보급 확대·원가 혁신 '양날개'",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035222",
+      "summary": "1/1 RPS가 폐지되고 장기 고정가격 경쟁입찰로 전환. 한화큐셀은 진천 탠덤셀 파일럿 라인에서 대면적 효율 28.6% 인증을 받아 2028년 양산 목표. 중부발전은 강원 풍력 리파워링 1단계로 30MW→90.3MW 확대.",
+      "source": "매일일보",
+      "time": "12/27 13:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한화솔루션",
+          "market": "KR",
+          "code": "009830",
+          "effect": "positive"
+        }
+      ],
+      "insight": "RPS→고정가격 입찰 전환은 사업자 수익 예측성을 높이는 제도 변화. 탠덤셀 양산은 2028년이라 실적 반영은 장기.",
+      "signals": {
+        "segment": "태양광/풍력",
+        "policy": "RPS 폐지, 장기 고정가격 경쟁입찰(1/1)"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "中, 내년 배터리·태양광 증설에 제동…K배터리 숨통 트이나",
+      "url": "https://www.hankyung.com/article/202612273692i",
+      "summary": "중국 공업정보화부가 12/25~26 업무회의에서 내년부터 리튬배터리·태양광 생산능력을 규제해 '무질서한 경쟁'을 억제하겠다고 발표(블룸버그 인용). 중국은 세계 배터리 생산능력의 80% 이상 보유.",
+      "source": "한국경제",
+      "time": "12/27 10:13",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "positive"
+        },
+        {
+          "name": "CATL",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "중국 증설 제한이 현실화되면 공급과잉·가격경쟁 완화로 국내 셀 업체 마진에 우호적. 구체 방법은 아직 미제시.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "중국 배터리·태양광 생산능력 통제(2027~)",
+        "commodity": "과잉 완화 시 셀·소재 가격 하락 압력 완화"
+      }
+    },
+    {
+      "category": "renewable",
+      "title": "대만 해상풍력 설비, 2035년까지 4배로",
+      "url": "https://intellinews.com/taiwans-offshore-wind-capacity-to-quadruple-by-2035",
+      "summary": "글로벌데이터는 대만 해상풍력 설비가 2035년까지 연 16.4%씩 늘어 4배 이상, 태양광은 약 2배, 가스발전은 약 80% 증가한다고 전망. 2027년 LNG 의무비축은 11일→14일로 확대, 마안산 원전은 2028년 재가동 예상.",
+      "source": "IntelliNews",
+      "time": "12/27 12:16",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "씨에스윈드",
+          "market": "KR",
+          "code": "112610",
+          "effect": "positive"
+        }
+      ],
+      "insight": "아시아 해상풍력 수요가 장기적으로 늘어나는 신호로 타워·하부구조물 공급사에 우호적.",
+      "signals": {
+        "segment": "태양광/풍력"
+      }
+    },
+    {
+      "category": "market",
+      "title": "에너지주 올해 43% 올랐는데도 여전히 가장 싸다",
+      "url": "https://finance.yahoo.com/energy/articles/energy-stocks-43-still-cheapest-155507870.html",
+      "summary": "XLE는 2026년 약 43% 수익으로 섹터 ETF 중 1위, 2027 예상이익 대비 12.2배로 기술(15.8배)·헬스케어(20.7배)보다 낮음. 10/30 고점 대비 11% 아래. WTI 평균은 2025년 $65, 2026년 $87. 과거 30%+ 상승 이듬해부터 3년간 14번 중 8번 손실.",
+      "source": "Yahoo Finance(Trefis)",
+      "time": "12/28 00:55",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "밸류에이션은 싸지만 고유가 의존도가 높아 지정학 프리미엄 축소 시 되돌림 위험이 있다는 점을 함께 봐야 함.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "WTI 2026 평균 $87"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "데이터센터부터 베네수엘라 원유까지…2026년을 주도한 휴스턴 에너지 기업 10곳",
+      "url": "https://finance.yahoo.com/energy/articles/data-centers-venezuelan-oil-deals-130000852.html",
+      "summary": "셰브론은 PDVSA와 5년 70억달러 투자 계획, 마이크로소프트와 20년 가스발전 파트너십(Project Kilby). NRG는 AI 데이터센터 개발사향 1.2GW 발전소 32억달러 계약. 킨더모건 백로그 144억달러 사상 최대, SLB는 Kelvion 41억달러 인수.",
+      "source": "Yahoo Finance(Houston Chronicle)",
+      "time": "12/27 22:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "positive"
+        },
+        {
+          "name": "NRG Energy",
+          "market": "US",
+          "code": "NRG",
+          "effect": "positive"
+        },
+        {
+          "name": "Kinder Morgan",
+          "market": "US",
+          "code": "KMI",
+          "effect": "positive"
+        }
+      ],
+      "insight": "AI 데이터센터 전력을 가스발전으로 채우는 계약이 석유·가스 기업의 새 성장축으로 자리잡는 흐름.",
+      "signals": {
+        "segment": "석유/가스",
+        "order": "NRG 1.2GW 데이터센터향 32억달러"
+      }
+    }
+  ]
+}
