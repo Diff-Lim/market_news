@@ -529,5 +529,146 @@
         "order": "NRG 1.2GW 데이터센터향 32억달러"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-28T06:57+09:00",
+    "filings": [],
+    "quotes": {
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 160.16,
+        "change_pct": 0.62,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 209.73,
+        "change_pct": 0.59,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 95300.0,
+        "change_pct": -1.35,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "GLOBAL:2222.SR": {
+        "symbol": "2222.SR",
+        "close": 26.28,
+        "change_pct": -0.08,
+        "currency": "SAR",
+        "date": "12/27"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 92300.0,
+        "change_pct": -1.49,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:078930": {
+        "symbol": "078930.KS",
+        "close": 72200.0,
+        "change_pct": -1.77,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:267250": {
+        "symbol": "267250.KS",
+        "close": 155500.0,
+        "change_pct": 1.7,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:267260": {
+        "symbol": "267260.KS",
+        "close": 552000.0,
+        "change_pct": 0.36,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:298040": {
+        "symbol": "298040.KS",
+        "close": 2196000.0,
+        "change_pct": -0.63,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:010120": {
+        "symbol": "010120.KS",
+        "close": 156100.0,
+        "change_pct": 0.26,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 54900.0,
+        "change_pct": -1.79,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 27250.0,
+        "change_pct": 0.37,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:009830": {
+        "symbol": "009830.KS",
+        "close": 22300.0,
+        "change_pct": -0.67,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:112610": {
+        "symbol": "112610.KS",
+        "close": 42800.0,
+        "change_pct": -1.04,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 338500.0,
+        "change_pct": -3.15,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 427500.0,
+        "change_pct": -0.93,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "GLOBAL:300750.SZ": {
+        "symbol": "300750.SZ",
+        "close": 206.4,
+        "change_pct": -0.0,
+        "currency": "CNY",
+        "date": "12/25"
+      },
+      "US:NRG": {
+        "symbol": "NRG",
+        "close": 109.45,
+        "change_pct": 0.61,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:KMI": {
+        "symbol": "KMI",
+        "close": 34.06,
+        "change_pct": 1.43,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/27",
+    "notes": []
+  }
 }
