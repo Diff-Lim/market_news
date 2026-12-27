@@ -1,0 +1,440 @@
+{
+  "published_at": "2026-12-28T06:32",
+  "industry": "semiconductor",
+  "title": "반도체 투자 브리핑",
+  "emoji": "💾",
+  "sources": [
+    "Longbridge(Simply Wall St)",
+    "Motley Fool(Longbridge)",
+    "Superpower Daily",
+    "VLSI.kr",
+    "뉴데일리경제",
+    "뉴스1",
+    "매일일보",
+    "파이낸셜뉴스"
+  ],
+  "briefing": [
+    "SK하이닉스 HBM4E 8단 조기 양산·삼성 12단 검증 완료 → 양사 HBM 가시성↑",
+    "中 공장 장비 반입 허가 12/31 만료·칩 통제법 서명 1/1 → 삼전닉스 단기 변수",
+    "칩 통제법 서명 시 中 희토류 보복 검토 → AMAT·LRCX·ASML 부담",
+    "옴디아 2027 D램 ASP +40.9%·7년 장기계약 → 메모리 이익 가시성 지지",
+    "삼성 배당 매수 마감 12/28·배당락 12/29(코스피 이론 -1.15%) → 연말 수급"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스피(12/24 종가)",
+      "value": "5,246.43 (주간 +1.86%)",
+      "source": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612271802292235"
+    },
+    {
+      "label": "2027 D램 ASP 전망(옴디아)",
+      "value": "$2.36/Gb (+40.9%)",
+      "source": "VLSI.kr",
+      "url": "https://vlsi.kr/en/weekly-silicon-2026-12-27-en"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "12단 HBM4E 고객 검증 완료, 12/28 배당 매수 마감·12/29 배당락(DPS 추정 5,800~6,270원), 시안 공장 장비 허가 12/31 만료",
+      "article_urls": [
+        "https://www.news1.kr/industry/general-industry/6399410",
+        "https://www.fnnews.com/news/202612271332307657",
+        "https://www.fnnews.com/news/202612271802292235",
+        "https://www.m-i.kr/news/articleView.html?idxno=2035087"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "8단 32GB HBM4E 조기 양산 시작, 트렌드포스 2027 HBM 매출 점유율 32% 전망, 우시·다롄 장비 허가 12/31 만료",
+      "article_urls": [
+        "https://www.news1.kr/industry/general-industry/6399410",
+        "https://superpowerdaily.com/posts/sk-hynix-starts-producing-next-generation-ai-memory-ahead-of-samsung-s-stated-schedule",
+        "https://www.m-i.kr/news/articleView.html?idxno=2035087"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "HBM4E 양산 경쟁 본격화(SK 8단 양산, 삼성 12단 검증·1H27 양산), 2027 점유율 삼성 40%·SK 37% 전망",
+      "article_urls": [
+        "https://www.news1.kr/industry/general-industry/6399410",
+        "https://superpowerdaily.com/posts/sk-hynix-starts-producing-next-generation-ai-memory-ahead-of-samsung-s-stated-schedule"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-28",
+      "event": "삼성전자 등 기말배당 권리 확보 마지막 매수일",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://www.fnnews.com/news/202612271332307657"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "배당락일(코스피 이론 배당락 1.15%)",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://www.fnnews.com/news/202612271802292235"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "2026년 국내 증시 마지막 거래일",
+      "tickers": [],
+      "source_url": "https://www.fnnews.com/news/202612271802292235"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "삼성 시안·SK하이닉스 우시·다롄 공장 미국 장비 반입 연간 허가 만료",
+      "tickers": [
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2035087"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "미국 FOMC 12월 의사록 공개(한국시간 새벽)",
+      "tickers": [],
+      "source_url": "https://www.hankyung.com/article/202612252526i"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "수출통제 현대화법 대통령 서명 시한(미국 현지)",
+      "tickers": [
+        "AMAT",
+        "LRCX",
+        "ASML.AS"
+      ],
+      "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2035087"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "memory",
+      "title": "SK하이닉스 조기 양산·삼성 고객사 검증…HBM4E 경쟁 본격화(종합)",
+      "url": "https://www.news1.kr/industry/general-industry/6399410",
+      "summary": "SK하이닉스가 고객 수요에 맞춰 8단 32GB HBM4E 조기 양산에 들어감. 삼성전자는 12단 HBM4E의 고객사 품질 검증을 마치고 계획대로 양산을 진행할 예정. 카운터포인트는 내년 HBM 출하 점유율을 삼성 40%, SK 37%로 전망.",
+      "source": "뉴스1",
+      "time": "12/27 14:36",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "7세대 HBM4E 공급이 조기에 시작돼 양사 모두 2027년 HBM 물량 가시성이 높아짐. 관전 포인트는 점유율(삼성 40% vs SK 37%) 변화.",
+      "signals": {
+        "segment": "HBM",
+        "capacity": "SK 8단 32GB HBM4E 조기 양산, 삼성 12단 고객 검증 완료"
+      }
+    },
+    {
+      "category": "memory",
+      "title": "SK하이닉스, 삼성의 공언 일정보다 앞서 차세대 AI 메모리 생산 시작",
+      "url": "https://superpowerdaily.com/posts/sk-hynix-starts-producing-next-generation-ai-memory-ahead-of-samsung-s-stated-schedule",
+      "summary": "SK하이닉스는 12/27 7세대 HBM4E 양산을 시작했다고 밝힘. 첫 양산품은 8단 32GB로, 6월 샘플은 12단 48GB였으며 두 가지 모두 공급 계획. 속도 16Gbps 이상·전력효율 HBM4 대비 20% 이상 개선(회사 주장). 고객 퀄 이후 출하 확대, 고객사는 비공개. 삼성은 HBM4E 양산을 2027년 상반기로 제시. 트렌드포스는 SK HBM 매출 점유율이 45%(2026)→32%(2027), 삼성은 34%→40%로 전망.",
+      "source": "Superpower Daily",
+      "time": "12/27 11:01",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "8단 우선 전략은 같은 D램 칩으로 더 많은 개수를 만들 수 있어 물량 대응에 유리. 다만 매출 점유율 하락 전망이 함께 나와 SK 프리미엄 논쟁은 이어질 것.",
+      "signals": {
+        "segment": "HBM",
+        "capacity": "8단 우선 시 동일 칩 대비 생산 개수 50%↑"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "연말·연초 잇단 美 규제 시한…K-반도체 긴장감 고조",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035087",
+      "summary": "삼성전자(시안 낸드)·SK하이닉스(우시 D램, 다롄 낸드) 중국 공장의 미국 장비 반입 연간 허가가 31일 만료되며 미 상무부 BIS가 2027년 반입 계획을 심사 중. 동맹국의 대중 장비 통제 동참을 요구하는 '2026 수출통제 현대화법'은 하원을 331대 0으로 통과했고 대통령 서명 시한은 1월 1일(현지). 중국 고객 비중이 있는 국내 장비사, HBM 본딩 장비까지 영향 가능성.",
+      "source": "매일일보",
+      "time": "12/27 13:00",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "12/31 허가 갱신 여부와 1/1 법안 서명이 같은 주에 몰려 연말 반도체주 변동성 요인. 갱신 확인 시 불확실성 해소로 작용 가능.",
+      "signals": {
+        "segment": "메모리",
+        "trade": "中 공장 장비 반입 허가 12/31 만료, 수출통제법 서명 시한 1/1"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터지나",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750020.html",
+      "summary": "미중은 무역휴전을 2027년 1월 10일에서 7월 10일로 6개월 연장. 트럼프는 12/24 NBC에 의회를 통과한 수출통제 현대화법(상원 만장일치, 하원 331대 0)에 서명하겠다고 밝힘. 중국 외교부는 12/25 반발했고 로이터는 중국이 희토류 수출 제한을 검토 중이라고 보도. 한국 기업 중국 공장은 기존 시설 예외 가능성이 거론됨.",
+      "source": "뉴데일리경제",
+      "time": "12/27 09:28",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "법안 서명 시 중국향 매출 비중이 큰 장비주 부담이 가장 직접적. 희토류 보복이 현실화되면 공급망 전반으로 리스크 확산.",
+      "signals": {
+        "segment": "장비",
+        "trade": "수출통제 현대화법 서명 예고, 中 희토류 보복 검토"
+      }
+    },
+    {
+      "category": "market",
+      "title": "위클리 실리콘: 수출통제 331대 0, 7년 메모리 계약으로 답하다",
+      "url": "https://vlsi.kr/en/weekly-silicon-2026-12-27-en",
+      "summary": "S.6088(수출통제 현대화법)은 중국·마카오 출하를 같은 칩의 미국 내 출하의 50%로 제한하고 의회 15일 사전통보를 요구. 메모리 장기계약 최대 기간은 5년→7년으로 늘었고 TSMC 웨이퍼 가격은 2027년 1월 1일부터 5~10% 인상. 옴디아는 2027년 D램 ASP를 Gb당 2.36달러(+40.9%)로 전망. TSMC 4분기 실적은 1월 14일.",
+      "source": "VLSI.kr",
+      "time": "12/27 20:57",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        },
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        }
+      ],
+      "insight": "규제 악재 속에서도 7년 장기계약·D램 ASP +40.9% 전망은 메모리 이익 가시성을 받쳐주는 근거. 가격 인상은 TSMC 마진에 우호적.",
+      "signals": {
+        "segment": "메모리",
+        "price": "2027 D램 ASP 2.36달러/Gb(+40.9%, 옴디아)",
+        "trade": "中 출하 미국 내 출하의 50% 상한"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "\"삼성전자 1000주면 580만 원?\"… 작년의 10배 '역대급 배당', 내일 놓치면 끝이다",
+      "url": "https://www.fnnews.com/news/202612271332307657",
+      "summary": "유안타증권은 삼성전자 2026년 기말 주당배당금을 5,394~6,215원(기준 5,800원)으로 추정, 작년 566원의 약 10배. 대신증권은 6,270원 추정. 12/28까지 매수해야 배당 권리 확보, 12/29 배당락, 12/31 기준일. 3개년 주주환원(FCF 50%) 마지막 해로 현금배당 약 37.6조원 추정. 확정은 주총에서 결정.",
+      "source": "파이낸셜뉴스",
+      "time": "12/27 18:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "배당 매수 마감(12/28) 후 12/29 배당락으로 주가가 기계적으로 빠질 수 있어 단기 수급 변수. 배당 규모 자체는 주주환원 확대 신호.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망]",
+      "url": "https://www.fnnews.com/news/202612271802292235",
+      "summary": "코스피는 12/24 5,246.43(주간 +1.86%), 코스닥 737.23(-1.30%)으로 마감. 이번 주 12/28 배당 매수 마감, 12/29 배당락, 12/30 올해 마지막 거래일. 삼성전자 배당 포함 시 코스피 이론 배당락은 1.15%(제외 시 0.16%). 미국 칩 통제법과 중국 대응도 변수로 꼽힘.",
+      "source": "파이낸셜뉴스",
+      "time": "12/27 18:02",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "코스피 배당락 하락분 대부분이 삼성전자에서 나와 지수·반도체 ETF에 착시성 하락이 생길 수 있음.",
+      "signals": {
+        "segment": "메모리",
+        "trade": "美 칩 통제법·中 대응"
+      }
+    },
+    {
+      "category": "market",
+      "title": "삼전닉스 순매수 절반 '뚝'…안랩 등 보안주에 눈 돌렸다 [1% 고수의 선택]",
+      "url": "https://www.fnnews.com/news/202612271802234832",
+      "summary": "키움증권 수익률 상위 투자자의 12/21~24 삼성전자·SK하이닉스 순매수는 전주 1,344억원에서 731억원으로 45.6% 감소. 삼성전자 390억원, SK하이닉스 340억원. 12/24 종가는 삼성전자 183,700원(+3.14%), SK하이닉스 1,178,000원(-3.84%).",
+      "source": "파이낸셜뉴스",
+      "time": "12/27 18:02",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "고수익 개인의 반도체 대형주 매수 강도가 둔화. 규제 이벤트를 앞둔 관망 심리로 해석 가능.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "마이크론, 장기 공급계약 고객 선수금을 재무활동으로 재분류",
+      "url": "https://longbridge.com/en/news/309799026",
+      "summary": "마이크론은 다년 메모리 공급계약과 연계된 약 180억 달러의 고객 선수금을 영업 현금흐름이 아닌 재무활동으로 분류. 2026 회계연도 순 설비투자 계획은 270억 달러. 삼성·SK하이닉스도 선수금 비중이 큰 계약이 보도됨.",
+      "source": "Longbridge(Simply Wall St)",
+      "time": "12/27 13:25",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "선수금 회계 분류에 따라 영업현금흐름·FCF 수치가 달라 보일 수 있어 밸류에이션 비교 시 유의.",
+      "signals": {
+        "segment": "메모리",
+        "capacity": "FY26 순 CAPEX 270억 달러"
+      }
+    },
+    {
+      "category": "market",
+      "title": "마이크론 주가가 2027년 급등할 수 있는 이유",
+      "url": "https://longbridge.com/en/news/309814430",
+      "summary": "마이크론은 12/17 1분기 매출 636억 달러(전년 136억 달러)로 사상 최대를 기록, 경영진은 2028년까지 메모리 공급 부족과 2027년 HBM 완판을 예상. 수출통제 현대화법 의회 통과 후 칩주와 함께 약 4% 하락. 12/22 종가 773.91달러 기준 선행 PER 약 4.3배.",
+      "source": "Motley Fool(Longbridge)",
+      "time": "12/28 04:12",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "실적 대비 낮은 밸류에이션은 '메모리 정점론'이 주가에 반영됐다는 의미. 공급 부족 지속 여부가 재평가 관건(오피니언 기사).",
+      "signals": {
+        "segment": "메모리",
+        "price": "2028년까지 공급 부족 전망(회사)"
+      }
+    }
+  ]
+}
