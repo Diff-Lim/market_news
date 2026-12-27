@@ -486,5 +486,125 @@
         "competition": "수출통제 리스크 — 엔비디아 디스카운트 요인"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-28T06:23+09:00",
+    "filings": [],
+    "quotes": {
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1178000.0,
+        "change_pct": 0.08,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 183700.0,
+        "change_pct": 1.6,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.83,
+        "change_pct": 0.72,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 760.19,
+        "change_pct": -1.41,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 158500.0,
+        "change_pct": 1.08,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 76000.0,
+        "change_pct": 3.4,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 47650.0,
+        "change_pct": 0.74,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:032640": {
+        "symbol": "032640.KS",
+        "close": 15060.0,
+        "change_pct": 0.47,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 30900.0,
+        "change_pct": 0.65,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "KR:259960": {
+        "symbol": "259960.KS",
+        "close": 197000.0,
+        "change_pct": -1.99,
+        "currency": "KRW",
+        "date": "12/24"
+      },
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 292.91,
+        "change_pct": 1.21,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 396.92,
+        "change_pct": 0.39,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 466.63,
+        "change_pct": 1.4,
+        "currency": "USD",
+        "date": "12/24"
+      },
+      "GLOBAL:0268.HK": {
+        "symbol": "0268.HK",
+        "close": 8.72,
+        "change_pct": -0.46,
+        "currency": "HKD",
+        "date": "12/24"
+      },
+      "GLOBAL:600588.SS": {
+        "symbol": "600588.SS",
+        "close": 9.82,
+        "change_pct": 0.41,
+        "currency": "CNY",
+        "date": "12/25"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 393.52,
+        "change_pct": -0.13,
+        "currency": "USD",
+        "date": "12/24"
+      }
+    },
+    "quotes_as_of": "12/25",
+    "notes": []
+  }
 }
