@@ -633,5 +633,156 @@
         "customer": "미 해군 시연·연구 공고"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-29T07:18+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-28",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 286500.0,
+        "change_pct": 7.91,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 385.83,
+        "change_pct": -1.95,
+        "currency": "USD",
+        "date": "12/28"
+      },
+      "KR:448900": {
+        "symbol": "448900.KS",
+        "close": 86200.0,
+        "change_pct": -0.35,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:060720": {
+        "symbol": "060720.KQ",
+        "close": 18730.0,
+        "change_pct": 15.12,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 57100.0,
+        "change_pct": -0.87,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 141.85,
+        "change_pct": 0.01,
+        "currency": "USD",
+        "date": "12/28"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 450500.0,
+        "change_pct": -2.17,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 311000.0,
+        "change_pct": -4.75,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 178700.0,
+        "change_pct": -2.72,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 539000.0,
+        "change_pct": 0.56,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 170000.0,
+        "change_pct": -4.39,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:011070": {
+        "symbol": "011070.KS",
+        "close": 347000.0,
+        "change_pct": -5.96,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:000270": {
+        "symbol": "000270.KS",
+        "close": 108900.0,
+        "change_pct": -2.33,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:060280": {
+        "symbol": "060280.KQ",
+        "close": 6740.0,
+        "change_pct": 2.43,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:466100": {
+        "symbol": "466100.KQ",
+        "close": 25350.0,
+        "change_pct": 3.68,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:030530": {
+        "symbol": "030530.KQ",
+        "close": 28600.0,
+        "change_pct": 1.24,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:459510": {
+        "symbol": "459510.KQ",
+        "close": 12290.0,
+        "change_pct": 1.57,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "KR:329180": {
+        "symbol": "329180.KS",
+        "close": 271500.0,
+        "change_pct": -2.51,
+        "currency": "KRW",
+        "date": "12/28"
+      },
+      "GLOBAL:9880.HK": {
+        "symbol": "9880.HK",
+        "close": 72.45,
+        "change_pct": -7.53,
+        "currency": "HKD",
+        "date": "12/28"
+      }
+    },
+    "quotes_as_of": "12/28",
+    "notes": []
+  }
 }
