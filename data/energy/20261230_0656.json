@@ -763,5 +763,255 @@
         "segment": "전력망/전력기기"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-30T06:57+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "267260",
+        "name": "HD현대일렉트릭",
+        "date": "2026-12-28",
+        "title": "타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800598",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009830",
+        "name": "한화솔루션",
+        "date": "2026-12-29",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800603",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "178320",
+        "name": "서진시스템",
+        "date": "2026-12-29",
+        "title": "[기재정정]타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900861",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-28",
+        "title": "[기재정정]신규시설투자등(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800439",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "WDS",
+        "name": "Woodside Energy",
+        "date": "2026-12-28",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/844551/000119312526509107/d190977d6k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 27550.0,
+        "change_pct": 0.92,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:267260": {
+        "symbol": "267260.KS",
+        "close": 578000.0,
+        "change_pct": 6.84,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:010120": {
+        "symbol": "010120.KS",
+        "close": 161600.0,
+        "change_pct": 5.48,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:298040": {
+        "symbol": "298040.KS",
+        "close": 2303000.0,
+        "change_pct": 6.28,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:009830": {
+        "symbol": "009830.KS",
+        "close": 27200.0,
+        "change_pct": 19.82,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:322000": {
+        "symbol": "322000.KS",
+        "close": 109200.0,
+        "change_pct": 26.98,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:010060": {
+        "symbol": "010060.KS",
+        "close": 234000.0,
+        "change_pct": 17.82,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 470500.0,
+        "change_pct": 11.89,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:247540": {
+        "symbol": "247540.KS",
+        "close": 104400.0,
+        "change_pct": 7.85,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 354500.0,
+        "change_pct": 3.65,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:178320": {
+        "symbol": "178320.KS",
+        "close": 35150.0,
+        "change_pct": 29.94,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 97000.0,
+        "change_pct": 5.55,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:001440": {
+        "symbol": "001440.KS",
+        "close": 21250.0,
+        "change_pct": 4.68,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 98400.0,
+        "change_pct": 2.18,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:078930": {
+        "symbol": "078930.KS",
+        "close": 72700.0,
+        "change_pct": 2.68,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 55900.0,
+        "change_pct": 4.88,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 162.84,
+        "change_pct": 0.89,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 215.13,
+        "change_pct": 0.9,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "KR:036460": {
+        "symbol": "036460.KS",
+        "close": 36700.0,
+        "change_pct": -1.21,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "US:WDS": {
+        "symbol": "WDS",
+        "close": 21.72,
+        "change_pct": 1.4,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:TTE": {
+        "symbol": "TTE",
+        "close": 86.13,
+        "change_pct": 1.06,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:EQT": {
+        "symbol": "EQT",
+        "close": 47.68,
+        "change_pct": 1.47,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:AR": {
+        "symbol": "AR",
+        "close": 33.55,
+        "change_pct": 1.21,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:BE": {
+        "symbol": "BE",
+        "close": 208.51,
+        "change_pct": -2.63,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:GEV": {
+        "symbol": "GEV",
+        "close": 809.29,
+        "change_pct": -0.83,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:PLUG": {
+        "symbol": "PLUG",
+        "close": 1.07,
+        "change_pct": -0.93,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "GLOBAL:300750.SZ": {
+        "symbol": "300750.SZ",
+        "close": 206.71,
+        "change_pct": -1.04,
+        "currency": "CNY",
+        "date": "12/29"
+      },
+      "GLOBAL:601985.SS": {
+        "symbol": "601985.SS",
+        "close": 9.8,
+        "change_pct": -0.71,
+        "currency": "CNY",
+        "date": "12/29"
+      }
+    },
+    "quotes_as_of": "12/29",
+    "notes": []
+  }
 }
