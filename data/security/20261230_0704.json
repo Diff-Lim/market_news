@@ -736,5 +736,219 @@
         "demand_driver": "AI 에이전트 보안, PQC"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-30T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-29",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000487",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-29",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000479",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "007310",
+        "name": "오뚜기",
+        "date": "2026-12-28",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800375",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "049770",
+        "name": "동원F&B",
+        "date": "2026-12-29",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000392",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "049770",
+        "name": "동원F&B",
+        "date": "2026-12-29",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000386",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "267980",
+        "name": "매일유업",
+        "date": "2026-12-29",
+        "title": "자기주식처분결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000615",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "267980",
+        "name": "매일유업",
+        "date": "2026-12-29",
+        "title": "[기재정정]자기주식처분결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000555",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "GOOGL",
+        "name": "알파벳",
+        "date": "2026-12-29",
+        "title": "주요사항보고(8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 285.55,
+        "change_pct": -1.59,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 263.13,
+        "change_pct": 1.48,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 242.5,
+        "change_pct": 4.99,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:GIB": {
+        "symbol": "GIB",
+        "close": 86.24,
+        "change_pct": 0.68,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 507.71,
+        "change_pct": 1.52,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 208.01,
+        "change_pct": 2.57,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "KR:006280": {
+        "symbol": "006280.KS",
+        "close": 123400.0,
+        "change_pct": 0.57,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "US:CHWY": {
+        "symbol": "CHWY",
+        "close": 26.01,
+        "change_pct": -0.65,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 379500.0,
+        "change_pct": -7.44,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:170790": {
+        "symbol": "170790.KQ",
+        "close": 27250.0,
+        "change_pct": -5.22,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:488280": {
+        "symbol": "488280.KQ",
+        "close": 16800.0,
+        "change_pct": 11.26,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 157700.0,
+        "change_pct": 2.01,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:181710": {
+        "symbol": "181710.KS",
+        "close": 79000.0,
+        "change_pct": 3.67,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:035720": {
+        "symbol": "035720.KS",
+        "close": 31350.0,
+        "change_pct": 1.95,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:064400": {
+        "symbol": "064400.KS",
+        "close": 102800.0,
+        "change_pct": -3.11,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:007310": {
+        "symbol": "007310.KS",
+        "close": 316000.0,
+        "change_pct": -0.47,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:267980": {
+        "symbol": "267980.KS",
+        "close": 33950.0,
+        "change_pct": 0.3,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:095660": {
+        "symbol": "095660.KQ",
+        "close": 16190.0,
+        "change_pct": 0.37,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:007070": {
+        "symbol": "007070.KS",
+        "close": 21100.0,
+        "change_pct": 0.24,
+        "currency": "KRW",
+        "date": "12/29"
+      }
+    },
+    "quotes_as_of": "12/29",
+    "notes": []
+  }
 }
