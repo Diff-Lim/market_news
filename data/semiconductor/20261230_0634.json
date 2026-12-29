@@ -868,5 +868,157 @@
         "trade": "장비 수출 제한 법안 우려 후 반등"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-30T06:35+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-29",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-28",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "319660",
+        "name": "피에스케이",
+        "date": "2026-12-29",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901003",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036540",
+        "name": "SFA반도체",
+        "date": "2026-12-29",
+        "title": "금전대여결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900589",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036540",
+        "name": "SFA반도체",
+        "date": "2026-12-29",
+        "title": "신규시설투자등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900446",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1157000.0,
+        "change_pct": 2.03,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 181100.0,
+        "change_pct": 1.34,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 712.35,
+        "change_pct": -4.54,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:SNDK": {
+        "symbol": "SNDK",
+        "close": 86.52,
+        "change_pct": -1.35,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 140.11,
+        "change_pct": -1.23,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 476.95,
+        "change_pct": -1.48,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2140.0,
+        "change_pct": 0.94,
+        "currency": "TWD",
+        "date": "12/29"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1297.2,
+        "change_pct": -0.06,
+        "currency": "EUR",
+        "date": "12/29"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 298.04,
+        "change_pct": -1.96,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 8220.0,
+        "change_pct": 2.92,
+        "currency": "JPY",
+        "date": "12/29"
+      },
+      "KR:319660": {
+        "symbol": "319660.KS",
+        "close": 83300.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:036540": {
+        "symbol": "036540.KQ",
+        "close": 9550.0,
+        "change_pct": 1.6,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 181.22,
+        "change_pct": -2.53,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:KLAC": {
+        "symbol": "KLAC",
+        "close": 139.43,
+        "change_pct": -1.64,
+        "currency": "USD",
+        "date": "12/29"
+      }
+    },
+    "quotes_as_of": "12/29",
+    "notes": []
+  }
 }
