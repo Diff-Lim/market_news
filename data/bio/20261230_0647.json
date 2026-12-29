@@ -1,0 +1,601 @@
+{
+  "published_at": "2026-12-30T06:47",
+  "industry": "bio",
+  "title": "바이오·헬스 투자 브리핑",
+  "emoji": "🧬",
+  "sources": [
+    "BioSpace",
+    "FLCube",
+    "GlobeNewswire",
+    "Yahoo Finance",
+    "Yahoo Finance(Business Wire)",
+    "데일리팜",
+    "메디코파마",
+    "비즈워치",
+    "서울경제",
+    "이데일리",
+    "잡포스트",
+    "한국경제",
+    "히트뉴스"
+  ],
+  "briefing": [
+    "모더나, 항소심 승소로 최대 13억달러 지급 면제 → MRNA 호재, ABUS 급락",
+    "삼성바이오에피스 키트루다 시밀러 SB27 FDA 심사 착수 → MRK 특허절벽 부담",
+    "삼성바이오로직스, 유럽 CMO 2738억원으로 증액 공시 → 수주 모멘텀 지속",
+    "마즈두타이드, 직접비교 3상서 세마글루타이드 앞서 → 비만약 경쟁 심화, NVO 부담",
+    "코스닥 제약지수 +5.2%, 알테오젠·메지온·삼천당 급등 → 연말 신약 테마 수급"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스닥 제약지수(12/29)",
+      "value": "+5.2%",
+      "source": "메디코파마",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71136"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2026-12-30",
+      "event": "코젠트 베주클라스티닙(비진행성 전신비만세포증) PDUFA 목표일 — 회사는 연장 예상",
+      "tickers": [
+        "COGT"
+      ],
+      "source_url": "https://www.hcplive.com/view/bezuclastinib-pdufa-date-extended-fda-requires-rems-nonadvsm"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "메디케어 IRA 협상가격(15개 약) 시행",
+      "tickers": [
+        "NVO",
+        "MRK",
+        "BMY"
+      ],
+      "source_url": "https://qz.com/medicare-negotiated-prices-15-drugs-ozempic-wegovy-122826"
+    },
+    {
+      "date": "2027-01-07",
+      "event": "메지온 ADPKD 치료제 FDA 사전미팅",
+      "tickers": [
+        "140410"
+      ],
+      "source_url": "https://www.job-post.co.kr/news/articleView.html?idxno=248444"
+    },
+    {
+      "date": "2027-01-10",
+      "event": "로슈 엔스프링(사트랄리주맙) MOGAD FDA 결정 예정(우선심사)",
+      "tickers": [
+        "ROG.SW"
+      ],
+      "source_url": "https://www.roche.com/media/releases/med-cor-2026-09-10"
+    },
+    {
+      "date": "2027-01-11",
+      "event": "제45회 JP모건 헬스케어 컨퍼런스(1/11~14, 샌프란시스코)",
+      "tickers": [
+        "207940",
+        "068270"
+      ],
+      "source_url": "https://lifesciencedaily.news/jpm-2027-preview/"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "207940",
+      "name": "삼성바이오로직스",
+      "date": "2026-12-29",
+      "title": "단일판매ㆍ공급계약체결(유럽 제약사 CMO 증액, 2억136만달러)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800836"
+    }
+  ],
+  "articles": [
+    {
+      "category": "risk",
+      "title": "ABUS 6년여 만의 최악의 날, MRNA는 상승: 항소법원 판결로 모더나 13억달러 조건부 지급 면해",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/abus-stock-track-worst-day-173419785.html",
+      "summary": "미 연방순회항소법원이 1심을 뒤집고 정부계약 백신에 정부계약자 면책(28 U.S.C. §1498(a))이 적용된다고 판결. 모더나는 합의상 최대 13억달러 추가 지급을 면함(9.5억달러는 기지급). 장중 MRNA +6.25%, ABUS -19.64%. 아뷰터스는 전원합의체·대법원 상고 검토.",
+      "source": "Yahoo Finance",
+      "time": "12/30 02:34",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Moderna",
+          "market": "US",
+          "code": "MRNA",
+          "effect": "positive"
+        },
+        {
+          "name": "Arbutus Biopharma",
+          "market": "US",
+          "code": "ABUS",
+          "effect": "negative"
+        },
+        {
+          "name": "Roivant Sciences",
+          "market": "US",
+          "code": "ROIV",
+          "effect": "negative"
+        }
+      ],
+      "insight": "모더나는 최대 13억달러 우발채무가 사라져 현금 부담이 줄고, 아뷰터스는 핵심 기대수익이 꺾임. 상고 여부가 다음 변수.",
+      "signals": {
+        "event": "연방항소법원 판결(1심 파기)",
+        "deal": "최대 13억달러 조건부 지급 면제(9.5억달러 기지급)",
+        "next_catalyst": "아뷰터스 전원합의체·대법원 상고 여부"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "美 FDA, 삼성바이오에피스 키트루다 바이오시밀러 SB27 품목허가신청(BLA) 심사 착수",
+      "url": "https://finance.yahoo.com/healthcare/articles/u-fda-accepts-review-bla-120000123.html",
+      "summary": "FDA가 삼성바이오에피스의 키트루다(펨브롤리주맙) 바이오시밀러 SB27 BLA를 접수. 3상(555명, 전이성 비편평 NSCLC)에서 24주 ORR 동등성, 1상에서 PK 동등성 확인. 3상 전체 완료는 2027년 중반 예정. FDA 결정 일정은 미공개.",
+      "source": "Yahoo Finance(Business Wire)",
+      "time": "12/29 21:00",
+      "region": "US",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Merck",
+          "market": "US",
+          "code": "MRK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "키트루다 시밀러가 미국 허가 심사 단계에 들어서 머크의 매출 방어(SC 제형 전환) 부담이 커지는 흐름. 결정 일정은 미공개.",
+      "signals": {
+        "stage": "허가신청(BLA 접수)",
+        "event": "FDA BLA 심사 착수",
+        "indication": "펨브롤리주맙 바이오시밀러(NSCLC 등)",
+        "next_catalyst": "3상 전체 완료 2027년 중반"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "[HIT알공] 삼성바이오, 유럽 제약사와 2738억원 위탁생산 계약",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82166",
+      "summary": "삼성바이오로직스가 10월 맺은 유럽 제약사와의 CMO 계약 규모를 6875만달러에서 2억136만달러(약 2737.7억원)로 늘렸다고 공시. 최근 매출액의 6.01%, 계약기간 2031년 12월 31일까지. 상대방은 비공개.",
+      "source": "히트뉴스",
+      "time": "12/29 18:05",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "code": "207940",
+          "effect": "positive"
+        }
+      ],
+      "insight": "기존 계약이 3배 가까이 증액돼 고객의 상업화 물량 확대를 시사. 서울경제에 따르면 올해 누적 수주 13건 1조8048억원.",
+      "signals": {
+        "deal": "6875만→2억136만달러(매출 대비 6.01%)",
+        "next_catalyst": "JPM 헬스케어 컨퍼런스(1/11~14) 발표"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "이노벤트 마즈두타이드, 3상 GLORY-3 직접비교서 세마글루타이드 대비 우위…MAFLD 동반 비만 1차 평가변수 충족",
+      "url": "https://flcube.com/innovents-mazdutide-outperforms-semaglutide-in-phase-iii-glory-3-head-to-head-readout-hits-primary-endpoints-in-overweight-or-obese-adults-with-mafld/",
+      "summary": "48주간 마즈두타이드 9mg과 세마글루타이드 2.4mg 비교(n=479). 간지방 감소 80.3% vs 65.9%, 체중감소 20.0% vs 15.1%, 20% 이상 감량 비율 50.7% vs 26.3%. 모두 P<0.0001로 두 1차 평가변수 충족.",
+      "source": "FLCube",
+      "time": "12/29 20:20",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Innovent Biologics",
+          "market": "GLOBAL",
+          "code": "1801.HK",
+          "effect": "positive"
+        },
+        {
+          "name": "Novo Nordisk",
+          "market": "US",
+          "code": "NVO",
+          "effect": "negative"
+        }
+      ],
+      "insight": "GLP-1/글루카곤 이중작용제가 위고비를 직접 비교에서 앞서, 차세대 비만약 경쟁에서 세마글루타이드의 입지 부담이 커짐.",
+      "signals": {
+        "stage": "3상",
+        "event": "직접비교 3상 두 1차 평가변수 충족(P<0.0001)",
+        "indication": "비만+MAFLD / GLP-1·GCG 이중작용제"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "셀트리온, 항암제 넘어 자가면역질환 신약 개발 본격화",
+      "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/29/0004",
+      "summary": "셀트리온이 피하주사형 FcRn 억제제 CT-P77의 1상 IND를 FDA와 식약처에 제출. 첫 적응증은 전신 중증근무력증. 2025년 11월 미국 카이진에서 도입(2종 묶음 총액 최대 1조620억원, 선급금 약 114억원). 올해 목표한 신약 5종이 모두 임상 단계 진입.",
+      "source": "비즈워치",
+      "time": "12/29 10:15",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "셀트리온",
+          "market": "KR",
+          "code": "068270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "바이오시밀러 중심에서 신약 파이프라인으로 확장하는 단계로, 단기 실적보다 장기 밸류 재평가 요인.",
+      "signals": {
+        "stage": "1상 IND 제출",
+        "indication": "전신 중증근무력증 / FcRn 억제제(SC)",
+        "deal": "도입 선급금 약 114억원, 총액 최대 1조620억원(2종)"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "[단독] 전태연 알테오젠 대표 \"내년에도 빅딜 추진…2031년 SC 제품 11개 상업화\"",
+      "url": "https://hankyung.com/article/202612298340i",
+      "summary": "알테오젠은 올해 기술수출 4건, 6.2조원(약 45억달러)을 기록. 대형 바이오시밀러 기업과 협의 중이며, SC 제형 상업화 제품을 현재 1개에서 2031년 11개로 늘릴 계획이라고 밝힘. 29일 주가 +8.45%.",
+      "source": "한국경제",
+      "time": "12/29 14:34",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "알테오젠",
+          "market": "KR",
+          "code": "196170",
+          "effect": "positive"
+        }
+      ],
+      "insight": "SC 제형 전환 플랫폼의 추가 L/O 기대가 주가에 반영 중. 실제 계약 공시 전까지는 기대감 단계.",
+      "signals": {
+        "indication": "SC 제형 전환 플랫폼(ALT-B4)",
+        "deal": "2026년 L/O 4건 6.2조원",
+        "next_catalyst": "추가 빅딜(바이오시밀러 기업 협의)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "동아ST, 당뇨병 3제 복합제 슈가노바 허가 획득",
+      "url": "https://dailypharm.com/user/news/346249",
+      "summary": "동아에스티가 에보글립틴·엠파글리플로진·메트포르민 3제 복합 서방정 '슈가노바'(5/10/1000mg, 5/25/1000mg) 식약처 허가를 받음. 2026년 3월 신청 후 약 9개월 만이며 국내 출시를 추진.",
+      "source": "데일리팜",
+      "time": "12/29 14:48",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "동아에스티",
+          "market": "KR",
+          "code": "170900",
+          "effect": "positive"
+        }
+      ],
+      "insight": "자사 DPP-4 계열 제품군 확장으로 당뇨 포트폴리오 매출 방어에 기여할 수 있음.",
+      "signals": {
+        "stage": "시판 허가",
+        "event": "식약처 허가",
+        "indication": "2형 당뇨 3제 복합제"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "2주에 한 번 맞는 JW중외제약 비만약, 국내 임상 3상 승인",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03876966645683440",
+      "summary": "식약처가 JW중외제약 보팡글루타이드 비만 3상(640명, 52주 위약대조)을 승인. 중국 3상 52주 체중감소는 24mg 15.12%, 48mg 18.54%(위약 1.11%). 4월 Gan & Lee에서 도입(총액 최대 8110만달러, 선급금 500만달러).",
+      "source": "이데일리",
+      "time": "12/29 14:37",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "JW중외제약",
+          "market": "KR",
+          "code": "001060",
+          "effect": "positive"
+        }
+      ],
+      "insight": "2주 1회 투여 GLP-1으로 국내 비만약 시장 진입을 노리는 후발주자. 투약 편의성이 차별화 포인트.",
+      "signals": {
+        "stage": "3상 승인",
+        "indication": "비만 / GLP-1(2주 1회)",
+        "deal": "도입 선급금 500만달러, 총액 최대 8110만달러"
+      }
+    },
+    {
+      "category": "clinical",
+      "title": "올릭스, 황반변성 신약 美 임상 2a상 승인",
+      "url": "https://m.sedaily.com/article/20132225",
+      "summary": "올릭스가 건성 황반변성(지도모양위축) 치료제 OLX301A의 미국 2a상 IND 승인을 받음. 64명에 2개월 간격 3회 유리체 주사 후 24주 평가. 4개국 중 3곳 승인, 한국은 신청 중. 기술이전 협상에 활용 계획. 29일 주가 +5.81%.",
+      "source": "서울경제",
+      "time": "12/29 16:34",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "올릭스",
+          "market": "KR",
+          "code": "226950",
+          "effect": "positive"
+        }
+      ],
+      "insight": "RNAi 기반 안과 파이프라인의 임상 진입으로 L/O 협상력이 높아질 수 있으나 결과까지는 시간이 필요.",
+      "signals": {
+        "stage": "2a상 IND 승인",
+        "indication": "건성 황반변성(GA) / RNAi",
+        "next_catalyst": "식약처 승인, 기술이전 협상"
+      }
+    },
+    {
+      "category": "market",
+      "title": "메지온 8만1,900원…희귀 신장질환 치료제 FDA 사전미팅 예정",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248444",
+      "summary": "메지온 종가 81,900원(+14.23%), 거래대금 약 577억원. 다낭성신장병(ADPKD) 후보물질에 대해 2상을 건너뛰고 3상에 바로 들어가는 방안을 FDA에 제안했으며, 1월 7일 사전미팅 예정.",
+      "source": "잡포스트",
+      "time": "12/29 16:27",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "메지온",
+          "market": "KR",
+          "code": "140410",
+          "effect": "positive"
+        }
+      ],
+      "insight": "1/7 FDA 미팅 결과에 따라 주가 변동성이 커질 이벤트. 3상 직행 수용 여부가 관건.",
+      "signals": {
+        "event": "FDA 사전미팅(3상 직행 제안)",
+        "indication": "다낭성신장병(ADPKD)",
+        "next_catalyst": "2027-01-07 FDA 미팅"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "시작도 안 한 신약 플랫폼이 5000억?… HLB 합병가치 논란",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82128",
+      "summary": "HLB–HLB생명과학 합병비율 1:0.0857532. 2027~36년 '로이반트식' 플랫폼 가치를 5219억~5865억원(HLB 주주가치의 12.5~14.2%)으로 산정했고, 엘레바 기업가치 3.5611조원 중 72.9%가 2036년 이후 잔존가치. HLB는 정정신고로 해명하겠다는 입장.",
+      "source": "히트뉴스",
+      "time": "12/29 12:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "HLB",
+          "market": "KR",
+          "code": "028300",
+          "effect": "negative"
+        },
+        {
+          "name": "HLB생명과학",
+          "market": "KR",
+          "code": "067630",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "합병가액 산정 근거 논란은 증권신고서 정정·주주 반대로 이어질 수 있어 합병 일정의 불확실성 요인.",
+      "signals": {
+        "event": "합병가치 산정 논란, 정정신고 예정"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "개정 '무균 GMP' 시행 여파…점안제·안연고 품절 '도미노'",
+      "url": "https://dailypharm.com/user/news/346260",
+      "summary": "12월 29일 무균 GMP(PUPSIT) 의무화 시행. 국제약품은 안산공장 점안제 생산을 12/23~2/9 49일간 중단(해당 매출 약 267억원, 전체의 15.2%). 삼일·대우·삼천당 일부 제품도 품절 목록에 오름.",
+      "source": "데일리팜",
+      "time": "12/30 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "국제약품",
+          "market": "KR",
+          "code": "002720",
+          "effect": "negative"
+        }
+      ],
+      "insight": "점안제 비중이 큰 중소 제약사의 1분기 매출 공백이 불가피. 2~3월 품절 정점 예상.",
+      "signals": {
+        "event": "무균 GMP(PUPSIT) 의무화 시행",
+        "next_catalyst": "2027-02-10 국제약품 생산 재개"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "내년에도 이어지는 국산 신약 레이스, 46호 주인공은?",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82158",
+      "summary": "올해 국산 신약은 4개(42~45호) 허가. 46호 후보는 대원·일동 P-CAB 파도프라잔(12/24 허가 신청, 3상에서 에소메프라졸 대비 비열등), 셀비온 포큐보타이드(조건부허가 심사 지연), JW중외 에파미뉴라드(2027년 신청 목표).",
+      "source": "히트뉴스",
+      "time": "12/30 06:05",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "대원제약",
+          "market": "KR",
+          "code": "003220",
+          "effect": "positive"
+        },
+        {
+          "name": "일동제약",
+          "market": "KR",
+          "code": "249420",
+          "effect": "positive"
+        },
+        {
+          "name": "JW중외제약",
+          "market": "KR",
+          "code": "001060",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "P-CAB 시장에 4번째 국산 신약 진입 가능성. 식약처 240일 심사 목표 적용 시 2027년 8월 이전 결과 가능.",
+      "signals": {
+        "stage": "허가신청",
+        "indication": "위식도역류질환 / P-CAB",
+        "next_catalyst": "파도프라잔 허가 결정(2027년 8월 이전 가능)"
+      }
+    },
+    {
+      "category": "approval",
+      "title": "\"조인트스템, 내년 2월 FDA 미팅·상반기중 허가 신청\"",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82147",
+      "summary": "네이처셀 라정찬 대표 인터뷰. 회사 측은 FDA가 국내 3상을 허가용 핵심자료로 인정해 롤링리뷰가 가능하다고 주장. FDA는 CMC 보완 약 15개 대항목·60개 세부항목을 요청. 2월 Pre-BLA 미팅, 상반기 BLA 신청 목표.",
+      "source": "히트뉴스",
+      "time": "12/30 06:06",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "네이처셀",
+          "market": "KR",
+          "code": "007390",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "일정은 모두 회사 측 주장으로, CMC 보완 요구 해소 여부가 BLA 일정의 핵심 변수.",
+      "signals": {
+        "stage": "Pre-BLA",
+        "indication": "퇴행성 관절염 / 줄기세포치료제",
+        "next_catalyst": "2027년 2월 Pre-BLA 미팅, 상반기 BLA 신청"
+      }
+    },
+    {
+      "category": "market",
+      "title": "코스닥 제약지수 5% 급등…신약개발주 강세",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71136",
+      "summary": "12/29 코스닥 제약지수 +5.2%. 펩트론 +17.9%(113,700원), 소마젠 +28.7%, 마크로젠 +9.3%, 삼천당제약은 400억 CB·BW 조달 뒤 +20%대 상승. 셀트리온 +1.1%, 삼성바이오 +0.2%, 한미약품 -1.5%. 소마젠은 투자경고 종목.",
+      "source": "메디코파마",
+      "time": "12/29 16:30",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "펩트론",
+          "market": "KR",
+          "code": "087010",
+          "effect": "positive"
+        },
+        {
+          "name": "삼천당제약",
+          "market": "KR",
+          "code": "000250",
+          "effect": "positive"
+        },
+        {
+          "name": "소마젠",
+          "market": "KR",
+          "code": "950200",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "연말 비만·신약개발 테마 수급 장세로, 재료 없는 급등 종목은 변동성 확대에 유의."
+    },
+    {
+      "category": "clinical",
+      "title": "마이콧 MT1013, 3상서 시나칼셋 대비 두 공동 1차 평가변수 모두 우위…투석 이차성 부갑상선기능항진증",
+      "url": "https://flcube.com/micots-mt1013-beats-cinacalcet-on-both-co-primary-endpoints-in-phase-iii-first-bone-density-benefit-in-dialysis-shpt/",
+      "summary": "마이콧 MT1013이 투석 환자 이차성 부갑상선기능항진증 3상에서 iPTH 50% 초과·30% 초과 감소 도달률 두 공동 1차 평가변수 모두 시나칼셋 대비 'statistically significant superiority'. 26주 골밀도 유의 증가. 구체 수치·p값은 미공개.",
+      "source": "FLCube",
+      "time": "12/29 17:59",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Shaanxi Micot",
+          "market": "GLOBAL",
+          "code": "2335.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 신장질환 신약의 3상 성공 사례. 상세 수치 공개 전이라 해석은 제한적.",
+      "signals": {
+        "stage": "3상",
+        "event": "두 공동 1차 평가변수 우위 달성",
+        "indication": "투석 이차성 부갑상선기능항진증"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "아나벡스, 2026 회계연도 4분기·연간 실적 및 사업 현황 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428218/29248/en/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update.html",
+      "summary": "현금 1억860만달러(2028 회계연도까지 운영 가능). 4분기 순손실 1830만달러(주당 0.20달러). 블라카메신 조기 알츠하이머 DDI·ADME 연구 톱라인 2027년 1분기 예정. FDA가 레트증후군 소아 용량에 동의하지 않아 착수 보류, 취약X 2a상도 보류.",
+      "source": "GlobeNewswire",
+      "time": "12/30 06:00",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Anavex Life Sciences",
+          "market": "US",
+          "code": "AVXL",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "현금 여력은 확보했지만 레트·취약X 임상 보류로 파이프라인 확장 속도가 늦어짐.",
+      "signals": {
+        "indication": "알츠하이머·레트증후군 / 시그마-1 작용제",
+        "next_catalyst": "2027년 1분기 블라카메신 DDI·ADME 톱라인"
+      }
+    },
+    {
+      "category": "licensing",
+      "title": "저니메디컬, 마루호와 큐브렉자/라피포트 독점 라이선스 중국까지 확대",
+      "url": "https://www.biospace.com/press-releases/journey-medical-corporation-expands-exclusive-license-agreement-with-maruho-co-ltd-for-qbrexza-rapifort-to-include-china",
+      "summary": "일본 마루호가 다한증 치료제 큐브렉자(라피포트) 독점 라이선스 지역에 중국을 추가. 저니메디컬은 선급금 750만달러를 받고, 연매출 기준 충족 시 두 자릿수 로열티를 받음.",
+      "source": "BioSpace",
+      "time": "12/29 23:06",
+      "region": "US",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Journey Medical",
+          "market": "US",
+          "code": "DERM",
+          "effect": "positive"
+        }
+      ],
+      "insight": "소형 피부과 기업에 비희석성 현금 750만달러 유입.",
+      "signals": {
+        "deal": "선급금 750만달러 + 두 자릿수 로열티",
+        "indication": "원발성 액와 다한증"
+      }
+    }
+  ]
+}
