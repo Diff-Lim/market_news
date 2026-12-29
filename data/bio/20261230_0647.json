@@ -597,5 +597,324 @@
         "indication": "원발성 액와 다한증"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-30T06:48+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-29",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800836",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-28",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800427",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "196170",
+        "name": "알테오젠",
+        "date": "2026-12-28",
+        "title": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "196170",
+        "name": "알테오젠",
+        "date": "2026-12-28",
+        "title": "[기재정정]주요사항보고서(회사합병결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "196170",
+        "name": "알테오젠",
+        "date": "2026-12-28",
+        "title": "[기재정정]증권신고서(합병)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000385",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "170900",
+        "name": "동아에스티",
+        "date": "2026-12-29",
+        "title": "투자판단관련주요경영사항              (제2형 당뇨병 치료 복합제 슈가노바서방정 국내 품목허가 승인)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800347",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "001060",
+        "name": "JW중외제약",
+        "date": "2026-12-29",
+        "title": "투자판단관련주요경영사항              (비만치료제 Bofanglutide Injection의 한국 식약처(MFDS) 제3상 임상시험 계획 승인)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800382",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "226950",
+        "name": "올릭스",
+        "date": "2026-12-29",
+        "title": "[기재정정]투자판단관련주요경영사항(임상시험계획승인신청)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900512",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "226950",
+        "name": "올릭스",
+        "date": "2026-12-29",
+        "title": "[기재정정]투자판단관련주요경영사항(임상시험계획승인신청등결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900348",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "226950",
+        "name": "올릭스",
+        "date": "2026-12-29",
+        "title": "증권발행결과(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900251",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000250",
+        "name": "삼천당제약",
+        "date": "2026-12-29",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900592",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "ABUS",
+        "name": "Arbutus Biopharma",
+        "date": "2026-12-29",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1447028/000117184326008293/f8k_122926.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AVXL",
+        "name": "Anavex Life Sciences",
+        "date": "2026-12-29",
+        "title": "연간보고서(10-K) — FORM 10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001575/e8143_10-k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "AVXL",
+        "name": "Anavex Life Sciences",
+        "date": "2026-12-29",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_8-k.htm",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "DERM",
+        "name": "Journey Medical",
+        "date": "2026-12-28",
+        "title": "주요사항보고(8-K) — FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1867066/000110465926141034/tm2632495d1_8k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:MRNA": {
+        "symbol": "MRNA",
+        "close": 251.0,
+        "change_pct": 6.89,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:ABUS": {
+        "symbol": "ABUS",
+        "close": 3.14,
+        "change_pct": -18.31,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:ROIV": {
+        "symbol": "ROIV",
+        "close": 42.67,
+        "change_pct": -2.69,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:MRK": {
+        "symbol": "MRK",
+        "close": 138.08,
+        "change_pct": -0.1,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1467000.0,
+        "change_pct": 0.2,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "GLOBAL:1801.HK": {
+        "symbol": "1801.HK",
+        "close": 82.55,
+        "change_pct": 2.1,
+        "currency": "HKD",
+        "date": "12/29"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 40.31,
+        "change_pct": -0.59,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 224500.0,
+        "change_pct": 1.13,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 188600.0,
+        "change_pct": 8.45,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:170900": {
+        "symbol": "170900.KS",
+        "close": 36250.0,
+        "change_pct": -1.09,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:001060": {
+        "symbol": "001060.KS",
+        "close": 25950.0,
+        "change_pct": 2.98,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:226950": {
+        "symbol": "226950.KS",
+        "close": 116500.0,
+        "change_pct": 5.81,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:140410": {
+        "symbol": "140410.KQ",
+        "close": 81900.0,
+        "change_pct": 14.23,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:028300": {
+        "symbol": "028300.KQ",
+        "close": 29300.0,
+        "change_pct": 2.99,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:067630": {
+        "symbol": "067630.KQ",
+        "close": 2090.0,
+        "change_pct": 2.45,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:002720": {
+        "symbol": "002720.KS",
+        "close": 3095.0,
+        "change_pct": 1.81,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:003220": {
+        "symbol": "003220.KS",
+        "close": 8070.0,
+        "change_pct": -0.12,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:249420": {
+        "symbol": "249420.KS",
+        "close": 13510.0,
+        "change_pct": 2.74,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:007390": {
+        "symbol": "007390.KQ",
+        "close": 21200.0,
+        "change_pct": 6.21,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:087010": {
+        "symbol": "087010.KQ",
+        "close": 113700.0,
+        "change_pct": 17.95,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:000250": {
+        "symbol": "000250.KQ",
+        "close": 233000.0,
+        "change_pct": 20.29,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "KR:950200": {
+        "symbol": "950200.KS",
+        "close": 6730.0,
+        "change_pct": 28.68,
+        "currency": "KRW",
+        "date": "12/29"
+      },
+      "GLOBAL:2335.HK": {
+        "symbol": "2335.HK",
+        "close": 24.54,
+        "change_pct": 49.63,
+        "currency": "HKD",
+        "date": "12/29"
+      },
+      "US:AVXL": {
+        "symbol": "AVXL",
+        "close": 0.71,
+        "change_pct": -3.75,
+        "currency": "USD",
+        "date": "12/29"
+      },
+      "US:DERM": {
+        "symbol": "DERM",
+        "close": 3.81,
+        "change_pct": 3.53,
+        "currency": "USD",
+        "date": "12/29"
+      }
+    },
+    "quotes_as_of": "12/29",
+    "notes": []
+  }
 }
