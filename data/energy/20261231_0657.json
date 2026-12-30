@@ -1,0 +1,580 @@
+{
+  "published_at": "2026-12-31T06:57",
+  "industry": "energy",
+  "title": "에너지 투자 브리핑",
+  "emoji": "⚡",
+  "sources": [
+    "Electrek",
+    "OilPrice.com",
+    "딜사이트",
+    "이투뉴스",
+    "이투데이"
+  ],
+  "briefing": [
+    "삼성SDI, 스텔란티스 美 합작사 지분 1조원에 전량 인수 → ESS 중심 전환, 재무부담 병존",
+    "WTI 76.36달러(-3.26%), 美 원유재고 증가 → 정유·메이저 석유주 단기 부담",
+    "中 배터리 수출 환급 1/1 폐지·생산능력 통제 → 에코프로머티 이틀새 +28.5%, 2차전지 강세",
+    "중국 태양광 감산 기대 지속 → 한화솔루션·HD현대에너지솔루션 수혜 전망",
+    "호르무즈·홍해 공격, 쿠바발 LNG 항로 우회 → 공급 리스크 상존, 유가 하단 지지"
+  ],
+  "market_snapshot": [
+    {
+      "label": "WTI 2월물(12/30 종가)",
+      "value": "$76.36 (-3.26%)",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2667139"
+    },
+    {
+      "label": "브렌트 2월물(12/30 종가)",
+      "value": "$87.03 (-2.62%)",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2667139"
+    },
+    {
+      "label": "유럽 TTF 근월물(12/30)",
+      "value": "€63.79/MWh",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html"
+    },
+    {
+      "label": "코스피 / 코스닥(12/30)",
+      "value": "5,177.80 (-1.16%) / 779.11 (+2.27%)",
+      "source": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2667024"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2027-01-01",
+      "event": "중국 배터리 수출 증치세 환급 폐지 시행",
+      "tickers": [
+        "300750.SZ",
+        "450080"
+      ],
+      "source_url": "https://www.etoday.co.kr/news/view/2666738"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "EU 러시아산 LNG 수입 금지 시행",
+      "tickers": [
+        "LNG",
+        "VG"
+      ],
+      "source_url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html"
+    },
+    {
+      "date": "2027-01-01",
+      "event": "중국 2027년 전기차 보조금 규정 시행",
+      "tickers": [
+        "300750.SZ",
+        "1211.HK"
+      ],
+      "source_url": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/"
+    }
+  ],
+  "requests": [],
+  "filings": [
+    {
+      "market": "KR",
+      "code": "006400",
+      "name": "삼성SDI",
+      "date": "2026-12-30",
+      "title": "타법인주식및출자증권취득결정",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801039"
+    }
+  ],
+  "articles": [
+    {
+      "category": "deal",
+      "title": "삼성SDI, 1조원 투자해 美 공장 독자 운영…ESS에 힘 싣는다",
+      "url": "https://www.etoday.co.kr/news/view/2667066",
+      "summary": "삼성SDI가 스텔란티스와의 미국 합작사 스타플러스에너지(SPE) 지분 49%를 8억1193만달러(약 1조821억원, 자기자본의 4.59%)에 현금 인수해 100% 확보. 미 에너지부 등 승인 후 내년 종결 예정. 8월 GM 합작 지분 인수에 이은 두 번째 단독화. SPE는 일부 EV 라인을 ESS용으로 전환, 3분기까지 ESS 수주 60GWh 돌파.",
+      "source": "이투데이",
+      "time": "12/30 16:56",
+      "region": "US",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성SDI",
+          "market": "KR",
+          "code": "006400",
+          "effect": "positive"
+        }
+      ],
+      "insight": "EV 수요 둔화 속 미국 공장을 ESS 중심으로 단독 운영해 가동률·의사결정 유연성을 높이는 구조 전환. 1조원 현금 유출은 재무 부담.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "order": "SPE 지분 49% 1조821억원 인수(자기자본 4.59%)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "국제유가, 美 원유 재고 증가에 급락⋯WTI 3.26%↓[상보]",
+      "url": "https://www.etoday.co.kr/news/view/2667139",
+      "summary": "12/30(현지) WTI 2월물은 배럴당 76.36달러(-3.26%), 브렌트 2월물은 87.03달러(-2.62%)로 마감. 미국 EIA 주간 통계에서 원유와 경유 등 중간유분 재고가 증가한 것이 하락 원인.",
+      "source": "이투데이",
+      "time": "12/31 06:30",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "S-Oil",
+          "market": "KR",
+          "code": "010950",
+          "effect": "negative"
+        },
+        {
+          "name": "SK이노베이션",
+          "market": "KR",
+          "code": "096770",
+          "effect": "negative"
+        },
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "negative"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "호르무즈 긴장에도 재고 증가가 유가를 누르며 하락세 지속. 정유주는 재고평가손실, 업스트림은 실현가 하락 부담.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "WTI 76.36달러(-3.26%), 브렌트 87.03달러(-2.62%)"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "[특징주] 에코프로머티, 中 배터리 공급과잉 완화 기대에 이틀째 급등",
+      "url": "https://www.etoday.co.kr/news/view/2666738",
+      "summary": "에코프로머티가 30일 오전 13.22% 오른 3만8100원으로 이틀간 28.5% 상승. 중국 공업정보화부는 25~26일 회의에서 2027년 중점과제로 리튬배터리·태양광 생산능력 통제와 과잉경쟁 해소를 제시. 중국은 1월 1일부터 배터리 수출 증치세 환급(6%)을 폐지. 감산 규모·시점은 미발표.",
+      "source": "이투데이",
+      "time": "12/30 09:26",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "에코프로머티",
+          "market": "KR",
+          "code": "450080",
+          "effect": "positive"
+        },
+        {
+          "name": "CATL",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국 수출 환급 폐지는 중국산 배터리 가격경쟁력을 낮춰 K배터리 소재주 반등 근거가 됨. 다만 감산 구체안 없어 기대 선반영 주의.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "中 배터리 수출 증치세 환급 1/1 폐지, 생산능력 통제"
+      }
+    },
+    {
+      "category": "market",
+      "title": "한 해 마무리한 국내 증시⋯코스피 5170선·코스닥 770선서 폐장",
+      "url": "https://www.etoday.co.kr/news/view/2667024",
+      "summary": "폐장일 코스피 5177.80(-1.16%), 코스닥 779.11(+2.27%) 마감. 2차전지가 코스닥 상승을 주도해 에코프로비엠 +9.96%, 에코프로 +7.34%, LG에너지솔루션 +3.53%. 전기·가스 업종은 -1.27%.",
+      "source": "이투데이",
+      "time": "12/30 15:58",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "에코프로비엠",
+          "market": "KR",
+          "code": "247540",
+          "effect": "positive"
+        },
+        {
+          "name": "에코프로",
+          "market": "KR",
+          "code": "086520",
+          "effect": "positive"
+        },
+        {
+          "name": "LG에너지솔루션",
+          "market": "KR",
+          "code": "373220",
+          "effect": "positive"
+        },
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국 공급과잉 완화 기대에 2차전지 수급이 연말까지 이어짐. 연초 수출·감산 구체화 여부가 랠리 지속의 관건.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "renewable",
+      "title": "한화證 \"태양광, 중국 저가 경쟁 완화 기대⋯HD현대에너지솔루션·한화솔루션 수혜\"",
+      "url": "https://www.etoday.co.kr/news/view/2666666",
+      "summary": "한화투자증권은 중국 태양광 구조조정으로 공급과잉이 완화될 것으로 보고 업종 긍정 의견 유지. 전날 HD현대에너지솔루션 +27.0%, 한화솔루션 +19.8%, OCI홀딩스 +17.8%. 중국 2026년 상반기 생산은 폴리실리콘 -9.8%, 셀 -21.9%, 모듈 -35.1%. 국내 설치량은 2030년 87GW 전망.",
+      "source": "이투데이",
+      "time": "12/30 08:26",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "한화솔루션",
+          "market": "KR",
+          "code": "009830",
+          "effect": "positive"
+        },
+        {
+          "name": "HD현대에너지솔루션",
+          "market": "KR",
+          "code": "322000",
+          "effect": "positive"
+        },
+        {
+          "name": "OCI홀딩스",
+          "market": "KR",
+          "code": "010060",
+          "effect": "positive"
+        }
+      ],
+      "insight": "중국 감산이 모듈·폴리실리콘 가격 반등으로 이어지면 국내 태양광주 마진 개선. 급등 후라 가격 지표 확인이 필요.",
+      "signals": {
+        "segment": "태양광/풍력",
+        "policy": "중국 태양광 생산능력 통제"
+      }
+    },
+    {
+      "category": "battery",
+      "title": "중국, 약 2,000달러 전기차 보조금 부활…내연기관차는 제외",
+      "url": "https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
+      "summary": "중국 발개위·재정부가 2027년 규정 발표: 보상판매 없는 구매자도 BEV·PHEV 가격의 6%(최대 1만3천위안) 지원, 2.0L 이하 내연차 보조금은 폐지. 1~11월 승용차 판매 -22.4%, BEV+PHEV -12%였으나 11월 BEV 89.9만대 사상 최대, 신에너지차 비중 72.6%.",
+      "source": "Electrek",
+      "time": "12/31 00:50",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "CATL",
+          "market": "GLOBAL",
+          "code": "300750.SZ",
+          "effect": "positive"
+        },
+        {
+          "name": "BYD",
+          "market": "GLOBAL",
+          "code": "1211.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "역성장한 중국 EV 수요를 떠받치는 정책. 중국 셀·완성차엔 호재지만 내수 소화가 늘면 수출 공세 완화 여부는 지켜봐야 함.",
+      "signals": {
+        "segment": "2차전지/ESS",
+        "policy": "2027 BEV·PHEV 6% 보조금(최대 1.3만위안)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "이란 \"호르무즈 해협 인근서 유조선 2척 추가 폭발\"",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+      "summary": "이란 혁명수비대 해군은 30일 승인하지 않은 호르무즈 항로를 이용한 유조선 2척이 폭발했다고 주장. 29일에도 '비준수' 유조선 3척이 화재를 입었다고 밝힘. 미 중부사령부는 그간 이런 주장을 자주 반박. UKMTO에는 24~27일 걸프·해협·오만만에서 선박 7척 피격 보고.",
+      "source": "OilPrice.com",
+      "time": "12/30 18:30",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [],
+      "insight": "공급 차질 리스크가 지속되지만 시장은 재고 증가에 더 반응 중. 해상운임·보험료 상승은 정유·LNG 도입 원가 부담 요인.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "후티, 사우디 에너지 시설 공격 주장…유조선도 피격",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+      "summary": "후티 반군이 지잔·나지란 저장시설, 얀부 동쪽 아람코 펌프장, 아브하 공항을 공격했다고 주장하며 사우디 홍해 항구 '즉시 대피'를 요구. UKMTO는 지잔 정유소에서 유조선이 발사체에 맞았다고 밝힘. 얀부는 호르무즈를 우회하는 사우디 핵심 수출항.",
+      "source": "OilPrice.com",
+      "time": "12/30 19:45",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Saudi Aramco",
+          "market": "GLOBAL",
+          "code": "2222.SR",
+          "effect": "negative"
+        }
+      ],
+      "insight": "호르무즈 우회로인 홍해 얀부까지 위협받으면 중동 원유 수출 경로 전체가 흔들릴 수 있어, 유가 하방을 제한하는 변수.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "API \"미국 원유 재고 급증\"",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+      "summary": "미국석유협회(API)는 12월 25일 주간 미국 원유 재고가 850만 배럴 증가(전주 +248만)했다고 추정. 쿠싱 -40만, 휘발유 -210만, 중간유분 +110만 배럴. 발표 시점 브렌트 89.14달러, WTI 78.79달러로 주간 4달러 이상 하락.",
+      "source": "OilPrice.com",
+      "time": "12/30 07:19",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "ExxonMobil",
+          "market": "US",
+          "code": "XOM",
+          "effect": "negative"
+        },
+        {
+          "name": "Chevron",
+          "market": "US",
+          "code": "CVX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "대규모 재고 증가가 지정학 프리미엄을 상쇄하며 30일 유가 급락의 선행 신호가 됨.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "미 원유재고 +850만 배럴(API)"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "트럼프의 쿠바 공습 이후 LNG선 항로 변경",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+      "summary": "미국의 쿠바 공격 이후 Kpler 데이터상 LNG선 2척이 플로리다 해협 대신 유카탄 해협으로 우회, 6척은 계속 통과. 지난주 71척이 플로리다 해협을 지났고 미국 LNG 수출의 72%가 유럽행. 우회 시 1월 1일 EU 러시아산 LNG 금지 직전 유럽행 운송 기간·비용 증가.",
+      "source": "OilPrice.com",
+      "time": "12/30 17:15",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Cheniere Energy",
+          "market": "US",
+          "code": "LNG",
+          "effect": "mixed"
+        },
+        {
+          "name": "Venture Global",
+          "market": "US",
+          "code": "VG",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "미국 LNG 수출 경로 리스크가 새로 부각. 운임 상승은 유럽 가스가격과 미국 LNG 수출사 마진에 엇갈린 영향.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "유럽 가스가격, 8월 이후 최저로 하락",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
+      "summary": "네덜란드 TTF 근월물이 0.35% 내린 약 63.79유로/MWh로 8월 20일 이후 처음 64유로 아래. 온화한 날씨와 미국 LNG 유입 영향. 카타르 LNG 차질로 1년 전(30유로)의 두 배 이상. 12/29 EU 저장률 54.68%(5년 평균 73%).",
+      "source": "OilPrice.com",
+      "time": "12/30 22:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Cheniere Energy",
+          "market": "US",
+          "code": "LNG",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "단기 가격은 약세지만 저장률이 평년보다 크게 낮아 겨울 후반 수급 재긴장 가능성은 남아 있음.",
+      "signals": {
+        "segment": "석유/가스",
+        "commodity": "TTF 63.79유로/MWh, EU 저장률 54.68%"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "SGC에너지, 바이오매스 자회사 지분 47.4% 매각",
+      "url": "https://e2news.com/news/articleView.html?idxno=337662",
+      "summary": "SGC에너지가 바이오매스 자회사 SGC그린파워 주식 5,502,972주를 매각해 2000억원을 확보(15일 결정, 30일 거래 종결). 지분율은 95%에서 47.6%로 하락. 대금은 AI데이터센터 사업에 투입하며, 1호 60MW 센터는 공정률 25% 이상으로 2028년 1분기 상업운전 목표.",
+      "source": "이투뉴스",
+      "time": "12/30 17:22",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SGC에너지",
+          "market": "KR",
+          "code": "005090",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "발전 자산을 현금화해 AI 데이터센터로 사업을 옮기는 사례. 연결 이익 축소와 신사업 성장성 사이의 재평가 국면.",
+      "signals": {
+        "order": "SGC그린파워 지분 매각 2000억원"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "[뉴스모음] 삼성SDI, 1조원 들여 미국 스텔란티스 합작사 지분 전량인수 外",
+      "url": "https://dealsite.co.kr/articles/175620",
+      "summary": "한국전력이 바레인 시트라 가스복합(1400~1500MW)·담수화(일 13만6400㎥) 사업 우선협상대상자로 선정(파이낸셜뉴스 인용). 민간 석탄발전 4사는 18조원 투자 대비 송전망 지연·조기폐지로 약 9조원 손실을 추산하며 보상 거부 시 소송 검토(조선일보 인용).",
+      "source": "딜사이트",
+      "time": "12/30 17:45",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "한국전력",
+          "market": "KR",
+          "code": "015760",
+          "effect": "positive"
+        }
+      ],
+      "insight": "한전의 해외 발전사업 수주 파이프라인 확대 신호. 석탄발전 보상 논란은 전력시장 제도·정부 재정 부담 이슈로 번질 수 있음.",
+      "signals": {
+        "order": "바레인 시트라 가스복합 1.4~1.5GW 우선협상",
+        "policy": "민간 석탄발전 조기폐지 보상 논란"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "[전일 주요공시] 엘앤에프ㆍ강원랜드ㆍ삼성SDS 등",
+      "url": "https://etoday.co.kr/news/view/2666631",
+      "summary": "엘앤에프가 전환사채 발행 결정 등의 공시를 지연해 불성실공시법인으로 지정됨. 기사에 벌점·금액은 명시되지 않음.",
+      "source": "이투데이",
+      "time": "12/30 07:49",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "엘앤에프",
+          "market": "KR",
+          "code": "066970",
+          "effect": "negative"
+        }
+      ],
+      "insight": "불성실공시 지정은 벌점 누적 시 거래정지 리스크로 이어질 수 있어 CB 오버행과 함께 확인 필요.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "브라질 프리솔트 메로 유전, 하루 80만 배럴 돌파",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+      "summary": "페트로브라스의 메로 유전이 월요일 하루 80만4600배럴을 생산해 설계용량(77만)을 넘어섬. 브라질 10월 생산은 449만 b/d(+11.4%), 원유 수출은 사상 최대 334만 b/d(+63%). 12% 원유 수출세는 최대 60일 연장.",
+      "source": "OilPrice.com",
+      "time": "12/31 02:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Petrobras",
+          "market": "US",
+          "code": "PBR",
+          "effect": "positive"
+        }
+      ],
+      "insight": "비OPEC 공급 증가가 이어져 중동 리스크에도 유가 상단을 제한하는 요인.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "oilgas",
+      "title": "나이지리아, 산유량 늘리며 내년 200만 배럴 목표",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+      "summary": "규제기관 NUPRC에 따르면 나이지리아 원유·콘덴세이트 생산은 연초 이후 평균 166만 b/d(+1%), 5월 4일 일일 최고 191만 b/d. 7개월 연속 OPEC+ 쿼터 충족(2025년은 3개월). 2027년 말 200만 b/d 목표.",
+      "source": "OilPrice.com",
+      "time": "12/31 00:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "OPEC+ 회원국 증산 여력 확대는 내년 공급과잉 전망을 뒷받침하는 참고 지표.",
+      "signals": {
+        "segment": "석유/가스"
+      }
+    },
+    {
+      "category": "grid",
+      "title": "독일 전력망, 매일 공격받는다",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
+      "summary": "테네트 독일 CEO는 FT에 매일 사이버·물리적 공격 시도가 있으며 상당수가 국가 행위자로 보인다고 밝힘. 테네트는 1만4700km 이상 송전망과 EU 해상풍력 3분의 1 이상을 연결. 50Hertz·Amprion·TransnetBW도 사보타주·스파이 시도 증가를 보고.",
+      "source": "OilPrice.com",
+      "time": "12/31 01:30",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Elia Group",
+          "market": "GLOBAL",
+          "code": "ELI.BR",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "전력망 물리·사이버 보안 투자 수요가 커지는 배경. 송전망 사업자의 비용 증가 요인이기도 함.",
+      "signals": {
+        "segment": "전력망/전력기기"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "중국, 7,300톤 용융염으로 풍력·태양광 수용 공간 확보",
+      "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/",
+      "summary": "중국 다탕의 탕산 왕탄 석탄발전소가 7300톤 용융염(120MW 히터, 480MWh 저장)에 잉여 재생전력을 열로 저장해 6시간 이상 계통 송전 없이 운전 가능. 연 263GWh 재생전력 수용, CO2 15만톤 감축 예상. 10월 기준 중국 태양광 1330GW, 풍력 710GW.",
+      "source": "Electrek",
+      "time": "12/30 08:03",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "석탄발전의 유연성 개조로 재생에너지 출력제한을 줄이는 방식. 장주기 열저장 기술 확산 여부를 볼 참고 사례.",
+      "signals": {
+        "segment": "2차전지/ESS"
+      }
+    }
+  ]
+}
