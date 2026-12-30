@@ -1,0 +1,606 @@
+{
+  "published_at": "2026-12-31T07:17",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": [
+    "CODEW",
+    "Humanoids Daily",
+    "Interesting Engineering",
+    "MarketBeat",
+    "The AI Insider",
+    "TopCarNews",
+    "로봇신문",
+    "이데일리",
+    "이투데이",
+    "파이낸셜뉴스",
+    "한국경제"
+  ],
+  "briefing": [
+    "NH \"CES 이후 대형주로 순환\" → 현대차·LG전자·레인보우 주목, 중소형 부품주 변동성 경계",
+    "에스오에스랩 로봇 라이다 공급 급증·북미 계약 → 에스오에스랩 호재, 비중국 센서 수혜",
+    "클로봇, 현대차 모베드 양산 1호 공공순찰 투입 → 클로봇·현대차 서비스로봇 실적화 기대",
+    "中 로봇 국내 공장·대학 장악, 산업로봇 생산 +30% → 국산 업체·화낙·야스카와 경쟁 압력",
+    "유이봇 홍콩 IPO 연기 vs 푸두 20억달러 조달 → 중국 로봇 밸류에이션 엇갈림"
+  ],
+  "market_snapshot": [
+    {
+      "label": "코스닥 (12/30, 폐장일)",
+      "value": "779.11 (+2.27%)",
+      "source": "비즈니스코리아",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285012"
+    },
+    {
+      "label": "레인보우로보틱스 (12/30)",
+      "value": "555,000원 (+2.97%)",
+      "source": "비즈니스코리아",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285012"
+    },
+    {
+      "label": "Teradyne (12/30)",
+      "value": "$216.32 (하락)",
+      "source": "MarketBeat",
+      "url": "https://www.marketbeat.com/instant-alerts/list-best-robotics-stocks-to-watch-today-december-30th-2026-12-30/"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "NVIDIA",
+      "note": "로보티즈가 Isaac Sim/Lab으로 학습한 휴머노이드 백플립 공개. 샤오미는 자체 로봇 파운데이션 모델로 GR00T 계열과 경쟁 구도. CES 젠슨 황 등장 보도.",
+      "article_urls": [
+        "https://www.irobotnews.com/news/articleView.html?idxno=50350",
+        "https://www.humanoidsdaily.com/news/xiaomi-robotics-2-humanoids-20-hour-box-folding"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-04",
+      "event": "삼성전자 'The First Look 2027'(윈 호텔, 현지시각) – 자체 휴머노이드 공개 기대",
+      "tickers": [
+        "005930",
+        "277810"
+      ],
+      "source_url": "https://koreaherald.com/article/10980937"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "LG 월드프리미어(이족 CLOiD), 기아 CES 미디어데이(아틀라스 물류 계획)",
+      "tickers": [
+        "066570",
+        "000270"
+      ],
+      "source_url": "https://humanoidhomenews.com/humanoids-at-ces-2027/"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(~1/9, 라스베이거스) – 애질리티 Digit 5 공개, 유니트리 시연, 로보티즈 첫 단독 부스",
+      "tickers": [
+        "AGLT",
+        "108490"
+      ],
+      "source_url": "https://robotico.market/news/ces-2027-humanoid-robots-a-guide-to-exhibitors-booths-and-livestreams"
+    },
+    {
+      "date": "2027-01-10",
+      "event": "중국 희토류 수출통제 유예 종료",
+      "tickers": [],
+      "source_url": "https://aktiencheck.de/en/artikel/china-exportkontrollen-fuer-roboter-countdown-bis-29-dezember-trifft-es-auch-die"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "CES 이후 로봇주, 중소형주보다 대형주 주목-NH",
+      "url": "https://www.hankyung.com/article/2026123098096",
+      "summary": "NH투자증권 윤진호 연구원은 CES 전 중소형 로봇주로 몰린 자금이 CES 이후 대형주로 옮겨갈 것으로 전망. CES에서는 공급망보다 그룹별 로봇 전략이 구체화될 것이라며 현대차·기아(기아 물류로봇, 아틀라스 물류 투입) 수익화, LG 휴머노이드 사업 별도 가치 부여 가능성, 삼성 휴머노이드의 중심인 레인보우로보틱스를 제시.",
+      "source": "한국경제",
+      "time": "12/30 07:56",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "기아",
+          "market": "KR",
+          "code": "000270",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
+      ],
+      "insight": "CES 전후 테마 자금의 순환매 관점. 공급망 기대로 오른 중소형 부품주는 CES 이후 차익실현 압력에 유의할 구간.",
+      "signals": {
+        "segment": "휴머노이드·물류"
+      }
+    },
+    {
+      "category": "market",
+      "title": "하나증권 \"CES 앞두고 로봇주 강세⋯휴머노이드 ETF 주목\"",
+      "url": "https://www.etoday.co.kr/news/view/2666671",
+      "summary": "하나증권은 최근 4번의 CES 사이클에서 로봇주가 대체로 1월 하순까지 강세를 보였고 CES 이후 주도주가 자주 바뀌었다고 분석. 휴머노이드는 아직 양산 전 단계라 실적이 아닌 모멘텀으로 움직인다며 HANARO K휴머노이드테마TOP10, TIGER 코리아휴머노이드로봇산업 ETF를 언급.",
+      "source": "이투데이",
+      "time": "12/30 08:45",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "과거 패턴상 1월 하순까지 강세 경향이나 실적 근거가 없는 모멘텀 장세임을 증권사도 인정. 주도주 교체 리스크가 핵심.",
+      "signals": {
+        "segment": "휴머노이드"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "한국 공장서 일자리 찾는 中 로봇…대학 연구실도 장악",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02384566645683768",
+      "summary": "중국 휴머노이드 업체 智平方(AI²Robotics)이 신명전기·인천대와 로봇 훈련센터 MOU. 긱플러스는 국내에 1만대 이상 공급, 유비테크는 아진산업 공장에서 휴머노이드 실증. 산업부 조사에서 13개 대학 연구실 휴머노이드 하드웨어의 92.3%가 중국산. 한국 제조로봇 경쟁력 점수 72.9로 6개국 중 최하위(중국 79.4).",
+      "source": "이데일리",
+      "time": "12/30 07:28",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "아진산업",
+          "market": "KR",
+          "code": "013310",
+          "effect": "neutral"
+        },
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "positive"
+        }
+      ],
+      "insight": "연구·실증 단계부터 중국 하드웨어가 표준이 되면 국산 휴머노이드·부품사의 레퍼런스 확보가 어려워지는 구조적 리스크.",
+      "signals": {
+        "segment": "휴머노이드·물류",
+        "customer": "국내 제조공장·대학 연구실"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "로보티즈, 휴머노이드 'AI 사피엔스' 백플립 동작 기술 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50350",
+      "summary": "로보티즈가 엔비디아 Isaac Sim/Lab 시뮬레이션으로 학습한 이족 휴머노이드의 백플립을 실물로 구현해 공개. CES 2027(1/6~9) 첫 단독 부스, 설계도·소스코드 공개, 2027년 다이나믹셀 기반 외부 휴머노이드 10종 이상, 2월부터 연구용 AIS-K1 판매 계획.",
+      "source": "로봇신문",
+      "time": "12/30 10:22",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "시연 자체보다 2월 AIS-K1 판매와 다이나믹셀 탑재 외부 모델 확대가 액추에이터 매출로 이어지는지가 확인 포인트.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "다이나믹셀 액추에이터, Isaac Sim",
+        "mass_production": "AIS-K1 2027년 2월 판매 개시"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "국산 휴머노이드 17대 대학으로…韓 로봇 인재 키운다",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04756006645683768",
+      "summary": "한국로봇학회와 로보티즈가 12/30 대학 17개 팀에 AI 사피엔스 K1 휴머노이드를 1대씩 전달. 각 팀은 2027년 2/15~17 홍천에서 열리는 K-로봇 그랜드챌린지에 참가. 서울대 휴머노이드 AI 로봇센터는 5년간 약 143억원 규모.",
+      "source": "이데일리",
+      "time": "12/30 17:12",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        }
+      ],
+      "insight": "대학 연구실 중국산 의존(92.3%) 속 국산 플랫폼 보급 사례. 물량은 작아 실적 영향보다 생태계 확보 의미.",
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "대학 17개 팀",
+        "mass_production": "K1 17대 공급"
+      }
+    },
+    {
+      "category": "deal",
+      "title": "클로봇, 현대차·기아 '모베드' 양산 1호로 산업시설 순찰 실증",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50351",
+      "summary": "클로봇이 현대차·기아 모베드(MobED) 양산 1호기를 한국원자력환경공단 시설 안전 순찰에 투입. 자회사 로아스가 센서 모듈을 만들고 클로봇 관제 시스템 CROMS로 운영. 공단은 2027년까지 6종 7대 로봇과 AI 관제 시스템 도입 계획, 클로봇은 2027년부터 공공기관·발전소 대상 AI 순찰 서비스 상용화 계획.",
+      "source": "로봇신문",
+      "time": "12/30 10:25",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "클로봇",
+          "market": "KR",
+          "code": "466100",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        },
+        {
+          "name": "기아",
+          "market": "KR",
+          "code": "000270",
+          "effect": "positive"
+        }
+      ],
+      "insight": "현대차그룹 모베드가 양산·실사용 단계로 넘어간 첫 사례. 공공 순찰 시장에서 클로봇의 서비스 매출화가 관건.",
+      "signals": {
+        "segment": "서비스",
+        "customer": "한국원자력환경공단(2027년까지 6종 7대)",
+        "mass_production": "모베드 양산 1호기 투입"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "에스오에스랩, 로봇용 라이다 공급량 3분기 만에 전년 공급량 돌파",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50359",
+      "summary": "에스오에스랩의 2026년 3분기까지 로봇용 라이다 공급량이 2025년 연간 공급량을 넘어섰고, 3분기는 전분기 대비 195% 증가. 11/18 북미 빅테크와 약 87억원 규모 계약 체결. 한국투자증권은 중국이 라이다 시장의 약 90%를 차지하는 가운데 미국의 중국산 라이다 규제가 기회가 될 것으로 평가.",
+      "source": "로봇신문",
+      "time": "12/30 15:39",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "에스오에스랩",
+          "market": "KR",
+          "code": "464080",
+          "effect": "positive"
+        }
+      ],
+      "insight": "시연이 아닌 공급량·계약으로 확인된 로봇 센서 수요. 미국의 중국산 라이다 규제가 비중국 공급사 수혜로 이어지는 구도.",
+      "signals": {
+        "segment": "부품",
+        "component": "로봇용 라이다 센서",
+        "customer": "북미 빅테크(약 87억원)",
+        "mass_production": "3분기 공급 전분기 대비 +195%"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "AHNLAB, 로봇 보안 시장 겨냥… 전용 솔루션 출시",
+      "url": "https://en.edaily.co.kr/news/eda202612305176/",
+      "summary": "안랩이 ROS 기반 로봇용 엔드포인트 보안 'AhnLab EPS for ROS' 출시. 지도·경로 데이터, ROS 설정, AI 모델 변조를 차단하고 USB 등 외부 저장장치를 통제. 제조·물류·서비스 로봇 기업과 개념검증(PoC)을 추진할 계획.",
+      "source": "이데일리",
+      "time": "12/30 09:51",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        }
+      ],
+      "insight": "로봇 보급 확대에 따른 신규 보안 수요 선점 시도. 매출 규모는 미공개로 PoC 성과 확인이 필요.",
+      "signals": {
+        "segment": "산업/협동·물류",
+        "component": "로봇 보안 소프트웨어"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "韓 '제조 내공' 입힌 로봇, 美中 패권 흔든다 [미리보는 CES 2027]",
+      "url": "https://www.fnnews.com/news/202612301810572683",
+      "summary": "CES 2027 프리뷰. 삼성(자체 휴머노이드), LG(테네시 세탁기 공장 실증), 현대차(물류)가 자사 공장을 로봇 학습장으로 활용. 보스턴다이내믹스는 내년 현대차 조지아 공장의 로봇 학습 시설을 약 10배로 확장할 계획.",
+      "source": "파이낸셜뉴스",
+      "time": "12/30 18:10",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "positive"
+        }
+      ],
+      "insight": "대기업이 자사 공장을 학습·수요처로 묶는 구조가 한국 로봇의 차별점. CES에서 구체적 도입 대수·일정 공개 여부가 관건.",
+      "signals": {
+        "segment": "휴머노이드·물류",
+        "customer": "삼성·LG·현대차 자사 공장"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "샤오미 휴머노이드, 20시간 동안 상자 3,294개 접어…신모델은 오픈 과제 54% 통과",
+      "url": "https://www.humanoidsdaily.com/news/xiaomi-robotics-2-humanoids-20-hour-box-folding",
+      "summary": "샤오미 휴머노이드 2대가 전기차 공장에서 20시간 16분 동안 상자 3,294개를 접음(2대 합산 약 22초에 1개). 신규 파운데이션 모델 Xiaomi-Robotics-2는 과제별 학습 없이 48개 과제에서 96회 중 52회 성공(54.2%). 어려운 6개 과제에서는 48.9%로 이전 모델(17.3%), π0.5(13.9%)를 앞섬. 오픈소스 공개 예정이나 가중치는 미공개.",
+      "source": "Humanoids Daily",
+      "time": "12/31 02:35",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "샤오미",
+          "market": "GLOBAL",
+          "code": "1810.HK",
+          "effect": "positive"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "중국 빅테크가 자체 공장 장시간 가동과 범용 모델 성능으로 실사용 근접을 과시. 로봇 AI 모델 경쟁 심화와 오픈소스화는 국내 업체엔 경쟁 압력.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 파운데이션 모델(Xiaomi-Robotics-2)",
+        "customer": "샤오미 전기차 공장(자체)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "푸두로보틱스, 기업가치 20억달러 이상에 약 1.5억달러 조달",
+      "url": "https://www.humanoidsdaily.com/news/pudu-robotics-150-million-2-billion-valuation",
+      "summary": "상하이 상장 센서업체 커리센싱(Keli Sensing) 공시에 따르면 푸두는 투자 전 가치 130억위안에 신주 988만주로 6.076억위안 조달, 투자 후 가치 20억달러 이상(4월 15억달러 이상). 메이퇀·HSG가 구주 일부 매각. 2025년 매출 10.7억위안·순손실 1.574억위안, 2026년 상반기 매출 7.564억위안. 누적 15만대 이상 출하, 홍콩 IPO 계획.",
+      "source": "Humanoids Daily",
+      "time": "12/31 03:11",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "메이퇀",
+          "market": "GLOBAL",
+          "code": "3690.HK",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "서비스로봇 1위권 업체가 적자 속 몸값을 높이며 홍콩 IPO를 준비. 중국 로봇 상장 러시가 이어지면 비교 밸류에이션과 수급에 영향.",
+      "signals": {
+        "segment": "서비스",
+        "mass_production": "누적 15만대 이상 출하"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "유이봇, 상장 이틀 전 홍콩 IPO 연기",
+      "url": "https://topcarnews.net/en/youibot-announces-postponement-of-hong-kong-ipo-s110575.html",
+      "summary": "모바일 매니퓰레이션 로봇업체 유이봇이 12/30 홍콩 상장(주당 16.20홍콩달러, 3,470만주, 약 5.62억홍콩달러 조달) 계획을 '시장 상황'을 이유로 연기. 국제 인수 계약이 체결되지 않았음. 매출은 2025년 3.4억위안, 2026년 상반기 1.68억위안.",
+      "source": "TopCarNews",
+      "time": "12/30 15:13",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "연말 홍콩 로봇 IPO 러시 속 수요 한계 신호. 중국 로봇주 밸류에이션 과열에 대한 경계로 읽힐 수 있음.",
+      "signals": {
+        "segment": "산업/협동·물류"
+      }
+    },
+    {
+      "category": "humanoid",
+      "title": "애지봇, 공연·엔터테인먼트용 휴머노이드 NORA 공개",
+      "url": "https://interestingengineering.com/ai-robotics/nora-agibot-unveils-humanoid-robot",
+      "summary": "애지봇(AgiBot) NORA는 키 1.74m·무게 49kg, 최대 103자유도(손 각 21, 머리 29), 30가지 이상 표정, 액추에이터 최대 8,000N. 상용 버전은 2027년 출시 예정이며 가격 미정. 애지봇은 테마파크에 300대 이상, 소매점에 X2 100대를 운영 중. 유비테크 U1은 88자유도, 11.98만~99만위안.",
+      "source": "Interesting Engineering",
+      "time": "12/30 23:09",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "유비테크",
+          "market": "GLOBAL",
+          "code": "9880.HK",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국 업체들이 엔터·리테일 등 틈새 수요처로 휴머노이드 배치를 넓히는 흐름. 고자유도 손·액추에이터 수요 증가 시그널.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "고자유도 손(각 21자유도), 액추에이터",
+        "mass_production": "상용 버전 2027년"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "Vesoma \"유니트리 G1, 24시간 안에 컵 공 넣기 스스로 학습\"",
+      "url": "https://www.humanoidsdaily.com/news/vesoma-unitree-g1-ball-in-cup-self-learning",
+      "summary": "Vesoma는 유니트리 G1이 사람 시연 없이 컵 공 넣기를 처음부터 학습해 100회 중 100회 성공했다고 밝힘. 이후 플래너로 학습 시간을 10시간 미만으로 단축. 집기·놓기 과제에서는 4시간 동안 분당 집기 횟수가 2.9회에서 10.3회로 증가(성공률 미공개).",
+      "source": "Humanoids Daily",
+      "time": "12/31 03:34",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "실물 로봇 강화학습 속도가 빨라지고 있다는 데이터 포인트. 저가 유니트리 하드웨어가 연구 표준으로 굳어지는 흐름.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "실물 강화학습 소프트웨어"
+      }
+    },
+    {
+      "category": "market",
+      "title": "오늘의 로봇주 – 12월 30일",
+      "url": "https://www.marketbeat.com/instant-alerts/list-best-robotics-stocks-to-watch-today-december-30th-2026-12-30/",
+      "summary": "12/30 거래대금 상위 로봇 종목 7개(테라다인, 애질리티 로보틱스, 아우스터, XTEND AI, MDA 스페이스, 서브 로보틱스, 프로셉트 바이오로보틱스)가 모두 하락 마감. 주가는 2.17달러(SERV)~216.32달러(TER).",
+      "source": "MarketBeat",
+      "time": "12/31 05:11",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Teradyne",
+          "market": "US",
+          "code": "TER",
+          "effect": "negative"
+        },
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "negative"
+        },
+        {
+          "name": "Serve Robotics",
+          "market": "US",
+          "code": "SERV",
+          "effect": "negative"
+        },
+        {
+          "name": "PROCEPT BioRobotics",
+          "market": "US",
+          "code": "PRCT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "CES 직전 미국 로봇주는 연말 차익실현으로 일제히 약세. 한국 로봇주 강세와 온도 차.",
+      "signals": {
+        "segment": "산업/협동·서비스·의료/수술"
+      }
+    },
+    {
+      "category": "market",
+      "title": "자율·로보틱스 와치 12월 30일 – 2026 로보틱스 리뷰와 2027 전망",
+      "url": "https://www.thecodew.com/2026/12/autonomous-robotics-watch-december-30-2026.html",
+      "summary": "중국 국가통계국 기준 2026년 1~11월 산업용 로봇 생산 96만7,733대로 30.1% 증가, 2025년 연간(77만3,074대)을 이미 상회. 11월 단독 9만4,121대(+17.2%). 서우청홀딩스 펀드의 로비앤트 투자, 렌즈테크놀로지의 연 50만대 로봇 생산능력 계획도 소개.",
+      "source": "CODEW",
+      "time": "12/30 16:42",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "화낙",
+          "market": "GLOBAL",
+          "code": "6954.T",
+          "effect": "negative"
+        },
+        {
+          "name": "야스카와전기",
+          "market": "GLOBAL",
+          "code": "6506.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "중국 산업용 로봇 생산이 연 100만대 시대 진입. 수요 회복 신호이지만 중국 업체 점유율 확대로 일본 업체엔 가격 경쟁 압력.",
+      "signals": {
+        "segment": "산업/협동",
+        "mass_production": "中 1~11월 96.8만대(+30.1%)"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "2026 피지컬 AI 투자 연간 결산: 상위 15건 약 133억달러",
+      "url": "https://theaiinsider.tech/2026/12/30/physical-ai-funding-year-in-review-2026/",
+      "summary": "2026년 피지컬 AI 상위 15개 투자 라운드 합계 약 133억달러. Atoms 17억달러부터 Generalist AI 4억달러까지이며 10억달러 이상이 6건. 15곳 중 9곳이 로봇 기업, 그중 4곳이 휴머노이드. 국방·자율주행은 제외.",
+      "source": "The AI Insider",
+      "time": "12/30 21:15",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
+      ],
+      "insight": "비상장 피지컬 AI로 대형 자금이 몰린 한 해. 2027년 상장·인수로 이어지면 상장 로봇주 밸류에이션 기준점이 될 수 있음.",
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 AI 모델"
+      }
+    }
+  ]
+}
