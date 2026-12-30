@@ -576,5 +576,312 @@
         "segment": "2차전지/ESS"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2026-12-31T06:58+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "006400",
+        "name": "삼성SDI",
+        "date": "2026-12-30",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000922",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006400",
+        "name": "삼성SDI",
+        "date": "2026-12-30",
+        "title": "특수관계인과의보험거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000917",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006400",
+        "name": "삼성SDI",
+        "date": "2026-12-30",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801039",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "010950",
+        "name": "S-Oil",
+        "date": "2026-12-30",
+        "title": "[기재정정]신규시설투자등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800737",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "096770",
+        "name": "SK이노베이션",
+        "date": "2026-12-28",
+        "title": "[기재정정]신규시설투자등(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800439",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "247540",
+        "name": "에코프로비엠",
+        "date": "2026-12-30",
+        "title": "[기재정정]수시공시의무관련사항(공정공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900787",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086520",
+        "name": "에코프로",
+        "date": "2026-12-30",
+        "title": "[기재정정]타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900142",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086520",
+        "name": "에코프로",
+        "date": "2026-12-29",
+        "title": "특수관계인에대한자금대여",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000141",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "009830",
+        "name": "한화솔루션",
+        "date": "2026-12-29",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800603",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005090",
+        "name": "SGC에너지",
+        "date": "2026-12-30",
+        "title": "타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801316",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005090",
+        "name": "SGC에너지",
+        "date": "2026-12-30",
+        "title": "[기재정정]타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801188",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066970",
+        "name": "엘앤에프",
+        "date": "2026-12-30",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800994",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066970",
+        "name": "엘앤에프",
+        "date": "2026-12-30",
+        "title": "금전대여결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800920",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066970",
+        "name": "엘앤에프",
+        "date": "2026-12-30",
+        "title": "[기재정정]금전대여결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800873",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066970",
+        "name": "엘앤에프",
+        "date": "2026-12-29",
+        "title": "불성실공시법인지정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800570",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "066970",
+        "name": "엘앤에프",
+        "date": "2026-12-28",
+        "title": "[첨부정정]주요사항보고서(전환사채권발행결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000536",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 473500.0,
+        "change_pct": 0.64,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99500.0,
+        "change_pct": 1.12,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 99700.0,
+        "change_pct": 2.78,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 161.81,
+        "change_pct": -0.63,
+        "currency": "USD",
+        "date": "12/30"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 213.12,
+        "change_pct": -0.93,
+        "currency": "USD",
+        "date": "12/30"
+      },
+      "KR:450080": {
+        "symbol": "450080.KS",
+        "close": 39850.0,
+        "change_pct": 18.42,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "GLOBAL:300750.SZ": {
+        "symbol": "300750.SZ",
+        "close": 215.85,
+        "change_pct": 4.42,
+        "currency": "CNY",
+        "date": "12/30"
+      },
+      "KR:247540": {
+        "symbol": "247540.KS",
+        "close": 114800.0,
+        "change_pct": 9.96,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:086520": {
+        "symbol": "086520.KQ",
+        "close": 79000.0,
+        "change_pct": 7.34,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 367000.0,
+        "change_pct": 3.53,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 27200.0,
+        "change_pct": -1.27,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:009830": {
+        "symbol": "009830.KS",
+        "close": 27300.0,
+        "change_pct": 0.37,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:322000": {
+        "symbol": "322000.KS",
+        "close": 113100.0,
+        "change_pct": 3.57,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:010060": {
+        "symbol": "010060.KS",
+        "close": 233500.0,
+        "change_pct": -0.21,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "GLOBAL:1211.HK": {
+        "symbol": "1211.HK",
+        "close": 59.25,
+        "change_pct": 6.37,
+        "currency": "HKD",
+        "date": "12/30"
+      },
+      "GLOBAL:2222.SR": {
+        "symbol": "2222.SR",
+        "close": 26.24,
+        "change_pct": 0.31,
+        "currency": "SAR",
+        "date": "12/30"
+      },
+      "US:LNG": {
+        "symbol": "LNG",
+        "close": 317.86,
+        "change_pct": -0.08,
+        "currency": "USD",
+        "date": "12/30"
+      },
+      "US:VG": {
+        "symbol": "VG",
+        "close": 11.53,
+        "change_pct": -1.37,
+        "currency": "USD",
+        "date": "12/30"
+      },
+      "KR:005090": {
+        "symbol": "005090.KS",
+        "close": 32250.0,
+        "change_pct": -1.53,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:066970": {
+        "symbol": "066970.KS",
+        "close": 75200.0,
+        "change_pct": 1.9,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:PBR": {
+        "symbol": "PBR",
+        "close": 16.49,
+        "change_pct": -1.08,
+        "currency": "USD",
+        "date": "12/30"
+      },
+      "GLOBAL:ELI.BR": {
+        "symbol": "ELI.BR",
+        "close": 144.8,
+        "change_pct": 0.0,
+        "currency": "EUR",
+        "date": "12/30"
+      }
+    },
+    "quotes_as_of": "12/30",
+    "notes": []
+  }
 }
