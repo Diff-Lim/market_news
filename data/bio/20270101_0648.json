@@ -663,5 +663,385 @@
         "next_catalyst": "JPM 컨퍼런스(1/11~)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2027-01-01T06:49+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000422",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000421",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000420",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "068270",
+        "name": "셀트리온",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000419",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "243070",
+        "name": "휴온스",
+        "date": "2026-12-31",
+        "title": "대표이사변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900344",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "084110",
+        "name": "휴온스글로벌",
+        "date": "2026-12-31",
+        "title": "대표이사변경(자회사의 주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900386",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "084110",
+        "name": "휴온스글로벌",
+        "date": "2026-12-31",
+        "title": "대표이사변경",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900350",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-31",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800749",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-31",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800735",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-31",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800668",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-31",
+        "title": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800323",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "date": "2026-12-31",
+        "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000242",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "298380",
+        "name": "에이비엘바이오",
+        "date": "2026-12-31",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000328",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "298380",
+        "name": "에이비엘바이오",
+        "date": "2026-12-31",
+        "title": "[기재정정]주식매수선택권부여에관한신고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000324",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000250",
+        "name": "삼천당제약",
+        "date": "2026-12-29",
+        "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900592",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "308430",
+        "name": "셀비온",
+        "date": "2026-12-29",
+        "title": "투자판단관련주요경영사항(임상시험계획변경승인신청)              (Lutetium(177Lu) DGUL(포큐보타이드 사테트라세탄)의 국내 제3상 임상시험 계획 변경승인신청)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900388",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "174900",
+        "name": "앱클론",
+        "date": "2026-12-29",
+        "title": "기업설명회(IR)개최",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900267",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "174900",
+        "name": "앱클론",
+        "date": "2026-12-29",
+        "title": "투자판단관련주요경영사항(임상시험결과)              (AT101 (네스페셀) 임상 제1/2상 시험 Topline data 수령)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900001",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "039200",
+        "name": "오스코텍",
+        "date": "2026-12-29",
+        "title": "주주명부폐쇄기간또는기준일설정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901070",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "039200",
+        "name": "오스코텍",
+        "date": "2026-12-29",
+        "title": "주주총회소집결의              (임시주주총회)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901032",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "039200",
+        "name": "오스코텍",
+        "date": "2026-12-29",
+        "title": "투자판단관련주요경영사항(임상시험결과)              (SKI-O-703의 약물 제형 변경을 위한 임상 1상(생물학적 동등성시험) 임상시험결과보고서(CSR) 수령)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900489",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:OCS": {
+        "symbol": "OCS",
+        "close": 7.82,
+        "change_pct": -1.64,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:1877.HK": {
+        "symbol": "1877.HK",
+        "close": 13.72,
+        "change_pct": 2.62,
+        "currency": "HKD",
+        "date": "12/31"
+      },
+      "GLOBAL:2196.HK": {
+        "symbol": "2196.HK",
+        "close": 15.77,
+        "change_pct": 0.45,
+        "currency": "HKD",
+        "date": "12/31"
+      },
+      "US:LLY": {
+        "symbol": "LLY",
+        "close": 1326.73,
+        "change_pct": -0.93,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:NVO": {
+        "symbol": "NVO",
+        "close": 39.7,
+        "change_pct": -0.33,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:4502.T": {
+        "symbol": "4502.T",
+        "close": 7078.0,
+        "change_pct": 1.17,
+        "currency": "JPY",
+        "date": "12/30"
+      },
+      "US:ELVN": {
+        "symbol": "ELVN",
+        "close": 44.72,
+        "change_pct": -0.47,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:HLUN-B.CO": {
+        "symbol": "HLUN-B.CO",
+        "close": 76.45,
+        "change_pct": -1.35,
+        "currency": "DKK",
+        "date": "12/30"
+      },
+      "US:NVCT": {
+        "symbol": "NVCT",
+        "close": 17.65,
+        "change_pct": -0.81,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:688166.SS": {
+        "symbol": "688166.SS",
+        "close": 24.87,
+        "change_pct": 2.98,
+        "currency": "CNY",
+        "date": "12/31"
+      },
+      "US:ABBV": {
+        "symbol": "ABBV",
+        "close": 290.78,
+        "change_pct": -0.41,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "KR:068270": {
+        "symbol": "068270.KS",
+        "close": 232500.0,
+        "change_pct": 3.56,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:243070": {
+        "symbol": "243070.KQ",
+        "close": 17100.0,
+        "change_pct": 2.4,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:084110": {
+        "symbol": "084110.KQ",
+        "close": 22600.0,
+        "change_pct": 1.8,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:207940": {
+        "symbol": "207940.KS",
+        "close": 1591000.0,
+        "change_pct": 8.45,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:196170": {
+        "symbol": "196170.KQ",
+        "close": 190200.0,
+        "change_pct": 0.85,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:298380": {
+        "symbol": "298380.KS",
+        "close": 54100.0,
+        "change_pct": 2.08,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:000250": {
+        "symbol": "000250.KQ",
+        "close": 261000.0,
+        "change_pct": 12.02,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:028300": {
+        "symbol": "028300.KQ",
+        "close": 30150.0,
+        "change_pct": 2.9,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:067630": {
+        "symbol": "067630.KQ",
+        "close": 2110.0,
+        "change_pct": 0.96,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:308430": {
+        "symbol": "308430.KQ",
+        "close": 16040.0,
+        "change_pct": 6.86,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:174900": {
+        "symbol": "174900.KS",
+        "close": 26850.0,
+        "change_pct": 6.97,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:372320": {
+        "symbol": "372320.KS",
+        "close": 25900.0,
+        "change_pct": 4.02,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:JNJ": {
+        "symbol": "JNJ",
+        "close": 257.09,
+        "change_pct": -0.33,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "KR:039200": {
+        "symbol": "039200.KQ",
+        "close": 31600.0,
+        "change_pct": 4.64,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:456160": {
+        "symbol": "456160.KQ",
+        "close": 48550.0,
+        "change_pct": 0.21,
+        "currency": "KRW",
+        "date": "12/30"
+      }
+    },
+    "quotes_as_of": "12/31",
+    "notes": []
+  }
 }
