@@ -1,0 +1,712 @@
+{
+  "published_at": "2027-01-01T06:37",
+  "industry": "semiconductor",
+  "title": "반도체 투자 브리핑",
+  "emoji": "💾",
+  "sources": [
+    "Benzinga(Yahoo Finance)",
+    "Focus Taiwan",
+    "GuruFocus(Yahoo Finance)",
+    "Investing.com",
+    "Invezz",
+    "Reuters(Yahoo Finance)",
+    "Storm Media",
+    "Tom's Hardware",
+    "뉴스핌",
+    "세계일보",
+    "시사저널e",
+    "아이뉴스24",
+    "중앙이코노미뉴스",
+    "톱스타뉴스",
+    "한국경제",
+    "헤럴드경제"
+  ],
+  "briefing": [
+    "삼성·SK 中 공장 장비반입 연간허가 12/31 만료, 갱신 미발표 → 양사 1/4 개장 변동성",
+    "美 수출통제현대화법 1/1 발효, 기존 中 팹은 5년 예외 → 장비주(TEL·ASML) 中 리스크",
+    "SOX 2026년 +31%지만 4분기 -27%, 엔비디아 연간 -28% → AI 반도체 모멘텀 약화",
+    "마이크론 9거래일 연속 하락 국면, 낸드 1Q 가격 -3~8% 전망 → 메모리주 부담",
+    "브로드컴·마벨 AI 네트워킹 칩 최대 2년 대기 → 팹리스 내 차별화(AVGO·MRVL 우위)"
+  ],
+  "market_snapshot": [
+    {
+      "label": "필라델피아 반도체지수(12/31 일간)",
+      "value": "-1.60%, 2026년 약 +31%",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100"
+    },
+    {
+      "label": "DDR5 16Gb 현물가(12/31)",
+      "value": "$47.729 (-1.38%)",
+      "source": "TrendForce DRAMeXchange",
+      "url": "https://www.trendforce.com/price/dram/dram_spot"
+    },
+    {
+      "label": "대만 가권지수(12/31)",
+      "value": "38,835.27, 2026년 +34.1%",
+      "source": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/business/202612310021"
+    },
+    {
+      "label": "12월 1~20일 반도체 수출",
+      "value": "393억달러 (+237.3%)",
+      "source": "머니투데이(관세청)",
+      "url": "https://mt.co.kr/economy/2026/12/21/2026122108302544830"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "中 시안 공장 장비반입 연간허가 갱신 미발표. 2027 영업이익 컨센서스 603.5조원, HBM 점유율 40%로 1위 전망.",
+      "article_urls": [
+        "https://www.inews24.com/view/9994181",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16315405"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "우시·다롄 허가 미갱신. 2027~28 생산능력 50% 이상 장기계약, 용인 1기 클린룸 2월.",
+      "article_urls": [
+        "https://www.newspim.com/news/view/20261231000374",
+        "https://www.joongangenews.com/news/articleView.html?idxno=574498"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "2026년 -28%로 마감(시총 약 3.2조달러). 메가스피드 우회수출 보도로 규제 리스크.",
+      "article_urls": [
+        "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
+        "https://finance.yahoo.com/technology/ai/articles/jensen-huangs-megaspeed-ties-draw-104915984.html"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "트렌드포스, 2027 HBM 매출 점유율 삼성 40%·SK하이닉스 32%로 역전 전망.",
+      "article_urls": [
+        "https://www.topstarnews.net/news/articleView.html?idxno=16315405"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-01",
+      "event": "2026년 12월·연간 수출입 동향 발표(산업통상부, 시각 미확정)",
+      "tickers": [
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://www.news1.kr/economy/trend/6399257"
+    },
+    {
+      "date": "2027-01-02",
+      "event": "이재용 회장, 삼성 계열사 사장단 신년 만찬",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://www.etoday.co.kr/news/view/2665466"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "CES 2027 미디어데이(삼성 First Look 1/4, AMD·인텔 1/5), 전시 1/6~9",
+      "tickers": [
+        "005930",
+        "AMD",
+        "INTC",
+        "QCOM"
+      ],
+      "source_url": "https://admiralmarkets.com/analytics/traders-blog/ces-2027-stocks-to-watch"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "삼성전자 4분기 잠정실적(예상일, 회사 미확정)",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://admiralmarkets.com/analytics/traders-blog/samsung-q4-2026-earnings-guidance"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "TSMC 12월 매출 발표",
+      "tickers": [
+        "2330.TW"
+      ],
+      "source_url": "https://investor.tsmc.com/english/financial-calendar"
+    },
+    {
+      "date": "2027-01-10",
+      "event": "중국 희토류 추가 수출통제 유예 만료",
+      "tickers": [
+        "005930",
+        "000660",
+        "NVDA"
+      ],
+      "source_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309684"
+    },
+    {
+      "date": "2027-01-14",
+      "event": "TSMC 4분기 실적 컨퍼런스콜, 2027 CAPEX 가이던스",
+      "tickers": [
+        "2330.TW",
+        "AMAT",
+        "LRCX"
+      ],
+      "source_url": "https://www.tipranks.com/news/company-announcements/tsmc-to-hold-fourth-quarter-2026-earnings-conference-jan-14-2027"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "policy",
+      "title": "삼성전자·SK하이닉스, 中 공장 장비 반입 허가 해 넘기나",
+      "url": "https://www.inews24.com/view/9994181",
+      "summary": "미국 BIS의 중국 공장(시안·우시·다롄) 장비 반입 연간 허가가 12/31 만료되는데 31일 저녁까지 2027년 허가가 나오지 않았음. 갱신이 안 되면 1월부터 장비·부품 반입마다 개별 허가가 필요함. 중국 공장은 양사 메모리 생산의 약 30~40%를 담당하며, 설치된 장비 가동은 계속됨. 지난해 승인은 12/30에 나왔음.",
+      "source": "아이뉴스24",
+      "time": "12/31 17:32",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "개별 허가 체제로 바뀌면 중국 팹 전환투자(NAND 고단화·1a D램) 일정이 밀릴 수 있어, 휴장 뒤 1/4 개장 때 양사 주가 변동성 요인임.",
+      "signals": {
+        "segment": "메모리",
+        "trade": "中 팹 장비반입 연간허가 만료, 갱신 미발표",
+        "capacity": "中 팹 전환투자 지연 가능"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 장비 허가 오늘 만료…삼성·SK하이닉스 中공장, D램·낸드 셈법 갈려",
+      "url": "https://www.newspim.com/news/view/20261231000374",
+      "summary": "삼성 시안 공장은 월 약 4.5만장 규모로 286단 V9 낸드 전환을 진행 중이고, SK하이닉스 다롄은 192단에서 240단 이상으로, 우시는 올해 초 1a D램으로 전환했음. 옴디아 기준 2분기 중국 낸드 점유율은 YMTC 38.5%, 삼성 33.5%, SK하이닉스 17%.",
+      "source": "뉴스핌",
+      "time": "12/31 11:08",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        }
+      ],
+      "insight": "허가 지연의 타격은 전환 공정이 진행 중인 낸드(시안·다롄)에 더 크게 나타날 수 있어, 낸드 공급 축소 시 가격에는 오히려 지지 요인이 될 수 있음.",
+      "signals": {
+        "segment": "메모리(낸드·D램)",
+        "capacity": "시안 V9 전환 월 4.5만장",
+        "trade": "연간 허가 만료"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 칩통제법 새해 첫날 발효…삼성·SK 中공장 예외에도 '긴장모드'",
+      "url": "https://biz.heraldcorp.com/article/10985172",
+      "summary": "AI 감시법·칩보안법·MATCH법을 묶은 2026 수출통제현대화법이 대통령 서명 없이 1/1 발효됨. 삼성·SK 중국 기존 공장은 법 시행 5년간 예외지만 신규 시설 적용 여부는 불분명함. 중국은 최소 18개월간 블랙웰급 칩 구매가 막히고, 동맹국은 150일 안에 장비 규제를 맞춰야 함.",
+      "source": "헤럴드경제",
+      "time": "12/31 11:16",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Tokyo Electron",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "기존 中 팹은 예외로 직접 타격은 제한되지만, 동맹국 장비 규제 동조(150일) 과정에서 중국 매출 비중이 큰 장비주 리스크가 커짐.",
+      "signals": {
+        "trade": "수출통제현대화법 1/1 발효, 기존 中 팹 5년 예외",
+        "segment": "메모리·장비"
+      }
+    },
+    {
+      "category": "equipment",
+      "title": "[단독] 미국 규제 앞두고 중국, 해외 반도체 장비 의존 여전…기록으로 확인",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-china-reliant-foreign-chipmaking-021446059.html",
+      "summary": "로이터가 중국 문서 50건 이상을 분석한 결과, 중국 팹은 2012년~2026년 초 ASML 액침 노광기 약 343대를 들여왔고, 도쿄일렉트론은 2025년 코터/디벨로퍼 시장 91%를 차지함. MATCH법은 이미 설치된 장비의 유지보수·재판매를 겨냥하며 미국은 150일 안에 규칙을 마련함.",
+      "source": "Reuters(Yahoo Finance)",
+      "time": "12/31 11:19",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "Tokyo Electron",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        },
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "KLA",
+          "market": "US",
+          "code": "KLAC",
+          "effect": "negative"
+        }
+      ],
+      "insight": "신규 판매뿐 아니라 설치 장비 서비스 매출까지 규제 대상이 될 수 있어, 중국향 서비스 비중이 큰 장비사의 실적 추정 하향 위험이 있음.",
+      "signals": {
+        "segment": "장비",
+        "trade": "MATCH법: 설치 장비 서비스·재판매 규제"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "중국, 미 반도체 규제 법제화에도 '큰 보복'은 아껴둬…자문가들",
+      "url": "https://world.storm.mg/articles/1196227",
+      "summary": "블룸버그(12/30)를 인용해, 중국 정책 자문가들은 초기에는 '경고성' 소규모 보복을 하고 강한 조치는 남겨둘 것으로 봄. 중국의 희토류 통제 유예는 2027년 1/10까지, 미·중 무역 휴전은 7/10까지임. 12/31 현재 구체적 대응 조치는 발표되지 않았음.",
+      "source": "Storm Media",
+      "time": "12/31 11:00",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "1/10 희토류 통제 유예 만료가 다음 이벤트로, 보복 수위에 따라 반도체 소재 공급망과 투자심리가 흔들릴 수 있음.",
+      "signals": {
+        "trade": "中 보복 수위·희토류 유예 1/10 만료"
+      }
+    },
+    {
+      "category": "market",
+      "title": "D램·낸드 가격 상승 공식 '흔들'···삼성전자·SK하이닉스 내년 실적은",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426120",
+      "summary": "트렌드포스는 2027년 1분기 범용 D램 고정가 3~8% 상승, 낸드 3~8% 하락을 전망함. 가격 상한이 있는 장기계약(LTA)이 상승폭을 제한함. 모바일 D램은 LPDDR5X가 13% 오르는 등 강세이며, iM증권은 삼성전자 2028년 영업이익 추정치를 750조원에서 599조원으로 내림.",
+      "source": "시사저널e",
+      "time": "12/31 10:32",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        }
+      ],
+      "insight": "가격 상승률 둔화와 낸드 하락 전환이 2028년 이익 추정 하향으로 이어지고 있어, 고점 논쟁이 주가에 계속 부담이 될 수 있음.",
+      "signals": {
+        "segment": "메모리",
+        "price": "1Q27 D램 +3~8%, 낸드 -3~8%(트렌드포스)"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "삼성전자·SK하이닉스 주가 전망…영업이익 1000조원에도 반토막 난 이유는",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315405",
+      "summary": "에프앤가이드 컨센서스(12/28)에서 2027년 영업이익은 삼성전자 603.5조원, SK하이닉스 463.1조원으로 합계 1,066.6조원(+60.3%)임. 주가는 6월 고점 대비 각각 53.0%, 62.4% 하락했음. 트렌드포스는 2027년 HBM 매출 점유율이 삼성 40%, SK하이닉스 32%로 뒤집힐 것으로 전망함.",
+      "source": "톱스타뉴스",
+      "time": "12/31 20:57",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "이익 전망은 사상 최대인데 주가는 반토막으로, 시장은 이익 정점 이후를 반영 중임. HBM 점유율 역전 전망은 양사 상대 주가에 중요한 변수임.",
+      "signals": {
+        "segment": "메모리·HBM",
+        "price": "2027 HBM 점유율 삼성 40%·SK 32% 전망"
+      }
+    },
+    {
+      "category": "market",
+      "title": "반토막 난 삼성전자·SK하이닉스…그래도 내년엔 반도체?",
+      "url": "https://www.segye.com/newsView/20261231510267",
+      "summary": "12/30 종가는 삼성전자 176,100원, SK하이닉스 1,124,000원으로, 2026년 수익률은 각각 +46.9%, +72.7%임. 코스피는 5,177.80에 마감했고 전기전자 업종지수는 51.1% 올랐으며, 두 종목이 코스피 시총 증가분의 84.2%를 차지했음.",
+      "source": "세계일보",
+      "time": "12/31 14:48",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "지수 상승의 84%가 두 종목에 몰려 있어, 반도체 업황 판단이 곧 코스피 방향성이 되는 구조가 2027년에도 이어짐.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "memory",
+      "title": "역대급 호황 뒤에 남은 숙제…삼성전자·SK하이닉스, 2027년 넘어야 할 과제",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574498",
+      "summary": "SK하이닉스는 2027~28년 생산능력의 50% 이상을 14개 고객과 장기계약으로 묶었고, 용인 1기 클린룸은 2027년 2월, 청주 패키징 공장은 2027년 말 예정임. 삼성은 테일러 공장 본격 가동과 2나노 수익성이 과제로 꼽힘. 양사 3분기 반도체 영업이익 합계는 약 190조원.",
+      "source": "중앙이코노미뉴스",
+      "time": "12/31 11:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "SK하이닉스의 장기계약 비중 50% 이상은 가격 하락기에 물량 방어 요인이지만, 상승기에는 가격 상한이 이익 상단을 제한할 수 있음.",
+      "signals": {
+        "segment": "HBM·파운드리",
+        "capacity": "용인 1기 클린룸 2027년 2월"
+      }
+    },
+    {
+      "category": "equipment",
+      "title": "한국서 9조원 벌고도…韓 정부에 '1000억' 달라는 이 회사",
+      "url": "https://www.hankyung.com/article/2026123139401",
+      "summary": "오산시가 어플라이드머티어리얼즈 R&D센터 현금 지원을 확정하는 단계임. AMAT는 투자액 3,568억원의 28%인 약 1,000억원을 요청했고, 오산시는 '수백억원'을 검토 중임. AMAT의 국내 매출은 연 약 9조원이며, 센터는 차세대 D램·HBM 장비를 공동 개발함.",
+      "source": "한국경제",
+      "time": "12/31 16:33",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "positive"
+        }
+      ],
+      "insight": "글로벌 장비사들의 국내 R&D 거점 확대는 HBM 공정 협력을 강화하지만, 국산 장비사에는 경쟁 심화 요인이 될 수 있음.",
+      "signals": {
+        "segment": "장비",
+        "capacity": "AMAT 오산 R&D센터 3,568억원"
+      }
+    },
+    {
+      "category": "market",
+      "title": "대만 증시, 2026년 사상 최대 연간 상승으로 마감",
+      "url": "https://focustaiwan.tw/business/202612310021",
+      "summary": "가권지수는 마지막 거래일 240.64포인트 내린 38,835.27에 마감했지만 연간으로는 34.1% 올라 포인트 기준 사상 최대 상승을 기록함. TSMC는 NT$2,150으로 한 해 38.71% 올랐음. 외국인은 연간 NT$3.5조를 순매도해 사상 최대 순매도를 기록함.",
+      "source": "Focus Taiwan",
+      "time": "12/31 20:36",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        }
+      ],
+      "insight": "TSMC가 연 38% 상승으로 대만 증시를 이끌었지만, 외국인의 사상 최대 순매도는 AI 반도체 쏠림의 차익 실현이 진행 중이라는 신호임.",
+      "signals": {
+        "segment": "파운드리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "엔비디아, 2026년 28% 하락 마감…시가총액 1.3조달러 증발",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100",
+      "summary": "엔비디아는 2026년 약 28% 하락해 2022년 이후 첫 연간 하락을 기록함. 시가총액은 연초 4.5조달러, 10월 최고 5.8조달러에서 약 3.2조달러로 줄었음. 마지막 거래일 주가는 1.33% 내린 134.85달러, 필라델피아 반도체지수는 1.60% 하락함.",
+      "source": "Investing.com",
+      "time": "01/01 06:08",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "AI 칩 대장주의 연간 하락은 AI 투자 사이클 둔화 우려를 반영하며, HBM 공급사(SK하이닉스·삼성) 수요 기대에도 부담임.",
+      "signals": {
+        "segment": "팹리스(GPU)"
+      }
+    },
+    {
+      "category": "market",
+      "title": "다우 447포인트 하락…월가, 변동성 컸던 2026년 약세로 마감",
+      "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/",
+      "summary": "12/31 다우 49,515.09(-0.90%), S&P500 7,266.93(-0.88%), 나스닥 24,499.64(-0.93%)로 마감. 필라델피아 반도체지수는 4분기 약 27% 급락했지만 2026년 전체로는 약 31% 상승함. 엔비디아는 4분기 약 41% 하락했고, 마이크론·AMD는 하락 마감했지만 연간 S&P 상위 상승 종목에 남음.",
+      "source": "Invezz",
+      "time": "01/01 06:17",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "AMD",
+          "market": "US",
+          "code": "AMD",
+          "effect": "negative"
+        }
+      ],
+      "insight": "반도체지수는 연간 +31%지만 4분기 -27%로 모멘텀이 꺾인 채 해를 넘겨, 연초 수급은 CES·TSMC 실적 등 이벤트에 좌우될 전망임.",
+      "signals": {
+        "segment": "반도체 전반"
+      }
+    },
+    {
+      "category": "memory",
+      "title": "마이크론, 2026년 마지막 거래일에도 하락…2027년 반등할까",
+      "url": "https://invezz.com/news/2026/12/31/micron-continues-to-fall-on-final-session-of-2026-can-2027-revive-its-fortunes",
+      "summary": "마이크론은 12/31 장중 2.46% 하락해 9거래일 연속 하락(2015년 11월 이후 최장)에 다가섰고, 연속 하락 기간 낙폭은 약 20%, 6월 고점 대비로는 43% 이상 하락함. 애널리스트 평균 목표가는 1,331.77달러, 선행 PER은 약 4배임.",
+      "source": "Invezz",
+      "time": "01/01 02:41",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        }
+      ],
+      "insight": "미국 메모리 대표주의 연속 하락은 1/4 국내 개장 때 삼성전자·SK하이닉스 수급에 선행 부담으로 작용할 수 있음.",
+      "signals": {
+        "segment": "메모리",
+        "price": "가격 상승 둔화 우려 반영"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "브로드컴·마벨, 핵심 AI 칩 수요 못 따라가…일부 고객 최대 2년 대기",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
+      "summary": "트렌드포스에 따르면 AI 데이터센터용 DSP 칩 일부 고객은 2028년 말에야 물량을 받을 수 있으며, 안정적으로 공급할 수 있는 곳은 TSMC에서 생산하는 브로드컴·마벨뿐임. AAOI는 1.6T 주문 약 4.5억달러 중 4분기 50~70백만달러만 인도 가능함.",
+      "source": "Benzinga(Yahoo Finance)",
+      "time": "01/01 00:45",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "positive"
+        },
+        {
+          "name": "Marvell",
+          "market": "US",
+          "code": "MRVL",
+          "effect": "positive"
+        },
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "positive"
+        }
+      ],
+      "insight": "GPU 주가 조정과 달리 광통신 DSP 등 네트워킹 칩은 공급 부족이 2028년까지 이어져, AI 인프라 안에서도 종목별 차별화가 커짐.",
+      "signals": {
+        "segment": "팹리스(네트워킹)",
+        "price": "DSP 리드타임 최대 2년"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "젠슨 황의 메가스피드 관계, 8.2억달러 거래로 조사 관심",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huangs-megaspeed-ties-draw-104915984.html",
+      "summary": "뉴욕타임스는 엔비디아 칩을 중국으로 빼돌린 혐의를 받는 메가스피드와 젠슨 황의 관계, 그리고 8.2억달러 규모 알리바바 서버 거래를 보도함. 싱가포르 검찰은 1.618억달러 상당 서버 576대와 관련해 메가스피드를 기소했으며, 기소 대상은 엔비디아나 황 CEO가 아님.",
+      "source": "GuruFocus(Yahoo Finance)",
+      "time": "12/31 19:49",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        }
+      ],
+      "insight": "1/1 발효된 칩 위치추적·밀수 단속 규정과 맞물려, 엔비디아의 우회 수출 관리 책임 논란이 규제 리스크로 번질 수 있음.",
+      "signals": {
+        "trade": "대중 우회수출 조사"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "밀수 조직, 엔비디아 AI 칩 중국 반출 위해 데이터센터 화재 이용 의혹",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+      "summary": "밀수 조직이 엔비디아 서버를 50% 웃돈에 팔고, 9/26 대전 데이터센터 화재를 사라진 장비의 핑계로 썼다는 의혹이 제기됨. 기사는 화재와 밀수를 잇는 결정적 증거는 없다고 밝힘. 새 미국 법은 1/1부터 밀수 방지 규정을 강화함.",
+      "source": "Tom's Hardware",
+      "time": "12/31 21:44",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Super Micro Computer",
+          "market": "US",
+          "code": "SMCI",
+          "effect": "negative"
+        }
+      ],
+      "insight": "한국 경유 우회 의혹은 국내 데이터센터·서버 유통에 대한 미국 단속 강화 가능성을 시사함.",
+      "signals": {
+        "trade": "AI 칩 밀수 단속 강화"
+      }
+    }
+  ]
+}
