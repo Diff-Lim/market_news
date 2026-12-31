@@ -3,7 +3,18 @@
   "industry": "robot",
   "title": "로봇 투자 브리핑",
   "emoji": "🦾",
-  "sources": ["로봇신문", "뉴스핌", "파이낸셜투데이", "뉴스1", "서울신문", "Teslarati", "Yahoo Finance", "TechNode", "Humanoids Daily", "Eurasia Review"],
+  "sources": [
+    "로봇신문",
+    "뉴스핌",
+    "파이낸셜투데이",
+    "뉴스1",
+    "서울신문",
+    "Teslarati",
+    "Yahoo Finance",
+    "TechNode",
+    "Humanoids Daily",
+    "Eurasia Review"
+  ],
   "briefing": [
     "현대차그룹, 보스턴다이나믹스 1조원+ 유상증자 검토 보도 → 현대차·기아·모비스 지분가치·부담 혼재",
     "두산로보틱스 태국 협동로봇 MOU 300대 중 157대만 판매 후 종료 → 두산로보틱스 실적 신뢰도 악재",
@@ -12,17 +23,66 @@
     "CES 2027(1/5~9) 로봇 혁신상 출품 74% 증가 → 삼성·LG 휴머노이드, 모비스 액추에이터 등 부품주 주목"
   ],
   "market_snapshot": [
-    {"label": "국내 로봇 상장사 39곳 시가총액(12/30 종가)", "value": "33조396억원 (4/28 대비 -25.8%)", "source": "로봇신문", "url": "https://www.irobotnews.com/news/articleView.html?idxno=50379"}
+    {
+      "label": "국내 로봇 상장사 39곳 시가총액(12/30 종가)",
+      "value": "33조396억원 (4/28 대비 -25.8%)",
+      "source": "로봇신문",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50379"
+    }
   ],
   "watchlist_notes": [
-    {"name": "NVIDIA", "note": "CES 2027에서 'Physical AI From Concept to Production' 세션(1/6) 예정. 로보티즈 백플립 학습에 Isaac Sim/Lab 활용 등 로봇 플랫폼 확산 지속", "article_urls": ["https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/"]}
+    {
+      "name": "NVIDIA",
+      "note": "CES 2027에서 'Physical AI From Concept to Production' 세션(1/6) 예정. 로보티즈 백플립 학습에 Isaac Sim/Lab 활용 등 로봇 플랫폼 확산 지속",
+      "article_urls": [
+        "https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/"
+      ]
+    }
   ],
   "events": [
-    {"date": "2027-01-05", "event": "CES 2027 개막(1/5~9, 엔비디아 CES 페이지 기준)", "tickers": ["NVDA", "005930", "066570"], "source_url": "https://www.nvidia.com/pl-pl/events/ces/"},
-    {"date": "2027-01-05", "event": "LG전자 CES 월드 프리미어(08:00 PST) — 2족 보행 로봇 CLOiD 공개", "tickers": ["066570"], "source_url": "https://www.originofbots.com/articles/ces-humanoid-robots-who-is-showing-what-and-when"},
-    {"date": "2027-01-05", "event": "기아, CES에서 아틀라스 물류 활용 전략 발표", "tickers": ["000270", "005380"], "source_url": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001"},
-    {"date": "2027-01-06", "event": "애질리티 로보틱스 Digit 5 공개(10:30 PT)", "tickers": ["AGLT"], "source_url": "https://www.originofbots.com/articles/ces-humanoid-robots-who-is-showing-what-and-when"},
-    {"date": "2027-01-06", "event": "엔비디아 CES 세션 'Physical AI From Concept to Production'(11:10, 퐁텐블로)", "tickers": ["NVDA"], "source_url": "https://www.nvidia.com/pl-pl/events/ces/"}
+    {
+      "date": "2027-01-05",
+      "event": "CES 2027 개막(1/5~9, 엔비디아 CES 페이지 기준)",
+      "tickers": [
+        "NVDA",
+        "005930",
+        "066570"
+      ],
+      "source_url": "https://www.nvidia.com/pl-pl/events/ces/"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "LG전자 CES 월드 프리미어(08:00 PST) — 2족 보행 로봇 CLOiD 공개",
+      "tickers": [
+        "066570"
+      ],
+      "source_url": "https://www.originofbots.com/articles/ces-humanoid-robots-who-is-showing-what-and-when"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "기아, CES에서 아틀라스 물류 활용 전략 발표",
+      "tickers": [
+        "000270",
+        "005380"
+      ],
+      "source_url": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "애질리티 로보틱스 Digit 5 공개(10:30 PT)",
+      "tickers": [
+        "AGLT"
+      ],
+      "source_url": "https://www.originofbots.com/articles/ces-humanoid-robots-who-is-showing-what-and-when"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "엔비디아 CES 세션 'Physical AI From Concept to Production'(11:10, 퐁텐블로)",
+      "tickers": [
+        "NVDA"
+      ],
+      "source_url": "https://www.nvidia.com/pl-pl/events/ces/"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -39,13 +99,37 @@
       "impact": "mixed",
       "horizon": "mid",
       "tickers": [
-        {"name": "현대차", "market": "KR", "code": "005380", "effect": "mixed"},
-        {"name": "기아", "market": "KR", "code": "000270", "effect": "mixed"},
-        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
-        {"name": "현대글로비스", "market": "KR", "code": "086280", "effect": "mixed"}
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "mixed"
+        },
+        {
+          "name": "기아",
+          "market": "KR",
+          "code": "000270",
+          "effect": "mixed"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "현대글로비스",
+          "market": "KR",
+          "code": "086280",
+          "effect": "mixed"
+        }
       ],
       "insight": "적자 확대로 BD 자본 확충이 불가피해 그룹 계열사 출자 부담이 생기지만, 아틀라스 양산 의지를 확인시켜 액추에이터 공급사 모비스엔 수혜 기대.",
-      "signals": {"segment": "휴머노이드", "component": "액추에이터(현대모비스, 원가 약 60%)", "mass_production": "2028년 연 3만대 목표"}
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "액추에이터(현대모비스, 원가 약 60%)",
+        "mass_production": "2028년 연 3만대 목표"
+      }
     },
     {
       "category": "risk",
@@ -58,9 +142,19 @@
       "importance": 3,
       "impact": "negative",
       "horizon": "short",
-      "tickers": [{"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"}],
+      "tickers": [
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "negative"
+        }
+      ],
       "insight": "MOU 물량의 절반만 실제 판매로 이어져 협동로봇 해외 수요와 수주 공시의 신뢰도에 의문. 올해 시총 -39.8%로 섹터 내 부진이 두드러짐.",
-      "signals": {"segment": "산업/협동", "customer": "태국 VRNJ 300대 중 157대 판매(52.3%)"}
+      "signals": {
+        "segment": "산업/협동",
+        "customer": "태국 VRNJ 300대 중 157대 판매(52.3%)"
+      }
     },
     {
       "category": "humanoid",
@@ -73,9 +167,19 @@
       "importance": 2,
       "impact": "positive",
       "horizon": "long",
-      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "positive"}],
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "positive"
+        }
+      ],
       "insight": "아직 '시연' 단계로 출하·가격은 미정. 다만 CES 직전 휴머노이드 기대를 다시 키워 부품주 테마 수급에 우호적.",
-      "signals": {"segment": "휴머노이드", "mass_production": "프리몬트 라인 생산, 외부 판매 2027년 말 목표(미확정)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "프리몬트 라인 생산, 외부 판매 2027년 말 목표(미확정)"
+      }
     },
     {
       "category": "humanoid",
@@ -88,9 +192,19 @@
       "importance": 1,
       "impact": "mixed",
       "horizon": "long",
-      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "mixed"}],
+      "tickers": [
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "mixed"
+        }
+      ],
       "insight": "시연과 실제 작업 투입 간 격차를 짚은 회의적 시각. 옵티머스 매출 기여는 빨라야 2027년 말 이후라는 점을 감안해야.",
-      "signals": {"segment": "휴머노이드", "mass_production": "외부 인도 2027년 말경"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "외부 인도 2027년 말경"
+      }
     },
     {
       "category": "market",
@@ -104,13 +218,36 @@
       "impact": "negative",
       "horizon": "mid",
       "tickers": [
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "neutral"},
-        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "positive"},
-        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"},
-        {"name": "큐렉소", "market": "KR", "code": "060280", "effect": "negative"}
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "neutral"
+        },
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "negative"
+        },
+        {
+          "name": "큐렉소",
+          "market": "KR",
+          "code": "060280",
+          "effect": "negative"
+        }
       ],
       "insight": "섹터 전반이 고점 대비 크게 조정된 가운데 부품(액추에이터) 업체 로보티즈만 상대적 강세. 완제품보다 부품 밸류체인으로 관심이 이동한 흐름.",
-      "signals": {"segment": "부품", "component": "로보티즈 DYNAMIXEL 액추에이터"}
+      "signals": {
+        "segment": "부품",
+        "component": "로보티즈 DYNAMIXEL 액추에이터"
+      }
     },
     {
       "category": "market",
@@ -124,12 +261,30 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
-        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
-        {"name": "LG이노텍", "market": "KR", "code": "011070", "effect": "positive"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "LG이노텍",
+          "market": "KR",
+          "code": "011070",
+          "effect": "positive"
+        }
       ],
       "insight": "CES 전후 이벤트성 수급이 1월 하순까지 이어질 수 있다는 증권가 시각. 로봇 손(그리퍼)·센서 부품이 이번 테마의 핵심 키워드.",
-      "signals": {"segment": "부품", "component": "로봇 손(그리퍼)"}
+      "signals": {
+        "segment": "부품",
+        "component": "로봇 손(그리퍼)"
+      }
     },
     {
       "category": "tech",
@@ -143,13 +298,37 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
-        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "positive"},
-        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
-        {"name": "LG이노텍", "market": "KR", "code": "011070", "effect": "positive"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "positive"
+        },
+        {
+          "name": "현대모비스",
+          "market": "KR",
+          "code": "012330",
+          "effect": "positive"
+        },
+        {
+          "name": "LG이노텍",
+          "market": "KR",
+          "code": "011070",
+          "effect": "positive"
+        }
       ],
       "insight": "CES의 화두가 '시연'에서 '실제 투입'으로 이동. LG의 연구기관 공급처럼 구체적 판매 일정이 나오는 업체가 차별화될 전망.",
-      "signals": {"segment": "휴머노이드", "component": "액추에이터·그리퍼(모비스), 카메라(LG이노텍)", "mass_production": "LG 2족 로봇 2027년 하반기 연구기관 공급"}
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "액추에이터·그리퍼(모비스), 카메라(LG이노텍)",
+        "mass_production": "LG 2족 로봇 2027년 하반기 연구기관 공급"
+      }
     },
     {
       "category": "market",
@@ -163,11 +342,24 @@
       "impact": "mixed",
       "horizon": "mid",
       "tickers": [
-        {"name": "XPeng", "market": "US", "code": "XPEV", "effect": "neutral"},
-        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "neutral"}
+        {
+          "name": "XPeng",
+          "market": "US",
+          "code": "XPEV",
+          "effect": "neutral"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "neutral"
+        }
       ],
       "insight": "중국 휴머노이드 투자 열기가 식는 신호(투자유치 -57.3%). 밸류에이션 조정이 글로벌 로봇주 심리에도 부담이 될 수 있음.",
-      "signals": {"segment": "휴머노이드", "mass_production": "샤오펑 IRON 2027년 하반기 글로벌 출시 계획"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "샤오펑 IRON 2027년 하반기 글로벌 출시 계획"
+      }
     },
     {
       "category": "market",
@@ -182,7 +374,10 @@
       "horizon": "long",
       "tickers": [],
       "insight": "분기 1.6만대에서 연 10만대로 가는 출하 증가 전망은 감속기·액추에이터 수요의 근거. 다만 기고문이라 수치는 원출처 확인이 필요.",
-      "signals": {"segment": "휴머노이드", "mass_production": "2026년 3분기 출하 1만6000대+(카운터포인트 추정)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "2026년 3분기 출하 1만6000대+(카운터포인트 추정)"
+      }
     },
     {
       "category": "policy",
@@ -196,11 +391,23 @@
       "impact": "positive",
       "horizon": "long",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        }
       ],
       "insight": "삼성이 CES 휴머노이드 공개와 함께 표준·규제 논의를 주도하려는 신호. 규제 정비 속도가 국내 현장 도입 시점을 좌우.",
-      "signals": {"segment": "휴머노이드"}
+      "signals": {
+        "segment": "휴머노이드"
+      }
     },
     {
       "category": "policy",
@@ -215,7 +422,9 @@
       "horizon": "mid",
       "tickers": [],
       "insight": "가이드 발표에도 현장은 여전히 보수적이라 국내 휴머노이드 도입 가속은 법제화 이후가 될 가능성.",
-      "signals": {"segment": "휴머노이드"}
+      "signals": {
+        "segment": "휴머노이드"
+      }
     },
     {
       "category": "tech",
@@ -230,7 +439,217 @@
       "horizon": "long",
       "tickers": [],
       "insight": "1천만원대 중국 휴머노이드 가격 공개는 글로벌 원가 경쟁 압력의 지표. 국내 완제품 업체의 가격 경쟁력 부담 요인.",
-      "signals": {"segment": "휴머노이드", "component": "로봇 AI 모델(AstraBrain URA)", "mass_production": "ET1 7만9000위안~, Pro 13만9000위안~"}
+      "signals": {
+        "segment": "휴머노이드",
+        "component": "로봇 AI 모델(AstraBrain URA)",
+        "mass_production": "ET1 7만9000위안~, Pro 13만9000위안~"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2027-01-01T07:16+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001029",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-30",
+        "title": "의결권대리행사권유참고서류",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000785",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "012330",
+        "name": "현대모비스",
+        "date": "2026-12-30",
+        "title": "주주총회소집공고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000757",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "086280",
+        "name": "현대글로비스",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000387",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "454910",
+        "name": "두산로보틱스",
+        "date": "2026-12-31",
+        "title": "[기재정정]투자판단관련주요경영사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800078",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "060280",
+        "name": "큐렉소",
+        "date": "2026-12-30",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900112",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000632",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000628",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 317500.0,
+        "change_pct": -0.16,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:000270": {
+        "symbol": "000270.KS",
+        "close": 108700.0,
+        "change_pct": -0.37,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:012330": {
+        "symbol": "012330.KS",
+        "close": 462500.0,
+        "change_pct": -0.11,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:086280": {
+        "symbol": "086280.KS",
+        "close": 228500.0,
+        "change_pct": 0.88,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 60400.0,
+        "change_pct": 1.34,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 389.99,
+        "change_pct": 0.63,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 555000.0,
+        "change_pct": 2.97,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 288500.0,
+        "change_pct": 0.17,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:060280": {
+        "symbol": "060280.KQ",
+        "close": 7450.0,
+        "change_pct": 6.13,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 176100.0,
+        "change_pct": -2.76,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:011070": {
+        "symbol": "011070.KS",
+        "close": 355500.0,
+        "change_pct": -0.84,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 168200.0,
+        "change_pct": -1.18,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:XPEV": {
+        "symbol": "XPEV",
+        "close": 9.3,
+        "change_pct": 1.64,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 134.85,
+        "change_pct": -1.33,
+        "currency": "USD",
+        "date": "12/31"
+      }
+    },
+    "quotes_as_of": "12/31",
+    "notes": []
+  }
 }
