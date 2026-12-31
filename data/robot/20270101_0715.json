@@ -1,0 +1,236 @@
+{
+  "published_at": "2027-01-01T07:15",
+  "industry": "robot",
+  "title": "로봇 투자 브리핑",
+  "emoji": "🦾",
+  "sources": ["로봇신문", "뉴스핌", "파이낸셜투데이", "뉴스1", "서울신문", "Teslarati", "Yahoo Finance", "TechNode", "Humanoids Daily", "Eurasia Review"],
+  "briefing": [
+    "현대차그룹, 보스턴다이나믹스 1조원+ 유상증자 검토 보도 → 현대차·기아·모비스 지분가치·부담 혼재",
+    "두산로보틱스 태국 협동로봇 MOU 300대 중 157대만 판매 후 종료 → 두산로보틱스 실적 신뢰도 악재",
+    "테슬라 옵티머스 3세대 자율 시연 공개, 하락장 속 TSLA 상승 → 시연 단계, 양산·외부판매는 2027년 말 목표",
+    "국내 로봇 상장사 시총 33조원(4월比 -25.8%)…로보티즈 2위, 12월엔 CES 기대로 섹터 7% 반등",
+    "CES 2027(1/5~9) 로봇 혁신상 출품 74% 증가 → 삼성·LG 휴머노이드, 모비스 액추에이터 등 부품주 주목"
+  ],
+  "market_snapshot": [
+    {"label": "국내 로봇 상장사 39곳 시가총액(12/30 종가)", "value": "33조396억원 (4/28 대비 -25.8%)", "source": "로봇신문", "url": "https://www.irobotnews.com/news/articleView.html?idxno=50379"}
+  ],
+  "watchlist_notes": [
+    {"name": "NVIDIA", "note": "CES 2027에서 'Physical AI From Concept to Production' 세션(1/6) 예정. 로보티즈 백플립 학습에 Isaac Sim/Lab 활용 등 로봇 플랫폼 확산 지속", "article_urls": ["https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/"]}
+  ],
+  "events": [
+    {"date": "2027-01-05", "event": "CES 2027 개막(1/5~9, 엔비디아 CES 페이지 기준)", "tickers": ["NVDA", "005930", "066570"], "source_url": "https://www.nvidia.com/pl-pl/events/ces/"},
+    {"date": "2027-01-05", "event": "LG전자 CES 월드 프리미어(08:00 PST) — 2족 보행 로봇 CLOiD 공개", "tickers": ["066570"], "source_url": "https://www.originofbots.com/articles/ces-humanoid-robots-who-is-showing-what-and-when"},
+    {"date": "2027-01-05", "event": "기아, CES에서 아틀라스 물류 활용 전략 발표", "tickers": ["000270", "005380"], "source_url": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001"},
+    {"date": "2027-01-06", "event": "애질리티 로보틱스 Digit 5 공개(10:30 PT)", "tickers": ["AGLT"], "source_url": "https://www.originofbots.com/articles/ces-humanoid-robots-who-is-showing-what-and-when"},
+    {"date": "2027-01-06", "event": "엔비디아 CES 세션 'Physical AI From Concept to Production'(11:10, 퐁텐블로)", "tickers": ["NVDA"], "source_url": "https://www.nvidia.com/pl-pl/events/ces/"}
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "capital",
+      "title": "현대차그룹, 로봇에 또 1조 투자하나…아틀라스 양산 채비",
+      "url": "https://www.newspim.com/news/view/20261231000507",
+      "summary": "현대차그룹이 이르면 2027년 초 보스턴다이나믹스 1조원 이상 유상증자를 검토 중이라는 보도. 회사는 '정해진 바 없다'는 입장. BD는 2026년 1~9월 6266억원 순손실로 자본총계가 2748억원으로 줄었고, 2028년 연 3만대 생산을 목표로 함. 모비스 액추에이터가 원가의 약 60%.",
+      "source": "뉴스핌",
+      "time": "12/31 13:37",
+      "region": "KR",
+      "importance": 3,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "현대차", "market": "KR", "code": "005380", "effect": "mixed"},
+        {"name": "기아", "market": "KR", "code": "000270", "effect": "mixed"},
+        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
+        {"name": "현대글로비스", "market": "KR", "code": "086280", "effect": "mixed"}
+      ],
+      "insight": "적자 확대로 BD 자본 확충이 불가피해 그룹 계열사 출자 부담이 생기지만, 아틀라스 양산 의지를 확인시켜 액추에이터 공급사 모비스엔 수혜 기대.",
+      "signals": {"segment": "휴머노이드", "component": "액추에이터(현대모비스, 원가 약 60%)", "mass_production": "2028년 연 3만대 목표"}
+    },
+    {
+      "category": "risk",
+      "title": "두산로보틱스, MOU 종료 후 연장 없이 개별 발주…잔여 143대 판매 계획",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=413556",
+      "summary": "두산로보틱스가 태국 VRNJ와 맺은 협동로봇 300대 공급 MOU가 2026년 12월 31일 연장 없이 종료된다고 정정공시. 판매는 157대(52.3%)에 그쳤고, 잔여 143대는 2028년까지 개별 발주로 판매할 계획. 지연 사유는 고객사 프로젝트 일정 변경.",
+      "source": "파이낸셜투데이",
+      "time": "12/31 10:34",
+      "region": "KR",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [{"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"}],
+      "insight": "MOU 물량의 절반만 실제 판매로 이어져 협동로봇 해외 수요와 수주 공시의 신뢰도에 의문. 올해 시총 -39.8%로 섹터 내 부진이 두드러짐.",
+      "signals": {"segment": "산업/협동", "customer": "태국 VRNJ 300대 중 157대 판매(52.3%)"}
+    },
+    {
+      "category": "humanoid",
+      "title": "테슬라, 축구 시연으로 옵티머스 3세대 자율성 과시…프리몬트 로봇 라인 증산",
+      "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+      "summary": "테슬라가 원격조종 없이 온보드 카메라·컴퓨트만으로 축구, 소파 운반, 식료품 분류를 하는 옵티머스 3세대 영상(159초)을 공개. 모델S/X를 만들던 프리몬트 라인에서 생산 중이며, 머스크는 주당 약 2만대 목표와 2027년 말 외부 판매를 제시했으나 회사는 일정을 확정하지 않음.",
+      "source": "Teslarati",
+      "time": "01/01 01:52",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "positive"}],
+      "insight": "아직 '시연' 단계로 출하·가격은 미정. 다만 CES 직전 휴머노이드 기대를 다시 키워 부품주 테마 수급에 우호적.",
+      "signals": {"segment": "휴머노이드", "mass_production": "프리몬트 라인 생산, 외부 판매 2027년 말 목표(미확정)"}
+    },
+    {
+      "category": "humanoid",
+      "title": "축구하는 테슬라 3세대 옵티머스, 풀타임 근무도 가능할까?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html",
+      "summary": "머스크는 주주총회에서 로봇에 아직 엔지니어의 관리가 필요하다고 인정. 옵티머스가 장기적으로 테슬라 매출의 80%가 될 수 있다고 했지만, 2026년 1~9월 자동차 매출은 573억달러로 전체의 약 73%. 외부 고객 인도는 2027년 말경 예상.",
+      "source": "Yahoo Finance",
+      "time": "01/01 06:46",
+      "region": "US",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "long",
+      "tickers": [{"name": "Tesla", "market": "US", "code": "TSLA", "effect": "mixed"}],
+      "insight": "시연과 실제 작업 투입 간 격차를 짚은 회의적 시각. 옵티머스 매출 기여는 빨라야 2027년 말 이후라는 점을 감안해야.",
+      "signals": {"segment": "휴머노이드", "mass_production": "외부 인도 2027년 말경"}
+    },
+    {
+      "category": "market",
+      "title": "[연말특집] 국내 로봇 상장사 시총 33조원으로 마감…로보티즈, 두산 제치고 2위",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50379",
+      "summary": "12월 30일 종가 기준 국내 로봇 상장사 39곳 시총은 33조396억원으로 4월 28일(44조5249억원) 대비 25.8% 감소. 레인보우로보틱스 10조7669억원(-17.2%) 1위, 로보티즈 4조2326억원 2위, 두산로보틱스 3조9151억원(-39.8%) 3위. 1조원 클럽은 10곳에서 5곳으로 줄고 큐렉소는 55.7% 하락.",
+      "source": "로봇신문",
+      "time": "12/31 18:26",
+      "region": "KR",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "neutral"},
+        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "positive"},
+        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "negative"},
+        {"name": "큐렉소", "market": "KR", "code": "060280", "effect": "negative"}
+      ],
+      "insight": "섹터 전반이 고점 대비 크게 조정된 가운데 부품(액추에이터) 업체 로보티즈만 상대적 강세. 완제품보다 부품 밸류체인으로 관심이 이동한 흐름.",
+      "signals": {"segment": "부품", "component": "로보티즈 DYNAMIXEL 액추에이터"}
+    },
+    {
+      "category": "market",
+      "title": "12월 증시 상승 주도한 로봇 '손동작' 주목…'CES 공개' 기대감↑",
+      "url": "https://www.news1.kr/finance/general-stock/6404816",
+      "summary": "국내 로봇 섹터가 12월 7.0% 상승. 삼성전자·현대모비스·LG이노텍 등 국내 6개 기업이 CES 2027에서 로봇 손을 선보일 예정. 하나증권 장치영 연구원은 1월 하순까지 강세가 이어지되 주도주는 순환할 수 있다고 전망.",
+      "source": "뉴스1",
+      "time": "12/31 16:42",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "short",
+      "tickers": [
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
+        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
+        {"name": "LG이노텍", "market": "KR", "code": "011070", "effect": "positive"}
+      ],
+      "insight": "CES 전후 이벤트성 수급이 1월 하순까지 이어질 수 있다는 증권가 시각. 로봇 손(그리퍼)·센서 부품이 이번 테마의 핵심 키워드.",
+      "signals": {"segment": "부품", "component": "로봇 손(그리퍼)"}
+    },
+    {
+      "category": "tech",
+      "title": "춤추던 로봇, 새해엔 '실용성' 승부",
+      "url": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001",
+      "summary": "CES 2027 로봇 혁신상 출품은 74% 늘었고(전체 +10%) 로봇 전시사는 805곳(+33.1%; 중국 243·미국 215·한국 145). 삼성은 정밀 손작업 휴머노이드, LG는 계단 오르는 2족 로봇(2027년 하반기 연구기관 공급)을 공개. 현대차는 수년 내 아틀라스 2만5000대 목표, 기아는 1월 5일 물류 전략 발표.",
+      "source": "서울신문",
+      "time": "12/31 20:36",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
+        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "positive"},
+        {"name": "현대모비스", "market": "KR", "code": "012330", "effect": "positive"},
+        {"name": "LG이노텍", "market": "KR", "code": "011070", "effect": "positive"}
+      ],
+      "insight": "CES의 화두가 '시연'에서 '실제 투입'으로 이동. LG의 연구기관 공급처럼 구체적 판매 일정이 나오는 업체가 차별화될 전망.",
+      "signals": {"segment": "휴머노이드", "component": "액추에이터·그리퍼(모비스), 카메라(LG이노텍)", "mass_production": "LG 2족 로봇 2027년 하반기 연구기관 공급"}
+    },
+    {
+      "category": "market",
+      "title": "쿵푸 로봇부터 마이크로덕까지…2026년이 보여준 로봇 일상화의 단서 [2026 결산]",
+      "url": "https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/",
+      "summary": "유니트리는 8월 상하이 과창판에 시가 4449억위안으로 상장 후 10월 중순 고점 대비 60% 넘게 하락했다 일부 회복. 10~11월 중국 체화지능 기업의 월평균 투자유치액은 3분기 대비 57.3% 감소. 샤오펑 IRON은 2027년 초 판매보조 시범, 하반기 글로벌 출시 계획.",
+      "source": "TechNode",
+      "time": "12/31 18:16",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {"name": "XPeng", "market": "US", "code": "XPEV", "effect": "neutral"},
+        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "neutral"}
+      ],
+      "insight": "중국 휴머노이드 투자 열기가 식는 신호(투자유치 -57.3%). 밸류에이션 조정이 글로벌 로봇주 심리에도 부담이 될 수 있음.",
+      "signals": {"segment": "휴머노이드", "mass_production": "샤오펑 IRON 2027년 하반기 글로벌 출시 계획"}
+    },
+    {
+      "category": "market",
+      "title": "휴머노이드 로봇이 라인에 합류했다, 다음 주문은 누가 받나? [기고]",
+      "url": "https://www.eurasiareview.com/31122026-a-humanoid-robot-joins-the-line-who-gets-the-next-order-oped/",
+      "summary": "카운터포인트리서치는 2026년 3분기 글로벌 휴머노이드 출하량이 1만6000대를 넘었다고 추정. 마이크로소프트 AI 수장 무스타파 술레이만은 2027년 10만대 이상 출하를 전망(로이터 인용). 유니트리는 12월 23일 G1-D의 자동차 내장재 업체 부품 상하역 시범을 소개.",
+      "source": "Eurasia Review",
+      "time": "01/01 06:26",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "분기 1.6만대에서 연 10만대로 가는 출하 증가 전망은 감속기·액추에이터 수요의 근거. 다만 기고문이라 수치는 원출처 확인이 필요.",
+      "signals": {"segment": "휴머노이드", "mass_production": "2026년 3분기 출하 1만6000대+(카운터포인트 추정)"}
+    },
+    {
+      "category": "policy",
+      "title": "오준호 \"세계가 아직 정하지 않은 휴머노이드 표준… 한국이 선점할 기회\"",
+      "url": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500165",
+      "summary": "오준호 삼성전자 미래로봇추진단장은 휴머노이드 국제 안전표준이 아직 없어 한국이 먼저 정할 기회라고 강조. 30kg 이상 휴머노이드가 1kg 수준 로봇과 같은 규제를 받는 문제를 지적하며 등급별 규제를 제안. 삼성 자체 휴머노이드는 CES 2027에서 공개.",
+      "source": "서울신문",
+      "time": "12/31 15:33",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "positive"},
+        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"}
+      ],
+      "insight": "삼성이 CES 휴머노이드 공개와 함께 표준·규제 논의를 주도하려는 신호. 규제 정비 속도가 국내 현장 도입 시점을 좌우.",
+      "signals": {"segment": "휴머노이드"}
+    },
+    {
+      "category": "policy",
+      "title": "안전기준 갖추면 사람·휴머노이드 협업 가능… 법적 구속력은 없어 한계",
+      "url": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101002006",
+      "summary": "산업부·노동부가 12월 29일 낸 휴머노이드 안전 가이드로 요건을 충족하면 펜스 없이 사람 옆 작업이 가능해졌지만, 법적 구속력이 없어 사고 책임은 불분명. 에이로봇은 공장 실증에서 여전히 ALICE 주변에 2m 펜스를 요구받았다고 밝힘.",
+      "source": "서울신문",
+      "time": "12/31 21:56",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [],
+      "insight": "가이드 발표에도 현장은 여전히 보수적이라 국내 휴머노이드 도입 가속은 법제화 이후가 될 가능성.",
+      "signals": {"segment": "휴머노이드"}
+    },
+    {
+      "category": "tech",
+      "title": "갤봇, 브레이크댄서 따라하는 ET1 공개…수 분 만에 동작 교정하는 기법도 공개",
+      "url": "https://www.humanoidsdaily.com/news/galbot-et1-breakdancer-astrabrain-ura",
+      "summary": "중국 갤봇의 1.25m 휴머노이드 ET1이 사람 동작 10만 시간 데이터로 학습해 브레이크댄스를 모방. AstraBrain URA 기법은 실로봇 데이터 5~10분만으로 추적 오차를 5~21% 줄임. ET1 가격은 7만9000위안부터, Pro는 13만9000위안부터. CES 2027 혁신상 수상작.",
+      "source": "Humanoids Daily",
+      "time": "12/31 18:01",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "1천만원대 중국 휴머노이드 가격 공개는 글로벌 원가 경쟁 압력의 지표. 국내 완제품 업체의 가격 경쟁력 부담 요인.",
+      "signals": {"segment": "휴머노이드", "component": "로봇 AI 모델(AstraBrain URA)", "mass_production": "ET1 7만9000위안~, Pro 13만9000위안~"}
+    }
+  ]
+}
