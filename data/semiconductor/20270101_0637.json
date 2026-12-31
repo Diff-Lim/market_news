@@ -708,5 +708,114 @@
         "trade": "AI 칩 밀수 단속 강화"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2027-01-01T06:39+09:00",
+    "filings": [],
+    "quotes": {
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 176100.0,
+        "change_pct": -2.76,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1124000.0,
+        "change_pct": -2.85,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 134.85,
+        "change_pct": -1.33,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:8035.T": {
+        "symbol": "8035.T",
+        "close": 8136.0,
+        "change_pct": -1.02,
+        "currency": "JPY",
+        "date": "12/30"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1290.2,
+        "change_pct": -0.34,
+        "currency": "EUR",
+        "date": "12/31"
+      },
+      "US:AMAT": {
+        "symbol": "AMAT",
+        "close": 286.24,
+        "change_pct": -1.68,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:LRCX": {
+        "symbol": "LRCX",
+        "close": 172.29,
+        "change_pct": -2.02,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:KLAC": {
+        "symbol": "KLAC",
+        "close": 134.24,
+        "change_pct": -2.22,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:MU": {
+        "symbol": "MU",
+        "close": 680.03,
+        "change_pct": -2.61,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2150.0,
+        "change_pct": -1.15,
+        "currency": "TWD",
+        "date": "12/31"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 466.37,
+        "change_pct": -1.41,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:AVGO": {
+        "symbol": "AVGO",
+        "close": 386.85,
+        "change_pct": -1.74,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:MRVL": {
+        "symbol": "MRVL",
+        "close": 155.54,
+        "change_pct": -1.53,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:SMCI": {
+        "symbol": "SMCI",
+        "close": 25.65,
+        "change_pct": -1.61,
+        "currency": "USD",
+        "date": "12/31"
+      }
+    },
+    "quotes_as_of": "12/31",
+    "notes": [
+      "DART 조회 실패 삼성전자: <urlopen error timed out>",
+      "DART 조회 실패 SK하이닉스: <urlopen error timed out>"
+    ]
+  }
 }
