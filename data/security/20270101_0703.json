@@ -403,5 +403,225 @@
         "affected": "수혜: CRWD·PANW·ZS"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2027-01-01T07:03+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "263860",
+        "name": "지니언스",
+        "date": "2026-12-30",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000960",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-30",
+        "title": "[기재정정]주식교환ㆍ이전결정(종속회사의주요경영사항)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800280",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-29",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000487",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "035420",
+        "name": "NAVER",
+        "date": "2026-12-29",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000479",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "007310",
+        "name": "오뚜기",
+        "date": "2026-12-30",
+        "title": "최대주주등소유주식변동신고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800278",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "267980",
+        "name": "매일유업",
+        "date": "2026-12-29",
+        "title": "자기주식처분결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000615",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "267980",
+        "name": "매일유업",
+        "date": "2026-12-29",
+        "title": "[기재정정]자기주식처분결과보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000555",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001029",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-12-31",
+        "title": "주주총회소집공고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000627",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-12-31",
+        "title": "주주총회소집결의",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800578",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-12-31",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800071",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:DDOG": {
+        "symbol": "DDOG",
+        "close": 200.73,
+        "change_pct": -0.84,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:PANW": {
+        "symbol": "PANW",
+        "close": 514.17,
+        "change_pct": -1.67,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:CRWD": {
+        "symbol": "CRWD",
+        "close": 269.57,
+        "change_pct": -0.93,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:OKTA": {
+        "symbol": "OKTA",
+        "close": 248.97,
+        "change_pct": -2.0,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:RBRK": {
+        "symbol": "RBRK",
+        "close": 167.97,
+        "change_pct": 2.03,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:RS1.L": {
+        "symbol": "RS1.L",
+        "close": 732.5,
+        "change_pct": -1.28,
+        "currency": "GBp",
+        "date": "12/31"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 91400.0,
+        "change_pct": 17.94,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:042510": {
+        "symbol": "042510.KQ",
+        "close": 28050.0,
+        "change_pct": 8.09,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:NET": {
+        "symbol": "NET",
+        "close": 410.41,
+        "change_pct": -1.58,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "KR:035420": {
+        "symbol": "035420.KS",
+        "close": 155100.0,
+        "change_pct": -1.65,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:007310": {
+        "symbol": "007310.KS",
+        "close": 320000.0,
+        "change_pct": 1.27,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:267980": {
+        "symbol": "267980.KS",
+        "close": 34400.0,
+        "change_pct": 1.33,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 317500.0,
+        "change_pct": -0.16,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:000270": {
+        "symbol": "000270.KS",
+        "close": 108700.0,
+        "change_pct": -0.37,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 27200.0,
+        "change_pct": -1.27,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:ZS": {
+        "symbol": "ZS",
+        "close": 301.12,
+        "change_pct": -1.07,
+        "currency": "USD",
+        "date": "12/31"
+      }
+    },
+    "quotes_as_of": "12/31",
+    "notes": []
+  }
 }
