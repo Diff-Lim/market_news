@@ -591,5 +591,200 @@
       "insight": "금리 5%대와 유가 급등이 AI 성장주 밸류에이션을 누르는 환경. 4일 국내 개장 때 메모리주 수급에 부담 요인.",
       "signals": {}
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2027-01-02T06:26+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000632",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000628",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-30",
+        "title": "유형자산취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "000660",
+        "name": "SK하이닉스",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "034730",
+        "name": "SK",
+        "date": "2026-12-31",
+        "title": "[기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000462",
+        "auto": true
+      },
+      {
+        "market": "US",
+        "code": "BIDU",
+        "name": "Baidu",
+        "date": "2026-12-30",
+        "title": "해외기업 수시보고(6-K) — FORM 6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526513906/d121123d6k.htm",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:GOOGL": {
+        "symbol": "GOOGL",
+        "close": 281.25,
+        "change_pct": -0.28,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:AMZN": {
+        "symbol": "AMZN",
+        "close": 270.02,
+        "change_pct": -0.67,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:MSFT": {
+        "symbol": "MSFT",
+        "close": 457.31,
+        "change_pct": -1.05,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 134.85,
+        "change_pct": -1.33,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:AMD": {
+        "symbol": "AMD",
+        "close": 466.37,
+        "change_pct": -1.41,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:ASML.AS": {
+        "symbol": "ASML.AS",
+        "close": 1290.2,
+        "change_pct": -0.34,
+        "currency": "EUR",
+        "date": "12/31"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 176100.0,
+        "change_pct": -2.76,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:000660": {
+        "symbol": "000660.KS",
+        "close": 1124000.0,
+        "change_pct": -2.85,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:META": {
+        "symbol": "META",
+        "close": 703.13,
+        "change_pct": -0.29,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:2330.TW": {
+        "symbol": "2330.TW",
+        "close": 2150.0,
+        "change_pct": -1.15,
+        "currency": "TWD",
+        "date": "12/31"
+      },
+      "US:BABA": {
+        "symbol": "BABA",
+        "close": 82.19,
+        "change_pct": 0.75,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:BIDU": {
+        "symbol": "BIDU",
+        "close": 58.01,
+        "change_pct": -0.92,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:0700.HK": {
+        "symbol": "0700.HK",
+        "close": 349.0,
+        "change_pct": -1.08,
+        "currency": "HKD",
+        "date": "12/31"
+      },
+      "KR:034730": {
+        "symbol": "034730.KS",
+        "close": 520000.0,
+        "change_pct": -1.14,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 74500.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/30"
+      }
+    },
+    "quotes_as_of": "12/31",
+    "notes": []
+  }
 }
