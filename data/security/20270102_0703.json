@@ -429,5 +429,130 @@
         "metric": "LGU+ AI DC 매출 1,317억 원(3Q), KT AX 매출 1조1,119억 원(3Q 누적)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2027-01-02T07:04+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "064400",
+        "name": "LG씨엔에스",
+        "date": "2026-12-30",
+        "title": "[기재정정]단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801044",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "263860",
+        "name": "지니언스",
+        "date": "2026-12-30",
+        "title": "주식등의대량보유상황보고서(약식)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000960",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "US:DDOG": {
+        "symbol": "DDOG",
+        "close": 200.73,
+        "change_pct": -0.84,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:ANT": {
+        "symbol": "ANT",
+        "close": 144.7,
+        "change_pct": -5.65,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:PST.MI": {
+        "symbol": "PST.MI",
+        "close": 24.84,
+        "change_pct": 0.16,
+        "currency": "EUR",
+        "date": "12/30"
+      },
+      "KR:064400": {
+        "symbol": "064400.KS",
+        "close": 106600.0,
+        "change_pct": 3.7,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:053800": {
+        "symbol": "053800.KQ",
+        "close": 383000.0,
+        "change_pct": 0.92,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:263860": {
+        "symbol": "263860.KS",
+        "close": 91400.0,
+        "change_pct": 17.94,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:042510": {
+        "symbol": "042510.KQ",
+        "close": 28050.0,
+        "change_pct": 8.09,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:016880": {
+        "symbol": "016880.KS",
+        "close": 1440.0,
+        "change_pct": 0.07,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:FTNT": {
+        "symbol": "FTNT",
+        "close": 213.67,
+        "change_pct": -0.54,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "GLOBAL:VOD.L": {
+        "symbol": "VOD.L",
+        "close": 126.4,
+        "change_pct": -0.08,
+        "currency": "GBp",
+        "date": "12/31"
+      },
+      "US:AAPL": {
+        "symbol": "AAPL",
+        "close": 337.33,
+        "change_pct": -0.78,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "KR:017670": {
+        "symbol": "017670.KS",
+        "close": 74500.0,
+        "change_pct": 0.0,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:030200": {
+        "symbol": "030200.KS",
+        "close": 47000.0,
+        "change_pct": -1.36,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:032640": {
+        "symbol": "032640.KS",
+        "close": 14960.0,
+        "change_pct": -1.25,
+        "currency": "KRW",
+        "date": "12/30"
+      }
+    },
+    "quotes_as_of": "12/31",
+    "notes": []
+  }
 }
