@@ -3,7 +3,14 @@
   "industry": "robot",
   "title": "로봇 투자 브리핑",
   "emoji": "🦾",
-  "sources": ["한국경제", "뉴스1", "이데일리", "TechCrunch", "TheStreet", "The Motley Fool"],
+  "sources": [
+    "한국경제",
+    "뉴스1",
+    "이데일리",
+    "TechCrunch",
+    "TheStreet",
+    "The Motley Fool"
+  ],
   "briefing": [
     "CES 2027(1/6~9) 앞두고 삼성·현대차 바퀴형 휴머노이드 공개 예고 → 액추에이터 부품주 관심",
     "레인보우로보틱스 RB-Y2 2분기 생산 계획 → 바퀴형 휴머노이드 수혜 기대(긍정)",
@@ -13,12 +20,56 @@
   ],
   "market_snapshot": [],
   "watchlist_notes": [
-    {"name": "NVIDIA", "note": "애질리티 Digit 5의 온보드 컴퓨팅을 엔비디아가 독점 공급. CES 2027 기간 피지컬 AI 쇼케이스 운영", "article_urls": ["https://www.fool.com/investing/2027/01/01/humanoid-robots-will-take-over-ces-2027-the-1-stock-id-buy-before-the-show-and-the-1-id-avoid/"]}
+    {
+      "name": "NVIDIA",
+      "note": "애질리티 Digit 5의 온보드 컴퓨팅을 엔비디아가 독점 공급. CES 2027 기간 피지컬 AI 쇼케이스 운영",
+      "article_urls": [
+        "https://www.fool.com/investing/2027/01/01/humanoid-robots-will-take-over-ces-2027-the-1-stock-id-buy-before-the-show-and-the-1-id-avoid/"
+      ]
+    }
   ],
   "events": [
-    {"date": "2027-01-05", "event": "LG전자 CES 2027 월드 프리미어(라스베이거스 08:00 PST) — 이족보행 휴머노이드 LG CLOiD 첫 공개", "tickers": [{"name": "LG전자", "market": "KR", "code": "066570"}], "source_url": "https://www.lg.com/global/business/insights/mobility/news/20261201-event-lg-showcase-ces2027/"},
-    {"date": "2027-01-05", "event": "레노버 Tech World 키노트(스피어)에 엔비디아 참여, CES 기간 퐁텐블로에서 피지컬 AI 쇼케이스", "tickers": [{"name": "NVIDIA", "market": "US", "code": "NVDA"}], "source_url": "https://www.nvidia.com/pl-pl/events/ces/"},
-    {"date": "2027-01-06", "event": "CES 2027 개막(1/6~9) — 삼성·현대차·LG·로보티즈 등 휴머노이드 전시", "tickers": [{"name": "삼성전자", "market": "KR", "code": "005930"}, {"name": "현대차", "market": "KR", "code": "005380"}], "source_url": "https://www.news1.kr/industry/general-industry/6404902"}
+    {
+      "date": "2027-01-05",
+      "event": "LG전자 CES 2027 월드 프리미어(라스베이거스 08:00 PST) — 이족보행 휴머노이드 LG CLOiD 첫 공개",
+      "tickers": [
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570"
+        }
+      ],
+      "source_url": "https://www.lg.com/global/business/insights/mobility/news/20261201-event-lg-showcase-ces2027/"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "레노버 Tech World 키노트(스피어)에 엔비디아 참여, CES 기간 퐁텐블로에서 피지컬 AI 쇼케이스",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA"
+        }
+      ],
+      "source_url": "https://www.nvidia.com/pl-pl/events/ces/"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 개막(1/6~9) — 삼성·현대차·LG·로보티즈 등 휴머노이드 전시",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380"
+        }
+      ],
+      "source_url": "https://www.news1.kr/industry/general-industry/6404902"
+    }
   ],
   "requests": [],
   "filings": [],
@@ -35,13 +86,38 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "레인보우로보틱스", "market": "KR", "code": "277810", "effect": "positive"},
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "neutral"},
-        {"name": "현대차", "market": "KR", "code": "005380", "effect": "neutral"},
-        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "neutral"}
+        {
+          "name": "레인보우로보틱스",
+          "market": "KR",
+          "code": "277810",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        },
+        {
+          "name": "현대차",
+          "market": "KR",
+          "code": "005380",
+          "effect": "neutral"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "neutral"
+        }
       ],
       "insight": "바퀴형은 액추에이터 수가 적어 원가·상용화가 빠름. 실제 납품 이력이 있는 레인보우로보틱스가 시연 단계 업체보다 실적 가시성이 높음.",
-      "signals": {"segment": "휴머노이드(바퀴형)", "component": "액추에이터(원가 30~50%)", "customer": "도요타 RB-Y1 약 25대", "mass_production": "RB-Y2 2027년 2분기 생산"}
+      "signals": {
+        "segment": "휴머노이드(바퀴형)",
+        "component": "액추에이터(원가 30~50%)",
+        "customer": "도요타 RB-Y1 약 25대",
+        "mass_production": "RB-Y2 2027년 2분기 생산"
+      }
     },
     {
       "category": "humanoid",
@@ -55,12 +131,30 @@
       "impact": "mixed",
       "horizon": "short",
       "tickers": [
-        {"name": "삼성전자", "market": "KR", "code": "005930", "effect": "neutral"},
-        {"name": "LG전자", "market": "KR", "code": "066570", "effect": "neutral"},
-        {"name": "두산로보틱스", "market": "KR", "code": "454910", "effect": "neutral"}
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "neutral"
+        },
+        {
+          "name": "LG전자",
+          "market": "KR",
+          "code": "066570",
+          "effect": "neutral"
+        },
+        {
+          "name": "두산로보틱스",
+          "market": "KR",
+          "code": "454910",
+          "effect": "neutral"
+        }
       ],
       "insight": "CES 전후 로봇 테마 변동성 확대 구간. 중국의 85% 점유율은 국내 업체의 원가·점유율 부담 요인이라 발표와 수주를 구분해 볼 필요.",
-      "signals": {"segment": "휴머노이드", "customer": "중국 5개사 점유율 85%(3Q26)"}
+      "signals": {
+        "segment": "휴머노이드",
+        "customer": "중국 5개사 점유율 85%(3Q26)"
+      }
     },
     {
       "category": "capital",
@@ -74,10 +168,19 @@
       "impact": "positive",
       "horizon": "mid",
       "tickers": [
-        {"name": "삼성증권", "market": "KR", "code": "016360", "effect": "neutral"}
+        {
+          "name": "삼성증권",
+          "market": "KR",
+          "code": "016360",
+          "effect": "neutral"
+        }
       ],
       "insight": "로봇 센서·손 분야 IPO가 늘면 국내 부품 밸류체인 비교 대상이 생겨 기존 상장 로봇주 밸류에이션 재평가 요인이 될 수 있음.",
-      "signals": {"segment": "부품", "component": "힘토크·촉각 센서, 로봇손", "mass_production": "2028년 상반기 힘토크센서 연 3만개"}
+      "signals": {
+        "segment": "부품",
+        "component": "힘토크·촉각 센서, 로봇손",
+        "mass_production": "2028년 상반기 힘토크센서 연 3만개"
+      }
     },
     {
       "category": "capital",
@@ -91,10 +194,18 @@
       "impact": "mixed",
       "horizon": "mid",
       "tickers": [
-        {"name": "Agility Robotics", "market": "US", "code": "AGLT", "effect": "neutral"}
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "neutral"
+        }
       ],
       "insight": "상장 창구가 열려 로봇 스타트업 자금조달은 쉬워지지만, 적자 기업 공급이 늘어 테마 수급이 분산되고 변동성이 커질 수 있음.",
-      "signals": {"segment": "휴머노이드·물류", "customer": "애질리티 최대 3억달러 계약"}
+      "signals": {
+        "segment": "휴머노이드·물류",
+        "customer": "애질리티 최대 3억달러 계약"
+      }
     },
     {
       "category": "earnings",
@@ -108,10 +219,18 @@
       "impact": "mixed",
       "horizon": "mid",
       "tickers": [
-        {"name": "Tesla", "market": "US", "code": "TSLA", "effect": "mixed"}
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "mixed"
+        }
       ],
       "insight": "옵티머스 투자가 이익률을 누르는 중. 4분기 실적의 capex·양산 일정이 휴머노이드 부품 밸류체인 기대의 기준점이 됨.",
-      "signals": {"segment": "휴머노이드", "mass_production": "옵티머스 고객 인도 아직 없음"}
+      "signals": {
+        "segment": "휴머노이드",
+        "mass_production": "옵티머스 고객 인도 아직 없음"
+      }
     },
     {
       "category": "humanoid",
@@ -125,10 +244,18 @@
       "impact": "positive",
       "horizon": "short",
       "tickers": [
-        {"name": "로보티즈", "market": "KR", "code": "108490", "effect": "positive"}
+        {
+          "name": "로보티즈",
+          "market": "KR",
+          "code": "108490",
+          "effect": "positive"
+        }
       ],
       "insight": "CES 전시는 이벤트성 재료. 증권사가 꼽은 근거(액추에이터 생산능력)가 실제 외부 수주로 이어지는지가 관건.",
-      "signals": {"segment": "부품", "component": "스마트 액추에이터, 로봇손"}
+      "signals": {
+        "segment": "부품",
+        "component": "스마트 액추에이터, 로봇손"
+      }
     },
     {
       "category": "market",
@@ -142,12 +269,219 @@
       "impact": "mixed",
       "horizon": "short",
       "tickers": [
-        {"name": "Agility Robotics", "market": "US", "code": "AGLT", "effect": "mixed"},
-        {"name": "Tesla", "market": "US", "code": "TSLA", "effect": "neutral"},
-        {"name": "NVIDIA", "market": "US", "code": "NVDA", "effect": "positive"}
+        {
+          "name": "Agility Robotics",
+          "market": "US",
+          "code": "AGLT",
+          "effect": "mixed"
+        },
+        {
+          "name": "Tesla",
+          "market": "US",
+          "code": "TSLA",
+          "effect": "neutral"
+        },
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "positive"
+        }
       ],
       "insight": "개인 의견 기사로 참고용. 애질리티는 수주 잔고 대비 매출이 극히 작아 주문의 매출 전환 속도가 핵심 변수.",
-      "signals": {"segment": "물류 휴머노이드", "component": "엔비디아 온보드 컴퓨팅", "customer": "GXO, 조건부 주문 3억달러+", "mass_production": "오리건 공장 연 1만대 능력"}
+      "signals": {
+        "segment": "물류 휴머노이드",
+        "component": "엔비디아 온보드 컴퓨팅",
+        "customer": "GXO, 조건부 주문 3억달러+",
+        "mass_production": "오리건 공장 연 1만대 능력"
+      }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2027-01-02T07:14+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000632",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000628",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005930",
+        "name": "삼성전자",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "005380",
+        "name": "현대자동차",
+        "date": "2026-12-30",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001029",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "454910",
+        "name": "두산로보틱스",
+        "date": "2026-12-31",
+        "title": "[기재정정]투자판단관련주요경영사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800078",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-31",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000571",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-31",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000568",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-31",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000561",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-30",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000713",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "016360",
+        "name": "삼성증권",
+        "date": "2026-12-30",
+        "title": "증권발행실적보고서",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000530",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:277810": {
+        "symbol": "277810.KS",
+        "close": 555000.0,
+        "change_pct": 2.97,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:005930": {
+        "symbol": "005930.KS",
+        "close": 176100.0,
+        "change_pct": -2.76,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:005380": {
+        "symbol": "005380.KS",
+        "close": 317500.0,
+        "change_pct": -0.16,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:066570": {
+        "symbol": "066570.KS",
+        "close": 168200.0,
+        "change_pct": -1.18,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:454910": {
+        "symbol": "454910.KS",
+        "close": 60400.0,
+        "change_pct": 1.34,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:016360": {
+        "symbol": "016360.KS",
+        "close": 79200.0,
+        "change_pct": -1.37,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:AGLT": {
+        "symbol": "AGLT",
+        "close": 13.97,
+        "change_pct": 5.04,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 389.99,
+        "change_pct": 0.63,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "KR:108490": {
+        "symbol": "108490.KS",
+        "close": 288500.0,
+        "change_pct": 0.17,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:NVDA": {
+        "symbol": "NVDA",
+        "close": 134.85,
+        "change_pct": -1.33,
+        "currency": "USD",
+        "date": "12/31"
+      }
+    },
+    "quotes_as_of": "12/31",
+    "notes": []
+  }
 }
