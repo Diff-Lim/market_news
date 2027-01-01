@@ -1,0 +1,433 @@
+{
+  "published_at": "2027-01-02T07:03",
+  "industry": "security",
+  "title": "보안 투자 브리핑",
+  "emoji": "🛡️",
+  "sources": [
+    "BleepingComputer",
+    "BreachNews",
+    "MarketBeat",
+    "The Star(Reuters)",
+    "Yahoo Finance(Simply Wall St)",
+    "글로벌이코노믹",
+    "노컷뉴스",
+    "데일리시큐",
+    "보안뉴스",
+    "지디넷코리아",
+    "파이낸셜뉴스(연합뉴스)"
+  ],
+  "briefing": [
+    "데이터독 파트너 네트워크 침해 '해결' 발표 → DDOG 단기 신뢰 이슈, 추가 공개 주시",
+    "앤트로픽, 공격 차단·개인정보 이슈 공개하며 보안 지출 확대 → AI 보안 수요 기대",
+    "국내 2027 정책: 정보보호 공시 상장사 전체·과징금 매출 10% → 안랩·지니언스 등 수혜",
+    "LG CNS 추가 유출 가능성 등 연말 연쇄 침해 공지 → LG CNS 부담, 국내 보안주 재료",
+    "록빗, 포스테 이탈리아네 공격 주장(1/16 시한) → 피해 확인 여부가 단기 변수"
+  ],
+  "market_snapshot": [
+    {
+      "label": "팔로알토(PANW) 주가",
+      "value": "$514.17",
+      "source": "MarketBeat(1/1 기준, 미 증시 휴장)",
+      "url": "https://www.marketbeat.com/instant-alerts/list-promising-cybersecurity-stocks-to-research-january-1st-2027-01-01/"
+    },
+    {
+      "label": "크라우드스트라이크(CRWD) 주가",
+      "value": "$269.57",
+      "source": "MarketBeat(1/1 기준, 미 증시 휴장)",
+      "url": "https://www.marketbeat.com/instant-alerts/list-promising-cybersecurity-stocks-to-research-january-1st-2027-01-01/"
+    },
+    {
+      "label": "포티넷(FTNT) 주가",
+      "value": "$213.67",
+      "source": "MarketBeat(1/1 기준, 미 증시 휴장)",
+      "url": "https://www.marketbeat.com/instant-alerts/list-promising-cybersecurity-stocks-to-research-january-1st-2027-01-01/"
+    }
+  ],
+  "watchlist_notes": [],
+  "events": [
+    {
+      "date": "2027-01-16",
+      "event": "록빗의 포스테 이탈리아네 데이터 유출 예고 시한",
+      "tickers": [
+        {
+          "name": "Poste Italiane",
+          "market": "GLOBAL",
+          "code": "PST.MI",
+          "effect": "negative"
+        }
+      ],
+      "source_url": "https://breachnews.com/ransomware/poste-italiane-lockbit-ransomware-claim/"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "breach",
+      "title": "사이버보안 업체 데이터독, 직원 자격증명 유출 뒤 파트너 네트워크 문제 해결했다고 밝혀",
+      "url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/hackers-breached-datadog-system-and-accessed-sensitive-data-the-information-reports",
+      "summary": "데이터독은 12/31 직원 자격증명 유출로 일부 파트너 네트워크 계정에 영향을 준 보안 문제를 해결했다고 밝혔다. 디인포메이션이 인용한 파트너 공지에 따르면 외부자가 저장된 애플리케이션 키로 파트너의 API 키·조직 설정·사용자 연락처에 접근했다. 회사는 다른 시스템·고객은 영향이 없다고 했다.",
+      "source": "The Star(Reuters)",
+      "time": "01/01 08:14",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Datadog",
+          "market": "US",
+          "code": "DDOG",
+          "effect": "negative"
+        }
+      ],
+      "insight": "관측·보안 플랫폼 자체가 공급망 공격 표적이 된 사례. 피해 범위가 '일부 파트너'로 한정돼 단기 신뢰 이슈에 그칠지, 추가 공개 여부가 관건.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 데이터독(파트너 API 키 노출)",
+        "demand_driver": "SaaS 키·자격증명 관리(ITDR)"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "앤트로픽(ANT)이 보안을 위해 AI 개발 속도를 늦추는 것은 무엇을 시사하나",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-signaling-slowing-ai-210722986.html",
+      "summary": "앤트로픽은 자사 AI 시스템을 겨냥한 대형 사이버공격을 탐지·차단했다고 밝히고, 그간 공개되지 않았던 수년간의 사용자 데이터 공유 관련 개인정보 문제도 공개했다. 경영진은 모델 개발이 늦어지더라도 2027년 사이버보안 지출을 늘리고 자원을 재배분할 계획이다.",
+      "source": "Yahoo Finance(Simply Wall St)",
+      "time": "01/02 06:07",
+      "region": "US",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Anthropic",
+          "market": "US",
+          "code": "ANT",
+          "effect": "negative"
+        }
+      ],
+      "insight": "구글에 이어 대형 AI 기업이 '개발 속도보다 보안'을 택하며 보안 지출 확대를 공식화. AI 기업 비용 부담은 늘고 AI 보안 벤더 수요 기대는 커지는 구도.",
+      "signals": {
+        "event_type": "침해사고(시도 차단)·개인정보 이슈",
+        "affected": "부담: 앤트로픽 / 수혜 기대: AI 보안 벤더",
+        "demand_driver": "AI 기업 보안 예산 확대"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "록빗, 포스테 이탈리아네 공격 주장…1월 16일 유출 시한 설정",
+      "url": "https://breachnews.com/ransomware/poste-italiane-lockbit-ransomware-claim/",
+      "summary": "랜섬웨어 조직 록빗이 1/1 'LockBit 5.0' 명의로 유출 사이트에 포스테 이탈리아네를 올리고 1/16까지 카운트다운을 걸었다. 데이터 샘플·몸값 요구는 공개되지 않았고 회사는 침해를 확인하지 않았다. 고객 4,600만 명, 우체국 1만2,659곳 규모다.",
+      "source": "BreachNews",
+      "time": "01/02 03:57",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Poste Italiane",
+          "market": "GLOBAL",
+          "code": "PST.MI",
+          "effect": "negative"
+        }
+      ],
+      "insight": "아직 미확인 주장이지만 1/16 유출 시한 전후로 회사 공식 입장·데이터 공개 여부가 단기 주가 변수. 유럽 NIS2 적용 대상 기관이라 규제 리스크도 있음.",
+      "signals": {
+        "event_type": "침해사고(랜섬웨어 주장)",
+        "affected": "피해 주장: 포스테 이탈리아네",
+        "demand_driver": "EU NIS2·핵심 인프라 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148384",
+      "summary": "12/31 하루에만 LG CNS의 채용지원자 정보 유출 가능성 추가 공지, 볼보자동차코리아 딜러관리시스템 외부 접근, KFC코리아·hy·소노인터내셔널 등의 침해 공지가 이어졌다. LG CNS는 12/6(VDI)·12/19(G-CSS) 침해에 이어 공지를 수정했으며 대부분 피해 규모는 조사 중이다.",
+      "source": "보안뉴스",
+      "time": "01/01 11:27",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "LG씨엔에스",
+          "market": "KR",
+          "code": "064400",
+          "effect": "negative"
+        },
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "positive"
+        }
+      ],
+      "insight": "IT서비스·보안 운영을 맡는 LG CNS의 반복 공지는 대외 사업 신뢰도 부담. 연말 연쇄 침해 공지는 국내 보안 솔루션 수요 기대를 이어가는 재료.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: LG CNS 등 / 수혜 기대: 국내 보안 솔루션사",
+        "demand_driver": "연쇄 침해에 따른 기업 보안 투자"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[2027 사이버보안 정책 총정리] 기업 CEO 책임 강화…정보보호 공시 확대부터 AI 국가방어체계까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210650",
+      "summary": "2027년 정보보호 공시 대상이 매출 3,000억 원 기준 폐지로 코스피·코스닥 상장사(스팩 제외) 전체로 확대되고, 유출 과징금은 최대 매출 10%로 강화된다. 7/1부터 주요 개인정보처리기관 ISMS-P 의무화, 금융권 취약점 평가 연 2회, 국가 주요 시스템 PQC 전환 목표는 2031년으로 앞당겨진다.",
+      "source": "데일리시큐",
+      "time": "01/01 12:07",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "positive"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "positive"
+        },
+        {
+          "name": "라온시큐어",
+          "market": "KR",
+          "code": "042510",
+          "effect": "positive"
+        }
+      ],
+      "insight": "공시 대상 확대·과징금 상향·ISMS-P 의무화는 상장사 전반의 보안 지출을 제도적으로 끌어올리는 요인. 하반기 의무화 시점 전후 수주 흐름 확인 필요.",
+      "signals": {
+        "event_type": "제도/예산",
+        "affected": "수혜 기대: 국내 보안 솔루션·컨설팅사 / 부담: 상장사 전반 컴플라이언스 비용",
+        "demand_driver": "정보보호 공시 확대, 과징금 강화, ISMS-P 의무화, PQC 전환"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "미 NIST, 양자내성암호 전환 일정 앞당겨…P-256·Ed25519는 2028년부터 신규 사용 불허",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210654",
+      "summary": "미 NIST가 12/30 양자내성암호(PQC) 전환 일정을 개정했다. 384비트 미만 타원곡선(P-256, Ed25519)은 즉시 사용 비권장, 2028년 1월 1일부터 새 정보 보호용 사용이 불허된다. RSA와 P-384 이상은 2029년 1월 1일부터 비권장이다.",
+      "source": "데일리시큐",
+      "time": "01/01 13:15",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "전환 시한이 구체화·단축되며 인증서·암호모듈 교체 수요가 앞당겨질 수 있음. 국내 국가 시스템 PQC 목표(2031년) 단축과 맞물리는 흐름.",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "양자내성암호(PQC) 전환 의무 일정"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "[단독] 웅진 해킹, 임직원 계정 비밀번호도 유출…31일 추가 확인 공식 공지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210652",
+      "summary": "IT서비스 기업 웅진의 전·현직 임직원 개인정보 유출 사고에서 업무시스템(WPMS) 계정의 암호화 비밀번호도 유출된 사실이 추가 확인됐다. 회사는 12/23 안내문을 12/31 수정했고 12/30 WPMS 전체 사용자 비밀번호를 초기화했다. 피해 규모는 공개되지 않았다.",
+      "source": "데일리시큐",
+      "time": "01/01 13:02",
+      "region": "KR",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "웅진",
+          "market": "KR",
+          "code": "016880",
+          "effect": "negative"
+        }
+      ],
+      "insight": "고객 정보가 아닌 임직원 정보라 직접 실적 영향은 제한적이나, IT서비스 사업자로서 신뢰도·추가 조사 결과는 지켜볼 부분.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 웅진(임직원 정보)"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "2027년 사이버 위협 ‘10대 키워드’ 총망라… AI가 바꾼 공격의 판",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148365",
+      "summary": "국내외 보안 기업·기관 15곳의 2027년 전망을 취합해 공통 위협 키워드 10개를 도출했으며 이 중 8개가 AI와 관련된다. AI 자율형 공격, AI 에이전트 악용, 공급망 공격, 양자 위협, OT 공격 등이 꼽혔고, 2026년 공개 CVE는 12만7,567건으로 전년(4만8,149건)의 2배를 넘었다.",
+      "source": "보안뉴스",
+      "time": "01/01 14:02",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "안랩",
+          "market": "KR",
+          "code": "053800",
+          "effect": "neutral"
+        },
+        {
+          "name": "라온시큐어",
+          "market": "KR",
+          "code": "042510",
+          "effect": "neutral"
+        },
+        {
+          "name": "지니언스",
+          "market": "KR",
+          "code": "263860",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "CVE 급증과 AI 에이전트 공격 확산 전망은 취약점 관리·에이전트 보안·신원보안 제품의 중장기 수요 근거.",
+      "signals": {
+        "event_type": "신제품/트렌드",
+        "demand_driver": "AI 에이전트 보안, 공급망 보안, PQC"
+      }
+    },
+    {
+      "category": "tech",
+      "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
+      "url": "https://www.fnnews.com/news/202701010713247148",
+      "summary": "AI가 공격 계획·취약점 탐색·침투를 자율 수행하는 단계에 들어서 해킹 비용이 크게 낮아졌다. 영국 AISI 실험에서 침투 과제 달성 중앙값은 인간 약 81시간, AI 약 16시간이었다. 포티넷 분석 AI 대상 공격 기법 208개 중 34개가 AI 에이전트 관련이었다.",
+      "source": "파이낸셜뉴스(연합뉴스)",
+      "time": "01/01 07:13",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "Fortinet",
+          "market": "US",
+          "code": "FTNT",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "공격 비용 하락은 방어 측 자동화(AI SOC·에이전트 보안) 수요를 키우는 구조적 요인.",
+      "signals": {
+        "event_type": "트렌드",
+        "demand_driver": "AI 자동화 공격 대응, 에이전트 보안"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "AI 자동화 해킹에 뚫린 연말 국경…행정·은행·냉동망까지 흔들렸다",
+      "url": "https://g-enews.com/article/IT-Science/2027/01/202701011832395714c80e3d9589_1",
+      "summary": "2026년 연말 대만 마이데이터 플랫폼 탈취(45만8,986가구), 일본 마이나포털 약 30만 명 유출 가능성, 체코 J&T 방카 고객 12만 명 뱅킹 제한, 프랑스 냉동설비 제어 해킹에 따른 700여 대형마트 식품 폐기 등 아시아·유럽 공공·금융·물류 침해가 잇따랐다. 영국 보다폰은 탐지 5일 뒤 고객에 공지했다.",
+      "source": "글로벌이코노믹",
+      "time": "01/01 18:55",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Vodafone",
+          "market": "GLOBAL",
+          "code": "VOD.L",
+          "effect": "negative"
+        }
+      ],
+      "insight": "공공·금융·OT까지 동시다발 침해는 각국 규제 강화(NIS2 등) 명분. 보다폰 지연 공지는 규제 제재 리스크 요인.",
+      "signals": {
+        "event_type": "침해사고",
+        "affected": "피해: 보다폰, 유럽 은행 등",
+        "demand_driver": "OT 보안, 공공·금융 보안 규제"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "[2027 보안리더] 이원태 \"보안 부채 민낯...대한민국 사이버보안 리셋해야\"",
+      "url": "https://zdnet.co.kr/view/?no=20270101215023",
+      "summary": "국가인공지능전략위원회 보안특별위원회 이원태 위원장은 AI 기반 해킹으로 누적된 '보안 부채'가 드러나고 있다며 사이버보안 '리셋'이 필요하다고 밝혔다. 국가 CISO 역할 신설과 보안 연구자에 대한 세이프하버 도입 등을 제안했다.",
+      "source": "지디넷코리아",
+      "time": "01/01 21:50",
+      "region": "KR",
+      "importance": 1,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [],
+      "insight": "정부 보안 컨트롤타워 논의가 구체화되면 공공 보안 예산·제도 정비로 이어질 수 있는 정책 시그널(아직 제안 단계).",
+      "signals": {
+        "event_type": "제도/예산",
+        "demand_driver": "국가 보안 컨트롤타워, 공공 보안 투자"
+      }
+    },
+    {
+      "category": "breach",
+      "title": "새 iOS 익스플로잇 키트 'd0wnp0ur', 아이폰 노려 세션 쿠키 탈취",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "summary": "iOS 27.0~27.2.1을 노리는 익스플로잇 키트 'd0wnp0ur'가 해킹된 웹사이트에 배포돼 Safari 세션 쿠키를 탈취, 계정을 가로챌 수 있다. 애플은 해당 취약점(CVE-2026-132519)을 12/14 iOS 27.3에서 패치했으며, 금전 목적으로 보인다.",
+      "source": "BleepingComputer",
+      "time": "01/01 22:31",
+      "region": "US",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Apple",
+          "market": "US",
+          "code": "AAPL",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "이미 패치된 취약점이라 애플 주가 영향은 제한적. 모바일 위협 방어(MTD) 수요를 보여주는 사례.",
+      "signals": {
+        "event_type": "대형 취약점",
+        "affected": "애플(패치 완료)",
+        "demand_driver": "모바일 보안"
+      }
+    },
+    {
+      "category": "market",
+      "title": "정보 유출·해킹 홍역 치른 韓통신 3사…새해 AI 사업 '박차'",
+      "url": "https://www.nocutnews.co.kr/news/6629820",
+      "summary": "2025년 이후 개인정보 유출·해킹을 겪은 통신 3사가 2027년을 AI 사업 도약의 해로 삼았다. LG유플러스는 3분기 AI DC 매출 1,317억 원(+27.7%), KT는 3분기 누적 AX 매출 1조1,119억 원(+11.9%)을 기록했고, SKT는 데이터센터 2029년 5GW 목표를 제시했다.",
+      "source": "노컷뉴스",
+      "time": "01/02 05:00",
+      "region": "KR",
+      "importance": 1,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "SK텔레콤",
+          "market": "KR",
+          "code": "017670",
+          "effect": "mixed"
+        },
+        {
+          "name": "KT",
+          "market": "KR",
+          "code": "030200",
+          "effect": "mixed"
+        },
+        {
+          "name": "LG유플러스",
+          "market": "KR",
+          "code": "032640",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "해킹 여파를 딛고 AI 인프라로 성장축을 옮기는 중. 추가 보안 사고 시 AI 사업 신뢰도에 재차 부담이 될 수 있는 점은 리스크.",
+      "signals": {
+        "event_type": "침해사고 이후 사업 전환",
+        "affected": "통신 3사",
+        "metric": "LGU+ AI DC 매출 1,317억 원(3Q), KT AX 매출 1조1,119억 원(3Q 누적)"
+      }
+    }
+  ]
+}
