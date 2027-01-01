@@ -514,5 +514,314 @@
         "commodity": "WTI 80.87달러, 브렌트 90.33달러(12/31)"
       }
     }
-  ]
+  ],
+  "enriched": {
+    "at": "2027-01-02T07:03+09:00",
+    "filings": [
+      {
+        "market": "KR",
+        "code": "010950",
+        "name": "S-Oil",
+        "date": "2026-12-30",
+        "title": "[기재정정]신규시설투자등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800737",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "267260",
+        "name": "HD현대일렉트릭",
+        "date": "2026-12-30",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801208",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "298040",
+        "name": "효성중공업",
+        "date": "2026-12-31",
+        "title": "금전대여결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800481",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "336260",
+        "name": "두산퓨얼셀",
+        "date": "2026-12-31",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800059",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "336260",
+        "name": "두산퓨얼셀",
+        "date": "2026-12-31",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800057",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "336260",
+        "name": "두산퓨얼셀",
+        "date": "2026-12-31",
+        "title": "단일판매ㆍ공급계약체결",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800052",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-12-31",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800036",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-12-30",
+        "title": "타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801395",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-12-30",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801356",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-12-30",
+        "title": "금전대여결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801332",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "036460",
+        "name": "한국가스공사",
+        "date": "2026-12-30",
+        "title": "타인에대한채무보증결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801180",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-12-31",
+        "title": "주주총회소집공고",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000627",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-12-31",
+        "title": "주주총회소집결의",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800578",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "015760",
+        "name": "한국전력공사",
+        "date": "2026-12-31",
+        "title": "풍문또는보도에대한해명(미확정)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800071",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006400",
+        "name": "삼성SDI",
+        "date": "2026-12-30",
+        "title": "특수관계인과의내부거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000922",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006400",
+        "name": "삼성SDI",
+        "date": "2026-12-30",
+        "title": "특수관계인과의보험거래",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000917",
+        "auto": true
+      },
+      {
+        "market": "KR",
+        "code": "006400",
+        "name": "삼성SDI",
+        "date": "2026-12-30",
+        "title": "타법인주식및출자증권취득결정",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801039",
+        "auto": true
+      }
+    ],
+    "quotes": {
+      "KR:096770": {
+        "symbol": "096770.KS",
+        "close": 99700.0,
+        "change_pct": 2.78,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:010950": {
+        "symbol": "010950.KS",
+        "close": 99500.0,
+        "change_pct": 1.12,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:078930": {
+        "symbol": "078930.KS",
+        "close": 70900.0,
+        "change_pct": -2.48,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:267260": {
+        "symbol": "267260.KS",
+        "close": 575000.0,
+        "change_pct": -0.52,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:010120": {
+        "symbol": "010120.KS",
+        "close": 156600.0,
+        "change_pct": -3.09,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:298040": {
+        "symbol": "298040.KS",
+        "close": 2231000.0,
+        "change_pct": -3.13,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:373220": {
+        "symbol": "373220.KS",
+        "close": 367000.0,
+        "change_pct": 3.53,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:001440": {
+        "symbol": "001440.KS",
+        "close": 21500.0,
+        "change_pct": 1.18,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:034020": {
+        "symbol": "034020.KS",
+        "close": 55800.0,
+        "change_pct": -0.18,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:336260": {
+        "symbol": "336260.KS",
+        "close": 29750.0,
+        "change_pct": -2.3,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:036460": {
+        "symbol": "036460.KS",
+        "close": 36000.0,
+        "change_pct": -1.91,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:015760": {
+        "symbol": "015760.KS",
+        "close": 27200.0,
+        "change_pct": -1.27,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:112610": {
+        "symbol": "112610.KS",
+        "close": 47200.0,
+        "change_pct": -0.74,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:009830": {
+        "symbol": "009830.KS",
+        "close": 27300.0,
+        "change_pct": 0.37,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "KR:006400": {
+        "symbol": "006400.KS",
+        "close": 473500.0,
+        "change_pct": 0.64,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "US:TSLA": {
+        "symbol": "TSLA",
+        "close": 389.99,
+        "change_pct": 0.63,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "KR:051600": {
+        "symbol": "051600.KS",
+        "close": 36950.0,
+        "change_pct": -0.14,
+        "currency": "KRW",
+        "date": "12/30"
+      },
+      "GLOBAL:1211.HK": {
+        "symbol": "1211.HK",
+        "close": 59.85,
+        "change_pct": 1.01,
+        "currency": "HKD",
+        "date": "12/31"
+      },
+      "GLOBAL:300750.SZ": {
+        "symbol": "300750.SZ",
+        "close": 214.77,
+        "change_pct": -0.5,
+        "currency": "CNY",
+        "date": "12/31"
+      },
+      "US:XOM": {
+        "symbol": "XOM",
+        "close": 163.73,
+        "change_pct": 1.19,
+        "currency": "USD",
+        "date": "12/31"
+      },
+      "US:CVX": {
+        "symbol": "CVX",
+        "close": 215.87,
+        "change_pct": 1.29,
+        "currency": "USD",
+        "date": "12/31"
+      }
+    },
+    "quotes_as_of": "12/31",
+    "notes": []
+  }
 }
