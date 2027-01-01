@@ -1,0 +1,632 @@
+{
+  "published_at": "2027-01-02T06:31",
+  "industry": "semiconductor",
+  "title": "반도체 투자 브리핑",
+  "emoji": "💾",
+  "sources": [
+    "24/7 Wall St.",
+    "Focus Taiwan",
+    "KPI뉴스",
+    "Motley Fool",
+    "ROIC News(Reuters·Bloomberg 인용)",
+    "Yahoo Finance(24/7 Wall St.)",
+    "뉴시스",
+    "디일렉",
+    "디지털데일리",
+    "매일일보",
+    "부산일보",
+    "세계일보",
+    "이데일리",
+    "이투데이"
+  ],
+  "briefing": [
+    "12월 반도체 수출 744.5억$(+258.5%), 연간 5342억$ → 삼전닉스 4Q 실적 기대 지지",
+    "삼성·SK 中 팹 장비 연간허가 미갱신, 건별 허가로 → 1/4 개장 변동성, 장비주 부담",
+    "美 수출통제법 법제화·장비 기본거부 150일 → AMAT·LRCX·ASML 中 매출 리스크",
+    "애플 D램 30% 인상 수용 보도 vs 연말 고정가 하락 → 메모리 가격 제품별 차별화",
+    "마이크론 FY27 물량 80% 장기계약·HBM 완판 → 현물 약세 속 실적 가시성"
+  ],
+  "market_snapshot": [
+    {
+      "label": "12월 반도체 수출",
+      "value": "744.5억달러 (+258.5%)",
+      "source": "뉴시스(산업통상부)",
+      "url": "https://www.newsis.com/view/NISX20270101_0003932140"
+    },
+    {
+      "label": "2026년 반도체 수출",
+      "value": "5342억달러 (+208%, 총수출 44.8%)",
+      "source": "뉴시스(산업통상부)",
+      "url": "https://www.newsis.com/view/NISX20270101_0003932140"
+    },
+    {
+      "label": "TSMC 2026년 주가(대만)",
+      "value": "NT$2,150 (+38.71%)",
+      "source": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/business/202701010012"
+    },
+    {
+      "label": "마이크론 12/31 종가",
+      "value": "$680.03 (2026년 +139%)",
+      "source": "Yahoo Finance(24/7 Wall St.)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-surged-139-2026-ai-160744867.html"
+    }
+  ],
+  "watchlist_notes": [
+    {
+      "name": "삼성전자",
+      "note": "中 시안 팹 장비 허가 미갱신, 4Q 영업익 컨센서스 126조원대로 하향, 잠정실적 1/8 예상",
+      "article_urls": [
+        "https://www.m-i.kr/news/articleView.html?idxno=2037530",
+        "https://www.segye.com/newsView/20270102500391",
+        "https://www.etoday.co.kr/news/view/2667577"
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "note": "우시·다롄 팹 허가 미갱신, 용인 클러스터 용수 개통(HBM 10월 출하 목표)",
+      "article_urls": [
+        "https://www.m-i.kr/news/articleView.html?idxno=2037530",
+        "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02273046648593456"
+      ]
+    },
+    {
+      "name": "NVIDIA",
+      "note": "수출통제법 법제화로 中 첨단 AI칩 판매 제약 지속",
+      "article_urls": [
+        "https://www.roic.ai/news/us-chip-export-curbs-set-to-become-law-without-trumps-signature-01-01-2027"
+      ]
+    },
+    {
+      "name": "HBM",
+      "note": "마이크론 2027년 HBM 완판, SK하이닉스 용인산 HBM 10월 출하 목표",
+      "article_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/micron-surged-139-2026-ai-160744867.html",
+        "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02273046648593456"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-02",
+      "event": "이재용 회장, 삼성 계열사 사장단 신년 만찬",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://m.ceoscoredaily.com/page/view/2026123112004790313"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "국내 증시 새해 첫 거래(10시 개장), 中 팹 장비 허가 갱신 여부 주목",
+      "tickers": [
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://www.hankyung.com/article/202612313947i"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027(라스베이거스, 1/6~9) — 삼성·SK하이닉스 HBM4E·SOCAMM2 전시",
+      "tickers": [
+        "005930",
+        "000660",
+        "NVDA",
+        "AMD",
+        "INTC",
+        "QCOM"
+      ],
+      "source_url": "https://www.etoday.co.kr/news/view/2667577"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "삼성전자 4분기 잠정실적(예상일, 컨센서스 약 126조원)",
+      "tickers": [
+        "005930"
+      ],
+      "source_url": "https://www.etoday.co.kr/news/view/2667577"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "TSMC 12월 매출 발표(예상)",
+      "tickers": [
+        "2330.TW"
+      ],
+      "source_url": "https://www.hankyung.com/article/202612313947i"
+    },
+    {
+      "date": "2027-01-10",
+      "event": "중국 희토류 추가 수출통제 유예 만료 — 보복 카드 가능성",
+      "tickers": [
+        "005930",
+        "000660",
+        "NVDA"
+      ],
+      "source_url": "https://world.storm.mg/articles/1196227"
+    },
+    {
+      "date": "2027-01-14",
+      "event": "TSMC 4분기 실적 컨퍼런스콜(대만 14:00), 2027 CAPEX 가이던스",
+      "tickers": [
+        "2330.TW",
+        "AMAT",
+        "LRCX",
+        "ASML.AS"
+      ],
+      "source_url": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+    }
+  ],
+  "requests": [],
+  "filings": [],
+  "articles": [
+    {
+      "category": "market",
+      "title": "반도체 208% 폭증에 작년 수출 1조1931억弗…세계 4강 눈앞",
+      "url": "https://www.newsis.com/view/NISX20270101_0003932140",
+      "summary": "산업통상부 발표: 12월 반도체 수출 744.5억달러(+258.5%)로 단일 품목 첫 월 700억달러 돌파. 2026년 반도체 수출 5342억달러(+208%)로 총수출의 44.8%. 총수출 1조1931억달러(+68.2%), 무역흑자 4048억달러.",
+      "source": "뉴시스",
+      "time": "01/01 09:19",
+      "region": "KR",
+      "importance": 3,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        }
+      ],
+      "insight": "수출 통계가 4분기 메모리 실적의 사상 최대치를 뒷받침. 1/4 개장 후 잠정실적 기대를 지지하는 선행지표.",
+      "signals": {
+        "segment": "메모리",
+        "price": "12월 반도체 수출 +258.5%"
+      }
+    },
+    {
+      "category": "market",
+      "title": "12월 반도체 수출 사상 첫 700억 달러 돌파",
+      "url": "https://www.busan.com/view/busan/view.php?code=2027010114564028943",
+      "summary": "12월 반도체 수출 744.5억달러(전년 207.7억달러). 다만 연말 메모리 고정가는 하락: NAND 128GB 10월 30.6달러→12월 24.3달러, DDR5 16GB 50달러→46달러. 정부는 2027년도 견조 전망, 일부는 AI 투자 둔화 경고.",
+      "source": "부산일보",
+      "time": "01/01 15:06",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "수출액은 최고지만 고정가가 꺾이기 시작해, 2027년 실적 추정치 하향 논리와 함께 봐야 함.",
+      "signals": {
+        "segment": "메모리",
+        "price": "DDR5 16GB 고정가 50→46달러, NAND 128GB 30.6→24.3달러"
+      }
+    },
+    {
+      "category": "risk",
+      "title": "삼성·SK하이닉스 中 공장 장비 반입 美 승인 해 넘겨",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2037530",
+      "summary": "중국 공장용 미국 장비 반입 연간 승인이 12/31(미국시간) 만료 후 갱신되지 않음. BIS와 협의 중이며, 갱신 전까지 통제 품목마다 개별 승인 필요. 유지보수는 허용, 증설·업그레이드는 제한 전망. 中 비중: 삼성 시안 NAND 약 40%, 하이닉스 우시 DRAM 30~35%, 다롄 NAND 40~45%.",
+      "source": "매일일보",
+      "time": "01/01 15:18",
+      "region": "GLOBAL",
+      "importance": 3,
+      "impact": "negative",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "negative"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "negative"
+        },
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "KLA",
+          "market": "US",
+          "code": "KLAC",
+          "effect": "negative"
+        }
+      ],
+      "insight": "당장 가동엔 지장 없지만 공정 전환·교체 장비가 막혀 중국 팹 경쟁력이 점진 훼손될 수 있음. 1/4 개장 변동성 요인.",
+      "signals": {
+        "segment": "메모리",
+        "trade": "中 팹 연간 허가 미갱신 → 건별 허가",
+        "capacity": "中 팹 증설·업그레이드 제한 전망"
+      }
+    },
+    {
+      "category": "policy",
+      "title": "美 반도체 수출통제법, 트럼프 서명 없이 법제화",
+      "url": "https://www.roic.ai/news/us-chip-export-curbs-set-to-become-law-without-trumps-signature-01-01-2027",
+      "summary": "수출통제현대화법은 상무부가 150일 안에 핵심 미국 장비를 '기본 거부' 허가 대상에 두도록 하고, 네덜란드·일본 등 동맹에 서비스 제한 강화를 압박. 벌금 상한 약 37.4만→120만달러. 중국은 '단호한 대응'을 예고했으나 12/31까지 구체 조치 없음, 희토류 제한 검토 보도.",
+      "source": "ROIC News(Reuters·Bloomberg 인용)",
+      "time": "01/01 23:34",
+      "region": "US",
+      "importance": 2,
+      "impact": "negative",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "NVIDIA",
+          "market": "US",
+          "code": "NVDA",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        },
+        {
+          "name": "Applied Materials",
+          "market": "US",
+          "code": "AMAT",
+          "effect": "negative"
+        },
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "negative"
+        },
+        {
+          "name": "도쿄일렉트론",
+          "market": "GLOBAL",
+          "code": "8035.T",
+          "effect": "negative"
+        }
+      ],
+      "insight": "장비주 중국 매출이 구조적으로 줄 위험. 중국의 희토류 보복 여부(1/10 유예 만료)가 다음 변곡점.",
+      "signals": {
+        "segment": "장비",
+        "trade": "장비 기본 거부 허가·동맹 150일 내 동조"
+      }
+    },
+    {
+      "category": "memory",
+      "title": "삼성 D램 30% 인상 수용한 애플…中 메모리 저가 공세 우려 무색",
+      "url": "https://www.kpinews.kr/newsView/1065566262476064",
+      "summary": "중국 매체 보도(시그마인텔 인용)로 애플이 삼성 모바일 D램 약 30% 인상을 수용했다고 전함(미확인). 1분기 전망 LPDDR4X +21%, LPDDR5X +13%, UFS 256GB -8%. SK하이닉스는 2027~28년 생산능력 50% 이상 장기계약 확보. CXMT 점유율 5%→9%.",
+      "source": "KPI뉴스",
+      "time": "01/01 07:53",
+      "region": "GLOBAL",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "Apple",
+          "market": "US",
+          "code": "AAPL",
+          "effect": "negative"
+        }
+      ],
+      "insight": "현물가 약세와 달리 모바일 D램 계약가는 인상 흐름. 다만 보도가 미확인이고 NAND는 하락 전망이라 제품별 차별화 필요.",
+      "signals": {
+        "segment": "메모리",
+        "price": "모바일 D램 약 30% 인상 보도, 1Q LPDDR5X +13%"
+      }
+    },
+    {
+      "category": "capital",
+      "title": "용인반도체 클러스터 물줄기 새해 첫날 개통, 하반기 생산 '이상 무'",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02273046648593456",
+      "summary": "1/1 SK하이닉스 용인 클러스터에 공업용수 공급 시작(최대 일 26.5만톤, 36.8km). 1기 팹 절반을 다음 달 완공 후 장비 반입, 10월 용인산 HBM 수출 목표. SK하이닉스 4개 팹 약 600조원, 삼성 국가산단 6개 팹 약 1000조원 계획.",
+      "source": "이데일리",
+      "time": "01/01 20:32",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "인프라 리스크 하나가 해소돼 용인 1기 장비 반입 일정(2월~)이 가시화. 장비 발주 시점 판단의 근거.",
+      "signals": {
+        "segment": "HBM",
+        "capacity": "용인 1기 클린룸 2월, HBM 10월 출하 목표"
+      }
+    },
+    {
+      "category": "market",
+      "title": "반도체 호황에 올해 3.5% 성장 전망…전통 주력산업과 격차 커진다",
+      "url": "https://www.ddaily.co.kr/page/view/2027010110494206338",
+      "summary": "산업연구원은 2027년 GDP 3.5% 성장, 수출 14.1% 증가(2년 연속 1조달러), 무역흑자 약 450억달러를 전망. 반도체 수출은 30% 가까이 늘어 전체 수출의 절반을 넘을 것으로 봄. 석유화학·정유·철강은 부진.",
+      "source": "디지털데일리",
+      "time": "01/01 10:50",
+      "region": "KR",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        }
+      ],
+      "insight": "국책 연구기관은 2027년에도 반도체 성장을 전제. 시장이 반영한 이익 급감 시나리오와의 괴리가 관전 포인트.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "고점 찍고 반토막 난 '삼전닉스'…20년간 1월엔 '싼 주식'이 앞섰다",
+      "url": "https://www.segye.com/newsView/20270102500391",
+      "summary": "삼성전자 2026년 종가 17만6100원(6월 고점 대비 -51.4%, 연간 +46.9%), SK하이닉스 112만4000원(고점 대비 -61.5%, 연간 +72.7%). 선행 PER 각 2.6배·2.2배. 하나증권은 시장이 이익 약 68%·65% 감소를 반영 중이라 추정. 삼성 4Q 영업익 컨센서스 약 126.4조원(12/14 131.5조에서 하향).",
+      "source": "세계일보",
+      "time": "01/02 05:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "밸류에이션은 극단적 저평가지만 컨센서스가 내려가는 중. 잠정실적이 하향된 컨센서스를 넘는지가 반등 조건.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "earnings",
+      "title": "[주간증시전망] 새해 첫 시험대 오른 코스피…삼성전자 실적·CES에 쏠린 눈",
+      "url": "https://www.etoday.co.kr/news/view/2667577",
+      "summary": "코스피 2026년 종가 5177.80(주간 -1.31%), 코스닥 779.11. 삼성전자 4Q 영업익 컨센서스 약 126조원으로 사상 최대 전망, 잠정실적은 1/8 예상. KB증권은 1월 코스피 4800~6500 예상, 미중 반도체 갈등·연준·외국인 매도를 변수로 꼽음.",
+      "source": "이투데이",
+      "time": "01/02 06:00",
+      "region": "KR",
+      "importance": 2,
+      "impact": "mixed",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "mixed"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "mixed"
+        }
+      ],
+      "insight": "첫 주 변수는 삼성 잠정실적(1/8)·CES(1/6~9)·中 팹 허가. 이벤트가 몰려 단기 변동성 확대 구간.",
+      "signals": {
+        "segment": "메모리"
+      }
+    },
+    {
+      "category": "memory",
+      "title": "마이크론, AI 수요로 2026년 139% 급등…2027년 HBM 완판",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-surged-139-2026-ai-160744867.html",
+      "summary": "MU는 2026년 139% 올라 12/31 680.03달러 마감. FY27 1분기 매출 636.1억달러(컨센서스 619.9억), EPS 39.93달러(38.32). 2분기 매출 가이던스 중간값 680억달러. 전략 고객 계약 19→29곳으로 FY27 물량 80% 커버, 2027년 HBM 완판, 자사주 매입 360억달러 증액.",
+      "source": "Yahoo Finance(24/7 Wall St.)",
+      "time": "01/02 01:07",
+      "region": "US",
+      "importance": 2,
+      "impact": "positive",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "Micron",
+          "market": "US",
+          "code": "MU",
+          "effect": "positive"
+        },
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "positive"
+        },
+        {
+          "name": "삼성전자",
+          "market": "KR",
+          "code": "005930",
+          "effect": "positive"
+        }
+      ],
+      "insight": "장기계약으로 FY27 물량 80%를 묶은 점은 현물가 약세 속에서도 실적 가시성을 높임. 국내 메모리 장기계약 논리와 같은 방향.",
+      "signals": {
+        "segment": "HBM",
+        "price": "FY27 물량 80% 장기계약, 2027 HBM 완판"
+      }
+    },
+    {
+      "category": "foundry",
+      "title": "TSMC, 2026년 가권지수 9871포인트 상승분의 48% 기여",
+      "url": "https://focustaiwan.tw/business/202701010012",
+      "summary": "TSMC 주가는 2026년 38.71% 올라 NT$2,150 마감, 가권지수(+34.10%, 38,835.27) 상승분의 약 48% 기여. TSMC 1~11월 매출 약 NT$5.05조(+45.29%). 외국인은 사상 최대 약 NT$3.5조 순매도.",
+      "source": "Focus Taiwan",
+      "time": "01/01 16:50",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "mid",
+      "tickers": [
+        {
+          "name": "TSMC",
+          "market": "GLOBAL",
+          "code": "2330.TW",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "대만 증시의 TSMC 쏠림이 극심. 1/14 실적·CAPEX 가이던스가 대만 지수와 장비주 방향을 좌우.",
+      "signals": {
+        "segment": "파운드리"
+      }
+    },
+    {
+      "category": "market",
+      "title": "반도체 폭락에서 21개 중 4개 종목만 살아남아…브로드컴·NXP가 선두",
+      "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/",
+      "summary": "2026년 4분기 주요 반도체 21개 종목 중 상승은 NXPI(+10.2%)·AVGO(+10.2%)·MPWR(+2.7%)·TXN(+1.3%) 4개뿐. 최악은 INTC -53.8%, LRCX -47.6%, TER -46.3%. SOXX -28.4%, SMH -29.2%.",
+      "source": "24/7 Wall St.",
+      "time": "01/02 01:27",
+      "region": "US",
+      "importance": 1,
+      "impact": "negative",
+      "horizon": "short",
+      "tickers": [
+        {
+          "name": "Broadcom",
+          "market": "US",
+          "code": "AVGO",
+          "effect": "positive"
+        },
+        {
+          "name": "Intel",
+          "market": "US",
+          "code": "INTC",
+          "effect": "negative"
+        },
+        {
+          "name": "Lam Research",
+          "market": "US",
+          "code": "LRCX",
+          "effect": "negative"
+        }
+      ],
+      "insight": "4분기 조정에서 장비·테스트주 낙폭이 가장 컸고 ASIC·아날로그는 방어. 수출통제 노출도에 따른 차별화.",
+      "signals": {
+        "segment": "장비"
+      }
+    },
+    {
+      "category": "equipment",
+      "title": "섹터별 2027년 최고 종목을 고른다면…기술주 1위는 ASML",
+      "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/",
+      "summary": "모틀리풀 필자는 2027년 기술주 최선호로 ASML을 꼽음. ASML은 12/31 1,354.29달러로 52주 고점(1,999.96달러) 대비 31.3% 낮고, 선행 PER 30.9배, 시총 5220억달러, 매출총이익률 54.3%.",
+      "source": "Motley Fool",
+      "time": "01/01 17:15",
+      "region": "GLOBAL",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "ASML",
+          "market": "GLOBAL",
+          "code": "ASML.AS",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "ASML은 고점 대비 30%대 조정. 밸류에이션 부담은 줄었으나 수출통제 강화가 중국 매출 변수.",
+      "signals": {
+        "segment": "장비"
+      }
+    },
+    {
+      "category": "others",
+      "title": "최태원 SK 회장, 메모리 경쟁력 기반 AI 사업 확장 주문",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67651",
+      "summary": "최태원 회장은 신년사에서 메모리 경쟁력을 기반으로 AI 인프라를 넓히고 전력화·AI 모델·서비스·'토큰 경제'로 확장하자고 주문. 'AI 플라이휠' 전략을 언급하며 빠른 의사결정과 실행을 강조.",
+      "source": "디일렉",
+      "time": "01/01 15:39",
+      "region": "KR",
+      "importance": 1,
+      "impact": "neutral",
+      "horizon": "long",
+      "tickers": [
+        {
+          "name": "SK하이닉스",
+          "market": "KR",
+          "code": "000660",
+          "effect": "neutral"
+        },
+        {
+          "name": "SK",
+          "market": "KR",
+          "code": "034730",
+          "effect": "neutral"
+        }
+      ],
+      "insight": "그룹 차원에서 메모리를 AI 사업의 중심축으로 재확인. 실적과 직접 연결되는 새 수치는 없음.",
+      "signals": {
+        "segment": "메모리"
+      }
+    }
+  ]
+}
